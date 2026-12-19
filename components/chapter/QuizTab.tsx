@@ -45,44 +45,34 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
   const startChapterQuiz = async (count: number) => {
     if (uniquePool.length < count) return;
     setStartError(null);
-
-    if (userId) {
-      setStarting(true);
-      try {
-        const res = await fetch('/api/quiz/start', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            mode: 'chapter',
-            chapterId: chapter.id,
-            count,
-            subject: chapter.subject,
-          }),
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          setStartError(data.error ?? 'Failed to start server-graded quiz.');
-          return;
-        }
-        setActiveQuiz({
-          attemptId: data.attemptId,
-          title: data.title,
-          questions: data.questions,
-          durationSec: data.durationSec,
-        });
-      } catch {
-        setStartError('Network error starting quiz. Please try again.');
-      } finally {
-        setStarting(false);
+    setStarting(true);
+    try {
+      const res = await fetch('/api/quiz/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          mode: 'chapter',
+          chapterId: chapter.id,
+          count,
+          subject: chapter.subject,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setStartError(data.error ?? 'Failed to start server-graded quiz. Please retry.');
+        return;
       }
-      return;
+      setActiveQuiz({
+        attemptId: data.attemptId,
+        title: data.title,
+        questions: data.questions,
+        durationSec: data.durationSec,
+      });
+    } catch {
+      setStartError('Network error starting quiz. Please check your connection and retry.');
+    } finally {
+      setStarting(false);
     }
-
-    setActiveQuiz({
-      title: `${chapter.title} — ${count}Q Timed Quiz`,
-      questions: uniquePool.slice(0, count),
-      durationSec: count * 60,
-    });
   };
 
   const openAttemptReview = async (attemptId: string) => {

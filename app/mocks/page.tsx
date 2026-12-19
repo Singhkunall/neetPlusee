@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from 'react';
 import { ClipboardCheck, Play, Clock, Award, Layers, History, Calendar } from 'lucide-react';
-import { loadFullMockQuestions, loadYearPyqQuestions, PYQ_PAPER_YEARS } from '@/lib/syllabus';
+import { PYQ_PAPER_YEARS } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
 import type { NEETQuestion, SanitizedQuizQuestion, ServerGradeResponse } from '@/types/neet';
@@ -26,33 +26,23 @@ export default function MocksPage() {
     setMockError(null);
     setLoadingMock(true);
     try {
-      if (userId) {
-        const res = await fetch('/api/quiz/start', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ mode: 'full-mock', count: 180 }),
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          setMockError(data.error ?? 'Failed to start Full-Length Mock.');
-          return;
-        }
-        setActiveAttemptId(data.attemptId);
-        setActiveReviewData(undefined);
-        setActiveTitle(data.title);
-        setActiveDuration(data.durationSec);
-        setActiveQuestions(data.questions);
+      const res = await fetch('/api/quiz/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mode: 'full-mock', count: 180 }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setMockError(data.error ?? 'Failed to start Full-Length Mock. Please retry.');
         return;
       }
-
-      const qs = await loadFullMockQuestions();
-      setActiveAttemptId(undefined);
+      setActiveAttemptId(data.attemptId);
       setActiveReviewData(undefined);
-      setActiveTitle('Full-Length NEET (UG) Mock Test — 720 Marks');
-      setActiveDuration(180 * 60);
-      setActiveQuestions(qs);
+      setActiveTitle(data.title);
+      setActiveDuration(data.durationSec);
+      setActiveQuestions(data.questions);
     } catch {
-      setMockError('Network error preparing mock test.');
+      setMockError('Network error preparing mock test. Please check your connection and retry.');
     } finally {
       setLoadingMock(false);
     }
@@ -62,34 +52,23 @@ export default function MocksPage() {
     setMockError(null);
     setLoadingMock(true);
     try {
-      if (userId) {
-        const res = await fetch('/api/quiz/start', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ mode: 'chapter', year }),
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          setMockError(data.error ?? `No PYQ paper available for ${year}.`);
-          return;
-        }
-        setActiveAttemptId(data.attemptId);
-        setActiveReviewData(undefined);
-        setActiveTitle(data.title);
-        setActiveDuration(data.durationSec);
-        setActiveQuestions(data.questions);
+      const res = await fetch('/api/quiz/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mode: 'chapter', year }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setMockError(data.error ?? `No PYQ paper available for ${year}.`);
         return;
       }
-
-      const qs = await loadYearPyqQuestions(year);
-      if (qs.length === 0) return;
-      setActiveAttemptId(undefined);
+      setActiveAttemptId(data.attemptId);
       setActiveReviewData(undefined);
-      setActiveTitle(`NEET ${year} Year-Wise PYQ Paper (${qs.length} Qs)`);
-      setActiveDuration(qs.length * 60);
-      setActiveQuestions(qs);
+      setActiveTitle(data.title);
+      setActiveDuration(data.durationSec);
+      setActiveQuestions(data.questions);
     } catch {
-      setMockError('Network error loading PYQ paper.');
+      setMockError('Network error loading PYQ paper. Please retry.');
     } finally {
       setLoadingMock(false);
     }

@@ -20,7 +20,6 @@ import { useStore } from '@/lib/store';
 import { formatDuration, SUBJECT_THEMES } from '@/lib/utils';
 import type {
   NEETQuestion,
-  QuizAttempt,
   SanitizedQuizQuestion,
   ServerGradeResponse,
   SubjectId,
@@ -52,7 +51,7 @@ export function QuizEngine({
   subject,
   onExit,
 }: QuizEngineProps) {
-  const { addMistake, recordMistakeAttempt, recordQuizAttempt, refreshFromSupabase } = useStore();
+  const { refreshFromSupabase } = useStore();
   const draftKey = `neetpulse_quiz_draft_${mode}_${attemptId ?? chapterId ?? 'global'}`;
 
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -318,114 +317,53 @@ export function QuizEngine({
     if (submitted || submitting) return;
     setSubmitError(null);
 
-    if (attemptId) {
-      setSubmitting(true);
-      try {
-        const totalTimeSpent = Object.values(timePerQ).reduce((a, b) => a + b, 0);
-        const avgTime = questions.length > 0 ? Math.round(totalTimeSpent / questions.length) : 0;
-        const res = await fetch('/api/quiz/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            attemptId,
-            responses: answers,
-            avgTimePerQuestionSec: avgTime,
-          }),
-        });
-        const data = (await res.json()) as ServerGradeResponse & { error?: string };
-        if (!res.ok) {
-          setSubmitError(data.error ?? 'Failed to submit test. Please try again.');
-          return;
-        }
-        setConfirmOpen(false);
-        setServerResult(data);
-        setSubmitted(true);
-        try {
-          localStorage.removeItem(draftKey);
-        } catch {
-          // ignore
-        }
-        await refreshFromSupabase();
-      } catch {
-        setSubmitError('Network error while submitting. Please retry.');
-      } finally {
-        setSubmitting(false);
-      }
+    if (!attemptId) {
+      setSubmitError('Missing server quiz session. Please exit and restart the test.');
       return;
     }
 
-    setConfirmOpen(false);
-    setSubmitted(true);
+    setSubmitting(true);
     try {
-      localStorage.removeItem(draftKey);
+      const totalTimeSpent = Object.values(timePerQ).reduce((a, b) => a + b, 0);
+      const avgTime = questions.length > 0 ? Math.round(totalTimeSpent / questions.length) : 0;
+      const res = await fetch('/api/quiz/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          attemptId,
+          responses: answers,
+          avgTimePerQuestionSec: avgTime,
+        }),
+      });
+      const data = (await res.json()) as ServerGradeResponse & { error?: string };
+      if (!res.ok) {
+        setSubmitError(data.error ?? 'Failed to submit test. Please retry.');
+        setConfirmOpen(true);
+        return;
+      }
+      setConfirmOpen(false);
+      setServerResult(data);
+      setSubmitted(true);
+      try {
+        localStorage.removeItem(draftKey);
+      } catch {
+        // ignore
+      }
+      await refreshFromSupabase();
     } catch {
-      // ignore
+      setSubmitError('Network error while submitting. Please check your connection and retry.');
+    } finally {
+      setSubmitting(false);
     }
-
-    const perChapterStats: Record<string, { correct: number; total: number }> = {};
-
-    questions.forEach((q, idx) => {
-      if (q.correctIndex === undefined) return;
-      const chosen = answers[idx];
-      const chId = q.chapterId ?? chapterId;
-      if (chId) {
-        if (!perChapterStats[chId]) perChapterStats[chId] = { correct: 0, total: 0 };
-        perChapterStats[chId].total += 1;
-        if (chosen === q.correctIndex) perChapterStats[chId].correct += 1;
-      }
-
-      if (mode === 'mistake-reattempt') {
-        if (chosen !== undefined) {
-          recordMistakeAttempt(q.id, chosen === q.correctIndex);
-        }
-      } else if (chosen !== undefined && chosen !== q.correctIndex) {
-        addMistake({
-          question: q as NEETQuestion,
-          subject: q.subject ?? subject ?? 'biology',
-          subPart: q.subPart ?? 'botany',
-          chapterId: q.chapterId ?? chapterId ?? 'general',
-          chapterTitle: q.chapterTitle ?? title,
-          source: mode === 'full-mock' ? 'mock' : 'quiz',
-        });
-      }
-    });
-
-    const attempt: QuizAttempt = {
-      id: `${Date.now()}`,
-      title,
-      mode,
-      chapterId,
-      subject,
-      score: analytics.score,
-      maxScore: analytics.maxScore,
-      correct: analytics.correct,
-      wrong: analytics.wrong,
-      unattempted: analytics.unattempted,
-      totalQuestions: questions.length,
-      accuracy: analytics.accuracy,
-      avgTimePerQuestionSec: analytics.avgTime,
-      subjectBreakdown: mode === 'full-mock' ? analytics.subjectBreakdown : undefined,
-      completedAt: new Date().toISOString(),
-    };
-
-    recordQuizAttempt(attempt, perChapterStats);
   }, [
     submitted,
     submitting,
     attemptId,
     timePerQ,
-    questions,
+    questions.length,
     answers,
     draftKey,
     refreshFromSupabase,
-    chapterId,
-    mode,
-    subject,
-    title,
-    analytics,
-    recordMistakeAttempt,
-    addMistake,
-    recordQuizAttempt,
   ]);
 
   // Auto-submit when timer hits 0
