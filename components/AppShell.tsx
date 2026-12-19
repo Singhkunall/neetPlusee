@@ -22,6 +22,7 @@ import {
   ChevronRight,
   ShieldCheck,
   BarChart3,
+  Settings,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { CommandSearch } from '@/components/CommandSearch';
@@ -41,7 +42,7 @@ const SUBJECT_LINKS = [
   { href: '/subjects/physics', label: 'Physics (25%)', icon: Atom, dot: 'bg-amber-500' },
 ];
 
-const AUTH_ROUTES = ['/register', '/login', '/onboarding'];
+const AUTH_ROUTES = ['/register', '/login', '/onboarding', '/forgot-password', '/update-password'];
 
 function formatSegment(seg: string): string {
   return seg
@@ -58,6 +59,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const handleSignOut = async () => {
     await signOut();
     router.push('/login');
+    router.refresh();
   };
   const [collapsed, setCollapsed] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -244,6 +246,23 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
             </div>
           )}
+
+          <div className="pt-3">
+            <Link
+              href="/settings"
+              title="Settings"
+              className={cn(
+                'flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-colors',
+                collapsed ? 'justify-center' : 'justify-center lg:justify-start',
+                pathname.startsWith('/settings')
+                  ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 shadow-xs'
+                  : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-slate-100'
+              )}
+            >
+              <Settings className="h-4 w-4 shrink-0" />
+              {!collapsed && <span className="hidden lg:inline truncate">Settings</span>}
+            </Link>
+          </div>
         </nav>
 
         {/* Compact Bottom User Profile Card */}

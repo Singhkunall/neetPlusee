@@ -7,18 +7,12 @@ import { Eye, EyeOff, ArrowRight, AlertCircle, CheckCircle2 } from 'lucide-react
 import { AuthSplitShell } from '@/components/auth/AuthSplitShell';
 import { createClient } from '@/lib/supabase/client';
 import { useStore } from '@/lib/store';
+import { evaluatePasswordStrength, mapAuthError } from '@/lib/auth-errors';
 
 function getPasswordStrength(password: string): { score: number; label: string; color: string } {
   if (!password) return { score: 0, label: '', color: 'bg-slate-200 dark:bg-slate-800' };
-  let score = 0;
-  if (password.length >= 6) score++;
-  if (password.length >= 8) score++;
-  if (/[A-Z]/.test(password) && /[0-9]/.test(password)) score++;
-  if (/[^A-Za-z0-9]/.test(password)) score++;
-  if (score <= 1) return { score: 1, label: 'Weak', color: 'bg-rose-500' };
-  if (score === 2) return { score: 2, label: 'Fair', color: 'bg-amber-500' };
-  if (score === 3) return { score: 3, label: 'Good', color: 'bg-indigo-500' };
-  return { score: 4, label: 'Strong', color: 'bg-emerald-500' };
+  const res = evaluatePasswordStrength(password);
+  return { score: res.score, label: res.label, color: res.barColor };
 }
 
 export default function RegisterPage() {
@@ -74,7 +68,7 @@ export default function RegisterPage() {
         },
       });
       if (error) {
-        setErrors({ form: error.message });
+        setErrors({ form: mapAuthError(error.message) });
         return;
       }
       if (!data.session) {

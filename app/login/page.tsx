@@ -1,23 +1,30 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { Suspense, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import { Eye, EyeOff, ArrowRight, AlertCircle, CheckCircle2 } from 'lucide-react';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { Eye, EyeOff, ArrowRight, AlertCircle, Loader2 } from 'lucide-react';
 import { AuthSplitShell } from '@/components/auth/AuthSplitShell';
 import { createClient } from '@/lib/supabase/client';
 import { useStore } from '@/lib/store';
+import { getSafeNextPath, mapAuthError } from '@/lib/auth-errors';
 
-export default function LoginPage() {
+function LoginFormContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const { loginUser } = useStore();
+  const nextPath = getSafeNextPath(searchParams.get('next'));
+  const callbackError = searchParams.get('error');
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [resetSent, setResetSent] = useState(false);
-  const [errors, setErrors] = useState<{ email?: string; password?: string; form?: string }>({});
+  const [errors, setErrors] = useState<{ email?: string; password?: string; form?: string }>(() =>
+    callbackError === 'auth_callback_failed'
+      ? { form: 'Authentication link expired or invalid. Please sign in again.' }
+      : {}
+  );
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -34,7 +41,7 @@ export default function LoginPage() {
     const supabase = createClient();
     if (!supabase) {
       loginUser({ email, authProvider: 'email' });
-      router.push('/');
+      router.push(nextPath);
       return;
     }
 
@@ -45,31 +52,14 @@ export default function LoginPage() {
         password,
       });
       if (error) {
-        setErrors({ form: error.message });
+        setErrors({ form: mapAuthError(error.message) });
         return;
       }
-      router.push('/');
+      router.push(nextPath);
+      router.refresh();
     } finally {
       setSubmitting(false);
     }
-  };
-
-  const handleForgotPassword = async () => {
-    if (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
-      setErrors({ email: 'Enter your email above to receive a password reset link.' });
-      setResetSent(false);
-      return;
-    }
-    setErrors({});
-    const supabase = createClient();
-    if (supabase) {
-      const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase());
-      if (error) {
-        setErrors({ form: error.message });
-        return;
-      }
-    }
-    setResetSent(true);
   };
 
   return (
@@ -83,15 +73,6 @@ export default function LoginPage() {
           <div className="flex items-start gap-2 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3.5 py-2.5 text-xs text-rose-700 dark:text-rose-300">
             <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
             <span>{errors.form}</span>
-          </div>
-        )}
-
-        {resetSent && (
-          <div className="flex items-start gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2.5 text-xs text-emerald-700 dark:text-emerald-300">
-            <CheckCircle2 className="h-4 w-4 shrink-0 mt-0.5" />
-            <span>
-              Password reset instructions sent to <strong>{email}</strong>.
-            </span>
           </div>
         )}
 
@@ -135,13 +116,12 @@ export default function LoginPage() {
               >
                 Password
               </label>
-              <button
-                type="button"
-                onClick={handleForgotPassword}
+              <Link
+                href="/forgot-password"
                 className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
               >
                 Forgot password?
-              </button>
+              </Link>
             </div>
             <div className="relative">
               <input
@@ -195,5 +175,13 @@ export default function LoginPage() {
         </p>
       </div>
     </AuthSplitShell>
+  );
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B0F19]" />}>
+      <LoginFormContent />
+    </Suspense>
   );
 }

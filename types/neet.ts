@@ -253,7 +253,7 @@ export interface RecentActivityItem {
 
 export type StudentClass = 'Class 11' | 'Class 12' | 'Dropper';
 export type TargetYear = 'NEET 2027' | 'NEET 2028' | 'NEET 2029';
-export type TargetScore = '600+' | '650+' | '700+';
+export type TargetScore = string;
 
 export type UserRole = 'student' | 'admin';
 export type PlanTier = 'free' | 'pro' | 'ranker';
