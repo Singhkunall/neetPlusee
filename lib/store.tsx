@@ -17,6 +17,34 @@ import type {
 
 const STORAGE_KEY = 'neet_ug_prep_state_v1';
 
+function todayIso(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function addDaysIso(days: number): string {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+function bumpStreak(prev: UserProgressState, questionsDelta = 0): Partial<UserProgressState> {
+  const today = todayIso();
+  const yesterday = addDaysIso(-1);
+  if (prev.lastActiveDate === today) {
+    return {
+      studyStreak: Math.max(1, prev.studyStreak ?? 1),
+      lastActiveDate: today,
+      todayQuestionsSolved: (prev.todayQuestionsSolved ?? 0) + questionsDelta,
+    };
+  }
+  const nextStreak = prev.lastActiveDate === yesterday ? (prev.studyStreak ?? 0) + 1 : 1;
+  return {
+    studyStreak: nextStreak,
+    lastActiveDate: today,
+    todayQuestionsSolved: questionsDelta,
+  };
+}
+
 const TARGET_YEAR_DATES: Record<TargetYear, string> = {
   'NEET 2027': '2027-05-02',
   'NEET 2028': '2028-05-07',
@@ -274,10 +302,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           source: params.source,
           wrongCount: existing ? existing.wrongCount + 1 : 1,
           correctStreak: 0,
+          intervalDays: 1,
+          nextReviewAt: todayIso(),
           lastAttemptedAt: new Date().toISOString(),
         };
         return {
           ...prev,
+          ...bumpStreak(prev, 1),
           mistakes: {
             ...prev.mistakes,
             [params.question.id]: entry,
@@ -297,15 +328,20 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         if (newStreak >= 2) {
           const nextMistakes = { ...prev.mistakes };
           delete nextMistakes[questionId];
-          return { ...prev, mistakes: nextMistakes };
+          return { ...prev, ...bumpStreak(prev, 1), mistakes: nextMistakes };
         }
+        const prevInt = existing.intervalDays ?? 1;
+        const nextInt = prevInt === 1 ? 3 : 7;
         return {
           ...prev,
+          ...bumpStreak(prev, 1),
           mistakes: {
             ...prev.mistakes,
             [questionId]: {
               ...existing,
               correctStreak: newStreak,
+              intervalDays: nextInt,
+              nextReviewAt: addDaysIso(nextInt),
               lastAttemptedAt: new Date().toISOString(),
             },
           },
@@ -313,12 +349,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       }
       return {
         ...prev,
+        ...bumpStreak(prev, 1),
         mistakes: {
           ...prev.mistakes,
           [questionId]: {
             ...existing,
             wrongCount: existing.wrongCount + 1,
             correctStreak: 0,
+            intervalDays: 1,
+            nextReviewAt: todayIso(),
             lastAttemptedAt: new Date().toISOString(),
           },
         },
@@ -355,6 +394,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         }
         return {
           ...prev,
+          ...bumpStreak(prev, attempt.correct + attempt.wrong),
           quizHistory: [attempt, ...prev.quizHistory].slice(0, 50),
           chapterAccuracy: nextAcc,
         };

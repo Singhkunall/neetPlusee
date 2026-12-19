@@ -57,6 +57,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const mistakeCount = Object.keys(state.mistakes).length;
 
   useEffect(() => {
+    if (typeof window !== 'undefined' && 'serviceWorker' in navigator && process.env.NODE_ENV === 'production') {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  }, []);
+
+  useEffect(() => {
     if (isAuthRoute) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {

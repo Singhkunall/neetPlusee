@@ -198,6 +198,8 @@ export interface MistakeEntry {
   source: 'pyq' | 'quiz' | 'practice' | 'mock';
   wrongCount: number;
   correctStreak: number;
+  intervalDays?: number; // 1 -> 3 -> 7 spaced repetition
+  nextReviewAt?: string; // ISO date YYYY-MM-DD
   lastAttemptedAt: string;
 }
 
@@ -247,6 +249,9 @@ export interface UserProgressState {
   theme: 'light' | 'dark';
   targetExamDate: string; // YYYY-MM-DD
   user: UserProfile | null;
+  studyStreak?: number;
+  lastActiveDate?: string; // YYYY-MM-DD
+  todayQuestionsSolved?: number;
   completedChapters: string[];
   revisedChapters: string[];
   bookmarkedSections: string[]; // `${chapterId}:${sectionId}`

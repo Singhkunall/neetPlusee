@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import { ClipboardCheck, Play, Clock, Award, Layers, History } from 'lucide-react';
-import { loadFullMockQuestions } from '@/lib/syllabus';
+import { ClipboardCheck, Play, Clock, Award, Layers, History, Calendar } from 'lucide-react';
+import { loadFullMockQuestions, loadYearPyqQuestions, PYQ_PAPER_YEARS } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
 import type { NEETQuestion } from '@/types/neet';
@@ -10,6 +10,8 @@ import type { NEETQuestion } from '@/types/neet';
 export default function MocksPage() {
   const { state } = useStore();
   const [activeQuestions, setActiveQuestions] = useState<NEETQuestion[] | null>(null);
+  const [activeTitle, setActiveTitle] = useState<string>('Full-Length NEET (UG) Mock Test — 720 Marks');
+  const [activeDuration, setActiveDuration] = useState<number>(180 * 60);
   const [loadingMock, setLoadingMock] = useState(false);
 
   const mockHistory = useMemo(
@@ -21,6 +23,21 @@ export default function MocksPage() {
     setLoadingMock(true);
     try {
       const qs = await loadFullMockQuestions();
+      setActiveTitle('Full-Length NEET (UG) Mock Test — 720 Marks');
+      setActiveDuration(180 * 60);
+      setActiveQuestions(qs);
+    } finally {
+      setLoadingMock(false);
+    }
+  };
+
+  const startYearPyqPaper = async (year: number) => {
+    setLoadingMock(true);
+    try {
+      const qs = await loadYearPyqQuestions(year);
+      if (qs.length === 0) return;
+      setActiveTitle(`NEET ${year} Year-Wise PYQ Paper (${qs.length} Qs)`);
+      setActiveDuration(qs.length * 60);
       setActiveQuestions(qs);
     } finally {
       setLoadingMock(false);
@@ -30,10 +47,10 @@ export default function MocksPage() {
   if (activeQuestions) {
     return (
       <QuizEngine
-        title="Full-Length NEET (UG) Mock Test — 720 Marks"
-        mode="full-mock"
+        title={activeTitle}
+        mode={activeTitle.includes('Year-Wise') ? 'chapter' : 'full-mock'}
         questions={activeQuestions}
-        durationSeconds={180 * 60}
+        durationSeconds={activeDuration}
         onExit={() => setActiveQuestions(null)}
       />
     );
@@ -107,6 +124,41 @@ export default function MocksPage() {
               {loadingMock ? 'Preparing 180 Questions...' : 'Launch Full-Length CBT Mock'}
             </button>
           </div>
+        </div>
+      </div>
+
+      {/* Year-Wise NEET PYQ Papers */}
+      <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-6 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <Calendar className="h-4 w-4 text-emerald-500" />
+            <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+              Year-Wise NEET PYQ Papers (CBT Mode)
+            </h3>
+          </div>
+          <span className="text-xs text-slate-500 dark:text-slate-400">
+            Curated PCB PYQs • 1 min / Q • +4 / -1
+          </span>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          {PYQ_PAPER_YEARS.map((yr) => (
+            <button
+              key={yr}
+              type="button"
+              disabled={loadingMock}
+              onClick={() => startYearPyqPaper(yr)}
+              className="min-h-[72px] flex flex-col items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-3 hover:border-emerald-500/50 hover:bg-emerald-50/40 dark:hover:bg-emerald-950/20 disabled:opacity-50 transition-colors"
+            >
+              <span className="text-sm font-extrabold text-slate-900 dark:text-slate-100">
+                NEET {yr}
+              </span>
+              <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
+                <Play className="h-3 w-3 fill-current" />
+                Start Paper
+              </span>
+            </button>
+          ))}
         </div>
       </div>
 

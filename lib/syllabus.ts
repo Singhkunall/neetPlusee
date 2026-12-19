@@ -166,6 +166,41 @@ export async function loadFullMockQuestions(): Promise<NEETQuestion[]> {
   return [...physics, ...chemistry, ...botany, ...zoology];
 }
 
+export const PYQ_PAPER_YEARS = [2024, 2023, 2022, 2021, 2020, 2019] as const;
+
+/**
+ * Dynamically collects all curated PYQs for a specific NEET year across Biology, Chemistry & Physics.
+ */
+export async function loadYearPyqQuestions(year: number): Promise<NEETQuestion[]> {
+  const [physMod, chemMod, ...bioMods] = await Promise.all([
+    import('@/data/physics.json'),
+    import('@/data/chemistry.json'),
+    ...biologyManifest.chapters
+      .filter((c) => c.hasFullContent && c.file)
+      .map((c) => import(`@/data/biology/${c.file}`)),
+  ]);
+
+  const physChapters = ((physMod.default ?? physMod) as unknown as SubjectData).chapters;
+  const chemChapters = ((chemMod.default ?? chemMod) as unknown as SubjectData).chapters;
+  const bioChapters = bioMods.map((m) => (m.default ?? m) as unknown as Chapter);
+
+  const collected: NEETQuestion[] = [];
+  for (const ch of [...physChapters, ...chemChapters, ...bioChapters]) {
+    for (const q of ch.pyqs ?? []) {
+      if (q.year === year) {
+        collected.push({
+          ...q,
+          subject: ch.subject,
+          subPart: ch.subPart,
+          chapterId: ch.id,
+          chapterTitle: ch.title,
+        });
+      }
+    }
+  }
+  return collected;
+}
+
 export interface SearchResultItem {
   id: string;
   kind: 'chapter' | 'formula' | 'reaction' | 'mnemonic' | 'pyq';

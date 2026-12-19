@@ -18,6 +18,7 @@ import {
   FlaskConical,
   Atom,
   Target,
+  Flame,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { loadFullMockQuestions, getAllChapters, getChapterById } from '@/lib/syllabus';
@@ -152,6 +153,10 @@ export default function DashboardPage() {
                   {user.studentClass}
                 </span>
               )}
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/12 text-amber-700 dark:text-amber-300 px-3 py-1 text-xs font-semibold tabular-nums">
+                <Flame className="h-3.5 w-3.5" />
+                {state.studyStreak ?? 0}d Streak • {state.todayQuestionsSolved ?? 0} Qs today
+              </span>
             </div>
 
             <h1 className="mt-3.5 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-50">
