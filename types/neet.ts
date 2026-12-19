@@ -255,6 +255,9 @@ export type StudentClass = 'Class 11' | 'Class 12' | 'Dropper';
 export type TargetYear = 'NEET 2027' | 'NEET 2028' | 'NEET 2029';
 export type TargetScore = '600+' | '650+' | '700+';
 
+export type UserRole = 'student' | 'admin';
+export type PlanTier = 'free' | 'pro' | 'ranker';
+
 export interface UserProfile {
   name: string;
   email: string;
@@ -262,6 +265,8 @@ export interface UserProfile {
   targetYear: TargetYear;
   targetScore: TargetScore;
   focusSubject: SubjectId;
+  role?: UserRole;
+  planTier?: PlanTier;
   isAuthenticated: boolean;
   authProvider?: 'email' | 'google';
 }

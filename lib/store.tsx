@@ -229,6 +229,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
             targetYear: p.target_year as TargetYear,
             targetScore: p.target_score as TargetScore,
             focusSubject: p.focus_subject as SubjectId,
+            role: (p.role as 'student' | 'admin') ?? 'student',
+            planTier: (p.plan_tier as 'free' | 'pro' | 'ranker') ?? 'free',
             isAuthenticated: true,
             authProvider: 'email',
           }
