@@ -21,6 +21,7 @@ import {
   LogIn,
   ChevronRight,
   ShieldCheck,
+  BarChart3,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { CommandSearch } from '@/components/CommandSearch';
@@ -31,6 +32,7 @@ const NAV_ITEMS = [
   { href: '/subjects', label: 'Subjects', mobileLabel: 'Subjects', icon: BookOpen },
   { href: '/mocks', label: 'Full Mocks', mobileLabel: 'Mocks', icon: ClipboardCheck },
   { href: '/mistakes', label: 'Mistake Notebook', mobileLabel: 'Mistakes', icon: BookmarkX },
+  { href: '/records', label: 'Records & Analytics', mobileLabel: 'Records', icon: BarChart3 },
 ];
 
 const SUBJECT_LINKS = [
@@ -391,7 +393,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </div>
 
       {/* Mobile Fixed 4-Item Bottom Nav Bar */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-[#111827]/95 backdrop-blur-md grid grid-cols-4 h-16">
+      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-[#111827]/95 backdrop-blur-md grid grid-cols-5 h-16">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           const active = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
