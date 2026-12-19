@@ -30,6 +30,8 @@ export function StudyTab({ chapter }: { chapter: Chapter }) {
   const [activeFigure, setActiveFigure] = useState<NcertFigure | null>(null);
   const [activeTocId, setActiveTocId] = useState<string>(chapter.notes[0]?.id ?? 'quick-ref');
   const [tocDrawerOpen, setTocDrawerOpen] = useState(false);
+  const [flippedCards, setFlippedCards] = useState<Record<number, boolean>>({});
+  const [revealedDrills, setRevealedDrills] = useState<Record<number, boolean>>({});
 
   const isRevised = state.revisedChapters.includes(chapter.id);
 
@@ -41,6 +43,12 @@ export function StudyTab({ chapter }: { chapter: Chapter }) {
     items.push({ id: 'quick-ref', label: 'Quick-Reference Sheet' });
     if (chapter.quickRef.figures && chapter.quickRef.figures.length > 0) {
       items.push({ id: 'ncert-figures', label: `NCERT Figures (${chapter.quickRef.figures.length})` });
+    }
+    if (
+      chapter.biologyExtras?.activeRecallFlashcards?.length ||
+      chapter.biologyExtras?.diagramLabelingDrills?.length
+    ) {
+      items.push({ id: 'active-recall', label: 'Active Recall & Drills' });
     }
     return items;
   }, [chapter]);
@@ -501,6 +509,93 @@ export function StudyTab({ chapter }: { chapter: Chapter }) {
               </div>
             )}
           </section>
+
+          {/* Active Recall Flashcards & Diagram Labeling Drills */}
+          {(chapter.biologyExtras?.activeRecallFlashcards?.length ||
+            chapter.biologyExtras?.diagramLabelingDrills?.length) && (
+            <section id="active-recall" className="scroll-mt-44 space-y-4 no-print">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                Active Recall Flashcards &amp; Diagram Drills
+              </h2>
+
+              {chapter.biologyExtras.activeRecallFlashcards &&
+                chapter.biologyExtras.activeRecallFlashcards.length > 0 && (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {chapter.biologyExtras.activeRecallFlashcards.map((fc, idx) => {
+                      const flipped = !!flippedCards[idx];
+                      return (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() =>
+                            setFlippedCards((prev) => ({ ...prev, [idx]: !prev[idx] }))
+                          }
+                          className={`text-left rounded-2xl border p-4 transition-all ${
+                            flipped
+                              ? 'border-emerald-500/40 bg-emerald-50/60 dark:bg-emerald-950/25'
+                              : 'border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] hover:border-indigo-400'
+                          }`}
+                        >
+                          <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider mb-1.5">
+                            <span className={flipped ? 'text-emerald-600 dark:text-emerald-400' : 'text-indigo-600 dark:text-indigo-400'}>
+                              {flipped ? 'Answer' : `Flashcard #${idx + 1} • Tap to reveal`}
+                            </span>
+                          </div>
+                          <div className="text-xs leading-relaxed text-slate-900 dark:text-slate-100">
+                            <MathText text={flipped ? fc.back : fc.front} />
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+
+              {chapter.biologyExtras.diagramLabelingDrills &&
+                chapter.biologyExtras.diagramLabelingDrills.length > 0 && (
+                  <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-5 space-y-3">
+                    <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                      Diagram Labeling Drills
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      {chapter.biologyExtras.diagramLabelingDrills.map((drill, idx) => {
+                        const shown = !!revealedDrills[idx];
+                        return (
+                          <div
+                            key={idx}
+                            className="rounded-xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-4 space-y-2"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="rounded-md bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 text-[11px] font-bold">
+                                {drill.figNumber}
+                              </span>
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setRevealedDrills((prev) => ({ ...prev, [idx]: !prev[idx] }))
+                                }
+                                className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
+                              >
+                                {shown ? 'Hide Labels' : 'Reveal Labels'}
+                              </button>
+                            </div>
+                            <p className="text-xs font-medium text-slate-800 dark:text-slate-200">
+                              {drill.prompt}
+                            </p>
+                            {shown && (
+                              <ul className="list-disc pl-4 space-y-1 text-xs text-emerald-800 dark:text-emerald-300">
+                                {drill.answers.map((ans, aIdx) => (
+                                  <li key={aIdx}>{ans}</li>
+                                ))}
+                              </ul>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+            </section>
+          )}
         </div>
       </div>
 

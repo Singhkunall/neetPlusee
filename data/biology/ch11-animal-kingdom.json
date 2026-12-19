@@ -864,6 +864,484 @@
       "correctIndex": 1,
       "explanation": "*Delphinus* and *Balaenoptera* are aquatic mammals (viviparous, lungs, mammary glands).",
       "ncertRef": "NCERT Class 11, Ch. 4, p. 51"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "**Porifera:** Canal system (ostia → spongocoel → osculum) lined by **choanocytes**; intracellular digestion.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Porifera:** Canal system (ostia → spongocoel → osculum) lined by **choanocytes**; intracellular digestion.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "**Cnidaria:** Cnidoblasts/nematocysts; **metagenesis** in *Obelia* (polyp $\\xrightarrow{\\text{asexual}}$ medusa $\\xrightarrow{\\text{sexual}}$ polyp).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Cnidaria:** Cnidoblasts/nematocysts; **metagenesis** in *Obelia* (polyp $\\xrightarrow{\\text{asexual}}$ medusa $\\xrightarrow{\\text{sexual}}$ polyp).",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "**Ctenophora:** Exclusively marine, 8 ciliated comb plates, **bioluminescence**, sexual reproduction only.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Ctenophora:** Exclusively marine, 8 ciliated comb plates, **bioluminescence**, sexual reproduction only.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Platyhelminthes:** Acoelomate flatworms with **flame cells**; **Aschelminthes:** Pseudocoelomate with **muscular pharynx**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Platyhelminthes:** Acoelomate flatworms with **flame cells**; **Aschelminthes:** Pseudocoelomate with **muscular pharynx**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "**Annelida:** Metameric segmentation, **closed** circulation, **nephridia**; *Nereis* has **parapodia**.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Annelida:** Metameric segmentation, **closed** circulation, **nephridia**; *Nereis* has **parapodia**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "**Arthropoda** = largest phylum (chitinous exoskeleton, Malpighian tubules, *Limulus* living fossil); **Mollusca** = 2nd largest (**radula**, mantle).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Arthropoda** = largest phylum (chitinous exoskeleton, Malpighian tubules, *Limulus* living fossil); **Mollusca** = 2nd largest (**radula**, mantle).",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "**Echinodermata:** Adult radial / larva bilateral symmetry, **water vascular system**, **no excretory system**.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Echinodermata:** Adult radial / larva bilateral symmetry, **water vascular system**, **no excretory system**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Animal Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Animal Kingdom is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Animal Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Hemichordata:** Non-chordate with **stomochord** in collar and **proboscis gland**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Hemichordata:** Non-chordate with **stomochord** in collar and **proboscis gland**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 4.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.1 ((a) Radial symmetry (b) Bilateral symmetry), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Radial symmetry, Bilateral symmetry; Radial symmetry allows any plane passing through the central axis to divide the organism i",
+        "Shows only prokaryotic cell wall layers without Radial symmetry.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Radial symmetry allows any plane passing through the central axis to divide the organism into two identical halves; bilateral symmetry allows only one plane.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 4.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.2 (Showing germinal layers: (a) Diploblastic (b) Triploblastic), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Ectoderm.",
+        "Labels include Ectoderm, Endoderm, Mesoglea (a); Diploblastic animals (e.g. Coelenterates) have an undifferentiated mesoglea layer between ",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Diploblastic animals (e.g. Coelenterates) have an undifferentiated mesoglea layer between ectoderm and endoderm; triploblastic animals have a third germinal layer, mesoderm.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 4.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.3 (Diagrammatic sectional view of: (a) Coelomate (b) Pseudocoelomate (c) Acoelomate), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Coelom.",
+        "Labels include Coelom, Pseudocoelom (scattered mesoderm pouches), Acoelomate (no cavity); True coelom is lined by mesoderm (Annelida to Chordata); pseudocoelom has mesoderm as scat",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "True coelom is lined by mesoderm (Annelida to Chordata); pseudocoelom has mesoderm as scattered pouches (Aschelminthes); acoelomates lack a body cavity (Platyhelminthes).",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 4.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.4 (Broad classification of Kingdom Animalia based on common fundamental features), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Cellular vs Tissue/Organ.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Cellular vs Tissue/Organ, Asymmetrical / Radial / Bilateral, Acoelomata / Pseudocoelomates / Coelomates; Master NCERT flowchart linking levels of organisation, symmetry, and coelom to all 11 phyl"
+      ],
+      "correctIndex": 3,
+      "explanation": "Master NCERT flowchart linking levels of organisation, symmetry, and coelom to all 11 phyla. Note footnote: *Echinodermata exhibits radial (adult) or bilateral (larva) symmetry.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 4.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.5 (Examples of Porifera: (a) Sycon (b) Euspongia (c) Spongilla), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include (a) Sycon, (b) Euspongia (Bath sponge), (c) Spongilla (Freshwater sponge); Shows the three NCERT sponges with osculum/ostia and porous body plan.",
+        "Shows only prokaryotic cell wall layers without (a) Sycon.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Shows the three NCERT sponges with osculum/ostia and porous body plan.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Figure 4.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.6 (Examples of Coelenterata: (a) Aurelia (Medusa) (b) Adamsia (Polyp)), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without (a) Aurelia (Medusa — free-swimming).",
+        "Labels include (a) Aurelia (Medusa — free-swimming), (b) Adamsia (Polyp — sessile); Contrasts the umbrella-shaped free-swimming medusa (*Aurelia*) with the cylindrical sessil",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrasts the umbrella-shaped free-swimming medusa (*Aurelia*) with the cylindrical sessile polyp (*Adamsia*).",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Figure 4.7",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.7 (Diagrammatic view of Cnidoblast), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Cnidoblast / Cnidocyte.",
+        "Labels include Cnidoblast / Cnidocyte, Nematocyst (stinging capsule), Trigger / Cnidocil; Specialised stinging cell of Cnidarians used for anchorage, defense, and capture of prey.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Specialised stinging cell of Cnidarians used for anchorage, defense, and capture of prey.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Figure 4.8",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 4.8 (Example of Ctenophora (Pleurobrachia)), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without 8 external rows of ciliated comb plates.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include 8 external rows of ciliated comb plates, Tentacles; Exclusively marine comb jelly exhibiting bioluminescence and comb plates for locomotion."
+      ],
+      "correctIndex": 3,
+      "explanation": "Exclusively marine comb jelly exhibiting bioluminescence and comb plates for locomotion.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Echinodermata Symmetry Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Echinodermata Symmetry Trap:\nStatement I: Echinoderms exhibit **radial symmetry in adults** but **bilateral symmetry in larvae** (noted in Fig 4.4 footnote).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Echinodermata Symmetry Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 40",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Animal Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Platyhelminthes:** Acoelomate flatworms with **flame cells**; **Aschelminthes:** Pseudocoelomate with **muscular pharynx**.\nReason (R): NCERT Animal Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Platyhelminthes:** Acoelomate flatworms with **flame cells**; **Aschelminthes:** Pseudocoelomate with **muscular pharynx**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Excretory Organs Across Phyla (NEET Favorite)",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Excretory Organs Across Phyla (NEET Favorite):\nStatement I: - Platyhelminthes: **Flame cells**\n- Annelida: **Nephridia**\n- Arthropoda: **Malpighian tubules**\n- Mollusca: **Feather-like gills** (in mantle cavity)\n- Echinodermata: **Excretory system ABSENT**\n- Hemichordata: **Proboscis gland**\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Excretory Organs Across Phyla (NEET Favorite)); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 42–45",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Animal Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Arthropoda** = largest phylum (chitinous exoskeleton, Malpighian tubules, *Limulus* living fossil); **Mollusca** = 2nd largest (**radula**, mantle).\nReason (R): NCERT Animal Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Arthropoda** = largest phylum (chitinous exoskeleton, Malpighian tubules, *Limulus* living fossil); **Mollusca** = 2nd largest (**radula**, mantle).",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Chondrichthyes vs Osteichthyes Traps",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Chondrichthyes vs Osteichthyes Traps:\nStatement I: - **Chondrichthyes:** Ventral mouth, NO operculum, Placoid scales, NO air bladder, Claspers in males, Internal fertilisation.\n- **Osteichthyes:** Terminal mouth, 4 pairs gills WITH operculum, Cycloid/ctenoid scales, Air bladder present, External fertilisation.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Chondrichthyes vs Osteichthyes Traps); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 47–48",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Animal Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Hemichordata:** Non-chordate with **stomochord** in collar and **proboscis gland**.\nReason (R): NCERT Animal Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Hemichordata:** Non-chordate with **stomochord** in collar and **proboscis gland**.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Table 4.2 High-Yield Check",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Table 4.2 High-Yield Check:\nStatement I: Notice that **Closed Circulatory System** first appears in **Annelida** (and is also in Chordata), whereas Arthropoda, Mollusca, and Hemichordata have **Open** circulation.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Table 4.2 High-Yield Check); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 52 (Table 4.2)",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Animal Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Cyclostomata:** Jawless, no scales/paired fins, migrate to fresh water to spawn and die.\nReason (R): NCERT Animal Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Cyclostomata:** Jawless, no scales/paired fins, migrate to fresh water to spawn and die.",
+      "ncertRef": "NCERT Class 11, Animal Kingdom",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Echinodermata Symmetry Trap — Explain the exact NCERT rule.",
+        "back": "Echinoderms exhibit **radial symmetry in adults** but **bilateral symmetry in larvae** (noted in Fig 4.4 footnote). (NCERT Class 11, Ch. 4, p. 40)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Water Canal System vs Water Vascular System — Explain the exact NCERT rule.",
+        "back": "- **Water transport / canal system** (with choanocytes): **Porifera**.\n- **Water vascular system** (for locomotion, food capture, respiration): **Echinodermata**. Never confuse the two! (NCERT Class 11, Ch. 4, p. 40, 45)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Excretory Organs Across Phyla (NEET Favorite) — Explain the exact NCERT rule.",
+        "back": "- Platyhelminthes: **Flame cells**\n- Annelida: **Nephridia**\n- Arthropoda: **Malpighian tubules**\n- Mollusca: **Feather-like gills** (in mantle cavity)\n- Echinodermata: **Excretory system ABSENT**\n- Hemichordata: **Proboscis gland** (NCERT Class 11, Ch. 4, p. 42–45)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Urochordata vs Cephalochordata Notochord — Explain the exact NCERT rule.",
+        "back": "In **Urochordata** (*Ascidia, Salpa, Doliolum*), notochord is ONLY in the **larval tail**. In **Cephalochordata** (*Branchiostoma*), it extends head-to-tail and persists **throughout life**. (NCERT Class 11, Ch. 4, p. 46)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Chondrichthyes vs Osteichthyes Traps — Explain the exact NCERT rule.",
+        "back": "- **Chondrichthyes:** Ventral mouth, NO operculum, Placoid scales, NO air bladder, Claspers in males, Internal fertilisation.\n- **Osteichthyes:** Terminal mouth, 4 pairs gills WITH operculum, Cycloid/ctenoid scales, Air bladder present, External fertilisation. (NCERT Class 11, Ch. 4, p. 47–48)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: 4-Chambered Heart & Oviparous Mammal Exceptions — Explain the exact NCERT rule.",
+        "back": "1. Among Reptiles, *Crocodilus* uniquely has a **4-chambered heart**.\n2. Among Mammals, ***Ornithorhynchus* (Platypus)** is **oviparous** (egg-laying), while *Macropus, Pteropus, Delphinus, Balaenoptera* are viviparous. (NCERT Class 11, Ch. 4, p. 49–51)"
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 4.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 4.1 ((a) Radial symmetry (b) Bilateral symmetry).",
+        "answers": [
+          "Label 1: Radial symmetry",
+          "Label 2: Bilateral symmetry",
+          "NEET Takeaway: Radial symmetry allows any plane passing through the central axis to divide the organism into two identical halves; bilateral symmetry allows only one plane."
+        ]
+      },
+      {
+        "figNumber": "Figure 4.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 4.2 (Showing germinal layers: (a) Diploblastic (b) Triploblastic).",
+        "answers": [
+          "Label 1: Ectoderm",
+          "Label 2: Endoderm",
+          "Label 3: Mesoglea (a)",
+          "Label 4: Mesoderm (b)",
+          "NEET Takeaway: Diploblastic animals (e.g. Coelenterates) have an undifferentiated mesoglea layer between ectoderm and endoderm; triploblastic animals have a third germinal layer, mesoderm."
+        ]
+      },
+      {
+        "figNumber": "Figure 4.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 4.3 (Diagrammatic sectional view of: (a) Coelomate (b) Pseudocoelomate (c) Acoelomate).",
+        "answers": [
+          "Label 1: Coelom",
+          "Label 2: Pseudocoelom (scattered mesoderm pouches)",
+          "Label 3: Acoelomate (no cavity)",
+          "NEET Takeaway: True coelom is lined by mesoderm (Annelida to Chordata); pseudocoelom has mesoderm as scattered pouches (Aschelminthes); acoelomates lack a body cavity (Platyhelminthes)."
+        ]
+      },
+      {
+        "figNumber": "Figure 4.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 4.4 (Broad classification of Kingdom Animalia based on common fundamental features).",
+        "answers": [
+          "Label 1: Cellular vs Tissue/Organ",
+          "Label 2: Asymmetrical / Radial / Bilateral",
+          "Label 3: Acoelomata / Pseudocoelomates / Coelomates",
+          "NEET Takeaway: Master NCERT flowchart linking levels of organisation, symmetry, and coelom to all 11 phyla. Note footnote: *Echinodermata exhibits radial (adult) or bilateral (larva) symmetry."
+        ]
+      }
+    ]
+  }
 }

@@ -135,6 +135,22 @@ export interface NEETQuestion {
   chapterTitle?: string;
 }
 
+export interface ActiveRecallFlashcard {
+  front: string;
+  back: string;
+}
+
+export interface DiagramLabelingDrill {
+  figNumber: string;
+  prompt: string;
+  answers: string[];
+}
+
+export interface BiologyExtras {
+  activeRecallFlashcards?: ActiveRecallFlashcard[];
+  diagramLabelingDrills?: DiagramLabelingDrill[];
+}
+
 export interface Chapter {
   id: string;
   slug: string;
@@ -149,6 +165,7 @@ export interface Chapter {
   summary: string;
   notes: NoteSection[];
   quickRef: QuickReference;
+  biologyExtras?: BiologyExtras;
   pyqs: NEETQuestion[];
   quizPool: NEETQuestion[];
   practicePool: NEETQuestion[];

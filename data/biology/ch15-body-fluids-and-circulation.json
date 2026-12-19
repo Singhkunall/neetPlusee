@@ -600,6 +600,492 @@
       "ncertRef": "NCERT Class 11, Ch. 15, p. 203",
       "level": 3,
       "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-px-l1-1",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "Plasma is 55% of blood (90-92% water, 6-8% proteins: fibrinogen, globulins, albumins); Serum = Plasma - clotting factors.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Plasma is 55% of blood (90-92% water, 6-8% proteins: fibrinogen, globulins, albumins); Serum = Plasma - clotting factors.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-2",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "RBC count: 5-5.5 million/mm3; Hb: 12-16 g/100 mL; lifespan 120 days; graveyard = spleen.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "RBC count: 5-5.5 million/mm3; Hb: 12-16 g/100 mL; lifespan 120 days; graveyard = spleen.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-3",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "Platelets (1.5-3.5 lakh/mm3) are cell fragments from bone marrow megakaryocytes.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Platelets (1.5-3.5 lakh/mm3) are cell fragments from bone marrow megakaryocytes.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-4",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "O group = universal donor (no RBC antigens, anti-A & B antibodies); AB group = universal recipient."
+      ],
+      "correctIndex": 3,
+      "explanation": "O group = universal donor (no RBC antigens, anti-A & B antibodies); AB group = universal recipient.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-5",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "Erythroblastosis foetalis occurs in Rh-ve mother with Rh+ve second foetus; prevented by anti-Rh antibodies after 1st delivery.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Erythroblastosis foetalis occurs in Rh-ve mother with Rh+ve second foetus; prevented by anti-Rh antibodies after 1st delivery.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-6",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "Fats are absorbed through lymph in lacteals of intestinal villi.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fats are absorbed through lymph in lacteals of intestinal villi.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-7",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "Crocodiles, birds, and mammals have 4-chambered hearts with complete double circulation.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Crocodiles, birds, and mammals have 4-chambered hearts with complete double circulation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l1-8",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Body Fluids and Circulation is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Body Fluids and Circulation involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling."
+      ],
+      "correctIndex": 3,
+      "explanation": "SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 1
+    },
+    {
+      "id": "ch15-px-l2-1",
+      "topic": "Figure 15.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 15.1 (Formed elements in blood), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include RBC, Platelets, Eosinophil; Identify granulocytes (bilobed/multilobed nuclei) vs agranulocytes (kidney/round nuclei).",
+        "Shows only prokaryotic cell wall layers without RBC.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Identify granulocytes (bilobed/multilobed nuclei) vs agranulocytes (kidney/round nuclei).",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-2",
+      "topic": "Figure 15.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 15.2 (Section of a human heart), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without SAN.",
+        "Labels include SAN, AVN, Bundle of His; SAN is in upper right corner of right atrium; AVN is in lower left corner of right atrium.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "SAN is in upper right corner of right atrium; AVN is in lower left corner of right atrium.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-3",
+      "topic": "Figure 15.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 15.3 (Standard ECG), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without P.",
+        "Labels include P, Q, R; QRS marks ventricular depolarisation; end of T-wave marks end of ventricular systole.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "QRS marks ventricular depolarisation; end of T-wave marks end of ventricular systole.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-4",
+      "topic": "Figure 15.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 15.4 (Schematic plan of blood circulation in human), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Lungs.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Lungs, Pulmonary artery/vein, Dorsal aorta; Tunica media is thin in veins and thick in arteries."
+      ],
+      "correctIndex": 3,
+      "explanation": "Tunica media is thin in veins and thick in arteries.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-5",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Erythroblastosis foetalis occurs in Rh-ve mother with Rh+ve second foetus; prevented by anti-Rh antibodies after 1st delivery.\nStatement II: Fats are absorbed through lymph in lacteals of intestinal villi.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Body Fluids and Circulation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-6",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Fats are absorbed through lymph in lacteals of intestinal villi.\nStatement II: Crocodiles, birds, and mammals have 4-chambered hearts with complete double circulation.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Body Fluids and Circulation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-7",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Crocodiles, birds, and mammals have 4-chambered hearts with complete double circulation.\nStatement II: SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Body Fluids and Circulation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l2-8",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.\nStatement II: First heart sound (lub) = AV valve closure; Second heart sound (dub) = semilunar valve closure.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Body Fluids and Circulation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 2
+    },
+    {
+      "id": "ch15-px-l3-1",
+      "topic": "Serum vs Plasma & WBC Abundance",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Serum vs Plasma & WBC Abundance:\nStatement I: **Serum = Plasma minus clotting factors**. WBC abundance order: **Neutrophils (60–65%) > Lymphocytes (20–25%) > Monocytes (6–8%) > Eosinophils (2–3%) > Basophils (0.5–1%)**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Serum vs Plasma & WBC Abundance); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194–195",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-2",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): O group = universal donor (no RBC antigens, anti-A & B antibodies); AB group = universal recipient.\nReason (R): NCERT Body Fluids and Circulation explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "O group = universal donor (no RBC antigens, anti-A & B antibodies); AB group = universal recipient.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-3",
+      "topic": "Heart Sounds & Atrial Contribution",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Heart Sounds & Atrial Contribution:\nStatement I: **'Lub'** = closure of AV (tricuspid/bicuspid) valves; **'Dub'** = closure of semilunar valves. Atrial systole increases ventricular filling by **only ~30%** (70% is passive during joint diastole).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Heart Sounds & Atrial Contribution); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 199–200",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-4",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Fats are absorbed through lymph in lacteals of intestinal villi.\nReason (R): NCERT Body Fluids and Circulation explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fats are absorbed through lymph in lacteals of intestinal villi.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-5",
+      "topic": "Serum vs Plasma & WBC Abundance",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Serum vs Plasma & WBC Abundance:\nStatement I: **Serum = Plasma minus clotting factors**. WBC abundance order: **Neutrophils (60–65%) > Lymphocytes (20–25%) > Monocytes (6–8%) > Eosinophils (2–3%) > Basophils (0.5–1%)**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Serum vs Plasma & WBC Abundance); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194–195",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-6",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.\nReason (R): NCERT Body Fluids and Circulation explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-7",
+      "topic": "Heart Sounds & Atrial Contribution",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Heart Sounds & Atrial Contribution:\nStatement I: **'Lub'** = closure of AV (tricuspid/bicuspid) valves; **'Dub'** = closure of semilunar valves. Atrial systole increases ventricular filling by **only ~30%** (70% is passive during joint diastole).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Heart Sounds & Atrial Contribution); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 199–200",
+      "level": 3
+    },
+    {
+      "id": "ch15-px-l3-8",
+      "topic": "Body Fluids and Circulation",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): In ECG: P = atrial depolarisation; QRS = ventricular depolarisation; T = ventricular repolarisation.\nReason (R): NCERT Body Fluids and Circulation explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "In ECG: P = atrial depolarisation; QRS = ventricular depolarisation; T = ventricular repolarisation.",
+      "ncertRef": "NCERT Class 11, Body Fluids and Circulation",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Serum vs Plasma & WBC Abundance — Explain the exact NCERT rule.",
+        "back": "**Serum = Plasma minus clotting factors**. WBC abundance order: **Neutrophils (60–65%) > Lymphocytes (20–25%) > Monocytes (6–8%) > Eosinophils (2–3%) > Basophils (0.5–1%)**. (NCERT Class 11, Ch. 15, p. 194–195)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Crocodile Exception — Explain the exact NCERT rule.",
+        "back": "All reptiles have a 3-chambered heart **except crocodiles**, which possess a **4-chambered heart** like birds and mammals. (NCERT Class 11, Ch. 15, p. 197)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Heart Sounds & Atrial Contribution — Explain the exact NCERT rule.",
+        "back": "**'Lub'** = closure of AV (tricuspid/bicuspid) valves; **'Dub'** = closure of semilunar valves. Atrial systole increases ventricular filling by **only ~30%** (70% is passive during joint diastole). (NCERT Class 11, Ch. 15, p. 199–200)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Heart Failure vs Cardiac Arrest vs Heart Attack — Explain the exact NCERT rule.",
+        "back": "**Heart failure** = ineffective pumping; **Cardiac arrest** = heart stops beating; **Heart attack** = sudden myocardial damage from inadequate blood supply. (NCERT Class 11, Ch. 15, p. 203)"
+      },
+      {
+        "front": "Quick Recall (Body Fluids and Circulation): State the key NCERT fact about: Plasma is 55% of blood (90-92% water, 6-8% prote...",
+        "back": "Plasma is 55% of blood (90-92% water, 6-8% proteins: fibrinogen, globulins, albumins); Serum = Plasma - clotting factors."
+      },
+      {
+        "front": "Quick Recall (Body Fluids and Circulation): State the key NCERT fact about: RBC count: 5-5.5 million/mm3; Hb: 12-16 g/100 mL...",
+        "back": "RBC count: 5-5.5 million/mm3; Hb: 12-16 g/100 mL; lifespan 120 days; graveyard = spleen."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 15.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 15.1 (Formed elements in blood).",
+        "answers": [
+          "Label 1: RBC",
+          "Label 2: Platelets",
+          "Label 3: Eosinophil",
+          "Label 4: Basophil",
+          "Label 5: Neutrophil",
+          "NEET Takeaway: Identify granulocytes (bilobed/multilobed nuclei) vs agranulocytes (kidney/round nuclei)."
+        ]
+      },
+      {
+        "figNumber": "Figure 15.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 15.2 (Section of a human heart).",
+        "answers": [
+          "Label 1: SAN",
+          "Label 2: AVN",
+          "Label 3: Bundle of His",
+          "Label 4: Chordae tendineae",
+          "Label 5: Interventricular septum",
+          "NEET Takeaway: SAN is in upper right corner of right atrium; AVN is in lower left corner of right atrium."
+        ]
+      },
+      {
+        "figNumber": "Figure 15.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 15.3 (Standard ECG).",
+        "answers": [
+          "Label 1: P",
+          "Label 2: Q",
+          "Label 3: R",
+          "Label 4: S",
+          "Label 5: T",
+          "NEET Takeaway: QRS marks ventricular depolarisation; end of T-wave marks end of ventricular systole."
+        ]
+      },
+      {
+        "figNumber": "Figure 15.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 15.4 (Schematic plan of blood circulation in human).",
+        "answers": [
+          "Label 1: Lungs",
+          "Label 2: Pulmonary artery/vein",
+          "Label 3: Dorsal aorta",
+          "Label 4: Vena cava",
+          "Label 5: Tunica intima/media/externa",
+          "NEET Takeaway: Tunica media is thin in veins and thick in arteries."
+        ]
+      }
+    ]
+  }
 }

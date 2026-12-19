@@ -69,6 +69,22 @@ const ChapterSchema = z.object({
       figures: z.array(FigureSchema).optional(),
     })
     .passthrough(),
+  biologyExtras: z
+    .object({
+      activeRecallFlashcards: z
+        .array(z.object({ front: z.string().min(1), back: z.string().min(1) }))
+        .optional(),
+      diagramLabelingDrills: z
+        .array(
+          z.object({
+            figNumber: z.string().min(1),
+            prompt: z.string().min(1),
+            answers: z.array(z.string().min(1)).min(1),
+          })
+        )
+        .optional(),
+    })
+    .optional(),
   pyqs: z.array(QuestionSchema),
   quizPool: z.array(QuestionSchema),
   practicePool: z.array(QuestionSchema),

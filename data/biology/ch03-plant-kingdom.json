@@ -637,6 +637,488 @@
       "correctIndex": 1,
       "explanation": "One of the four megaspores enclosed within the megasporangium develops into a multicellular female gametophyte bearing two or more archegonia.",
       "ncertRef": "NCERT Class 11, Ch. 3, p. 33"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "**Linnaeus** = Artificial system; **Bentham & Hooker** = Natural classification system for flowering plants.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Linnaeus** = Artificial system; **Bentham & Hooker** = Natural classification system for flowering plants.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "Algae perform **at least half of total $\\text{CO}_2$ fixation** on earth; **70 marine species** used as food (*Porphyra, Laminaria, Sargassum*).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Algae perform **at least half of total $\\text{CO}_2$ fixation** on earth; **70 marine species** used as food (*Porphyra, Laminaria, Sargassum*).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "**Algin** (brown algae) & **Carrageen** (red algae) = hydrocolloids; **Agar** (*Gelidium, Gracilaria*); ***Chlorella*** = space protein supplement.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Algin** (brown algae) & **Carrageen** (red algae) = hydrocolloids; **Agar** (*Gelidium, Gracilaria*); ***Chlorella*** = space protein supplement.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Isogamy: *Ulothrix* = **flagellated** gametes; *Spirogyra* = **non-flagellated** gametes; *Eudorina* = anisogamous; *Volvox, Fucus* = oogamous."
+      ],
+      "correctIndex": 3,
+      "explanation": "Isogamy: *Ulothrix* = **flagellated** gametes; *Spirogyra* = **non-flagellated** gametes; *Eudorina* = anisogamous; *Volvox, Fucus* = oogamous.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "Red algae (**Rhodophyceae**) have **r-phycoerythrin**, store **floridean starch**, and have **NO flagella**.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Red algae (**Rhodophyceae**) have **r-phycoerythrin**, store **floridean starch**, and have **NO flagella**.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "**Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "Moss gametophyte has 2 stages: **protonema** (from spore) → **leafy stage** (from secondary protonema).",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Moss gametophyte has 2 stages: **protonema** (from spore) → **leafy stage** (from secondary protonema).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Plant Kingdom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Plant Kingdom is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Plant Kingdom involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**)."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 3.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 3.1 (Algae: (a) Green (b) Brown (c) Red algae), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include (a-i) Volvox (Parent & Daughter colony), (a-ii) Ulothrix, (b-i) Laminaria (Frond, Stipe, Holdfast); Important NEET diagram-labeling figure: *Volvox* is colonial with daughter colonies inside",
+        "Shows only prokaryotic cell wall layers without (a-i) Volvox (Parent & Daughter colony).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Important NEET diagram-labeling figure: *Volvox* is colonial with daughter colonies inside the parent colony; *Fucus* uniquely shows **air bladders** (for buoyancy) and a **midrib**; *Laminaria* and *Dictyota* show Holdfast-Stipe-Frond body plan.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 3.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 3.2 (Bryophytes: Marchantia, Funaria, and Sphagnum), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without (a) Marchantia Female thallus (Archegoniophore.",
+        "Labels include (a) Marchantia Female thallus (Archegoniophore, Gemma cup, Rhizoids), (b) Marchantia Male thallus (Antheridiophore, Gemma cup, Rhizoids), (c) Funaria (Sporophyte: Capsule, Seta; Gametophyte: Leaves, Main axis, Rhizoids); Note that *Marchantia* is **dioecious** (male antheridiophore and female archegoniophore o",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Note that *Marchantia* is **dioecious** (male antheridiophore and female archegoniophore on separate thalli), whereas *Sphagnum* has both antheridial and archegonial branches on the same gametophyte. In *Funaria*, the **sporophyte (Seta + Capsule)** is attached to and dependent on the **gametophyte**.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 3.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 3.3 (Pteridophytes: (a) Selaginella (b) Equisetum (c) Fern (d) Salvinia), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without (a) Selaginella (Leaves [microphylls].",
+        "Labels include (a) Selaginella (Leaves [microphylls], Stem, Roots), (b) Equisetum (Strobilus, Node, Internode, Branch, Rhizome), (c) Fern (macrophylls); *Equisetum* (horsetail) clearly shows **strobilus** at the apex, distinct **nodes and inte",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "*Equisetum* (horsetail) clearly shows **strobilus** at the apex, distinct **nodes and internodes**, whorled branches, and underground **rhizome**. *Selaginella* and *Salvinia* are **heterosporous**.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 3.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 3.4 (Gymnosperms: (a) Cycas (b) Pinus (c) Ginkgo), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without (a) Cycas (unbranched stem.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include (a) Cycas (unbranched stem, pinnate leaves), (b) Pinus (branched stem, needle-like leaves), (c) Ginkgo (Dwarf Shoot, Long Shoot, Seeds); Note the **Ginkgo** diagram labels: **Dwarf Shoot**, **Long Shoot**, and exposed **Seeds**"
+      ],
+      "correctIndex": 3,
+      "explanation": "Note the **Ginkgo** diagram labels: **Dwarf Shoot**, **Long Shoot**, and exposed **Seeds** (naked-seeded). *Cycas* has an unbranched stem with pinnate leaves, while *Pinus* has branched stems with needle-like leaves.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 3.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 3.5 (Angiosperms: (a) A dicotyledon (b) A monocotyledon), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include (a) Dicotyledon (broad reticulate leaves, pentamerous flower), (b) Monocotyledon (parallel-veined linear leaves); Contrasts the two angiosperm classes: dicotyledons (two cotyledons, tap root, reticulate v",
+        "Shows only prokaryotic cell wall layers without (a) Dicotyledon (broad reticulate leaves.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Contrasts the two angiosperm classes: dicotyledons (two cotyledons, tap root, reticulate venation) vs. monocotyledons (single cotyledon, fibrous roots, parallel venation).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Plant Kingdom",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.\nStatement II: Moss gametophyte has 2 stages: **protonema** (from spore) → **leafy stage** (from secondary protonema).",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Plant Kingdom.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Plant Kingdom",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Moss gametophyte has 2 stages: **protonema** (from spore) → **leafy stage** (from secondary protonema).\nStatement II: **Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Plant Kingdom.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Plant Kingdom",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).\nStatement II: **Gymnosperms:** *Pinus* has **mycorrhiza** & is monoecious; *Cycas* has **coralloid roots** ($\\text{N}_2$-fixing cyanobacteria) & is dioecious.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Plant Kingdom.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Bentham & Hooker Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Bentham & Hooker Trap:\nStatement I: George Bentham and Joseph Dalton Hooker gave the **Natural Classification System** for flowering plants—NOT the phylogenetic system and NOT the artificial system.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Bentham & Hooker Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 23–24",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Plant Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Isogamy: *Ulothrix* = **flagellated** gametes; *Spirogyra* = **non-flagellated** gametes; *Eudorina* = anisogamous; *Volvox, Fucus* = oogamous.\nReason (R): NCERT Plant Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isogamy: *Ulothrix* = **flagellated** gametes; *Spirogyra* = **non-flagellated** gametes; *Eudorina* = anisogamous; *Volvox, Fucus* = oogamous.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Gemmae & Protonema Ploidy",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Gemmae & Protonema Ploidy:\nStatement I: Gemmae in *Marchantia*, protonema cells, and leaf cells of a moss are ALL **haploid ($n$)** because they belong to the gametophytic generation.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Gemmae & Protonema Ploidy); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 29–30",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Plant Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.\nReason (R): NCERT Plant Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Free-Living Gametophyte Comparison (High-Yield!)",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Free-Living Gametophyte Comparison (High-Yield!):\nStatement I: - **Bryophytes & Pteridophytes:** Gametophytes ARE **free-living**.\n- **Gymnosperms & Angiosperms:** Male & female gametophytes do **NOT** have an independent free-living existence.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Free-Living Gametophyte Comparison (High-Yield!)); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 33",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Plant Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).\nReason (R): NCERT Plant Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Isogamy Trap: Ulothrix vs Spirogyra",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Isogamy Trap: Ulothrix vs Spirogyra:\nStatement I: Both *Ulothrix* and *Spirogyra* show **isogamous** reproduction, but gametes of ***Ulothrix* are flagellated (motile)** whereas gametes of ***Spirogyra* are non-flagellated (non-motile)**!\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Isogamy Trap: Ulothrix vs Spirogyra); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 24",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Plant Kingdom",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Angiosperms** range from smallest ***Wolffia*** to tallest ***Eucalyptus*** (>100 m).\nReason (R): NCERT Plant Kingdom explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Angiosperms** range from smallest ***Wolffia*** to tallest ***Eucalyptus*** (>100 m).",
+      "ncertRef": "NCERT Class 11, Plant Kingdom",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Bentham & Hooker Trap — Explain the exact NCERT rule.",
+        "back": "George Bentham and Joseph Dalton Hooker gave the **Natural Classification System** for flowering plants—NOT the phylogenetic system and NOT the artificial system. (NCERT Class 11, Ch. 3, p. 23–24)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Isogamy Trap: Ulothrix vs Spirogyra — Explain the exact NCERT rule.",
+        "back": "Both *Ulothrix* and *Spirogyra* show **isogamous** reproduction, but gametes of ***Ulothrix* are flagellated (motile)** whereas gametes of ***Spirogyra* are non-flagellated (non-motile)**! (NCERT Class 11, Ch. 3, p. 24)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Gemmae & Protonema Ploidy — Explain the exact NCERT rule.",
+        "back": "Gemmae in *Marchantia*, protonema cells, and leaf cells of a moss are ALL **haploid ($n$)** because they belong to the gametophytic generation. (NCERT Class 11, Ch. 3, p. 29–30)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Precursor to the Seed Habit — Explain the exact NCERT rule.",
+        "back": "In heterosporous pteridophytes (*Selaginella* and *Salvinia*), the **female gametophyte is retained on the parent sporophyte** for variable periods, and zygote development into young embryo occurs within it. This event is a **precursor to the seed habit**. (NCERT Class 11, Ch. 3, p. 32)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Free-Living Gametophyte Comparison (High-Yield!) — Explain the exact NCERT rule.",
+        "back": "- **Bryophytes & Pteridophytes:** Gametophytes ARE **free-living**.\n- **Gymnosperms & Angiosperms:** Male & female gametophytes do **NOT** have an independent free-living existence. (NCERT Class 11, Ch. 3, p. 33)"
+      },
+      {
+        "front": "Quick Recall (Plant Kingdom): State the key NCERT fact about: **Linnaeus** = Artificial system; **Bentham & Ho...",
+        "back": "**Linnaeus** = Artificial system; **Bentham & Hooker** = Natural classification system for flowering plants."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 3.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 3.1 (Algae: (a) Green (b) Brown (c) Red algae).",
+        "answers": [
+          "Label 1: (a-i) Volvox (Parent & Daughter colony)",
+          "Label 2: (a-ii) Ulothrix",
+          "Label 3: (b-i) Laminaria (Frond, Stipe, Holdfast)",
+          "Label 4: (b-ii) Fucus (Air bladder, Frond, Midrib, Holdfast)",
+          "Label 5: (b-iii) Dictyota (Frond, Stipe)",
+          "NEET Takeaway: Important NEET diagram-labeling figure: *Volvox* is colonial with daughter colonies inside the parent colony; *Fucus* uniquely shows **air bladders** (for buoyancy) and a **midrib**; *Laminaria* and *Dictyota* show Holdfast-Stipe-Frond body plan."
+        ]
+      },
+      {
+        "figNumber": "Figure 3.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 3.2 (Bryophytes: Marchantia, Funaria, and Sphagnum).",
+        "answers": [
+          "Label 1: (a) Marchantia Female thallus (Archegoniophore, Gemma cup, Rhizoids)",
+          "Label 2: (b) Marchantia Male thallus (Antheridiophore, Gemma cup, Rhizoids)",
+          "Label 3: (c) Funaria (Sporophyte: Capsule, Seta; Gametophyte: Leaves, Main axis, Rhizoids)",
+          "Label 4: (d) Sphagnum gametophyte (Antheridial branch, Branches, Archegonial branch)",
+          "NEET Takeaway: Note that *Marchantia* is **dioecious** (male antheridiophore and female archegoniophore on separate thalli), whereas *Sphagnum* has both antheridial and archegonial branches on the same gametophyte. In *Funaria*, the **sporophyte (Seta + Capsule)** is attached to and dependent on the **gametophyte**."
+        ]
+      },
+      {
+        "figNumber": "Figure 3.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 3.3 (Pteridophytes: (a) Selaginella (b) Equisetum (c) Fern (d) Salvinia).",
+        "answers": [
+          "Label 1: (a) Selaginella (Leaves [microphylls], Stem, Roots)",
+          "Label 2: (b) Equisetum (Strobilus, Node, Internode, Branch, Rhizome)",
+          "Label 3: (c) Fern (macrophylls)",
+          "Label 4: (d) Salvinia (aquatic heterosporous)",
+          "NEET Takeaway: *Equisetum* (horsetail) clearly shows **strobilus** at the apex, distinct **nodes and internodes**, whorled branches, and underground **rhizome**. *Selaginella* and *Salvinia* are **heterosporous**."
+        ]
+      },
+      {
+        "figNumber": "Figure 3.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 3.4 (Gymnosperms: (a) Cycas (b) Pinus (c) Ginkgo).",
+        "answers": [
+          "Label 1: (a) Cycas (unbranched stem, pinnate leaves)",
+          "Label 2: (b) Pinus (branched stem, needle-like leaves)",
+          "Label 3: (c) Ginkgo (Dwarf Shoot, Long Shoot, Seeds)",
+          "NEET Takeaway: Note the **Ginkgo** diagram labels: **Dwarf Shoot**, **Long Shoot**, and exposed **Seeds** (naked-seeded). *Cycas* has an unbranched stem with pinnate leaves, while *Pinus* has branched stems with needle-like leaves."
+        ]
+      }
+    ]
+  }
 }

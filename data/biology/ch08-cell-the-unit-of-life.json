@@ -750,6 +750,488 @@
       "correctIndex": 2,
       "explanation": "Active transport moves ions/molecules against their concentration gradient (lower to higher) using ATP, e.g., $\\ce{Na^+/K^+}$ pump.",
       "ncertRef": "NCERT Class 11, Ch. 8, p. 94"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "**Mycoplasma** ($0.3\\ \\mu\\text{m}$) = smallest cell; **Human RBC** = $7.0\\ \\mu\\text{m}$; **Ostrich egg** = largest isolated single cell.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Mycoplasma** ($0.3\\ \\mu\\text{m}$) = smallest cell; **Human RBC** = $7.0\\ \\mu\\text{m}$; **Ostrich egg** = largest isolated single cell.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "**Ribosomes** and **Centrosome** are **non-membrane bound** organelles.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Ribosomes** and **Centrosome** are **non-membrane bound** organelles.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "Bacterial **plasmids** confer **antibiotic resistance**; **mesosomes** aid cell wall formation, DNA replication, respiration.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Bacterial **plasmids** confer **antibiotic resistance**; **mesosomes** aid cell wall formation, DNA replication, respiration.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Pili** and **fimbriae** do NOT play a role in motility."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Pili** and **fimbriae** do NOT play a role in motility.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "Human RBC membrane = **52% protein + 40% lipids**; **Fluid Mosaic Model** by **Singer & Nicolson (1972)**.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Human RBC membrane = **52% protein + 40% lipids**; **Fluid Mosaic Model** by **Singer & Nicolson (1972)**.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "Plant **middle lamella** = **calcium pectate**; **plasmodesmata** connect cytoplasm of neighbouring cells.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Plant **middle lamella** = **calcium pectate**; **plasmodesmata** connect cytoplasm of neighbouring cells.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "**RER** = protein synthesis; **SER** = lipid & steroidal hormone synthesis.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**RER** = protein synthesis; **SER** = lipid & steroidal hormone synthesis.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell: The Unit of Life is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Cell: The Unit of Life involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Golgi apparatus** forms **glycoproteins and glycolipids**; **Lysosomes** have hydrolases active at **acidic pH**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Golgi apparatus** forms **glycoproteins and glycolipids**; **Lysosomes** have hydrolases active at **acidic pH**.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 8.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.1 (Diagram showing different shapes of the cell), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include RBCs (round & biconcave), WBCs (amoeboid), Columnar epithelial; Illustrates how cell shape correlates with specific function.",
+        "Shows only prokaryotic cell wall layers without RBCs (round & biconcave).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Illustrates how cell shape correlates with specific function.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 8.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.2 (Diagram showing comparison of eukaryotic cell with other organisms), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Typical eukaryotic cell (10–20 μm).",
+        "Labels include Typical eukaryotic cell (10–20 μm), Typical bacteria (1–2 μm), PPLO (~0.1 μm); High-yield NCERT size scale comparison.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "High-yield NCERT size scale comparison.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 8.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.3 (Diagram showing: (a) Plant cell (b) Animal cell), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Cell wall.",
+        "Labels include Cell wall, Chloroplast, Large central vacuole (Plant), Centriole, Microvilli (Animal); Contrasts plant-only structures (cell wall, plastids, central vacuole) with animal centrio",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Contrasts plant-only structures (cell wall, plastids, central vacuole) with animal centrioles.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 8.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.4 (Fluid mosaic model of plasma membrane), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Phospholipid bilayer.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Phospholipid bilayer, Integral protein, Peripheral protein; Singer & Nicolson (1972) model showing quasi-fluid lipid bilayer allowing lateral movement"
+      ],
+      "correctIndex": 3,
+      "explanation": "Singer & Nicolson (1972) model showing quasi-fluid lipid bilayer allowing lateral movement of proteins.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 8.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.5 (Endoplasmic reticulum), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Nucleus, Nuclear pore, Rough ER (with ribosomes); Shows RER continuous with the outer nuclear membrane.",
+        "Shows only prokaryotic cell wall layers without Nucleus.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Shows RER continuous with the outer nuclear membrane.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Figure 8.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.6 (Golgi apparatus), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Cisternae.",
+        "Labels include Cisternae; Parallel stacked disc-shaped cisternae ($0.5–1.0\\ \\mu\\text{m}$) with cis (forming) and tra",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel stacked disc-shaped cisternae ($0.5–1.0\\ \\mu\\text{m}$) with cis (forming) and trans (maturing) faces.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Figure 8.7",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.7 (Structure of mitochondrion (Longitudinal section)), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Outer membrane.",
+        "Labels include Outer membrane, Inner membrane, Crista; Inner membrane infoldings (cristae) increase surface area for ATP synthesis.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Inner membrane infoldings (cristae) increase surface area for ATP synthesis.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Figure 8.8",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 8.8 (Sectional view of chloroplast), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Outer membrane.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Outer membrane, Inner membrane, Granum; Double-membrane organelle containing thylakoid stacks (grana) in stroma."
+      ],
+      "correctIndex": 3,
+      "explanation": "Double-membrane organelle containing thylakoid stacks (grana) in stroma.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Non-Membrane Bound Organelles",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Non-Membrane Bound Organelles:\nStatement I: **Ribosomes** (70S & 80S) and **Centrosome (centrioles)** are **non-membrane bound** organelles. Ribosomes occur in both prokaryotes and eukaryotes.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Non-Membrane Bound Organelles); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 88",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Pili** and **fimbriae** do NOT play a role in motility.\nReason (R): NCERT Cell: The Unit of Life explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Pili** and **fimbriae** do NOT play a role in motility.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Human RBC Membrane Composition",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Human RBC Membrane Composition:\nStatement I: In human erythrocytes (RBCs), the plasma membrane has approximately **52% protein** and **40% lipids**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Human RBC Membrane Composition); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 93",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Plant **middle lamella** = **calcium pectate**; **plasmodesmata** connect cytoplasm of neighbouring cells.\nReason (R): NCERT Cell: The Unit of Life explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plant **middle lamella** = **calcium pectate**; **plasmodesmata** connect cytoplasm of neighbouring cells.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "9 + 2 vs 9 + 0 & Nucleolus",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding 9 + 2 vs 9 + 0 & Nucleolus:\nStatement I: 1. **Axoneme** of cilia/flagella = **9 + 2** (doublets); **Centriole** = **9 + 0** (triplets).\n2. **Nucleolus** is **non-membrane bound** and is the site for **active rRNA synthesis**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (9 + 2 vs 9 + 0 & Nucleolus); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 99–100",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Golgi apparatus** forms **glycoproteins and glycolipids**; **Lysosomes** have hydrolases active at **acidic pH**.\nReason (R): NCERT Cell: The Unit of Life explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Golgi apparatus** forms **glycoproteins and glycolipids**; **Lysosomes** have hydrolases active at **acidic pH**.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Pili & Fimbriae vs Flagella",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Pili & Fimbriae vs Flagella:\nStatement I: **Pili** and **fimbriae** are surface structures of bacteria that **do NOT play a role in motility** (fimbriae help attach to rocks in streams and host tissues).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Pili & Fimbriae vs Flagella); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 91",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Cell: The Unit of Life",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Mitochondria & Chloroplasts both have **circular DNA** and **70S ribosomes**.\nReason (R): NCERT Cell: The Unit of Life explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mitochondria & Chloroplasts both have **circular DNA** and **70S ribosomes**.",
+      "ncertRef": "NCERT Class 11, Cell: The Unit of Life",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Non-Membrane Bound Organelles — Explain the exact NCERT rule.",
+        "back": "**Ribosomes** (70S & 80S) and **Centrosome (centrioles)** are **non-membrane bound** organelles. Ribosomes occur in both prokaryotes and eukaryotes. (NCERT Class 11, Ch. 8, p. 88)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Pili & Fimbriae vs Flagella — Explain the exact NCERT rule.",
+        "back": "**Pili** and **fimbriae** are surface structures of bacteria that **do NOT play a role in motility** (fimbriae help attach to rocks in streams and host tissues). (NCERT Class 11, Ch. 8, p. 91)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Human RBC Membrane Composition — Explain the exact NCERT rule.",
+        "back": "In human erythrocytes (RBCs), the plasma membrane has approximately **52% protein** and **40% lipids**. (NCERT Class 11, Ch. 8, p. 93)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Endomembrane Exclusion Trap — Explain the exact NCERT rule.",
+        "back": "Only **ER, Golgi, Lysosomes, and Vacuoles** belong to the endomembrane system. **Mitochondria, Chloroplasts, and Peroxisomes** do NOT. (NCERT Class 11, Ch. 8, p. 95)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: 9 + 2 vs 9 + 0 & Nucleolus — Explain the exact NCERT rule.",
+        "back": "1. **Axoneme** of cilia/flagella = **9 + 2** (doublets); **Centriole** = **9 + 0** (triplets).\n2. **Nucleolus** is **non-membrane bound** and is the site for **active rRNA synthesis**. (NCERT Class 11, Ch. 8, p. 99–100)"
+      },
+      {
+        "front": "Quick Recall (Cell: The Unit of Life): State the key NCERT fact about: **Mycoplasma** ($0.3\\ \\mu\\text{m}$) = smallest c...",
+        "back": "**Mycoplasma** ($0.3\\ \\mu\\text{m}$) = smallest cell; **Human RBC** = $7.0\\ \\mu\\text{m}$; **Ostrich egg** = largest isolated single cell."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 8.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 8.1 (Diagram showing different shapes of the cell).",
+        "answers": [
+          "Label 1: RBCs (round & biconcave)",
+          "Label 2: WBCs (amoeboid)",
+          "Label 3: Columnar epithelial",
+          "Label 4: Nerve cell (branched & long)",
+          "Label 5: Tracheid",
+          "NEET Takeaway: Illustrates how cell shape correlates with specific function."
+        ]
+      },
+      {
+        "figNumber": "Figure 8.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 8.2 (Diagram showing comparison of eukaryotic cell with other organisms).",
+        "answers": [
+          "Label 1: Typical eukaryotic cell (10–20 μm)",
+          "Label 2: Typical bacteria (1–2 μm)",
+          "Label 3: PPLO (~0.1 μm)",
+          "Label 4: Viruses (0.02–0.2 μm)",
+          "NEET Takeaway: High-yield NCERT size scale comparison."
+        ]
+      },
+      {
+        "figNumber": "Figure 8.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 8.3 (Diagram showing: (a) Plant cell (b) Animal cell).",
+        "answers": [
+          "Label 1: Cell wall, Chloroplast, Large central vacuole (Plant)",
+          "Label 2: Centriole, Microvilli (Animal)",
+          "NEET Takeaway: Contrasts plant-only structures (cell wall, plastids, central vacuole) with animal centrioles."
+        ]
+      },
+      {
+        "figNumber": "Figure 8.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 8.4 (Fluid mosaic model of plasma membrane).",
+        "answers": [
+          "Label 1: Phospholipid bilayer",
+          "Label 2: Integral protein",
+          "Label 3: Peripheral protein",
+          "Label 4: Sugar",
+          "Label 5: Cholesterol",
+          "NEET Takeaway: Singer & Nicolson (1972) model showing quasi-fluid lipid bilayer allowing lateral movement of proteins."
+        ]
+      }
+    ]
+  }
 }

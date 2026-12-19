@@ -587,6 +587,456 @@
       "correctIndex": 2,
       "explanation": "Lower the taxon, more are the common characteristics shared. Among Class, Family, Genus, and Phylum, **Genus** is the lowest.",
       "ncertRef": "NCERT Class 11, Ch. 1, p. 8"
+    },
+    {
+      "id": "bio-px-1",
+      "topic": "1.1 Diversity",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The number of species that are known and described ranges between:",
+      "options": [
+        "0.5–1.0 million",
+        "1.7–1.8 million",
+        "5.0–5.5 million",
+        "10–12 million"
+      ],
+      "correctIndex": 1,
+      "explanation": "NCERT states 1.7–1.8 million species are known and described.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 3",
+      "level": 1
+    },
+    {
+      "id": "bio-px-2",
+      "topic": "1.1 Nomenclature",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "ICBN stands for:",
+      "options": [
+        "International Code of Biological Nomenclature",
+        "International Code for Botanical Nomenclature",
+        "Indian Code of Botanical Nomenclature",
+        "International Council of Biological Names"
+      ],
+      "correctIndex": 1,
+      "explanation": "ICBN = International Code for Botanical Nomenclature; ICZN = International Code of Zoological Nomenclature.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4",
+      "level": 1
+    },
+    {
+      "id": "bio-px-3",
+      "topic": "1.1 Binomial",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In *Mangifera indica* Linn., what does 'Linn.' indicate?",
+      "options": [
+        "Latin origin",
+        "First described by Linnaeus",
+        "Variety name",
+        "Family name"
+      ],
+      "correctIndex": 1,
+      "explanation": "Name of the author appears after the specific epithet in abbreviated form (Linn. = Linnaeus).",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5",
+      "level": 1
+    },
+    {
+      "id": "bio-px-4",
+      "topic": "1.1 Taxonomy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which processes are basic to taxonomy?",
+      "options": [
+        "Only identification",
+        "Characterisation, identification, classification and nomenclature",
+        "Only phylogeny",
+        "Only binomial naming"
+      ],
+      "correctIndex": 1,
+      "explanation": "Characterisation, identification, classification, and nomenclature are the four basic processes of taxonomy.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5",
+      "level": 1
+    },
+    {
+      "id": "bio-px-5",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which suffix is used for plant families in taxonomy?",
+      "options": [
+        "-ales",
+        "-aceae",
+        "-phyta",
+        "-opsida"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plant families end in -aceae (e.g., Solanaceae, Convolvulaceae), while orders end in -ales.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7",
+      "level": 1
+    },
+    {
+      "id": "bio-px-6",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The family Felidae includes:",
+      "options": [
+        "Dog and cat",
+        "Cat and lion/tiger/leopard",
+        "Monkey and gorilla",
+        "Housefly and mosquito"
+      ],
+      "correctIndex": 1,
+      "explanation": "Panthera (lion, tiger, leopard) and Felis (cats) belong to family Felidae.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7",
+      "level": 1
+    },
+    {
+      "id": "bio-px-7",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In the taxonomic hierarchy, organisms with the MOST characters in common belong to the same:",
+      "options": [
+        "Kingdom",
+        "Phylum",
+        "Order",
+        "Species"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lower the taxa, more are the characteristics shared; species has maximum common characters.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 1
+    },
+    {
+      "id": "bio-px-8",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Order Polymoniales includes which two plant families?",
+      "options": [
+        "Poaceae and Liliaceae",
+        "Convolvulaceae and Solanaceae",
+        "Fabaceae and Brassicaceae",
+        "Anacardiaceae and Sapindales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convolvulaceae and Solanaceae are included in order Polymoniales mainly based on floral characters.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7",
+      "level": 1
+    },
+    {
+      "id": "bio-px-9",
+      "topic": "1.1 Binomial",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Both words in a biological name, when handwritten, are separately underlined.\nStatement II: Biological names are printed in italics to indicate their Greek origin.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Biological names are printed in italics to indicate their LATIN origin (not Greek).",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4–5",
+      "level": 2
+    },
+    {
+      "id": "bio-px-10",
+      "topic": "1.2 Table 1.1",
+      "difficulty": "Medium",
+      "format": "Match the Following",
+      "question": "Match organism with its Order:\n(a) Man — (i) Diptera\n(b) Housefly — (ii) Primata\n(c) Mango — (iii) Poales\n(d) Wheat — (iv) Sapindales",
+      "options": [
+        "a-ii, b-i, c-iv, d-iii",
+        "a-i, b-ii, c-iii, d-iv",
+        "a-ii, b-iv, c-i, d-iii",
+        "a-iii, b-i, c-iv, d-ii"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Table 1.1: Man (Primata), Housefly (Diptera), Mango (Sapindales), Wheat (Poales).",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 2
+    },
+    {
+      "id": "bio-px-11",
+      "topic": "1.2 Table 1.1",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which of the following is the correct Family of Wheat (*Triticum aestivum*)?",
+      "options": [
+        "Anacardiaceae",
+        "Poaceae",
+        "Sapindaceae",
+        "Muscidae"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wheat belongs to Family Poaceae, Order Poales, Class Monocotyledonae.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 2
+    },
+    {
+      "id": "bio-px-12",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Class Mammalia includes which two orders mentioned in NCERT?",
+      "options": [
+        "Diptera and Primata",
+        "Primata and Carnivora",
+        "Sapindales and Poales",
+        "Arthropoda and Chordata"
+      ],
+      "correctIndex": 1,
+      "explanation": "Order Primata (monkey, gorilla, gibbon) and Order Carnivora (tiger, cat, dog) are placed in Class Mammalia.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7–8",
+      "level": 2
+    },
+    {
+      "id": "bio-px-13",
+      "topic": "1.1 Systematics",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "What does the Latin word 'systema' (title of Linnaeus's book *Systema Naturae*) mean?",
+      "options": [
+        "Living organisms",
+        "Systematic arrangement of organisms",
+        "Evolutionary tree",
+        "Classification of plants"
+      ],
+      "correctIndex": 1,
+      "explanation": "The word systematics is derived from the Latin word 'systema' which means systematic arrangement of organisms.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5",
+      "level": 2
+    },
+    {
+      "id": "bio-px-14",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "In Figure 1.1 showing taxonomic categories, which category sits immediately above Family?",
+      "options": [
+        "Class",
+        "Order",
+        "Genus",
+        "Phylum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ascending order: Species -> Genus -> Family -> Order -> Class -> Phylum/Division -> Kingdom.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 6",
+      "level": 2
+    },
+    {
+      "id": "bio-px-15",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which pair of plants belongs to the SAME genus *Solanum*?",
+      "options": [
+        "Potato and brinjal",
+        "Mango and wheat",
+        "Tomato and rice",
+        "Pea and mustard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Potato (*Solanum tuberosum*) and brinjal (*Solanum melongena*) belong to genus *Solanum*.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 6",
+      "level": 2
+    },
+    {
+      "id": "bio-px-16",
+      "topic": "1.2 Taxonomic Categories",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which category is equivalent to 'Phylum' in animals when classifying plants?",
+      "options": [
+        "Class",
+        "Order",
+        "Division",
+        "Kingdom"
+      ],
+      "correctIndex": 2,
+      "explanation": "In plants, classes with a few similar characters are assigned to a higher category called Division.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 2
+    },
+    {
+      "id": "bio-px-17",
+      "topic": "1.1 Binomial",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): The first word in a biological name starts with a capital letter while the specific epithet starts with a small letter.\nReason (R): *Mangifera indica* follows the universal rules of binomial nomenclature.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Genus starts with a capital letter and specific epithet with a small letter, as exemplified by *Mangifera indica*.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4–5",
+      "level": 3
+    },
+    {
+      "id": "bio-px-18",
+      "topic": "1.2 Hierarchy",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): As we go higher from species to kingdom, the number of common characteristics goes on decreasing.\nReason (R): Higher the category, greater is the difficulty of determining the relationship to other taxa at the same level.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both statements are true NCERT facts from p. 8, though R describes the consequence rather than the cause of A.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 3
+    },
+    {
+      "id": "bio-px-19",
+      "topic": "1.2 Table 1.1",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "How many of the following pairs from Table 1.1 are correctly matched?\n1. Housefly — Muscidae\n2. Mango — Sapindales\n3. Wheat — Dicotyledonae\n4. Man — Hominidae",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wheat belongs to Class Monocotyledonae (not Dicotyledonae); the other 3 are correct.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 3
+    },
+    {
+      "id": "bio-px-20",
+      "topic": "1.1 Systematics",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Statement I: Modern systematics takes into account evolutionary relationships between organisms.\nStatement II: Plant families like Convolvulaceae and Solanaceae are grouped into Order Polymoniales mainly based on vegetative characters.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement II is wrong: Polymoniales grouping is based mainly on FLORAL characters, not vegetative.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5, 7",
+      "level": 3
+    },
+    {
+      "id": "bio-px-21",
+      "topic": "1.2 Categories",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which of the following taxa has the LEAST number of shared characters among its members?",
+      "options": [
+        "*Panthera leo*",
+        "Felidae",
+        "Mammalia",
+        "Chordata"
+      ],
+      "correctIndex": 3,
+      "explanation": "Higher the category, fewer the shared characteristics; Chordata is the highest taxon listed.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8",
+      "level": 3
+    },
+    {
+      "id": "bio-px-22",
+      "topic": "1.1 Nomenclature",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which statement is INCORRECT regarding biological nomenclature?",
+      "options": [
+        "Each organism has only one name all over the world",
+        "Biological names are generally in Latin",
+        "Generic name and specific epithet can be identical in all ICBN names",
+        "Scientific names ensure a name has not been used for any other known organism"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tautonyms are not permitted under ICBN; binomial names follow strict ICBN/ICZN rules.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4",
+      "level": 3
+    },
+    {
+      "id": "bio-px-23",
+      "topic": "1.2 Categories",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Identify the incorrect match:",
+      "options": [
+        "*Panthera pardus* — Leopard",
+        "*Solanum nigrum* — Makoi",
+        "*Homo sapiens* — Hominidae",
+        "*Musca domestica* — Crustacea"
+      ],
+      "correctIndex": 3,
+      "explanation": "*Musca domestica* (housefly) belongs to Class Insecta, Phylum Arthropoda.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 6–8",
+      "level": 3
+    },
+    {
+      "id": "bio-px-24",
+      "topic": "1.1 Diversity",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Earlier classifications were based on the 'uses' of various organisms.\nReason (R): Human beings needed to find sources for their basic needs of food, clothing, and shelter.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Early classifications were utilitarian because humans sought food, clothing, and shelter.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: What is Life? — Two Implicit Questions — Explain the exact NCERT rule.",
+        "back": "1. **Technical question:** What is living as opposed to non-living? (Addressed by scientists).\n2. **Philosophical question:** What is the purpose of life? (NOT attempted by scientists). (NCERT Class 11, Ch. 1, p. 3)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: 1.7–1.8 Million Species Trap — Explain the exact NCERT rule.",
+        "back": "Always remember the exact NCERT range: **1.7–1.8 million** known and described species (do not confuse with Robert May's global estimate of 7 million in Class 12 Ecology). (NCERT Class 11, Ch. 1, p. 3)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Author Citation Rule (NEET Favorite!) — Explain the exact NCERT rule.",
+        "back": "Name of the author appears **after the specific epithet** in abbreviated **roman** (non-italic) form, e.g., *Mangifera indica* **Linn.** (indicates species was first described by Linnaeus). Do NOT underline or italicize the author's name. (NCERT Class 11, Ch. 1, p. 5)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Taxa Are Biological Entities, Not Aggregates — Explain the exact NCERT rule.",
+        "back": "'Animals', 'mammals', and 'dogs' represent **taxa at different levels**. Taxonomic groups/categories are **distinct biological entities** and NOT merely morphological aggregates. (NCERT Class 11, Ch. 1, p. 5–6)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Common Characteristics Trend (High-Yield Rule!) — Explain the exact NCERT rule.",
+        "back": "As we go **higher from Species to Kingdom**, the number of **common characteristics goes on DECREASING**. Lower the taxa, more are the characteristics shared. Higher the category, greater is the difficulty of determining relationship to other taxa at the same level. (NCERT Class 11, Ch. 1, p. 8)"
+      },
+      {
+        "front": "Quick Recall (The Living World): State the key NCERT fact about: Known and described species on earth range betwe...",
+        "back": "Known and described species on earth range between **1.7–1.8 million** (biodiversity)."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 1.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 1.1 (Taxonomic categories showing hierarchical arrangement in ascending order).",
+        "answers": [
+          "Label 1: Species",
+          "Label 2: Genus",
+          "Label 3: Family",
+          "Label 4: Order",
+          "Label 5: Class",
+          "NEET Takeaway: Shows the 7 obligate taxonomic ranks in ascending order from Species (bottom) to Kingdom (top). As we move upward, common characteristics decrease and difficulty in determining relationships at the same level increases."
+        ]
+      }
+    ]
+  }
 }

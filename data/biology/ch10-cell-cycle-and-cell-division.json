@@ -589,6 +589,486 @@
       "correctIndex": 1,
       "explanation": "Diakinesis is marked by terminalisation of chiasmata, full condensation, meiotic spindle assembly, and disappearance of nucleolus & nuclear envelope.",
       "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "Human cell cycle = ~**24 hours** (Interphase > **95%**); Yeast = ~**90 minutes**.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Human cell cycle = ~**24 hours** (Interphase > **95%**); Yeast = ~**90 minutes**.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "In **$S$-phase**, DNA doubles ($2C \\to 4C$), **chromosome number remains unchanged**, and **centriole duplicates** in animal cytoplasm.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "In **$S$-phase**, DNA doubles ($2C \\to 4C$), **chromosome number remains unchanged**, and **centriole duplicates** in animal cytoplasm.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "**$G_0$ (quiescent)** cells (e.g., heart cells) are metabolically active but do not divide unless signalled.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**$G_0$ (quiescent)** cells (e.g., heart cells) are metabolically active but do not divide unless signalled.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Mitosis occurs in **diploid** animal somatic cells (exception: **male honey bees** = haploid) and **both haploid & diploid** plant cells."
+      ],
+      "correctIndex": 3,
+      "explanation": "Mitosis occurs in **diploid** animal somatic cells (exception: **male honey bees** = haploid) and **both haploid & diploid** plant cells.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "**Metaphase** = best stage to study chromosome morphology; **Anaphase** = centromere splitting.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Metaphase** = best stage to study chromosome morphology; **Anaphase** = centromere splitting.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "**Syncytium** = karyokinesis without cytokinesis (e.g., **liquid endosperm of coconut**).",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Syncytium** = karyokinesis without cytokinesis (e.g., **liquid endosperm of coconut**).",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Cell Cycle and Cell Division is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Cell Cycle and Cell Division involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 10.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 10.1 (A diagrammatic view of cell cycle indicating formation of two cells from one cell), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include G₁, S, G₂ (Interphase), M Phase (Prophase, Metaphase, Anaphase, Telophase, Cytokinesis), G₀; Interphase occupies >95% of cell cycle; DNA replicates only in S-phase.",
+        "Shows only prokaryotic cell wall layers without G₁.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Interphase occupies >95% of cell cycle; DNA replicates only in S-phase.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 10.2a",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 10.2a (A diagrammatic view of stages in mitosis: (a) Early & Late Prophase, Transition to Metaphase, Metaphase), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Early Prophase.",
+        "Labels include Early Prophase, Late Prophase, Transition to Metaphase; Shows chromosome condensation, nuclear envelope breakdown, and alignment on metaphase plat",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Shows chromosome condensation, nuclear envelope breakdown, and alignment on metaphase plate.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 10.2b",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 10.2b (A diagrammatic view of stages in mitosis: Anaphase, Telophase, Interphase), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Anaphase.",
+        "Labels include Anaphase, Telophase, Interphase; Shows separation of sister chromatids and reformation of two daughter nuclei.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Shows separation of sister chromatids and reformation of two daughter nuclei.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 10.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 10.3 (Stages of Meiosis I), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Prophase I.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Prophase I, Metaphase I, Anaphase I; Homologous chromosomes pair as bivalents in Metaphase I and separate in Anaphase I."
+      ],
+      "correctIndex": 3,
+      "explanation": "Homologous chromosomes pair as bivalents in Metaphase I and separate in Anaphase I.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 10.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 10.4 (Stages of Meiosis II), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Prophase II, Metaphase II, Anaphase II; Centromeres split in Anaphase II, yielding 4 haploid daughter cells.",
+        "Shows only prokaryotic cell wall layers without Prophase II.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Centromeres split in Anaphase II, yielding 4 haploid daughter cells.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).\nStatement II: **Syncytium** = karyokinesis without cytokinesis (e.g., **liquid endosperm of coconut**).",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Cell Cycle and Cell Division.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Syncytium** = karyokinesis without cytokinesis (e.g., **liquid endosperm of coconut**).\nStatement II: Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Cell Cycle and Cell Division.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).\nStatement II: **Zygotene** = synapsis & synaptonemal complex; **Pachytene** = crossing over via **recombinase**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Cell Cycle and Cell Division.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!:\nStatement I: If a diploid cell has $2n$ chromosomes and $2C$ DNA at $G_1$, after **$S$-phase** it has **$2n$ chromosomes** and **$4C$ DNA**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Mitosis occurs in **diploid** animal somatic cells (exception: **male honey bees** = haploid) and **both haploid & diploid** plant cells.\nReason (R): NCERT Cell Cycle and Cell Division explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mitosis occurs in **diploid** animal somatic cells (exception: **male honey bees** = haploid) and **both haploid & diploid** plant cells.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Anaphase I vs Anaphase II Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Anaphase I vs Anaphase II Trap:\nStatement I: - **Anaphase I:** **Homologous chromosomes** separate; centromeres do **NOT** split.\n- **Anaphase II:** **Centromeres split** and **sister chromatids** separate.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Anaphase I vs Anaphase II Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 127–128",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).\nReason (R): NCERT Cell Cycle and Cell Division explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Metaphase vs Anaphase & Syncytium",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Metaphase vs Anaphase & Syncytium:\nStatement I: 1. Best stage to study chromosome **morphology** = **Metaphase**.\n2. **Centromere splitting** = **Anaphase**.\n3. **Syncytium** = karyokinesis without cytokinesis (e.g., liquid endosperm of coconut).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Metaphase vs Anaphase & Syncytium); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 123–124",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).\nReason (R): NCERT Cell Cycle and Cell Division explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!:\nStatement I: If a diploid cell has $2n$ chromosomes and $2C$ DNA at $G_1$, after **$S$-phase** it has **$2n$ chromosomes** and **$4C$ DNA**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Cell Cycle and Cell Division",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Diplotene** = dissolution of synaptonemal complex & **chiasmata**; **Diakinesis** = **terminalisation of chiasmata**.\nReason (R): NCERT Cell Cycle and Cell Division explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Diplotene** = dissolution of synaptonemal complex & **chiasmata**; **Diakinesis** = **terminalisation of chiasmata**.",
+      "ncertRef": "NCERT Class 11, Cell Cycle and Cell Division",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant! — Explain the exact NCERT rule.",
+        "back": "If a diploid cell has $2n$ chromosomes and $2C$ DNA at $G_1$, after **$S$-phase** it has **$2n$ chromosomes** and **$4C$ DNA**. (NCERT Class 11, Ch. 10, p. 121)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Metaphase vs Anaphase & Syncytium — Explain the exact NCERT rule.",
+        "back": "1. Best stage to study chromosome **morphology** = **Metaphase**.\n2. **Centromere splitting** = **Anaphase**.\n3. **Syncytium** = karyokinesis without cytokinesis (e.g., liquid endosperm of coconut). (NCERT Class 11, Ch. 10, p. 123–124)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Anaphase I vs Anaphase II Trap — Explain the exact NCERT rule.",
+        "back": "- **Anaphase I:** **Homologous chromosomes** separate; centromeres do **NOT** split.\n- **Anaphase II:** **Centromeres split** and **sister chromatids** separate. (NCERT Class 11, Ch. 10, p. 127–128)"
+      },
+      {
+        "front": "Quick Recall (Cell Cycle and Cell Division): State the key NCERT fact about: Human cell cycle = ~**24 hours** (Interphase > *...",
+        "back": "Human cell cycle = ~**24 hours** (Interphase > **95%**); Yeast = ~**90 minutes**."
+      },
+      {
+        "front": "Quick Recall (Cell Cycle and Cell Division): State the key NCERT fact about: In **$S$-phase**, DNA doubles ($2C \\to 4C$), **c...",
+        "back": "In **$S$-phase**, DNA doubles ($2C \\to 4C$), **chromosome number remains unchanged**, and **centriole duplicates** in animal cytoplasm."
+      },
+      {
+        "front": "Quick Recall (Cell Cycle and Cell Division): State the key NCERT fact about: **$G_0$ (quiescent)** cells (e.g., heart cells) ...",
+        "back": "**$G_0$ (quiescent)** cells (e.g., heart cells) are metabolically active but do not divide unless signalled."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 10.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 10.1 (A diagrammatic view of cell cycle indicating formation of two cells from one cell).",
+        "answers": [
+          "Label 1: G₁, S, G₂ (Interphase)",
+          "Label 2: M Phase (Prophase, Metaphase, Anaphase, Telophase, Cytokinesis)",
+          "Label 3: G₀",
+          "NEET Takeaway: Interphase occupies >95% of cell cycle; DNA replicates only in S-phase."
+        ]
+      },
+      {
+        "figNumber": "Figure 10.2a",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 10.2a (A diagrammatic view of stages in mitosis: (a) Early & Late Prophase, Transition to Metaphase, Metaphase).",
+        "answers": [
+          "Label 1: Early Prophase",
+          "Label 2: Late Prophase",
+          "Label 3: Transition to Metaphase",
+          "Label 4: Metaphase",
+          "NEET Takeaway: Shows chromosome condensation, nuclear envelope breakdown, and alignment on metaphase plate."
+        ]
+      },
+      {
+        "figNumber": "Figure 10.2b",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 10.2b (A diagrammatic view of stages in mitosis: Anaphase, Telophase, Interphase).",
+        "answers": [
+          "Label 1: Anaphase",
+          "Label 2: Telophase",
+          "Label 3: Interphase",
+          "NEET Takeaway: Shows separation of sister chromatids and reformation of two daughter nuclei."
+        ]
+      },
+      {
+        "figNumber": "Figure 10.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 10.3 (Stages of Meiosis I).",
+        "answers": [
+          "Label 1: Prophase I",
+          "Label 2: Metaphase I",
+          "Label 3: Anaphase I",
+          "Label 4: Telophase I",
+          "NEET Takeaway: Homologous chromosomes pair as bivalents in Metaphase I and separate in Anaphase I."
+        ]
+      }
+    ]
+  }
 }

@@ -663,6 +663,489 @@
       "ncertRef": "NCERT Class 11, Ch. 17, p. 222",
       "level": 3,
       "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-px-l1-1",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "Macrophages/leucocytes show amoeboid movement; trachea & oviduct show ciliary movement.",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Macrophages/leucocytes show amoeboid movement; trachea & oviduct show ciliary movement.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-2",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "Skeletal muscle = striated & voluntary; Visceral = non-striated & involuntary; Cardiac = striated, branched & involuntary.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Skeletal muscle = striated & voluntary; Visceral = non-striated & involuntary; Cardiac = striated, branched & involuntary.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-3",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "Sarcomere = region between two successive Z-lines; during contraction A-band length stays constant while I-band & H-zone shorten.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Sarcomere = region between two successive Z-lines; during contraction A-band length stays constant while I-band & H-zone shorten.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-4",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Troponin masks myosin-binding sites on actin in resting state; Ca2+ unmasks them; new ATP breaks the cross-bridge."
+      ],
+      "correctIndex": 3,
+      "explanation": "Troponin masks myosin-binding sites on actin in resting state; Ca2+ unmasks them; new ATP breaks the cross-bridge.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-5",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "Axial skeleton = 80 bones (Skull 22 + Hyoid 1 + Ear ossicles 6 + Vertebrae 26 + Sternum 1 + Ribs 24).",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Axial skeleton = 80 bones (Skull 22 + Hyoid 1 + Ear ossicles 6 + Vertebrae 26 + Sternum 1 + Ribs 24).",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-6",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "1st–7th ribs = true; 8th–10th = vertebrochondral (false); 11th–12th = floating ribs.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "1st–7th ribs = true; 8th–10th = vertebrochondral (false); 11th–12th = floating ribs.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-7",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "Almost all mammals have 7 cervical vertebrae; first vertebra (atlas) articulates with dicondylic skull.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Almost all mammals have 7 cervical vertebrae; first vertebra (atlas) articulates with dicondylic skull.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l1-8",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Locomotion and Movement is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Locomotion and Movement involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Carpals = 8, Tarsals = 7, Patella = 1 (knee cap); Femur is the longest bone."
+      ],
+      "correctIndex": 3,
+      "explanation": "Carpals = 8, Tarsals = 7, Patella = 1 (knee cap); Femur is the longest bone.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 1
+    },
+    {
+      "id": "ch17-px-l2-1",
+      "topic": "Figure 17.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.1 (Cross sectional view of skeletal muscle), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Fascicle, Muscle fibre, Sarcolemma; Fascicles are held together by collagenous fascia.",
+        "Shows only prokaryotic cell wall layers without Fascicle.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fascicles are held together by collagenous fascia.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-2",
+      "topic": "Figure 17.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.2 (Anatomy of a muscle fibre and sarcomere), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Z line.",
+        "Labels include Z line, A band, I band; Sarcomere extends from one Z-line to the next.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sarcomere extends from one Z-line to the next.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-3",
+      "topic": "Figure 17.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.3 ((a) Actin filament (b) Meromyosin), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without F-actin.",
+        "Labels include F-actin, Tropomyosin, Troponin; HMM head has ATPase activity and actin/ATP binding sites.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "HMM head has ATPase activity and actin/ATP binding sites.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-4",
+      "topic": "Figure 17.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.4 (Stages in cross bridge formation), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Cross bridge.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Cross bridge, Rotation of head, Breaking of cross bridge; New ATP binding breaks the cross-bridge."
+      ],
+      "correctIndex": 3,
+      "explanation": "New ATP binding breaks the cross-bridge.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-5",
+      "topic": "Figure 17.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.5 (Sliding-filament theory of muscle contraction), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Relaxed, Contracting, Maximally contracted; A-band stays constant; I-band and H-zone shorten.",
+        "Shows only prokaryotic cell wall layers without Relaxed.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "A-band stays constant; I-band and H-zone shorten.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-6",
+      "topic": "Figure 17.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.6 (Human skull), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Frontal.",
+        "Labels include Frontal, Parietal, Temporal; 8 cranial + 14 facial = 22 skull bones.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "8 cranial + 14 facial = 22 skull bones.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-7",
+      "topic": "Figure 17.7",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.7 (Vertebral column), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Cervical (7).",
+        "Labels include Cervical (7), Thoracic (12), Lumbar (5); 26 serially arranged units.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "26 serially arranged units.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l2-8",
+      "topic": "Figure 17.8",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 17.8 (Ribs and rib cage), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Sternum.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Sternum, True ribs, False ribs; 1-7 true, 8-10 vertebrochondral, 11-12 floating."
+      ],
+      "correctIndex": 3,
+      "explanation": "1-7 true, 8-10 vertebrochondral, 11-12 floating.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 2
+    },
+    {
+      "id": "ch17-px-l3-1",
+      "topic": "Sarcomere Boundaries & H-Zone",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Sarcomere Boundaries & H-Zone:\nStatement I: A **sarcomere** lies between two successive **Z-lines**. During contraction, **I-bands and H-zone reduce/disappear**, while the **A-band retains its length**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Sarcomere Boundaries & H-Zone); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 220–222",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-2",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Troponin masks myosin-binding sites on actin in resting state; Ca2+ unmasks them; new ATP breaks the cross-bridge.\nReason (R): NCERT Locomotion and Movement explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Troponin masks myosin-binding sites on actin in resting state; Ca2+ unmasks them; new ATP breaks the cross-bridge.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-3",
+      "topic": "Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum:\nStatement I: Wrist has **8 carpals**, ankle has **7 tarsals** (plus **1 patella** so both limbs total 30 bones). **Glenoid cavity** (scapula) articulates with humerus; **Acetabulum** (coxal bone) articulates with femur.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-4",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): 1st–7th ribs = true; 8th–10th = vertebrochondral (false); 11th–12th = floating ribs.\nReason (R): NCERT Locomotion and Movement explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "1st–7th ribs = true; 8th–10th = vertebrochondral (false); 11th–12th = floating ribs.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-5",
+      "topic": "Sarcomere Boundaries & H-Zone",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Sarcomere Boundaries & H-Zone:\nStatement I: A **sarcomere** lies between two successive **Z-lines**. During contraction, **I-bands and H-zone reduce/disappear**, while the **A-band retains its length**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Sarcomere Boundaries & H-Zone); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 220–222",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-6",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Carpals = 8, Tarsals = 7, Patella = 1 (knee cap); Femur is the longest bone.\nReason (R): NCERT Locomotion and Movement explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Carpals = 8, Tarsals = 7, Patella = 1 (knee cap); Femur is the longest bone.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-7",
+      "topic": "Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum:\nStatement I: Wrist has **8 carpals**, ankle has **7 tarsals** (plus **1 patella** so both limbs total 30 bones). **Glenoid cavity** (scapula) articulates with humerus; **Acetabulum** (coxal bone) articulates with femur.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "level": 3
+    },
+    {
+      "id": "ch17-px-l3-8",
+      "topic": "Locomotion and Movement",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Myasthenia gravis = autoimmune NMJ disorder; Muscular dystrophy = genetic; Tetany = low Ca2+; Gout = uric acid crystals.\nReason (R): NCERT Locomotion and Movement explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Myasthenia gravis = autoimmune NMJ disorder; Muscular dystrophy = genetic; Tetany = low Ca2+; Gout = uric acid crystals.",
+      "ncertRef": "NCERT Class 11, Locomotion and Movement",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Sarcomere Boundaries & H-Zone — Explain the exact NCERT rule.",
+        "back": "A **sarcomere** lies between two successive **Z-lines**. During contraction, **I-bands and H-zone reduce/disappear**, while the **A-band retains its length**. (NCERT Class 11, Ch. 17, p. 220–222)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: ATP Required for Both Contraction & Relaxation — Explain the exact NCERT rule.",
+        "back": "ATP hydrolysis powers cross-bridge formation/sliding, and binding of a **new ATP** is required to **break the cross-bridge**. (NCERT Class 11, Ch. 17, p. 222)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum — Explain the exact NCERT rule.",
+        "back": "Wrist has **8 carpals**, ankle has **7 tarsals** (plus **1 patella** so both limbs total 30 bones). **Glenoid cavity** (scapula) articulates with humerus; **Acetabulum** (coxal bone) articulates with femur. (NCERT Class 11, Ch. 17, p. 226)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Tetany vs Osteoporosis vs Myasthenia Gravis — Explain the exact NCERT rule.",
+        "back": "**Tetany** = low $\\ce{Ca^{2+}}$ in body fluid; **Osteoporosis** = low estrogen; **Myasthenia gravis** = autoimmune attack on NMJ; **Gout** = uric acid crystals. (NCERT Class 11, Ch. 17, p. 227)"
+      },
+      {
+        "front": "Quick Recall (Locomotion and Movement): State the key NCERT fact about: Macrophages/leucocytes show amoeboid movement; t...",
+        "back": "Macrophages/leucocytes show amoeboid movement; trachea & oviduct show ciliary movement."
+      },
+      {
+        "front": "Quick Recall (Locomotion and Movement): State the key NCERT fact about: Skeletal muscle = striated & voluntary; Visceral...",
+        "back": "Skeletal muscle = striated & voluntary; Visceral = non-striated & involuntary; Cardiac = striated, branched & involuntary."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 17.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 17.1 (Cross sectional view of skeletal muscle).",
+        "answers": [
+          "Label 1: Fascicle",
+          "Label 2: Muscle fibre",
+          "Label 3: Sarcolemma",
+          "Label 4: Blood capillary",
+          "NEET Takeaway: Fascicles are held together by collagenous fascia."
+        ]
+      },
+      {
+        "figNumber": "Figure 17.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 17.2 (Anatomy of a muscle fibre and sarcomere).",
+        "answers": [
+          "Label 1: Z line",
+          "Label 2: A band",
+          "Label 3: I band",
+          "Label 4: H zone",
+          "Label 5: Sarcomere",
+          "NEET Takeaway: Sarcomere extends from one Z-line to the next."
+        ]
+      },
+      {
+        "figNumber": "Figure 17.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 17.3 ((a) Actin filament (b) Meromyosin).",
+        "answers": [
+          "Label 1: F-actin",
+          "Label 2: Tropomyosin",
+          "Label 3: Troponin",
+          "Label 4: HMM",
+          "Label 5: LMM",
+          "NEET Takeaway: HMM head has ATPase activity and actin/ATP binding sites."
+        ]
+      },
+      {
+        "figNumber": "Figure 17.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 17.4 (Stages in cross bridge formation).",
+        "answers": [
+          "Label 1: Cross bridge",
+          "Label 2: Rotation of head",
+          "Label 3: Breaking of cross bridge",
+          "NEET Takeaway: New ATP binding breaks the cross-bridge."
+        ]
+      }
+    ]
+  }
 }

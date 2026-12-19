@@ -815,6 +815,485 @@
       "correctIndex": 1,
       "explanation": "Solanaceae has bicarpellary obliquely placed syncarpous superior ovary, bilocular, swollen placenta with many ovules (axile), berry/capsule fruit, and many endospermous seeds.",
       "ncertRef": "NCERT Class 11, Ch. 5, p. 69"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "**Tap root** = Mustard; **Fibrous root** (from stem base) = Wheat; **Adventitious root** = Grass, *Monstera*, Banyan.",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Tap root** = Mustard; **Fibrous root** (from stem base) = Wheat; **Adventitious root** = Grass, *Monstera*, Banyan.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "**Region of elongation** increases root length; **root hairs** arise from **region of maturation**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Region of elongation** increases root length; **root hairs** arise from **region of maturation**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "**Pulvinus** = swollen leaf base in some leguminous plants; **sheathing leaf base** = monocots.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Pulvinus** = swollen leaf base in some leguminous plants; **sheathing leaf base** = monocots.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "In compound leaves, a bud is present in the axil of **petiole**, NEVER in the axil of **leaflets**."
+      ],
+      "correctIndex": 3,
+      "explanation": "In compound leaves, a bud is present in the axil of **petiole**, NEVER in the axil of **leaflets**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "**Phyllotaxy:** Alternate (China rose, mustard, sunflower), Opposite (*Calotropis*, guava), Whorled (*Alstonia*).",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Phyllotaxy:** Alternate (China rose, mustard, sunflower), Opposite (*Calotropis*, guava), Whorled (*Alstonia*).",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "**Racemose** = unlimited growth, **acropetal**; **Cymose** = limited growth (ends in flower), **basipetal**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Racemose** = unlimited growth, **acropetal**; **Cymose** = limited growth (ends in flower), **basipetal**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "**Actinomorphic:** Mustard, *Datura*, chilli; **Zygomorphic:** Pea, gulmohur, bean, *Cassia*; **Asymmetric:** Canna.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Actinomorphic:** Mustard, *Datura*, chilli; **Zygomorphic:** Pea, gulmohur, bean, *Cassia*; **Asymmetric:** Canna.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Morphology of Flowering Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Morphology of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Stamens:** Epipetalous (brinjal), Epiphyllous (lily), Monoadelphous (china rose), Diadelphous (pea), Polyadelphous (citrus)."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Stamens:** Epipetalous (brinjal), Epiphyllous (lily), Monoadelphous (china rose), Diadelphous (pea), Polyadelphous (citrus).",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 5.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.1 (Parts of a flowering plant), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Flower, Fruit, Stem, Leaf, Node, Internode, Bud, Primary root, Secondary root (Root system); Distinguishes the shoot system (above ground, from plumule) and root system (from radicle)",
+        "Shows only prokaryotic cell wall layers without Flower.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Distinguishes the shoot system (above ground, from plumule) and root system (from radicle).",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 5.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.2 (Different types of roots: (a) Tap (b) Fibrous (c) Adventitious), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without (a) Tap root (Mustard).",
+        "Labels include (a) Tap root (Mustard), (b) Fibrous root (Wheat), (c) Adventitious root (Monstera/Grass); Compares primary tap root, stem-base fibrous roots in monocots, and non-radicle adventitio",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Compares primary tap root, stem-base fibrous roots in monocots, and non-radicle adventitious roots.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 5.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.3 (The regions of the root-tip), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Root cap.",
+        "Labels include Root cap, Region of meristematic activity, Region of elongation; Shows the 4 zones from apex upward: protection (root cap), division (meristematic), length",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Shows the 4 zones from apex upward: protection (root cap), division (meristematic), lengthening (elongation), and absorption/differentiation (maturation + root hairs).",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 5.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.4 ((a) Parts of a leaf (b) Reticulate venation (c) Parallel venation), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Lamina.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Lamina, Petiole, Stipule, Leaf base, Axillary bud, (b) Reticulate (Dicot), (c) Parallel (Monocot); Identifies the 3 parts of a leaf + stipule and contrasts dicot reticulate venation with mo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Identifies the 3 parts of a leaf + stipule and contrasts dicot reticulate venation with monocot parallel venation.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 5.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.5 (Compound leaves: (a) pinnately compound (Neem) (b) palmately compound (Silk Cotton)), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include (a) Neem (Rachis), (b) Silk Cotton; In pinnately compound leaf (Neem), leaflets sit along the rachis; in palmately compound (S",
+        "Shows only prokaryotic cell wall layers without (a) Neem (Rachis).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "In pinnately compound leaf (Neem), leaflets sit along the rachis; in palmately compound (Silk Cotton), leaflets attach at a single point at the petiole tip.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Figure 5.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.6 (Different types of phyllotaxy: (a) Alternate (b) Opposite (c) Whorled), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without (a) China rose.",
+        "Labels include (a) China rose, (b) Guava, (c) Alstonia; Shows 1, 2, or >2 leaves per node in Alternate, Opposite, and Whorled arrangements.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Shows 1, 2, or >2 leaves per node in Alternate, Opposite, and Whorled arrangements.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Figure 5.7",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.7 (Racemose inflorescence), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Indefinite main axis growth.",
+        "Labels include Indefinite main axis growth, Acropetal floral succession; Older flowers are at the base and younger flowers/buds are near the continuously growing a",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Older flowers are at the base and younger flowers/buds are near the continuously growing apex.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Figure 5.8",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 5.8 (Cymose inflorescence), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Terminal flower (limited growth).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Terminal flower (limited growth), Basipetal order; Main axis terminates in a flower; older flower is at the apex and younger ones arise below"
+      ],
+      "correctIndex": 3,
+      "explanation": "Main axis terminates in a flower; older flower is at the apex and younger ones arise below.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Region of Elongation vs Maturation",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Region of Elongation vs Maturation:\nStatement I: Growth of root in **length** is caused by the **region of elongation**, while **root hairs** arise from epidermal cells in the **region of maturation** (never the meristematic zone).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Region of Elongation vs Maturation); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 59",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): In compound leaves, a bud is present in the axil of **petiole**, NEVER in the axil of **leaflets**.\nReason (R): NCERT Morphology of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "In compound leaves, a bud is present in the axil of **petiole**, NEVER in the axil of **leaflets**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Pulvinus & Axillary Bud Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Pulvinus & Axillary Bud Trap:\nStatement I: 1. Swollen leaf base in some leguminous plants is **pulvinus**.\n2. An **axillary bud** is present in the axil of the **petiole** of a compound leaf, NEVER in the axil of individual **leaflets**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Pulvinus & Axillary Bud Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 60–61",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Racemose** = unlimited growth, **acropetal**; **Cymose** = limited growth (ends in flower), **basipetal**.\nReason (R): NCERT Morphology of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Racemose** = unlimited growth, **acropetal**; **Cymose** = limited growth (ends in flower), **basipetal**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Parietal False Septum & Apocarpous vs Syncarpous",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Parietal False Septum & Apocarpous vs Syncarpous:\nStatement I: - In **parietal** placentation (*Mustard, Argemone*), an initially 1-chambered ovary becomes **2-chambered** due to formation of a **false septum**.\n- **Apocarpous:** Lotus, Rose. **Syncarpous:** Mustard, Tomato.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Parietal False Septum & Apocarpous vs Syncarpous); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 65",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Stamens:** Epipetalous (brinjal), Epiphyllous (lily), Monoadelphous (china rose), Diadelphous (pea), Polyadelphous (citrus).\nReason (R): NCERT Morphology of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Stamens:** Epipetalous (brinjal), Epiphyllous (lily), Monoadelphous (china rose), Diadelphous (pea), Polyadelphous (citrus).",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Solanaceae Diagnostic Features",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Solanaceae Diagnostic Features:\nStatement I: 1. **Persistent calyx** ($K_{(5)}$) and **epipetalous** stamens.\n2. **Bicarpellary, obliquely placed, syncarpous, superior ovary**, bilocular with **swollen placenta** and many ovules (**axile** placentation).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Solanaceae Diagnostic Features); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 69",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Morphology of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Drupe** (mango, coconut) develops from **monocarpellary superior ovary**; mango mesocarp is fleshy, coconut mesocarp is **fibrous**.\nReason (R): NCERT Morphology of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Drupe** (mango, coconut) develops from **monocarpellary superior ovary**; mango mesocarp is fleshy, coconut mesocarp is **fibrous**.",
+      "ncertRef": "NCERT Class 11, Morphology of Flowering Plants",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Region of Elongation vs Maturation — Explain the exact NCERT rule.",
+        "back": "Growth of root in **length** is caused by the **region of elongation**, while **root hairs** arise from epidermal cells in the **region of maturation** (never the meristematic zone). (NCERT Class 11, Ch. 5, p. 59)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Stem vs Root Diagnostic Features — Explain the exact NCERT rule.",
+        "back": "Presence of **nodes and internodes**, **multicellular hair**, and **positively phototropic** nature help differentiate stems from roots (NCERT Summary). (NCERT Class 11, Ch. 5, p. 69)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Pulvinus & Axillary Bud Trap — Explain the exact NCERT rule.",
+        "back": "1. Swollen leaf base in some leguminous plants is **pulvinus**.\n2. An **axillary bud** is present in the axil of the **petiole** of a compound leaf, NEVER in the axil of individual **leaflets**. (NCERT Class 11, Ch. 5, p. 60–61)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Guava vs Peach vs Brinjal Ovary Trap — Explain the exact NCERT rule.",
+        "back": "- **Superior (Hypogynous):** Mustard, China rose, Brinjal.\n- **Half-inferior (Perigynous):** Plum, Rose, Peach.\n- **Inferior (Epigynous):** Guava, Cucumber, Ray florets of sunflower. (NCERT Class 11, Ch. 5, p. 62–63)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Parietal False Septum & Apocarpous vs Syncarpous — Explain the exact NCERT rule.",
+        "back": "- In **parietal** placentation (*Mustard, Argemone*), an initially 1-chambered ovary becomes **2-chambered** due to formation of a **false septum**.\n- **Apocarpous:** Lotus, Rose. **Syncarpous:** Mustard, Tomato. (NCERT Class 11, Ch. 5, p. 65)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Orchid & Mango/Coconut Traps — Explain the exact NCERT rule.",
+        "back": "1. Monocot seeds are generally endospermic, EXCEPT **orchids** (non-endospermic).\n2. In **coconut**, the edible part is endosperm and the **mesocarp is fibrous** (not fleshy like mango). (NCERT Class 11, Ch. 5, p. 66–67)"
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 5.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 5.1 (Parts of a flowering plant).",
+        "answers": [
+          "Label 1: Flower, Fruit, Stem, Leaf, Node, Internode, Bud",
+          "Label 2: Primary root, Secondary root (Root system)",
+          "NEET Takeaway: Distinguishes the shoot system (above ground, from plumule) and root system (from radicle)."
+        ]
+      },
+      {
+        "figNumber": "Figure 5.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 5.2 (Different types of roots: (a) Tap (b) Fibrous (c) Adventitious).",
+        "answers": [
+          "Label 1: (a) Tap root (Mustard)",
+          "Label 2: (b) Fibrous root (Wheat)",
+          "Label 3: (c) Adventitious root (Monstera/Grass)",
+          "NEET Takeaway: Compares primary tap root, stem-base fibrous roots in monocots, and non-radicle adventitious roots."
+        ]
+      },
+      {
+        "figNumber": "Figure 5.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 5.3 (The regions of the root-tip).",
+        "answers": [
+          "Label 1: Root cap",
+          "Label 2: Region of meristematic activity",
+          "Label 3: Region of elongation",
+          "Label 4: Region of maturation",
+          "Label 5: Root hairs",
+          "NEET Takeaway: Shows the 4 zones from apex upward: protection (root cap), division (meristematic), lengthening (elongation), and absorption/differentiation (maturation + root hairs)."
+        ]
+      },
+      {
+        "figNumber": "Figure 5.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 5.4 ((a) Parts of a leaf (b) Reticulate venation (c) Parallel venation).",
+        "answers": [
+          "Label 1: Lamina, Petiole, Stipule, Leaf base, Axillary bud",
+          "Label 2: (b) Reticulate (Dicot)",
+          "Label 3: (c) Parallel (Monocot)",
+          "NEET Takeaway: Identifies the 3 parts of a leaf + stipule and contrasts dicot reticulate venation with monocot parallel venation."
+        ]
+      }
+    ]
+  }
 }

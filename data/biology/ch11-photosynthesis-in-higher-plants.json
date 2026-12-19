@@ -693,6 +693,485 @@
       "correctIndex": 1,
       "explanation": "Water stress causes stomata to close (reducing CO2) and leaves to wilt (reducing surface area & metabolic activity).",
       "ncertRef": "NCERT Class 11, Ch. 11, p. 150"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "**Chlorophyll *a*** is the chief pigment; **carotenoids** protect Chl *a* from photo-oxidation.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Chlorophyll *a*** is the chief pigment; **carotenoids** protect Chl *a* from photo-oxidation.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "**PS I** = P700; **PS II** = P680; **water splitting** occurs on the **lumen side of PS II**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**PS I** = P700; **PS II** = P680; **water splitting** occurs on the **lumen side of PS II**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "**Stroma lamellae** lack **PS II** and **$\\text{NADP}^+$ reductase** → perform **cyclic photophosphorylation** (ATP only).",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Stroma lamellae** lack **PS II** and **$\\text{NADP}^+$ reductase** → perform **cyclic photophosphorylation** (ATP only).",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "During chemiosmosis, protons accumulate in the **thylakoid lumen** and exit via **$CF_0–CF_1$**."
+      ],
+      "correctIndex": 3,
+      "explanation": "During chemiosmosis, protons accumulate in the **thylakoid lumen** and exit via **$CF_0–CF_1$**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "**Calvin cycle** ($C_3$) needs **18 ATP + 12 NADPH** per glucose; first product = **3-PGA**.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Calvin cycle** ($C_3$) needs **18 ATP + 12 NADPH** per glucose; first product = **3-PGA**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "**$C_4$ plants** (maize, sorghum) have **Kranz anatomy**; first product = **OAA**; primary acceptor = **PEP**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**$C_4$ plants** (maize, sorghum) have **Kranz anatomy**; first product = **OAA**; primary acceptor = **PEP**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "In $C_4$ plants, **PEPcase** is in **mesophyll** and **RuBisCO** is in **bundle sheath**.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "In $C_4$ plants, **PEPcase** is in **mesophyll** and **RuBisCO** is in **bundle sheath**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Photosynthesis in Higher Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Photosynthesis in Higher Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Photorespiration** produces 3-PGA + **phosphoglycolate** (2C); wastes ATP, makes no sugar, **absent in $C_4$**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Photorespiration** produces 3-PGA + **phosphoglycolate** (2C); wastes ATP, makes no sugar, **absent in $C_4$**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 11.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.1 (Priestley's experiment), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Candle & Mouse (suffocate), Mint plant restores air; Demonstrated plants restore air depleted by burning candle and breathing mouse.",
+        "Shows only prokaryotic cell wall layers without Candle & Mouse (suffocate).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Demonstrated plants restore air depleted by burning candle and breathing mouse.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 11.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.2 (Diagrammatic representation of an electron micrograph of a section of chloroplast), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Outer/Inner membrane.",
+        "Labels include Outer/Inner membrane, Grana, Stroma lamella; Division of labour: grana/lamellae do light reactions; stroma does dark reactions.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Division of labour: grana/lamellae do light reactions; stroma does dark reactions.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 11.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.3 (Absorption spectrum (a), Action spectrum (b), and Overlay (c)), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Chl a.",
+        "Labels include Chl a, Chl b, Carotenoids, Blue & Red peaks; Action spectrum closely matches absorption spectrum of Chl a (and b).",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Action spectrum closely matches absorption spectrum of Chl a (and b).",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 11.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.4 (The light harvesting complex), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Reaction centre (Chl a).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Reaction centre (Chl a), Pigment molecules (antennae), Primary acceptor; Antennae funnel light energy to the single Chl a reaction centre."
+      ],
+      "correctIndex": 3,
+      "explanation": "Antennae funnel light energy to the single Chl a reaction centre.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 11.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.5 (Z scheme of light reaction), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include PS II (P680), Electron transport system, PS I (P700); Non-cyclic electron flow from H2O to NADP+ producing ATP and NADPH.",
+        "Shows only prokaryotic cell wall layers without PS II (P680).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Non-cyclic electron flow from H2O to NADP+ producing ATP and NADPH.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Figure 11.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.6 (Cyclic photophosphorylation), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without PS I (P700).",
+        "Labels include PS I (P700), Electron transport system, ATP; Occurs in stroma lamellae; produces ATP only.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Occurs in stroma lamellae; produces ATP only.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Figure 11.7",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.7 (ATP synthesis through chemiosmosis), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Thylakoid lumen (high H+).",
+        "Labels include Thylakoid lumen (high H+), PQ, Cyt b6f, PC, CF0-CF1 ATP synthase; Proton motive force across thylakoid membrane drives ATP synthesis in stroma.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Proton motive force across thylakoid membrane drives ATP synthesis in stroma.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Figure 11.8",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 11.8 (The Calvin cycle), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Carboxylation (RuBP + CO2 -> 3-PGA).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Carboxylation (RuBP + CO2 -> 3-PGA), Reduction (ATP, NADPH), Regeneration (ATP); 3-stage cycle operating in stroma of all photosynthetic plants."
+      ],
+      "correctIndex": 3,
+      "explanation": "3-stage cycle operating in stroma of all photosynthetic plants.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Source of O2 & Engelmann's Alga",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Source of O2 & Engelmann's Alga:\nStatement I: 1. **Cornelius van Niel** proved $\\ce{O2}$ comes from **$\\ce{H2O}$** (not $\\ce{CO2}$).\n2. **T.W. Engelmann** used ***Cladophora*** and aerobic bacteria to plot the first action spectrum (peaks in **blue and red**).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Source of O2 & Engelmann's Alga); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 135–137",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): During chemiosmosis, protons accumulate in the **thylakoid lumen** and exit via **$CF_0–CF_1$**.\nReason (R): NCERT Photosynthesis in Higher Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "During chemiosmosis, protons accumulate in the **thylakoid lumen** and exit via **$CF_0–CF_1$**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "C4 Enzyme Spatial Separation",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding C4 Enzyme Spatial Separation:\nStatement I: In $C_4$ plants: **Mesophyll cells** have **PEPcase** (and **lack RuBisCO**), while **Bundle sheath cells** are rich in **RuBisCO** (and **lack PEPcase**).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (C4 Enzyme Spatial Separation); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145–146",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **$C_4$ plants** (maize, sorghum) have **Kranz anatomy**; first product = **OAA**; primary acceptor = **PEP**.\nReason (R): NCERT Photosynthesis in Higher Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**$C_4$ plants** (maize, sorghum) have **Kranz anatomy**; first product = **OAA**; primary acceptor = **PEP**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Source of O2 & Engelmann's Alga",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Source of O2 & Engelmann's Alga:\nStatement I: 1. **Cornelius van Niel** proved $\\ce{O2}$ comes from **$\\ce{H2O}$** (not $\\ce{CO2}$).\n2. **T.W. Engelmann** used ***Cladophora*** and aerobic bacteria to plot the first action spectrum (peaks in **blue and red**).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Source of O2 & Engelmann's Alga); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 135–137",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Photorespiration** produces 3-PGA + **phosphoglycolate** (2C); wastes ATP, makes no sugar, **absent in $C_4$**.\nReason (R): NCERT Photosynthesis in Higher Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Photorespiration** produces 3-PGA + **phosphoglycolate** (2C); wastes ATP, makes no sugar, **absent in $C_4$**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "C4 Enzyme Spatial Separation",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding C4 Enzyme Spatial Separation:\nStatement I: In $C_4$ plants: **Mesophyll cells** have **PEPcase** (and **lack RuBisCO**), while **Bundle sheath cells** are rich in **RuBisCO** (and **lack PEPcase**).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (C4 Enzyme Spatial Separation); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145–146",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Photosynthesis in Higher Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **$\\ce{CO2}$** is the major limiting factor; $C_4$ saturates at **$360\\ \\mu\\text{L L}^{-1}$**, $C_3$ beyond **$450\\ \\mu\\text{L L}^{-1}$**.\nReason (R): NCERT Photosynthesis in Higher Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**$\\ce{CO2}$** is the major limiting factor; $C_4$ saturates at **$360\\ \\mu\\text{L L}^{-1}$**, $C_3$ beyond **$450\\ \\mu\\text{L L}^{-1}$**.",
+      "ncertRef": "NCERT Class 11, Photosynthesis in Higher Plants",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Source of O2 & Engelmann's Alga — Explain the exact NCERT rule.",
+        "back": "1. **Cornelius van Niel** proved $\\ce{O2}$ comes from **$\\ce{H2O}$** (not $\\ce{CO2}$).\n2. **T.W. Engelmann** used ***Cladophora*** and aerobic bacteria to plot the first action spectrum (peaks in **blue and red**). (NCERT Class 11, Ch. 11, p. 135–137)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Proton Gradient Direction Trap — Explain the exact NCERT rule.",
+        "back": "In chloroplasts, protons accumulate **inside the thylakoid LUMEN** (unlike mitochondria where protons accumulate in the intermembrane space). Also, **stroma lamellae** lack both **PS II** and **$\\text{NADP}^+$ reductase**. (NCERT Class 11, Ch. 11, p. 140–142)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: C4 Enzyme Spatial Separation — Explain the exact NCERT rule.",
+        "back": "In $C_4$ plants: **Mesophyll cells** have **PEPcase** (and **lack RuBisCO**), while **Bundle sheath cells** are rich in **RuBisCO** (and **lack PEPcase**). (NCERT Class 11, Ch. 11, p. 145–146)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: CO2 Saturation Points (C3 vs C4) — Explain the exact NCERT rule.",
+        "back": "$C_4$ plants show $\\ce{CO2}$ saturation at **$360\\ \\mu\\text{L L}^{-1}$**, whereas $C_3$ plants saturate only beyond **$450\\ \\mu\\text{L L}^{-1}$** (hence current atmospheric $\\ce{CO2}$ is limiting for $C_3$ plants). (NCERT Class 11, Ch. 11, p. 150)"
+      },
+      {
+        "front": "Quick Recall (Photosynthesis in Higher Plants): State the key NCERT fact about: **Chlorophyll *a*** is the chief pigment; **caro...",
+        "back": "**Chlorophyll *a*** is the chief pigment; **carotenoids** protect Chl *a* from photo-oxidation."
+      },
+      {
+        "front": "Quick Recall (Photosynthesis in Higher Plants): State the key NCERT fact about: **PS I** = P700; **PS II** = P680; **water split...",
+        "back": "**PS I** = P700; **PS II** = P680; **water splitting** occurs on the **lumen side of PS II**."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 11.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 11.1 (Priestley's experiment).",
+        "answers": [
+          "Label 1: Candle & Mouse (suffocate)",
+          "Label 2: Mint plant restores air",
+          "NEET Takeaway: Demonstrated plants restore air depleted by burning candle and breathing mouse."
+        ]
+      },
+      {
+        "figNumber": "Figure 11.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 11.2 (Diagrammatic representation of an electron micrograph of a section of chloroplast).",
+        "answers": [
+          "Label 1: Outer/Inner membrane",
+          "Label 2: Grana",
+          "Label 3: Stroma lamella",
+          "Label 4: Stroma",
+          "Label 5: Ribosomes",
+          "NEET Takeaway: Division of labour: grana/lamellae do light reactions; stroma does dark reactions."
+        ]
+      },
+      {
+        "figNumber": "Figure 11.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 11.3 (Absorption spectrum (a), Action spectrum (b), and Overlay (c)).",
+        "answers": [
+          "Label 1: Chl a, Chl b, Carotenoids",
+          "Label 2: Blue & Red peaks",
+          "NEET Takeaway: Action spectrum closely matches absorption spectrum of Chl a (and b)."
+        ]
+      },
+      {
+        "figNumber": "Figure 11.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 11.4 (The light harvesting complex).",
+        "answers": [
+          "Label 1: Reaction centre (Chl a)",
+          "Label 2: Pigment molecules (antennae)",
+          "Label 3: Primary acceptor",
+          "Label 4: Photon",
+          "NEET Takeaway: Antennae funnel light energy to the single Chl a reaction centre."
+        ]
+      }
+    ]
+  }
 }

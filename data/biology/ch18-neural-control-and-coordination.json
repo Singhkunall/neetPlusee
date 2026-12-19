@@ -583,6 +583,491 @@
       "ncertRef": "NCERT Class 11, Ch. 18, p. 236–237",
       "level": 3,
       "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-px-l1-1",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "Hydra has a simple neuron network; insects have brain + ganglia; vertebrates have a well-developed neural system.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hydra has a simple neuron network; insects have brain + ganglia; vertebrates have a well-developed neural system.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-2",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "Nissl's granules are present in the cell body and dendrites, but absent in the axon.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nissl's granules are present in the cell body and dendrites, but absent in the axon.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-3",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "Multipolar = cerebral cortex; Bipolar = retina of eye; Unipolar = embryonic stage.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Multipolar = cerebral cortex; Bipolar = retina of eye; Unipolar = embryonic stage.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-4",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Unmyelinated nerve fibres (autonomic & somatic systems) are enclosed by Schwann cells without a myelin sheath."
+      ],
+      "correctIndex": 3,
+      "explanation": "Unmyelinated nerve fibres (autonomic & somatic systems) are enclosed by Schwann cells without a myelin sheath.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-5",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "Resting potential is maintained by the Na+-K+ pump transporting 3 Na+ outwards for 2 K+ inwards.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Resting potential is maintained by the Na+-K+ pump transporting 3 Na+ outwards for 2 K+ inwards.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-6",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-7",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "Electrical synapses are faster than chemical synapses and are rare in our system.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Electrical synapses are faster than chemical synapses and are rare in our system.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l1-8",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Neural Control and Coordination is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Neural Control and Coordination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater."
+      ],
+      "correctIndex": 3,
+      "explanation": "Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 1
+    },
+    {
+      "id": "ch18-px-l2-1",
+      "topic": "Figure 18.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 18.1 (Structure of a neuron), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Dendrites, Nissl's granules, Cell body; Nissl's granules are in cell body & dendrites; Schwann cells form myelin sheath with gaps ",
+        "Shows only prokaryotic cell wall layers without Dendrites.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nissl's granules are in cell body & dendrites; Schwann cells form myelin sheath with gaps at nodes of Ranvier.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-2",
+      "topic": "Figure 18.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 18.2 (Impulse conduction through an axon), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Site A (depolarised).",
+        "Labels include Site A (depolarised), Site B (polarised), Na+ influx; Inside current flows A -> B; outside current flows B -> A.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Inside current flows A -> B; outside current flows B -> A.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-3",
+      "topic": "Figure 18.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 18.3 (Axon terminal and synapse), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Synaptic vesicles.",
+        "Labels include Synaptic vesicles, Pre-synaptic membrane, Synaptic cleft; Neurotransmitters bind receptors on post-synaptic membrane to open ion channels.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Neurotransmitters bind receptors on post-synaptic membrane to open ion channels.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-4",
+      "topic": "Figure 18.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 18.4 (Sagittal section of human brain), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Cerebral hemisphere.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Cerebral hemisphere, Corpus callosum, Thalamus; Cerebral aqueduct passes through midbrain; corpus callosum connects cerebral hemispheres."
+      ],
+      "correctIndex": 3,
+      "explanation": "Cerebral aqueduct passes through midbrain; corpus callosum connects cerebral hemispheres.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-5",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Resting potential is maintained by the Na+-K+ pump transporting 3 Na+ outwards for 2 K+ inwards.\nStatement II: Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Neural Control and Coordination.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-6",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.\nStatement II: Electrical synapses are faster than chemical synapses and are rare in our system.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Neural Control and Coordination.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-7",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Electrical synapses are faster than chemical synapses and are rare in our system.\nStatement II: Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Neural Control and Coordination.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l2-8",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.\nStatement II: Corpus callosum connects left and right cerebral hemispheres; association areas handle memory & communication.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Neural Control and Coordination.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 2
+    },
+    {
+      "id": "ch18-px-l3-1",
+      "topic": "Visceral Nervous System",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Visceral Nervous System:\nStatement I: NCERT explicitly defines the **visceral nervous system** as part of the **PNS** (bidirectional impulses between CNS and viscera).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Visceral Nervous System); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-2",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Unmyelinated nerve fibres (autonomic & somatic systems) are enclosed by Schwann cells without a myelin sheath.\nReason (R): NCERT Neural Control and Coordination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unmyelinated nerve fibres (autonomic & somatic systems) are enclosed by Schwann cells without a myelin sheath.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-3",
+      "topic": "Brain Stem Components & Limbic System",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Brain Stem Components & Limbic System:\nStatement I: **Brain stem = Midbrain + Pons + Medulla oblongata** (does NOT include cerebellum). **Limbic system + Hypothalamus** = sexual behaviour, emotions, motivation.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Brain Stem Components & Limbic System); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-4",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.\nReason (R): NCERT Neural Control and Coordination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-5",
+      "topic": "Unmyelinated Axons Still Have Schwann Cells!",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Unmyelinated Axons Still Have Schwann Cells!:\nStatement I: An **unmyelinated nerve fibre** IS enclosed by a **Schwann cell**, which simply **does not form a myelin sheath** around the axon. Also remember **3 Na+ out : 2 K+ in**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Unmyelinated Axons Still Have Schwann Cells!); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-6",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.\nReason (R): NCERT Neural Control and Coordination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-7",
+      "topic": "Visceral Nervous System",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Visceral Nervous System:\nStatement I: NCERT explicitly defines the **visceral nervous system** as part of the **PNS** (bidirectional impulses between CNS and viscera).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Visceral Nervous System); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231",
+      "level": 3
+    },
+    {
+      "id": "ch18-px-l3-8",
+      "topic": "Neural Control and Coordination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Hypothalamus controls body temperature, hunger, thirst; Limbic system (amygdala, hippocampus) + hypothalamus regulate emotions & sexual behaviour.\nReason (R): NCERT Neural Control and Coordination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hypothalamus controls body temperature, hunger, thirst; Limbic system (amygdala, hippocampus) + hypothalamus regulate emotions & sexual behaviour.",
+      "ncertRef": "NCERT Class 11, Neural Control and Coordination",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Visceral Nervous System — Explain the exact NCERT rule.",
+        "back": "NCERT explicitly defines the **visceral nervous system** as part of the **PNS** (bidirectional impulses between CNS and viscera). (NCERT Class 11, Ch. 18, p. 231)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Unmyelinated Axons Still Have Schwann Cells! — Explain the exact NCERT rule.",
+        "back": "An **unmyelinated nerve fibre** IS enclosed by a **Schwann cell**, which simply **does not form a myelin sheath** around the axon. Also remember **3 Na+ out : 2 K+ in**. (NCERT Class 11, Ch. 18, p. 232)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Brain Stem Components & Limbic System — Explain the exact NCERT rule.",
+        "back": "**Brain stem = Midbrain + Pons + Medulla oblongata** (does NOT include cerebellum). **Limbic system + Hypothalamus** = sexual behaviour, emotions, motivation. (NCERT Class 11, Ch. 18, p. 236)"
+      },
+      {
+        "front": "Quick Recall (Neural Control and Coordination): State the key NCERT fact about: Hydra has a simple neuron network; insects have ...",
+        "back": "Hydra has a simple neuron network; insects have brain + ganglia; vertebrates have a well-developed neural system."
+      },
+      {
+        "front": "Quick Recall (Neural Control and Coordination): State the key NCERT fact about: Nissl's granules are present in the cell body an...",
+        "back": "Nissl's granules are present in the cell body and dendrites, but absent in the axon."
+      },
+      {
+        "front": "Quick Recall (Neural Control and Coordination): State the key NCERT fact about: Multipolar = cerebral cortex; Bipolar = retina o...",
+        "back": "Multipolar = cerebral cortex; Bipolar = retina of eye; Unipolar = embryonic stage."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 18.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 18.1 (Structure of a neuron).",
+        "answers": [
+          "Label 1: Dendrites",
+          "Label 2: Nissl's granules",
+          "Label 3: Cell body",
+          "Label 4: Schwann cell",
+          "Label 5: Myelin sheath",
+          "NEET Takeaway: Nissl's granules are in cell body & dendrites; Schwann cells form myelin sheath with gaps at nodes of Ranvier."
+        ]
+      },
+      {
+        "figNumber": "Figure 18.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 18.2 (Impulse conduction through an axon).",
+        "answers": [
+          "Label 1: Site A (depolarised)",
+          "Label 2: Site B (polarised)",
+          "Label 3: Na+ influx",
+          "Label 4: Current flow",
+          "NEET Takeaway: Inside current flows A -> B; outside current flows B -> A."
+        ]
+      },
+      {
+        "figNumber": "Figure 18.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 18.3 (Axon terminal and synapse).",
+        "answers": [
+          "Label 1: Synaptic vesicles",
+          "Label 2: Pre-synaptic membrane",
+          "Label 3: Synaptic cleft",
+          "Label 4: Neurotransmitters",
+          "Label 5: Receptors",
+          "NEET Takeaway: Neurotransmitters bind receptors on post-synaptic membrane to open ion channels."
+        ]
+      },
+      {
+        "figNumber": "Figure 18.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 18.4 (Sagittal section of human brain).",
+        "answers": [
+          "Label 1: Cerebral hemisphere",
+          "Label 2: Corpus callosum",
+          "Label 3: Thalamus",
+          "Label 4: Hypothalamus",
+          "Label 5: Midbrain",
+          "NEET Takeaway: Cerebral aqueduct passes through midbrain; corpus callosum connects cerebral hemispheres."
+        ]
+      }
+    ]
+  }
 }

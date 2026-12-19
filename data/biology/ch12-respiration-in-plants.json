@@ -598,6 +598,485 @@
       "correctIndex": 2,
       "explanation": "Succinate dehydrogenase is located in the inner mitochondrial membrane and functions as ETS Complex II.",
       "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "**Glycolysis (EMP)** occurs in **cytoplasm** of all organisms; net gain = **2 ATP + 2 NADH** per glucose.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Glycolysis (EMP)** occurs in **cytoplasm** of all organisms; net gain = **2 ATP + 2 NADH** per glucose.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "Key regulatory/ATP-consuming steps: **Hexokinase** and **Phosphofructokinase**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Key regulatory/ATP-consuming steps: **Hexokinase** and **Phosphofructokinase**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "Alcoholic fermentation releases **$\\ce{CO2}$** (yeast dies at **~13% alcohol**); Lactic acid fermentation releases **NO $\\ce{CO2}$**.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Alcoholic fermentation releases **$\\ce{CO2}$** (yeast dies at **~13% alcohol**); Lactic acid fermentation releases **NO $\\ce{CO2}$**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Pyruvate dehydrogenase** requires **$\\ce{Mg^{2+}}$** and converts Pyruvate → Acetyl CoA + $\\ce{CO2}$ + NADH."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Pyruvate dehydrogenase** requires **$\\ce{Mg^{2+}}$** and converts Pyruvate → Acetyl CoA + $\\ce{CO2}$ + NADH.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "First step of Krebs cycle: **Acetyl CoA (2C) + OAA (4C) → Citric acid (6C)** via **Citrate synthase**.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "First step of Krebs cycle: **Acetyl CoA (2C) + OAA (4C) → Citric acid (6C)** via **Citrate synthase**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "Only 1 **GTP** (substrate-level) is formed per Krebs cycle turn (Succinyl-CoA → Succinate).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Only 1 **GTP** (substrate-level) is formed per Krebs cycle turn (Succinyl-CoA → Succinate).",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "**Complex IV** (Cyt $c$ oxidase) has **Cyt $a, a_3$ + 2 Cu centres**; **$\\ce{O2}$** is terminal $e^-$ acceptor.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Complex IV** (Cyt $c$ oxidase) has **Cyt $a, a_3$ + 2 Cu centres**; **$\\ce{O2}$** is terminal $e^-$ acceptor.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Respiration in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Respiration in Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Respiration in Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**."
+      ],
+      "correctIndex": 3,
+      "explanation": "Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 12.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.1 (Steps of glycolysis), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Hexokinase, Phosphofructokinase, 2 ATP consumed, 4 ATP + 2 NADH produced; 10-step cytoplasmic EMP pathway converting 6C glucose into two 3C pyruvates.",
+        "Shows only prokaryotic cell wall layers without Hexokinase.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "10-step cytoplasmic EMP pathway converting 6C glucose into two 3C pyruvates.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 12.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.2 (Major pathways of anaerobic respiration), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Lactic acid fermentation (Lactate dehydrogenase).",
+        "Labels include Lactic acid fermentation (Lactate dehydrogenase), Alcoholic fermentation (Ethanol + CO2); Reoxidises NADH to NAD+ so glycolysis can continue without O2.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Reoxidises NADH to NAD+ so glycolysis can continue without O2.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 12.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.3 (The Citric acid cycle), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Acetyl CoA (2C) + OAA (4C).",
+        "Labels include Acetyl CoA (2C) + OAA (4C), Citric acid (6C), α-Ketoglutaric acid (5C); Operates in mitochondrial matrix (2 turns per glucose).",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Operates in mitochondrial matrix (2 turns per glucose).",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 12.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.4 (Electron Transport System (ETS)), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Complexes I.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Complexes I, II, III, IV, UQ, Cyt c, O2 -> H2O; Pumps protons into intermembrane space to establish electrochemical gradient."
+      ],
+      "correctIndex": 3,
+      "explanation": "Pumps protons into intermembrane space to establish electrochemical gradient.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 12.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.5 (Diagrammatic presentation of ATP synthesis in mitochondria), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include F0 (membrane channel), F1 (headpiece catalytic site), 4 H+ per ATP; Chemiosmotic ATP synthesis by Complex V in the inner mitochondrial membrane.",
+        "Shows only prokaryotic cell wall layers without F0 (membrane channel).",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Chemiosmotic ATP synthesis by Complex V in the inner mitochondrial membrane.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Figure 12.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 12.6 (Interrelationship among metabolic pathways (Amphibolic)), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Fats -> Fatty acids + Glycerol.",
+        "Labels include Fats -> Fatty acids + Glycerol, Carbohydrates -> Glucose -> PGAL -> Pyruvate, Proteins -> Amino acids; Proves respiration is amphibolic because intermediates are withdrawn for synthesis.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Proves respiration is amphibolic because intermediates are withdrawn for synthesis.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Respiration in Plants",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Complex IV** (Cyt $c$ oxidase) has **Cyt $a, a_3$ + 2 Cu centres**; **$\\ce{O2}$** is terminal $e^-$ acceptor.\nStatement II: Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Respiration in Plants.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Respiration in Plants",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.\nStatement II: Respiration is an **amphibolic pathway** (both catabolic and anabolic).",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Respiration in Plants.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Alcoholic vs Lactic Acid Fermentation",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Alcoholic vs Lactic Acid Fermentation:\nStatement I: **$\\ce{CO2}$ is released** in **alcoholic** fermentation (yeast), whereas **NO $\\ce{CO2}$ is released** in **lactic acid** fermentation. Yeasts poison themselves to death at **~13% alcohol**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Alcoholic vs Lactic Acid Fermentation); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 157",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Respiration in Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Pyruvate dehydrogenase** requires **$\\ce{Mg^{2+}}$** and converts Pyruvate → Acetyl CoA + $\\ce{CO2}$ + NADH.\nReason (R): NCERT Respiration in Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Pyruvate dehydrogenase** requires **$\\ce{Mg^{2+}}$** and converts Pyruvate → Acetyl CoA + $\\ce{CO2}$ + NADH.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Mobile Carriers & Terminal Acceptor",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Mobile Carriers & Terminal Acceptor:\nStatement I: - **Cytochrome $c$** is a small protein attached to the **outer surface of the inner membrane** (acts as mobile carrier between Complex III and IV).\n- **Oxygen** acts as the final hydrogen/electron acceptor.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Mobile Carriers & Terminal Acceptor); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Respiration in Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Only 1 **GTP** (substrate-level) is formed per Krebs cycle turn (Succinyl-CoA → Succinate).\nReason (R): NCERT Respiration in Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only 1 **GTP** (substrate-level) is formed per Krebs cycle turn (Succinyl-CoA → Succinate).",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Unique Membrane-Bound TCA Enzyme",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Unique Membrane-Bound TCA Enzyme:\nStatement I: All TCA cycle enzymes are in the mitochondrial matrix EXCEPT **Succinate dehydrogenase**, which is located in the **inner mitochondrial membrane**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Unique Membrane-Bound TCA Enzyme); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 159",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Respiration in Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.\nReason (R): NCERT Respiration in Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Alcoholic vs Lactic Acid Fermentation",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Alcoholic vs Lactic Acid Fermentation:\nStatement I: **$\\ce{CO2}$ is released** in **alcoholic** fermentation (yeast), whereas **NO $\\ce{CO2}$ is released** in **lactic acid** fermentation. Yeasts poison themselves to death at **~13% alcohol**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Alcoholic vs Lactic Acid Fermentation); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 157",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Respiration in Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **RQ:** Carbohydrates = **1.0**, Proteins = **0.9**, Fats (Tripalmitin) = **0.7**.\nReason (R): NCERT Respiration in Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**RQ:** Carbohydrates = **1.0**, Proteins = **0.9**, Fats (Tripalmitin) = **0.7**.",
+      "ncertRef": "NCERT Class 11, Respiration in Plants",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Alcoholic vs Lactic Acid Fermentation — Explain the exact NCERT rule.",
+        "back": "**$\\ce{CO2}$ is released** in **alcoholic** fermentation (yeast), whereas **NO $\\ce{CO2}$ is released** in **lactic acid** fermentation. Yeasts poison themselves to death at **~13% alcohol**. (NCERT Class 11, Ch. 12, p. 157)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Unique Membrane-Bound TCA Enzyme — Explain the exact NCERT rule.",
+        "back": "All TCA cycle enzymes are in the mitochondrial matrix EXCEPT **Succinate dehydrogenase**, which is located in the **inner mitochondrial membrane**. (NCERT Class 11, Ch. 12, p. 159)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Mobile Carriers & Terminal Acceptor — Explain the exact NCERT rule.",
+        "back": "- **Cytochrome $c$** is a small protein attached to the **outer surface of the inner membrane** (acts as mobile carrier between Complex III and IV).\n- **Oxygen** acts as the final hydrogen/electron acceptor. (NCERT Class 11, Ch. 12, p. 160)"
+      },
+      {
+        "front": "Quick Recall (Respiration in Plants): State the key NCERT fact about: **Glycolysis (EMP)** occurs in **cytoplasm** of ...",
+        "back": "**Glycolysis (EMP)** occurs in **cytoplasm** of all organisms; net gain = **2 ATP + 2 NADH** per glucose."
+      },
+      {
+        "front": "Quick Recall (Respiration in Plants): State the key NCERT fact about: Key regulatory/ATP-consuming steps: **Hexokinase...",
+        "back": "Key regulatory/ATP-consuming steps: **Hexokinase** and **Phosphofructokinase**."
+      },
+      {
+        "front": "Quick Recall (Respiration in Plants): State the key NCERT fact about: Alcoholic fermentation releases **$\\ce{CO2}$** (...",
+        "back": "Alcoholic fermentation releases **$\\ce{CO2}$** (yeast dies at **~13% alcohol**); Lactic acid fermentation releases **NO $\\ce{CO2}$**."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 12.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 12.1 (Steps of glycolysis).",
+        "answers": [
+          "Label 1: Hexokinase",
+          "Label 2: Phosphofructokinase",
+          "Label 3: 2 ATP consumed, 4 ATP + 2 NADH produced",
+          "Label 4: 2 × Pyruvic acid",
+          "NEET Takeaway: 10-step cytoplasmic EMP pathway converting 6C glucose into two 3C pyruvates."
+        ]
+      },
+      {
+        "figNumber": "Figure 12.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 12.2 (Major pathways of anaerobic respiration).",
+        "answers": [
+          "Label 1: Lactic acid fermentation (Lactate dehydrogenase)",
+          "Label 2: Alcoholic fermentation (Ethanol + CO2)",
+          "NEET Takeaway: Reoxidises NADH to NAD+ so glycolysis can continue without O2."
+        ]
+      },
+      {
+        "figNumber": "Figure 12.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 12.3 (The Citric acid cycle).",
+        "answers": [
+          "Label 1: Acetyl CoA (2C) + OAA (4C)",
+          "Label 2: Citric acid (6C)",
+          "Label 3: α-Ketoglutaric acid (5C)",
+          "Label 4: GTP, 3 NADH, 1 FADH2",
+          "NEET Takeaway: Operates in mitochondrial matrix (2 turns per glucose)."
+        ]
+      },
+      {
+        "figNumber": "Figure 12.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 12.4 (Electron Transport System (ETS)).",
+        "answers": [
+          "Label 1: Complexes I, II, III, IV",
+          "Label 2: UQ, Cyt c",
+          "Label 3: O2 -> H2O",
+          "NEET Takeaway: Pumps protons into intermembrane space to establish electrochemical gradient."
+        ]
+      }
+    ]
+  }
 }

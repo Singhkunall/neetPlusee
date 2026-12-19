@@ -566,6 +566,476 @@
       "correctIndex": 1,
       "explanation": "Frogs eat insects and protect the crop, and maintain ecological balance as an important link of food chain and food web.",
       "ncertRef": "NCERT Class 11, Ch. 7, p. 84"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "Common Indian frog is ***Rana tigrina***; poikilothermous, shows **camouflage**, **aestivation** (summer), and **hibernation** (winter).",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Common Indian frog is ***Rana tigrina***; poikilothermous, shows **camouflage**, **aestivation** (summer), and **hibernation** (winter).",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "Frog **never drinks water**; absorbs it through moist, mucus-coated skin.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Frog **never drinks water**; absorbs it through moist, mucus-coated skin.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "Neck and tail are **absent**; eyes have **nictitating membrane**; hindlimbs have **5 webbed digits**.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Neck and tail are **absent**; eyes have **nictitating membrane**; hindlimbs have **5 webbed digits**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Male frog** has **vocal sacs** and **copulatory pad on 1st digit of forelimbs**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Male frog** has **vocal sacs** and **copulatory pad on 1st digit of forelimbs**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "Alimentary canal is **short** (carnivore); tongue is **bilobed**.",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Alimentary canal is **short** (carnivore); tongue is **bilobed**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "During aestivation/hibernation, respiration is **cutaneous only**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "During aestivation/hibernation, respiration is **cutaneous only**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "Heart is **3-chambered** (2 atria, 1 ventricle) with **sinus venosus** and **conus arteriosus**; **RBCs are nucleated**.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Heart is **3-chambered** (2 atria, 1 ventricle) with **sinus venosus** and **conus arteriosus**; **RBCs are nucleated**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Structural Organisation in Animals (Frog) is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Structural Organisation in Animals (Frog) involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**."
+      ],
+      "correctIndex": 3,
+      "explanation": "Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 7.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 7.1 (External features of frog), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Head, Trunk, Eye, Tympanum, Fore limb, Hind limb; Shows absence of neck and tail, bulging eyes, tympanum, 4-digit forelimbs and 5-digit webb",
+        "Shows only prokaryotic cell wall layers without Head.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Shows absence of neck and tail, bulging eyes, tympanum, 4-digit forelimbs and 5-digit webbed hindlimbs.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 7.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 7.2 (Diagrammatic representation of internal organs of frog showing complete digestive system), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Oesophagus.",
+        "Labels include Oesophagus, Liver, Gall bladder, Stomach, Intestine, Rectum, Cloaca, Lung, Kidney, Fat bodies; Illustrates the short alimentary canal, bilobed/trilobed liver with gall bladder, lungs, a",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Illustrates the short alimentary canal, bilobed/trilobed liver with gall bladder, lungs, and urogenital organs.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 7.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 7.3 (Male reproductive system), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Testis.",
+        "Labels include Testis, Vasa efferentia, Fat bodies, Kidney, Adrenal gland, Urinogenital duct, Urinary bladder, Cloaca; Shows testes attached via mesorchium, 10–12 vasa efferentia entering kidney (Bidder's cana",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Shows testes attached via mesorchium, 10–12 vasa efferentia entering kidney (Bidder's canal), and common urinogenital duct.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 7.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 7.4 (Female reproductive system), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Ovary.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Ovary, Oviduct, Ovisac, Kidney, Ureter, Urinary bladder, Cloaca; Ovaries have no functional connection with kidneys; oviduct and ureter open separately int"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ovaries have no functional connection with kidneys; oviduct and ureter open separately into cloaca.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Alimentary canal is **short** (carnivore); tongue is **bilobed**.\nStatement II: During aestivation/hibernation, respiration is **cutaneous only**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Structural Organisation in Animals (Frog).",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: During aestivation/hibernation, respiration is **cutaneous only**.\nStatement II: Heart is **3-chambered** (2 atria, 1 ventricle) with **sinus venosus** and **conus arteriosus**; **RBCs are nucleated**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Structural Organisation in Animals (Frog).",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Heart is **3-chambered** (2 atria, 1 ventricle) with **sinus venosus** and **conus arteriosus**; **RBCs are nucleated**.\nStatement II: Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Structural Organisation in Animals (Frog).",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.\nStatement II: Excretion is **ureotelic**; in males, ureter acts as **urinogenital duct**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Structural Organisation in Animals (Frog).",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Male vs Female Frog Sexual Dimorphism",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Male vs Female Frog Sexual Dimorphism:\nStatement I: Male frogs are distinguished by: (1) **sound-producing vocal sacs**, and (2) a **copulatory pad on the first digit of the forelimbs**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Male vs Female Frog Sexual Dimorphism); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Male frog** has **vocal sacs** and **copulatory pad on 1st digit of forelimbs**.\nReason (R): NCERT Structural Organisation in Animals (Frog) explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Male frog** has **vocal sacs** and **copulatory pad on 1st digit of forelimbs**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Frog RBCs & Bidder's Canal",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Frog RBCs & Bidder's Canal:\nStatement I: 1. Frog **RBCs are nucleated** (unlike mammalian RBCs).\n2. In male frogs, **10–12 vasa efferentia** enter the kidney and open into **Bidder's canal**, which communicates with the urinogenital duct.\n3. Frogs have **10 pairs of cranial nerves** and are **ureotelic**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Frog RBCs & Bidder's Canal); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82–84",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): During aestivation/hibernation, respiration is **cutaneous only**.\nReason (R): NCERT Structural Organisation in Animals (Frog) explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "During aestivation/hibernation, respiration is **cutaneous only**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Aestivation/Hibernation Respiration Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Aestivation/Hibernation Respiration Trap:\nStatement I: During **aestivation** and **hibernation**, gaseous exchange in frogs occurs exclusively through the **skin** (cutaneous respiration).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Aestivation/Hibernation Respiration Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.\nReason (R): NCERT Structural Organisation in Animals (Frog) explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Male vs Female Frog Sexual Dimorphism",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Male vs Female Frog Sexual Dimorphism:\nStatement I: Male frogs are distinguished by: (1) **sound-producing vocal sacs**, and (2) a **copulatory pad on the first digit of the forelimbs**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Male vs Female Frog Sexual Dimorphism); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Structural Organisation in Animals (Frog)",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Female lays **2500–3000 ova**; fertilisation is **external**; larva is **tadpole**.\nReason (R): NCERT Structural Organisation in Animals (Frog) explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Female lays **2500–3000 ova**; fertilisation is **external**; larva is **tadpole**.",
+      "ncertRef": "NCERT Class 11, Structural Organisation in Animals (Frog)",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Male vs Female Frog Sexual Dimorphism — Explain the exact NCERT rule.",
+        "back": "Male frogs are distinguished by: (1) **sound-producing vocal sacs**, and (2) a **copulatory pad on the first digit of the forelimbs**. (NCERT Class 11, Ch. 7, p. 80)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Aestivation/Hibernation Respiration Trap — Explain the exact NCERT rule.",
+        "back": "During **aestivation** and **hibernation**, gaseous exchange in frogs occurs exclusively through the **skin** (cutaneous respiration). (NCERT Class 11, Ch. 7, p. 82)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Frog RBCs & Bidder's Canal — Explain the exact NCERT rule.",
+        "back": "1. Frog **RBCs are nucleated** (unlike mammalian RBCs).\n2. In male frogs, **10–12 vasa efferentia** enter the kidney and open into **Bidder's canal**, which communicates with the urinogenital duct.\n3. Frogs have **10 pairs of cranial nerves** and are **ureotelic**. (NCERT Class 11, Ch. 7, p. 82–84)"
+      },
+      {
+        "front": "Quick Recall (Structural Organisation in Animals (Frog)): State the key NCERT fact about: Common Indian frog is ***Rana tigrina***; poikil...",
+        "back": "Common Indian frog is ***Rana tigrina***; poikilothermous, shows **camouflage**, **aestivation** (summer), and **hibernation** (winter)."
+      },
+      {
+        "front": "Quick Recall (Structural Organisation in Animals (Frog)): State the key NCERT fact about: Frog **never drinks water**; absorbs it through ...",
+        "back": "Frog **never drinks water**; absorbs it through moist, mucus-coated skin."
+      },
+      {
+        "front": "Quick Recall (Structural Organisation in Animals (Frog)): State the key NCERT fact about: Neck and tail are **absent**; eyes have **nictit...",
+        "back": "Neck and tail are **absent**; eyes have **nictitating membrane**; hindlimbs have **5 webbed digits**."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 7.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 7.1 (External features of frog).",
+        "answers": [
+          "Label 1: Head, Trunk, Eye, Tympanum, Fore limb, Hind limb",
+          "NEET Takeaway: Shows absence of neck and tail, bulging eyes, tympanum, 4-digit forelimbs and 5-digit webbed hindlimbs."
+        ]
+      },
+      {
+        "figNumber": "Figure 7.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 7.2 (Diagrammatic representation of internal organs of frog showing complete digestive system).",
+        "answers": [
+          "Label 1: Oesophagus, Liver, Gall bladder, Stomach, Intestine, Rectum, Cloaca, Lung, Kidney, Fat bodies",
+          "NEET Takeaway: Illustrates the short alimentary canal, bilobed/trilobed liver with gall bladder, lungs, and urogenital organs."
+        ]
+      },
+      {
+        "figNumber": "Figure 7.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 7.3 (Male reproductive system).",
+        "answers": [
+          "Label 1: Testis, Vasa efferentia, Fat bodies, Kidney, Adrenal gland, Urinogenital duct, Urinary bladder, Cloaca",
+          "NEET Takeaway: Shows testes attached via mesorchium, 10–12 vasa efferentia entering kidney (Bidder's canal), and common urinogenital duct."
+        ]
+      },
+      {
+        "figNumber": "Figure 7.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 7.4 (Female reproductive system).",
+        "answers": [
+          "Label 1: Ovary, Oviduct, Ovisac, Kidney, Ureter, Urinary bladder, Cloaca",
+          "NEET Takeaway: Ovaries have no functional connection with kidneys; oviduct and ureter open separately into cloaca."
+        ]
+      }
+    ]
+  }
 }

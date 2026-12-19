@@ -618,6 +618,491 @@
       "ncertRef": "NCERT Class 11, Ch. 16, p. 213–214",
       "level": 3,
       "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-px-l1-1",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "Bony fishes = ammonotelic; mammals/marine fishes = ureotelic; reptiles/birds/land snails/insects = uricotelic.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bony fishes = ammonotelic; mammals/marine fishes = ureotelic; reptiles/birds/land snails/insects = uricotelic.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-2",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "Protonephridia (flame cells) occur in flatworms, rotifers, some annelids, and Amphioxus (a cephalochordate).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Protonephridia (flame cells) occur in flatworms, rotifers, some annelids, and Amphioxus (a cephalochordate).",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-3",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "Kidneys lie between last thoracic and 3rd lumbar vertebra (120–170 g); Columns of Bertini are cortical extensions between pyramids.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Kidneys lie between last thoracic and 3rd lumbar vertebra (120–170 g); Columns of Bertini are cortical extensions between pyramids.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-4",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "GFR = 125 mL/min (180 L/day); ~99% is reabsorbed; urine output = 1–1.5 L/day (pH 6.0, 25–30 g urea/day)."
+      ],
+      "correctIndex": 3,
+      "explanation": "GFR = 125 mL/min (180 L/day); ~99% is reabsorbed; urine output = 1–1.5 L/day (pH 6.0, 25–30 g urea/day).",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-5",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "PCT has cuboidal brush border epithelium and reabsorbs 70–80% of electrolytes and water.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "PCT has cuboidal brush border epithelium and reabsorbs 70–80% of electrolytes and water.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-6",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "Descending limb of Henle's loop is permeable to water; ascending limb is impermeable to water.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "Descending limb of Henle's loop is permeable to water; ascending limb is impermeable to water.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-7",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "Counter current mechanism maintains 300 to 1200 mOsmol/L gradient using NaCl and urea.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "Counter current mechanism maintains 300 to 1200 mOsmol/L gradient using NaCl and urea.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l1-8",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Excretory Products and their Elimination is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Excretory Products and their Elimination involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption."
+      ],
+      "correctIndex": 3,
+      "explanation": "ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 1
+    },
+    {
+      "id": "ch16-px-l2-1",
+      "topic": "Figure 16.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.1 (Human Urinary system), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Adrenal gland, Renal artery/vein, Kidney; Kidneys are retroperitoneal between T12 and L3 vertebrae.",
+        "Shows only prokaryotic cell wall layers without Adrenal gland.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Kidneys are retroperitoneal between T12 and L3 vertebrae.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-2",
+      "topic": "Figure 16.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.2 (Longitudinal section of Kidney), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without Cortex.",
+        "Labels include Cortex, Medullary pyramid, Columns of Bertini; Columns of Bertini are cortical tissue extending between medullary pyramids.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Columns of Bertini are cortical tissue extending between medullary pyramids.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-3",
+      "topic": "Figure 16.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.3 (Nephron showing blood vessels, duct and tubule), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Bowman's capsule.",
+        "Labels include Bowman's capsule, PCT, Henle's loop; Vasa recta runs parallel to Henle's loop in juxtamedullary nephrons.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Vasa recta runs parallel to Henle's loop in juxtamedullary nephrons.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-4",
+      "topic": "Figure 16.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.4 (Malpighian body (renal corpuscle)), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Afferent arteriole.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Afferent arteriole, Efferent arteriole, Bowman's capsule; Afferent arteriole is wider than efferent arteriole, generating filtration pressure."
+      ],
+      "correctIndex": 3,
+      "explanation": "Afferent arteriole is wider than efferent arteriole, generating filtration pressure.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-5",
+      "topic": "Figure 16.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.5 (Reabsorption and secretion at different parts of nephron), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include PCT, Descending limb, Ascending limb; Know exact direction of H2O, NaCl, HCO3-, H+, K+, NH3, and urea movement.",
+        "Shows only prokaryotic cell wall layers without PCT.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Know exact direction of H2O, NaCl, HCO3-, H+, K+, NH3, and urea movement.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-6",
+      "topic": "Figure 16.6",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 16.6 (Nephron and vasa recta showing counter current mechanism), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without 300 mOsmol/L cortex.",
+        "Labels include 300 mOsmol/L cortex, 1200 mOsmol/L inner medulla, NaCl; Osmolarity increases 4-fold from cortex to inner medulla.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Osmolarity increases 4-fold from cortex to inner medulla.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-7",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: Counter current mechanism maintains 300 to 1200 mOsmol/L gradient using NaCl and urea.\nStatement II: ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Excretory Products and their Elimination.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l2-8",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.\nStatement II: ANF causes vasodilation and checks the renin-angiotensin mechanism.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Excretory Products and their Elimination.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 2
+    },
+    {
+      "id": "ch16-px-l3-1",
+      "topic": "Columns of Bertini & Cortical vs Juxtamedullary Nephrons",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Columns of Bertini & Cortical vs Juxtamedullary Nephrons:\nStatement I: **Columns of Bertini** are cortical extensions between medullary pyramids. **Vasa recta** is absent or highly reduced in **cortical nephrons** (majority of nephrons).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Columns of Bertini & Cortical vs Juxtamedullary Nephrons); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 207–208",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-2",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): GFR = 125 mL/min (180 L/day); ~99% is reabsorbed; urine output = 1–1.5 L/day (pH 6.0, 25–30 g urea/day).\nReason (R): NCERT Excretory Products and their Elimination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "GFR = 125 mL/min (180 L/day); ~99% is reabsorbed; urine output = 1–1.5 L/day (pH 6.0, 25–30 g urea/day).",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-3",
+      "topic": "4x Concentration & ANF Check",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding 4x Concentration & ANF Check:\nStatement I: Medullary osmolarity rises from **300 to 1200 mOsmol/L** (4x concentration) via **$\\ce{NaCl}$ and urea**. **ANF** acts as an antagonistic check on **RAAS**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (4x Concentration & ANF Check); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 211–212",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-4",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Descending limb of Henle's loop is permeable to water; ascending limb is impermeable to water.\nReason (R): NCERT Excretory Products and their Elimination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Descending limb of Henle's loop is permeable to water; ascending limb is impermeable to water.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-5",
+      "topic": "Columns of Bertini & Cortical vs Juxtamedullary Nephrons",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Columns of Bertini & Cortical vs Juxtamedullary Nephrons:\nStatement I: **Columns of Bertini** are cortical extensions between medullary pyramids. **Vasa recta** is absent or highly reduced in **cortical nephrons** (majority of nephrons).\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Columns of Bertini & Cortical vs Juxtamedullary Nephrons); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 207–208",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-6",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.\nReason (R): NCERT Excretory Products and their Elimination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-7",
+      "topic": "4x Concentration & ANF Check",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding 4x Concentration & ANF Check:\nStatement I: Medullary osmolarity rises from **300 to 1200 mOsmol/L** (4x concentration) via **$\\ce{NaCl}$ and urea**. **ANF** acts as an antagonistic check on **RAAS**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (4x Concentration & ANF Check); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 211–212",
+      "level": 3
+    },
+    {
+      "id": "ch16-px-l3-8",
+      "topic": "Excretory Products and their Elimination",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Glycosuria + ketonuria indicate diabetes mellitus; renal calculi are crystallised oxalate stones.\nReason (R): NCERT Excretory Products and their Elimination explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Glycosuria + ketonuria indicate diabetes mellitus; renal calculi are crystallised oxalate stones.",
+      "ncertRef": "NCERT Class 11, Excretory Products and their Elimination",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Columns of Bertini & Cortical vs Juxtamedullary Nephrons — Explain the exact NCERT rule.",
+        "back": "**Columns of Bertini** are cortical extensions between medullary pyramids. **Vasa recta** is absent or highly reduced in **cortical nephrons** (majority of nephrons). (NCERT Class 11, Ch. 16, p. 207–208)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Permeability of Loop of Henle — Explain the exact NCERT rule.",
+        "back": "**Descending limb** = permeable to **water**, impermeable to electrolytes (filtrate becomes **concentrated**). **Ascending limb** = impermeable to **water**, permeable to electrolytes (filtrate becomes **diluted**). (NCERT Class 11, Ch. 16, p. 209)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: 4x Concentration & ANF Check — Explain the exact NCERT rule.",
+        "back": "Medullary osmolarity rises from **300 to 1200 mOsmol/L** (4x concentration) via **$\\ce{NaCl}$ and urea**. **ANF** acts as an antagonistic check on **RAAS**. (NCERT Class 11, Ch. 16, p. 211–212)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Hemodialysis Anticoagulants & Sweat/Sebum — Explain the exact NCERT rule.",
+        "back": "Blood is drained from an **artery** with **heparin** and returned to a **vein** with **anti-heparin**. Dialysing fluid has the same composition as plasma **except nitrogenous wastes**. (NCERT Class 11, Ch. 16, p. 213–214)"
+      },
+      {
+        "front": "Quick Recall (Excretory Products and their Elimination): State the key NCERT fact about: Bony fishes = ammonotelic; mammals/marine fishes...",
+        "back": "Bony fishes = ammonotelic; mammals/marine fishes = ureotelic; reptiles/birds/land snails/insects = uricotelic."
+      },
+      {
+        "front": "Quick Recall (Excretory Products and their Elimination): State the key NCERT fact about: Protonephridia (flame cells) occur in flatworms,...",
+        "back": "Protonephridia (flame cells) occur in flatworms, rotifers, some annelids, and Amphioxus (a cephalochordate)."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 16.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 16.1 (Human Urinary system).",
+        "answers": [
+          "Label 1: Adrenal gland",
+          "Label 2: Renal artery/vein",
+          "Label 3: Kidney",
+          "Label 4: Ureter",
+          "Label 5: Urinary bladder",
+          "NEET Takeaway: Kidneys are retroperitoneal between T12 and L3 vertebrae."
+        ]
+      },
+      {
+        "figNumber": "Figure 16.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 16.2 (Longitudinal section of Kidney).",
+        "answers": [
+          "Label 1: Cortex",
+          "Label 2: Medullary pyramid",
+          "Label 3: Columns of Bertini",
+          "Label 4: Calyx",
+          "Label 5: Renal pelvis",
+          "NEET Takeaway: Columns of Bertini are cortical tissue extending between medullary pyramids."
+        ]
+      },
+      {
+        "figNumber": "Figure 16.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 16.3 (Nephron showing blood vessels, duct and tubule).",
+        "answers": [
+          "Label 1: Bowman's capsule",
+          "Label 2: PCT",
+          "Label 3: Henle's loop",
+          "Label 4: DCT",
+          "Label 5: Collecting duct",
+          "NEET Takeaway: Vasa recta runs parallel to Henle's loop in juxtamedullary nephrons."
+        ]
+      },
+      {
+        "figNumber": "Figure 16.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 16.4 (Malpighian body (renal corpuscle)).",
+        "answers": [
+          "Label 1: Afferent arteriole",
+          "Label 2: Efferent arteriole",
+          "Label 3: Bowman's capsule",
+          "Label 4: PCT",
+          "NEET Takeaway: Afferent arteriole is wider than efferent arteriole, generating filtration pressure."
+        ]
+      }
+    ]
+  }
 }

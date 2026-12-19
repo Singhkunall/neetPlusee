@@ -614,6 +614,489 @@
       "correctIndex": 1,
       "explanation": "Catalytic activity is lost when the co-factor is removed, showing co-factors play a crucial role in catalytic activity.",
       "ncertRef": "NCERT Class 11, Ch. 9, p. 118"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "Acid-soluble pool = $18–800\\text{ Da}$; **Lipids** ($< 800\\text{ Da}$) appear in **acid-insoluble fraction** due to membrane vesicles.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "Acid-soluble pool = $18–800\\text{ Da}$; **Lipids** ($< 800\\text{ Da}$) appear in **acid-insoluble fraction** due to membrane vesicles.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "None of the mechanisms in Biomolecules involve this process.",
+        "**Glycine** ($R = -\\ce{H}$), **Alanine** ($R = -\\ce{CH3}$), **Serine** ($R = -\\ce{CH2OH}$).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Glycine** ($R = -\\ce{H}$), **Alanine** ($R = -\\ce{CH3}$), **Serine** ($R = -\\ce{CH2OH}$).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "**Palmitic acid** = 16 C; **Arachidonic acid** = 20 C (including carboxyl carbon); **Lecithin** = phospholipid.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Palmitic acid** = 16 C; **Arachidonic acid** = 20 C (including carboxyl carbon); **Lecithin** = phospholipid.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Concanavalin A** = lectin; **Abrin & Ricin** = toxins; **Vinblastin & Curcumin** = drugs (Table 9.3)."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Concanavalin A** = lectin; **Abrin & Ricin** = toxins; **Vinblastin & Curcumin** = drugs (Table 9.3).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "**RuBisCO** = most abundant protein in **biosphere**; **Collagen** = most abundant in **animal world**.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**RuBisCO** = most abundant protein in **biosphere**; **Collagen** = most abundant in **animal world**.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "None of the mechanisms in Biomolecules involve this process.",
+        "**Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "**Inulin** = fructose polymer; **Chitin** = N-acetyl glucosamine polymer; **Cellulose** does NOT hold $\\ce{I2}$.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Inulin** = fructose polymer; **Chitin** = N-acetyl glucosamine polymer; **Cellulose** does NOT hold $\\ce{I2}$.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Biomolecules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Biomolecules is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Biomolecules involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Glycogen** right end = **reducing**, left end = **non-reducing**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Glycogen** right end = **reducing**, left end = **non-reducing**.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 9.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 9.1 (Diagrammatic representation of small molecular weight organic compounds in living tissues), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Glucose, Ribose, Glycine, Alanine, Serine, Palmitic acid, Glycerol, Triglyceride, Lecithin; Master NCERT plate of sugars, amino acids, lipids (lecithin), and nitrogen bases/nucleosid",
+        "Shows only prokaryotic cell wall layers without Glucose.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Master NCERT plate of sugars, amino acids, lipids (lecithin), and nitrogen bases/nucleosides/nucleotides.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 9.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 9.2 (Diagrammatic representation of a portion of glycogen), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without α-1.",
+        "Labels include α-1,4 glycosidic linkages, α-1,6 branch point, Reducing end (right); Shows branched animal polysaccharide glycogen.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Shows branched animal polysaccharide glycogen.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 9.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 9.3 (Various levels of Protein Structure), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Primary.",
+        "Labels include Primary, Secondary (α-helix & β-pleated sheet), Tertiary; Tertiary folding gives the 3D conformation essential for enzyme/protein activity.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tertiary folding gives the 3D conformation essential for enzyme/protein activity.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 9.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 9.4 (Concept of activation energy), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without Transition state.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include Transition state, Activation energy without enzyme, Activation energy with enzyme; Enzymes accelerate reactions by lowering the activation energy barrier."
+      ],
+      "correctIndex": 3,
+      "explanation": "Enzymes accelerate reactions by lowering the activation energy barrier.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 9.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 9.5 (Effect of change in: (a) pH (b) Temperature (c) Concentration of substrate on enzyme activity), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Optimum pH, Optimum temperature, V_max and K_m; Shows bell-shaped pH/temp curves and hyperbolic Michaelis-Menten saturation curve ($K_m$ a",
+        "Shows only prokaryotic cell wall layers without Optimum pH.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Shows bell-shaped pH/temp curves and hyperbolic Michaelis-Menten saturation curve ($K_m$ at $V_{\\max}/2$).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Biomolecules",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).\nStatement II: **Inulin** = fructose polymer; **Chitin** = N-acetyl glucosamine polymer; **Cellulose** does NOT hold $\\ce{I2}$.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Biomolecules.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Biomolecules",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Inulin** = fructose polymer; **Chitin** = N-acetyl glucosamine polymer; **Cellulose** does NOT hold $\\ce{I2}$.\nStatement II: **Glycogen** right end = **reducing**, left end = **non-reducing**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Biomolecules.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Biomolecules",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Glycogen** right end = **reducing**, left end = **non-reducing**.\nStatement II: **Ribozymes** = catalytic nucleic acids; enzymes lower **activation energy**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Biomolecules.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Why Lipids Are in the Acid-Insoluble Fraction",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Why Lipids Are in the Acid-Insoluble Fraction:\nStatement I: Lipids have molecular weights **not exceeding 800 Da**, yet they appear in the **acid-insoluble (macromolecular) fraction** because membrane fragments form water-insoluble vesicles during grinding.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Why Lipids Are in the Acid-Insoluble Fraction); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 108–109",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Biomolecules",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Concanavalin A** = lectin; **Abrin & Ricin** = toxins; **Vinblastin & Curcumin** = drugs (Table 9.3).\nReason (R): NCERT Biomolecules explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Concanavalin A** = lectin; **Abrin & Ricin** = toxins; **Vinblastin & Curcumin** = drugs (Table 9.3).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "RuBisCO vs Collagen & Starch vs Cellulose",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding RuBisCO vs Collagen & Starch vs Cellulose:\nStatement I: 1. **RuBisCO** = most abundant protein in the **whole biosphere**; **Collagen** = most abundant in **animal world**.\n2. **Starch** holds $\\ce{I2}$ (blue) due to helical secondary structure; **Cellulose** lacks complex helices and does NOT hold $\\ce{I2}$.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (RuBisCO vs Collagen & Starch vs Cellulose); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110–111",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Biomolecules",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).\nReason (R): NCERT Biomolecules explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Why Lipids Are in the Acid-Insoluble Fraction",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Why Lipids Are in the Acid-Insoluble Fraction:\nStatement I: Lipids have molecular weights **not exceeding 800 Da**, yet they appear in the **acid-insoluble (macromolecular) fraction** because membrane fragments form water-insoluble vesicles during grinding.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Why Lipids Are in the Acid-Insoluble Fraction); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 108–109",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Biomolecules",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Glycogen** right end = **reducing**, left end = **non-reducing**.\nReason (R): NCERT Biomolecules explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Glycogen** right end = **reducing**, left end = **non-reducing**.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "RuBisCO vs Collagen & Starch vs Cellulose",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding RuBisCO vs Collagen & Starch vs Cellulose:\nStatement I: 1. **RuBisCO** = most abundant protein in the **whole biosphere**; **Collagen** = most abundant in **animal world**.\n2. **Starch** holds $\\ce{I2}$ (blue) due to helical secondary structure; **Cellulose** lacks complex helices and does NOT hold $\\ce{I2}$.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (RuBisCO vs Collagen & Starch vs Cellulose); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110–111",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Biomolecules",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Malonate** competitively inhibits **succinate dehydrogenase**.\nReason (R): NCERT Biomolecules explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Malonate** competitively inhibits **succinate dehydrogenase**.",
+      "ncertRef": "NCERT Class 11, Biomolecules",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Why Lipids Are in the Acid-Insoluble Fraction — Explain the exact NCERT rule.",
+        "back": "Lipids have molecular weights **not exceeding 800 Da**, yet they appear in the **acid-insoluble (macromolecular) fraction** because membrane fragments form water-insoluble vesicles during grinding. (NCERT Class 11, Ch. 9, p. 108–109)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Carbon Count in Palmitic & Arachidonic Acid — Explain the exact NCERT rule.",
+        "back": "**Palmitic acid** has **16 carbons** and **Arachidonic acid** has **20 carbons**, **INCLUDING** the carboxyl carbon! (NCERT Class 11, Ch. 9, p. 106)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: RuBisCO vs Collagen & Starch vs Cellulose — Explain the exact NCERT rule.",
+        "back": "1. **RuBisCO** = most abundant protein in the **whole biosphere**; **Collagen** = most abundant in **animal world**.\n2. **Starch** holds $\\ce{I2}$ (blue) due to helical secondary structure; **Cellulose** lacks complex helices and does NOT hold $\\ce{I2}$. (NCERT Class 11, Ch. 9, p. 110–111)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Lyases vs Hydrolases & Haem vs Zn2+ — Explain the exact NCERT rule.",
+        "back": "- **Lyases** remove groups WITHOUT hydrolysis, leaving **double bonds**.\n- **Prosthetic group:** Haem (peroxidase/catalase). **Metal ion:** $\\ce{Zn^{2+}}$ (carboxypeptidase). (NCERT Class 11, Ch. 9, p. 117–118)"
+      },
+      {
+        "front": "Quick Recall (Biomolecules): State the key NCERT fact about: Acid-soluble pool = $18–800\\text{ Da}$; **Lipids...",
+        "back": "Acid-soluble pool = $18–800\\text{ Da}$; **Lipids** ($< 800\\text{ Da}$) appear in **acid-insoluble fraction** due to membrane vesicles."
+      },
+      {
+        "front": "Quick Recall (Biomolecules): State the key NCERT fact about: **Glycine** ($R = -\\ce{H}$), **Alanine** ($R = -...",
+        "back": "**Glycine** ($R = -\\ce{H}$), **Alanine** ($R = -\\ce{CH3}$), **Serine** ($R = -\\ce{CH2OH}$)."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 9.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 9.1 (Diagrammatic representation of small molecular weight organic compounds in living tissues).",
+        "answers": [
+          "Label 1: Glucose, Ribose",
+          "Label 2: Glycine, Alanine, Serine",
+          "Label 3: Palmitic acid, Glycerol, Triglyceride, Lecithin",
+          "Label 4: Adenine, Uracil, Adenosine, Uridine, Adenylic acid",
+          "NEET Takeaway: Master NCERT plate of sugars, amino acids, lipids (lecithin), and nitrogen bases/nucleosides/nucleotides."
+        ]
+      },
+      {
+        "figNumber": "Figure 9.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 9.2 (Diagrammatic representation of a portion of glycogen).",
+        "answers": [
+          "Label 1: α-1,4 glycosidic linkages",
+          "Label 2: α-1,6 branch point",
+          "Label 3: Reducing end (right)",
+          "Label 4: Non-reducing end (left)",
+          "NEET Takeaway: Shows branched animal polysaccharide glycogen."
+        ]
+      },
+      {
+        "figNumber": "Figure 9.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 9.3 (Various levels of Protein Structure).",
+        "answers": [
+          "Label 1: Primary",
+          "Label 2: Secondary (α-helix & β-pleated sheet)",
+          "Label 3: Tertiary",
+          "Label 4: Quaternary",
+          "NEET Takeaway: Tertiary folding gives the 3D conformation essential for enzyme/protein activity."
+        ]
+      },
+      {
+        "figNumber": "Figure 9.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 9.4 (Concept of activation energy).",
+        "answers": [
+          "Label 1: Transition state",
+          "Label 2: Activation energy without enzyme",
+          "Label 3: Activation energy with enzyme",
+          "Label 4: Substrate",
+          "Label 5: Product",
+          "NEET Takeaway: Enzymes accelerate reactions by lowering the activation energy barrier."
+        ]
+      }
+    ]
+  }
 }

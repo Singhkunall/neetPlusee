@@ -36,7 +36,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 1
       }
     },
@@ -57,7 +57,7 @@
         "notes": 5,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 6
       }
     },
@@ -78,7 +78,7 @@
         "notes": 5,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 5
       }
     },
@@ -99,7 +99,7 @@
         "notes": 7,
         "pyqs": 6,
         "quizPool": 16,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 17
       }
     },
@@ -120,7 +120,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 16,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 5
       }
     },
@@ -141,7 +141,7 @@
         "notes": 5,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 13
       }
     },
@@ -162,7 +162,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 5
       }
     },
@@ -183,7 +183,7 @@
         "notes": 3,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 5
       }
     },
@@ -204,7 +204,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 10
       }
     },
@@ -225,7 +225,7 @@
         "notes": 3,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 6
       }
     },
@@ -246,7 +246,7 @@
         "notes": 2,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 9
       }
     },
@@ -351,7 +351,7 @@
         "notes": 7,
         "pyqs": 6,
         "quizPool": 16,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 24
       }
     },
@@ -372,7 +372,7 @@
         "notes": 3,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 4
       }
     },
@@ -393,7 +393,7 @@
         "notes": 5,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 5
       }
     },
@@ -414,7 +414,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 4
       }
     },
@@ -435,7 +435,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 6
       }
     },
@@ -456,7 +456,7 @@
         "notes": 4,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 10
       }
     },
@@ -477,7 +477,7 @@
         "notes": 3,
         "pyqs": 6,
         "quizPool": 15,
-        "practicePool": 6,
+        "practicePool": 30,
         "figures": 4
       }
     },

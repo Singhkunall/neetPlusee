@@ -636,6 +636,484 @@
       "correctIndex": 1,
       "explanation": "Radial bundles + 2–4 xylem patches + small pith = Primary Dicot root.",
       "ncertRef": "NCERT Class 11, Ch. 6, p. 73–74"
+    },
+    {
+      "id": "bio-px-l1-1",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "**Cuticle** is present on aerial epidermis but **absent in roots**.",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Cuticle** is present on aerial epidermis but **absent in roots**.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-2",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "**Guard cells:** Bean-shaped in dicots, **dumb-bell shaped** in grasses; outer wall thin, inner wall thick.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Guard cells:** Bean-shaped in dicots, **dumb-bell shaped** in grasses; outer wall thin, inner wall thick.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-3",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "**Stomatal apparatus** = stomatal aperture + guard cells + subsidiary cells.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Stomatal apparatus** = stomatal aperture + guard cells + subsidiary cells.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-4",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Root hairs** are **unicellular**; stem **trichomes** are usually **multicellular**."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Root hairs** are **unicellular**; stem **trichomes** are usually **multicellular**.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-5",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "**Radial** vascular bundles occur in **roots**; **conjoint** occur in **stems & leaves** (open in dicot stem, closed in monocot).",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 0,
+      "explanation": "**Radial** vascular bundles occur in **roots**; **conjoint** occur in **stems & leaves** (open in dicot stem, closed in monocot).",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-6",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "**Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-7",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "**Dicot root:** 2–4 xylem patches, small pith; **Monocot root:** **polyarch (>6)** xylem bundles, large pith, no secondary growth.",
+        "This is an exception not mentioned in NCERT Class 11 Biology."
+      ],
+      "correctIndex": 2,
+      "explanation": "**Dicot root:** 2–4 xylem patches, small pith; **Monocot root:** **polyarch (>6)** xylem bundles, large pith, no secondary growth.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l1-8",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following NCERT statements regarding Anatomy of Flowering Plants is CORRECT?",
+      "options": [
+        "This is an exception not mentioned in NCERT Class 11 Biology.",
+        "None of the mechanisms in Anatomy of Flowering Plants involve this process.",
+        "This phenomenon is restricted exclusively to prokaryotic organisms.",
+        "**Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles."
+      ],
+      "correctIndex": 3,
+      "explanation": "**Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 1
+    },
+    {
+      "id": "bio-px-l2-1",
+      "topic": "Figure 6.1",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 6.1 (Stomatal apparatus: (a) bean-shaped guard cells (b) dumb-bell shaped guard cells), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include Epidermal cells, Subsidiary cells, Chloroplast; Contrasts dicot bean-shaped guard cells with grass dumb-bell shaped guard cells; note chlo",
+        "Shows only prokaryotic cell wall layers without Epidermal cells.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "Contrasts dicot bean-shaped guard cells with grass dumb-bell shaped guard cells; note chloroplasts inside guard cells.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-2",
+      "topic": "Figure 6.2",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 6.2 (Various types of vascular bundles: (a) radial (b) conjoint closed (c) conjoint open), which labels and takeaway are accurate?",
+      "options": [
+        "Shows only prokaryotic cell wall layers without (a) Radial (Xylem & Phloem on alternate radii).",
+        "Labels include (a) Radial (Xylem & Phloem on alternate radii), (b) Conjoint closed (no cambium), (c) Conjoint open (cambium between phloem & xylem); Radial = roots; Conjoint closed = monocot stems/leaves; Conjoint open = dicot stems.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 1,
+      "explanation": "Radial = roots; Conjoint closed = monocot stems/leaves; Conjoint open = dicot stems.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-3",
+      "topic": "Figure 6.3",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 6.3 (T.S. : (a) Dicot root (Primary) (b) Monocot root), which labels and takeaway are accurate?",
+      "options": [
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Shows only prokaryotic cell wall layers without Root hair.",
+        "Labels include Root hair, Epidermis, Cortex, Endodermis, Pericycle, Protoxylem, Metaxylem, Phloem, Pith; Note exarch protoxylem (towards periphery) in both roots, 2–4 xylem patches + small pith i",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 2,
+      "explanation": "Note exarch protoxylem (towards periphery) in both roots, 2–4 xylem patches + small pith in dicot root vs >6 (polyarch) + large pith in monocot root.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-4",
+      "topic": "Figure 6.4",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 6.4 (T.S. of stem: (a) Dicot (b) Monocot), which labels and takeaway are accurate?",
+      "options": [
+        "None of the labelled structures are present in Class 11 NCERT.",
+        "Shows only prokaryotic cell wall layers without (a) Dicot: Ring of open bundles.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "Labels include (a) Dicot: Ring of open bundles, collenchymatous hypodermis, pith, (b) Monocot: Scattered closed bundles, sclerenchymatous hypodermis; Key visual difference: ring arrangement vs scattered vascular bundles."
+      ],
+      "correctIndex": 3,
+      "explanation": "Key visual difference: ring arrangement vs scattered vascular bundles.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-5",
+      "topic": "Figure 6.5",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "With reference to Figure 6.5 (T.S. of leaf: (a) Dicot (b) Monocot), which labels and takeaway are accurate?",
+      "options": [
+        "Labels include (a) Dicot: Palisade & spongy mesophyll, bundle sheath, (b) Monocot: Undifferentiated mesophyll, bulliform cells; In both leaves, xylem is towards the adaxial (upper) side and phloem is towards the abaxia",
+        "Shows only prokaryotic cell wall layers without (a) Dicot: Palisade & spongy mesophyll.",
+        "Represents a purely hypothetical model not shown in NCERT.",
+        "None of the labelled structures are present in Class 11 NCERT."
+      ],
+      "correctIndex": 0,
+      "explanation": "In both leaves, xylem is towards the adaxial (upper) side and phloem is towards the abaxial (lower) side.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-6",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.\nStatement II: **Dicot root:** 2–4 xylem patches, small pith; **Monocot root:** **polyarch (>6)** xylem bundles, large pith, no secondary growth.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Anatomy of Flowering Plants.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-7",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Dicot root:** 2–4 xylem patches, small pith; **Monocot root:** **polyarch (>6)** xylem bundles, large pith, no secondary growth.\nStatement II: **Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Anatomy of Flowering Plants.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l2-8",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: **Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.\nStatement II: **Monocot stem:** Sclerenchymatous hypodermis, **scattered** closed bundles with sclerenchymatous sheath, **no phloem parenchyma**, **water-containing cavities**.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are directly from NCERT Anatomy of Flowering Plants.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 2
+    },
+    {
+      "id": "bio-px-l3-1",
+      "topic": "Guard Cell Wall & Grasses Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Guard Cell Wall & Grasses Trap:\nStatement I: 1. Guard cell **outer walls** are **thin** and **inner walls** (towards stomatal pore) are **highly thickened**.\n2. Guard cells in **grasses** are **dumb-bell shaped**.\n3. Cuticle is **absent in roots**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Guard Cell Wall & Grasses Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-2",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Root hairs** are **unicellular**; stem **trichomes** are usually **multicellular**.\nReason (R): NCERT Anatomy of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Root hairs** are **unicellular**; stem **trichomes** are usually **multicellular**.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-3",
+      "topic": "Monocot Stem NEET Traps",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Monocot Stem NEET Traps:\nStatement I: 1. **Phloem parenchyma is ABSENT** in monocot stems.\n2. **Water-containing cavities** are present inside monocot stem vascular bundles.\n3. Peripheral vascular bundles are **smaller** than central ones.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Monocot Stem NEET Traps); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-4",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.\nReason (R): NCERT Anatomy of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-5",
+      "topic": "Guard Cell Wall & Grasses Trap",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Guard Cell Wall & Grasses Trap:\nStatement I: 1. Guard cell **outer walls** are **thin** and **inner walls** (towards stomatal pore) are **highly thickened**.\n2. Guard cells in **grasses** are **dumb-bell shaped**.\n3. Cuticle is **absent in roots**.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Guard Cell Wall & Grasses Trap); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-6",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.\nReason (R): NCERT Anatomy of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-7",
+      "topic": "Monocot Stem NEET Traps",
+      "difficulty": "Hard",
+      "format": "Statement I & II",
+      "question": "Evaluate the following NCERT trap regarding Monocot Stem NEET Traps:\nStatement I: 1. **Phloem parenchyma is ABSENT** in monocot stems.\n2. **Water-containing cavities** are present inside monocot stem vascular bundles.\n3. Peripheral vascular bundles are **smaller** than central ones.\nStatement II: Exceptions highlighted in NCERT are never tested in NEET.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statement I is an exact NCERT highlight (Monocot Stem NEET Traps); Statement II is false.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76",
+      "level": 3
+    },
+    {
+      "id": "bio-px-l3-8",
+      "topic": "Anatomy of Flowering Plants",
+      "difficulty": "Hard",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): **Dicot leaf:** Palisade (adaxial) + spongy (abaxial) mesophyll, more stomata on abaxial surface.\nReason (R): NCERT Anatomy of Flowering Plants explicitly establishes this structural-functional relationship.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "**Dicot leaf:** Palisade (adaxial) + spongy (abaxial) mesophyll, more stomata on abaxial surface.",
+      "ncertRef": "NCERT Class 11, Anatomy of Flowering Plants",
+      "level": 3
     }
-  ]
+  ],
+  "biologyExtras": {
+    "activeRecallFlashcards": [
+      {
+        "front": "NCERT Trap / Key Concept: Guard Cell Wall & Grasses Trap — Explain the exact NCERT rule.",
+        "back": "1. Guard cell **outer walls** are **thin** and **inner walls** (towards stomatal pore) are **highly thickened**.\n2. Guard cells in **grasses** are **dumb-bell shaped**.\n3. Cuticle is **absent in roots**. (NCERT Class 11, Ch. 6, p. 72)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Stele & Pericycle Functions — Explain the exact NCERT rule.",
+        "back": "- **Stele** = Pericycle + Vascular bundles + Pith (all tissues inner to endodermis).\n- **Pericycle** of dicot root initiates **lateral roots** and **vascular cambium** during secondary growth. (NCERT Class 11, Ch. 6, p. 74)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Monocot Stem NEET Traps — Explain the exact NCERT rule.",
+        "back": "1. **Phloem parenchyma is ABSENT** in monocot stems.\n2. **Water-containing cavities** are present inside monocot stem vascular bundles.\n3. Peripheral vascular bundles are **smaller** than central ones. (NCERT Class 11, Ch. 6, p. 76)"
+      },
+      {
+        "front": "NCERT Trap / Key Concept: Bulliform Cells Mechanism — Explain the exact NCERT rule.",
+        "back": "In grasses, **bulliform cells** are large, empty, colourless **adaxial** epidermal cells: **turgid** = leaf exposed; **flaccid** (water stress) = leaves **curl inwards** to minimise water loss. (NCERT Class 11, Ch. 6, p. 77)"
+      },
+      {
+        "front": "Quick Recall (Anatomy of Flowering Plants): State the key NCERT fact about: **Cuticle** is present on aerial epidermis but *...",
+        "back": "**Cuticle** is present on aerial epidermis but **absent in roots**."
+      },
+      {
+        "front": "Quick Recall (Anatomy of Flowering Plants): State the key NCERT fact about: **Guard cells:** Bean-shaped in dicots, **dumb-b...",
+        "back": "**Guard cells:** Bean-shaped in dicots, **dumb-bell shaped** in grasses; outer wall thin, inner wall thick."
+      }
+    ],
+    "diagramLabelingDrills": [
+      {
+        "figNumber": "Figure 6.1",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 6.1 (Stomatal apparatus: (a) bean-shaped guard cells (b) dumb-bell shaped guard cells).",
+        "answers": [
+          "Label 1: Epidermal cells",
+          "Label 2: Subsidiary cells",
+          "Label 3: Chloroplast",
+          "Label 4: Guard cells",
+          "Label 5: Stomatal pore",
+          "NEET Takeaway: Contrasts dicot bean-shaped guard cells with grass dumb-bell shaped guard cells; note chloroplasts inside guard cells."
+        ]
+      },
+      {
+        "figNumber": "Figure 6.2",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 6.2 (Various types of vascular bundles: (a) radial (b) conjoint closed (c) conjoint open).",
+        "answers": [
+          "Label 1: (a) Radial (Xylem & Phloem on alternate radii)",
+          "Label 2: (b) Conjoint closed (no cambium)",
+          "Label 3: (c) Conjoint open (cambium between phloem & xylem)",
+          "NEET Takeaway: Radial = roots; Conjoint closed = monocot stems/leaves; Conjoint open = dicot stems."
+        ]
+      },
+      {
+        "figNumber": "Figure 6.3",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 6.3 (T.S. : (a) Dicot root (Primary) (b) Monocot root).",
+        "answers": [
+          "Label 1: Root hair, Epidermis, Cortex, Endodermis, Pericycle",
+          "Label 2: Protoxylem, Metaxylem, Phloem, Pith",
+          "NEET Takeaway: Note exarch protoxylem (towards periphery) in both roots, 2–4 xylem patches + small pith in dicot root vs >6 (polyarch) + large pith in monocot root."
+        ]
+      },
+      {
+        "figNumber": "Figure 6.4",
+        "prompt": "Identify the key NCERT labels and exam takeaway for Figure 6.4 (T.S. of stem: (a) Dicot (b) Monocot).",
+        "answers": [
+          "Label 1: (a) Dicot: Ring of open bundles, collenchymatous hypodermis, pith",
+          "Label 2: (b) Monocot: Scattered closed bundles, sclerenchymatous hypodermis",
+          "NEET Takeaway: Key visual difference: ring arrangement vs scattered vascular bundles."
+        ]
+      }
+    ]
+  }
 }
