@@ -1,0 +1,18 @@
+{
+  "id": "bio-ecology",
+  "slug": "ecology",
+  "title": "Ecology & Environment",
+  "unitNumber": 8,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "6-7 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": false,
+  "summary": "Organisms & populations (growth curves, interactions), ecosystem (productivity, energy flow, pyramids), and biodiversity conservation.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}

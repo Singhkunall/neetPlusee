@@ -1,0 +1,603 @@
+{
+  "id": "bio-respiration",
+  "slug": "respiration-in-plants",
+  "title": "Respiration in Plants",
+  "unitNumber": 12,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "2-3 Qs / yr",
+  "estimatedHours": 6,
+  "hasFullContent": true,
+  "summary": "Cellular respiration, Glycolysis (EMP pathway), Fermentation (alcoholic & lactic acid), Pyruvate dehydrogenase, Krebs/TCA cycle, ETS (Complexes I–V), Respiratory Balance Sheet (38 ATP), Amphibolic pathway, and Respiratory Quotient (RQ).",
+  "notes": [
+    {
+      "id": "ch12-1",
+      "title": "1. Glycolysis (EMP Pathway) & Fermentation (12.1–12.3 — Fig 12.1–12.2)",
+      "content": "Plants have no specialised respiratory organs (use stomata & lenticels). Complete combustion of glucose yields $2870\\text{ kJ}$ ($686\\text{ kcal}$).\n- **Glycolysis (EMP — Embden, Meyerhof, Parnas, Fig 12.1):** Occurs in **cytoplasm** of all living organisms (anaerobic; no $\\ce{O2}$ needed). Partial oxidation of 1 Glucose (6C) → **2 Pyruvic acid** (3C).\n  - **ATP used (2):** Glucose → G-6-P (**Hexokinase**); Fructose-6-P → F-1,6-BP (**Phosphofructokinase**).\n  - **NADH produced (2):** PGAL → 1,3-BPGA.\n  - **ATP produced (4, substrate-level):** 1,3-BPGA → 3-PGA (2 ATP) and PEP → Pyruvate (2 ATP). **Net gain = 2 ATP + 2 NADH**.\n- **Fermentation (Fig 12.2):** Incomplete oxidation under anaerobic conditions:\n  - **Alcoholic (Yeast):** Pyruvate $\\xrightarrow{\\text{Pyruvate decarboxylase, Alcohol dehydrogenase}}$ **Ethanol + $\\ce{CO2}$** (yeasts poison themselves at **~13% alcohol**).\n  - **Lactic acid (Bacteria / Muscle):** Pyruvate $\\xrightarrow{\\text{Lactate dehydrogenase}}$ **Lactic acid** (**NO $\\ce{CO2}$ released**).\n  - **Net ATP = 2 ATP** (<7% of glucose energy released).",
+      "ncertHighlights": [
+        {
+          "title": "Alcoholic vs Lactic Acid Fermentation",
+          "text": "**$\\ce{CO2}$ is released** in **alcoholic** fermentation (yeast), whereas **NO $\\ce{CO2}$ is released** in **lactic acid** fermentation. Yeasts poison themselves to death at **~13% alcohol**.",
+          "pageRef": "NCERT Class 11, Ch. 12, p. 157"
+        }
+      ]
+    },
+    {
+      "id": "ch12-2",
+      "title": "2. Aerobic Respiration: Link Reaction & Krebs (TCA) Cycle (12.4.1 — Fig 12.3)",
+      "content": "Occurs in **mitochondria**.\n- **Link Reaction (Mitochondrial Matrix):**\n  $$\\ce{Pyruvic acid + CoA + NAD+ ->[Mg^{2+},\\ Pyruvate\\ dehydrogenase] Acetyl\\ CoA + CO2 + NADH + H+}$$\n- **Tricarboxylic Acid (TCA / Krebs) Cycle (Hans Krebs, Fig 12.3):**\n  1. **Acetyl CoA (2C) + OAA (4C)** $\\xrightarrow{\\text{Citrate synthase}}$ **Citric acid (6C)**.\n  2. Decarboxylations: Citrate (6C) → Isocitrate → **$\\alpha$-Ketoglutaric acid (5C)** → **Succinyl-CoA (4C)**.\n  3. **Substrate-level phosphorylation:** Succinyl-CoA → Succinic acid (**1 GTP / ATP**).\n  4. **$\text{FADH}_2$ step:** Succinic acid → Fumaric acid (**1 $\\text{FADH}_2$** via Succinate dehydrogenase, embedded in **inner mitochondrial membrane**).\n  5. Fumaric acid → Malic acid → **OAA**.\n- **Per Pyruvate (1 turn):** $3\\text{ NADH} + 1\\text{ FADH}_2 + 1\\text{ GTP}$ (Total per glucose = 2 turns + link = **$8\\text{ NADH} + 2\\text{ FADH}_2 + 2\\text{ GTP}$** in mitochondria).",
+      "ncertHighlights": [
+        {
+          "title": "Unique Membrane-Bound TCA Enzyme",
+          "text": "All TCA cycle enzymes are in the mitochondrial matrix EXCEPT **Succinate dehydrogenase**, which is located in the **inner mitochondrial membrane**.",
+          "pageRef": "NCERT Class 11, Ch. 12, p. 159"
+        }
+      ]
+    },
+    {
+      "id": "ch12-3",
+      "title": "3. Electron Transport System (ETS), Balance Sheet & RQ (12.4.2–12.7 — Fig 12.4–12.6)",
+      "content": "- **ETS (Inner Mitochondrial Membrane, Fig 12.4):**\n  - **Complex I:** NADH dehydrogenase.\n  - **Complex II:** Succinate dehydrogenase ($\text{FADH}_2$).\n  - **Complex III:** Cytochrome $bc_1$.\n  - **Complex IV:** Cytochrome $c$ oxidase (contains **Cytochromes $a$ & $a_3$ + 2 copper centres**).\n  - **Mobile carriers:** **Ubiquinone (UQ)** & **Cytochrome $c$** (small protein on outer surface of inner membrane).\n  - **Terminal electron acceptor:** **Oxygen ($\\ce{O2}$)** forming metabolic water ($\\ce{H2O}$).\n- **Oxidative Phosphorylation (Complex V, Fig 12.5):** Protons accumulate in **intermembrane space** and flow back to matrix through **$F_0$** channel → **$F_1$** headpiece synthesises ATP (**4 $\\text{H}^+$** per ATP). **1 NADH = 3 ATP; 1 $\\text{FADH}_2$ = 2 ATP**.\n- **Respiratory Balance Sheet:** Net gain = **38 ATP** per glucose (theoretical).\n- **Amphibolic Pathway (Fig 12.6):** Both catabolic AND anabolic (e.g., Acetyl CoA used for fatty acid synthesis; $\\alpha$-ketoglutarate/OAA for amino acids).\n- **Respiratory Quotient ($RQ = \\frac{\\text{Volume of } \\ce{CO2} \\text{ evolved}}{\\text{Volume of } \\ce{O2} \\text{ consumed}}$):**\n  - **Carbohydrates:** **$RQ = 1.0$**\n  - **Fats (e.g., Tripalmitin):** **$RQ = 0.7$** ($< 1$)\n  - **Proteins:** **$RQ \\approx 0.9$**",
+      "tables": [
+        {
+          "title": "ETS Complexes & Respiratory Quotient (RQ) Values",
+          "markdownTable": "| ETS Complex / Substrate | Component / RQ Value | Key Exam Detail |\n| :--- | :--- | :--- |\n| **Complex I** | NADH dehydrogenase | Oxidises NADH |\n| **Complex II** | Succinate dehydrogenase | Oxidises $\\text{FADH}_2$ |\n| **Complex III** | Cytochrome $bc_1$ | Receives $e^-$ from UQ |\n| **Complex IV** | Cytochrome $c$ oxidase | Contains **Cyt $a, a_3$ + 2 Cu centres**; passes $e^-$ to $\\ce{O2}$ |\n| **Complex V** | ATP synthase ($F_0–F_1$) | **4 $\\text{H}^+$** per ATP |\n| **Carbohydrates RQ** | **$1.0$** | Equal $\\ce{CO2}$ evolved and $\\ce{O2}$ consumed |\n| **Fats (Tripalmitin) RQ** | **$0.7$** | $102\\ \\ce{CO2} / 145\\ \\ce{O2} = 0.7$ |\n| **Proteins RQ** | **$0.9$** | Less than 1 |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Mobile Carriers & Terminal Acceptor",
+          "text": "- **Cytochrome $c$** is a small protein attached to the **outer surface of the inner membrane** (acts as mobile carrier between Complex III and IV).\n- **Oxygen** acts as the final hydrogen/electron acceptor.",
+          "pageRef": "NCERT Class 11, Ch. 12, p. 160"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "ETS Complexes I–IV",
+        "mnemonic": "N-S-B-O",
+        "breakdown": "NADH dehydrogenase (I), Succinate dehydrogenase (II), Cyt bc1 (III), Cyt c oxidase (IV)"
+      },
+      {
+        "topic": "RQ Values",
+        "mnemonic": "C = 1 | P = 0.9 | F = 0.7",
+        "breakdown": "Carbohydrates (1.0), Proteins (0.9), Fats (0.7)"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Glycolysis (EMP)** occurs in **cytoplasm** of all organisms; net gain = **2 ATP + 2 NADH** per glucose.",
+      "Key regulatory/ATP-consuming steps: **Hexokinase** and **Phosphofructokinase**.",
+      "Alcoholic fermentation releases **$\\ce{CO2}$** (yeast dies at **~13% alcohol**); Lactic acid fermentation releases **NO $\\ce{CO2}$**.",
+      "**Pyruvate dehydrogenase** requires **$\\ce{Mg^{2+}}$** and converts Pyruvate → Acetyl CoA + $\\ce{CO2}$ + NADH.",
+      "First step of Krebs cycle: **Acetyl CoA (2C) + OAA (4C) → Citric acid (6C)** via **Citrate synthase**.",
+      "Only 1 **GTP** (substrate-level) is formed per Krebs cycle turn (Succinyl-CoA → Succinate).",
+      "**Complex IV** (Cyt $c$ oxidase) has **Cyt $a, a_3$ + 2 Cu centres**; **$\\ce{O2}$** is terminal $e^-$ acceptor.",
+      "Oxidative phosphorylation requires **4 $\\text{H}^+$** passing through **$F_0–F_1$** per ATP; net aerobic yield = **38 ATP**.",
+      "Respiration is an **amphibolic pathway** (both catabolic and anabolic).",
+      "**RQ:** Carbohydrates = **1.0**, Proteins = **0.9**, Fats (Tripalmitin) = **0.7**."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 12.1",
+        "title": "Steps of glycolysis",
+        "labels": [
+          "Hexokinase",
+          "Phosphofructokinase",
+          "2 ATP consumed, 4 ATP + 2 NADH produced",
+          "2 × Pyruvic acid"
+        ],
+        "explanation": "10-step cytoplasmic EMP pathway converting 6C glucose into two 3C pyruvates.",
+        "imagePath": "/figures/fig-12-1.png"
+      },
+      {
+        "figNumber": "Figure 12.2",
+        "title": "Major pathways of anaerobic respiration",
+        "labels": [
+          "Lactic acid fermentation (Lactate dehydrogenase)",
+          "Alcoholic fermentation (Ethanol + CO2)"
+        ],
+        "explanation": "Reoxidises NADH to NAD+ so glycolysis can continue without O2.",
+        "imagePath": "/figures/fig-12-2.png"
+      },
+      {
+        "figNumber": "Figure 12.3",
+        "title": "The Citric acid cycle",
+        "labels": [
+          "Acetyl CoA (2C) + OAA (4C)",
+          "Citric acid (6C)",
+          "α-Ketoglutaric acid (5C)",
+          "GTP, 3 NADH, 1 FADH2"
+        ],
+        "explanation": "Operates in mitochondrial matrix (2 turns per glucose).",
+        "imagePath": "/figures/fig-12-3.png"
+      },
+      {
+        "figNumber": "Figure 12.4",
+        "title": "Electron Transport System (ETS)",
+        "labels": [
+          "Complexes I, II, III, IV",
+          "UQ, Cyt c",
+          "O2 -> H2O"
+        ],
+        "explanation": "Pumps protons into intermembrane space to establish electrochemical gradient.",
+        "imagePath": "/figures/fig-12-4.png"
+      },
+      {
+        "figNumber": "Figure 12.5",
+        "title": "Diagrammatic presentation of ATP synthesis in mitochondria",
+        "labels": [
+          "F0 (membrane channel)",
+          "F1 (headpiece catalytic site)",
+          "4 H+ per ATP"
+        ],
+        "explanation": "Chemiosmotic ATP synthesis by Complex V in the inner mitochondrial membrane.",
+        "imagePath": "/figures/fig-12-5.png"
+      },
+      {
+        "figNumber": "Figure 12.6",
+        "title": "Interrelationship among metabolic pathways (Amphibolic)",
+        "labels": [
+          "Fats -> Fatty acids + Glycerol",
+          "Carbohydrates -> Glucose -> PGAL -> Pyruvate",
+          "Proteins -> Amino acids",
+          "Acetyl CoA & Krebs intermediates"
+        ],
+        "explanation": "Proves respiration is amphibolic because intermediates are withdrawn for synthesis.",
+        "imagePath": "/figures/fig-12-6.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch12-pyq-1",
+      "year": 2024,
+      "topic": "ETS Complexes",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Complex I — (i) Cytochrome $c$ oxidase\n(B) Complex II — (ii) NADH dehydrogenase\n(C) Complex III — (iii) Succinate dehydrogenase\n(D) Complex IV — (iv) Cytochrome $bc_1$",
+      "options": [
+        "A-(ii), B-(iii), C-(iv), D-(i)",
+        "A-(ii), B-(iv), C-(iii), D-(i)",
+        "A-(iii), B-(ii), C-(iv), D-(i)",
+        "A-(i), B-(iii), C-(iv), D-(ii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "I = NADH dehydrogenase; II = Succinate dehydrogenase; III = Cyt bc1; IV = Cyt c oxidase.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    },
+    {
+      "id": "bio-ch12-pyq-2",
+      "year": 2023,
+      "topic": "RQ",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "What is the Respiratory Quotient (RQ) when **tripalmitin** (fat) is used as a respiratory substrate?",
+      "options": [
+        "$1.0$",
+        "$0.9$",
+        "$0.7$",
+        "$1.4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "For tripalmitin: $RQ = 102\\ \\ce{CO2} / 145\\ \\ce{O2} = 0.7$.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 163–164"
+    },
+    {
+      "id": "bio-ch12-pyq-3",
+      "year": 2022,
+      "topic": "Fermentation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In alcoholic fermentation by yeast, yeast poisons itself to death when the concentration of alcohol reaches about:",
+      "options": [
+        "5%",
+        "13%",
+        "25%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yeasts poison themselves to death when the concentration of alcohol reaches about 13 per cent.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 157"
+    },
+    {
+      "id": "bio-ch12-pyq-4",
+      "year": 2021,
+      "topic": "Krebs Cycle",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How many substrate-level phosphorylation (GTP/ATP) steps occur in **one turn** of the Citric Acid Cycle?",
+      "options": [
+        "One (Succinyl-CoA → Succinic acid)",
+        "Two",
+        "Three",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conversion of succinyl-CoA to succinic acid synthesises one GTP molecule.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 159"
+    },
+    {
+      "id": "bio-ch12-pyq-5",
+      "year": 2020,
+      "topic": "Link Reaction",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Pyruvate dehydrogenase requires which metal ion as an activator?",
+      "options": [
+        "$\\ce{Fe^{2+}}$",
+        "$\\ce{Mg^{2+}}$",
+        "$\\ce{Ca^{2+}}$",
+        "$\\ce{Zn^{2+}}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pyruvate dehydrogenase requires $\\ce{Mg^{2+}}$ and several coenzymes including NAD+ and CoA.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 158"
+    },
+    {
+      "id": "bio-ch12-pyq-6",
+      "year": 2019,
+      "topic": "Terminal Electron Acceptor",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In the mitochondrial Electron Transport System (ETS), the final hydrogen/electron acceptor is:",
+      "options": [
+        "Cytochrome $c$",
+        "Ubiquinone",
+        "Oxygen ($\\ce{O2}$)",
+        "$\\ce{NAD^+}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oxygen acts as the final hydrogen acceptor, forming metabolic water.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch12-q1",
+      "topic": "Glycolysis Site",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Glycolysis (EMP pathway) takes place in the:",
+      "options": [
+        "Mitochondrial matrix",
+        "Cytoplasm",
+        "Inner mitochondrial membrane",
+        "Chloroplast stroma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glycolysis occurs in the cytoplasm of the cell and is present in all living organisms.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 155"
+    },
+    {
+      "id": "bio-ch12-q2",
+      "topic": "Glycolysis Net Yield",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The net gain of ATP and NADH molecules from **one molecule of glucose** during glycolysis is:",
+      "options": [
+        "4 ATP + 2 NADH",
+        "2 ATP + 2 NADH",
+        "2 ATP + 4 NADH",
+        "38 ATP"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 ATP are consumed and 4 ATP + 2 NADH are produced → net 2 ATP + 2 NADH.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 156"
+    },
+    {
+      "id": "bio-ch12-q3",
+      "topic": "Lactic Acid Fermentation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which fermentation pathway produces **NO $\\ce{CO2}$**?",
+      "options": [
+        "Alcoholic fermentation",
+        "Lactic acid fermentation",
+        "Link reaction",
+        "Krebs cycle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lactic acid fermentation converts pyruvate to lactic acid without releasing CO2.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 157"
+    },
+    {
+      "id": "bio-ch12-q4",
+      "topic": "Citrate Synthase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The first product of the Krebs cycle formed by condensation of Acetyl CoA (2C) with OAA (4C) is:",
+      "options": [
+        "$\\alpha$-Ketoglutaric acid",
+        "Citric acid (6C)",
+        "Succinic acid",
+        "Malic acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acetyl group condenses with OAA and water to yield citric acid, catalysed by citrate synthase.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 159"
+    },
+    {
+      "id": "bio-ch12-q5",
+      "topic": "5C Intermediate",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which intermediate of the Krebs cycle is a **5-carbon** compound?",
+      "options": [
+        "Citric acid",
+        "$\\alpha$-Ketoglutaric acid",
+        "Succinic acid",
+        "Oxaloacetic acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\alpha$-Ketoglutaric acid is the 5C intermediate in the TCA cycle.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 159"
+    },
+    {
+      "id": "bio-ch12-q6",
+      "topic": "Complex IV",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Cytochrome $c$ oxidase complex (Complex IV) contains:",
+      "options": [
+        "Cytochromes $b$ and $c_1$",
+        "Cytochromes $a$ and $a_3$ and two copper centres",
+        "FMN and Fe-S only",
+        "FAD only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Complex IV refers to cytochrome c oxidase containing cytochromes a and a3, and two copper centres.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    },
+    {
+      "id": "bio-ch12-q7",
+      "topic": "Cytochrome c",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Cytochrome $c$ is a small protein attached to the ______ and acts as a mobile carrier between Complex III and Complex IV:",
+      "options": [
+        "Outer surface of the inner mitochondrial membrane",
+        "Matrix side of inner membrane",
+        "Outer mitochondrial membrane",
+        "Cytoplasm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cytochrome c is attached to the outer surface of the inner membrane.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    },
+    {
+      "id": "bio-ch12-q8",
+      "topic": "Protons per ATP",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "For each ATP produced by Complex V (ATP synthase), how many $\\text{H}^+$ pass through $F_0$ from the intermembrane space to the matrix?",
+      "options": [
+        "$1\\ \\text{H}^+$",
+        "$2\\ \\text{H}^+$",
+        "$4\\ \\text{H}^+$",
+        "$6\\ \\text{H}^+$"
+      ],
+      "correctIndex": 2,
+      "explanation": "NCERT states: For each ATP produced, 4 H+ passes through F0 from intermembrane space to matrix.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 161"
+    },
+    {
+      "id": "bio-ch12-q9",
+      "topic": "ATP Equivalents",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Oxidation of one molecule of NADH and one molecule of $\\text{FADH}_2$ in ETS yields respectively:",
+      "options": [
+        "2 ATP and 3 ATP",
+        "3 ATP and 2 ATP",
+        "3 ATP and 3 ATP",
+        "1 ATP and 2 ATP"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 NADH gives 3 ATP; 1 FADH2 gives 2 ATP.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    },
+    {
+      "id": "bio-ch12-q10",
+      "topic": "Balance Sheet",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The theoretical net gain of ATP molecules during aerobic respiration of **one molecule of glucose** is:",
+      "options": [
+        "2 ATP",
+        "30 ATP",
+        "38 ATP",
+        "18 ATP"
+      ],
+      "correctIndex": 2,
+      "explanation": "NCERT Respiratory Balance Sheet calculates a net gain of 38 ATP molecules per glucose.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 162"
+    },
+    {
+      "id": "bio-ch12-q11",
+      "topic": "Amphibolic Pathway",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Why is the respiratory pathway better termed an **amphibolic** pathway rather than purely catabolic?",
+      "options": [
+        "It occurs only in amphibians",
+        "It involves both catabolism (breakdown) and anabolism (synthesis of fatty acids, amino acids, etc.)",
+        "It produces only heat",
+        "It requires no enzymes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because intermediates are both broken down and withdrawn for synthesis, it is an amphibolic pathway.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 163"
+    },
+    {
+      "id": "bio-ch12-q12",
+      "topic": "Protein RQ",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "When **proteins** are used as respiratory substrates, the Respiratory Quotient (RQ) ratio is about:",
+      "options": [
+        "$1.0$",
+        "$0.9$",
+        "$0.7$",
+        "$0.5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "When proteins are respiratory substrates, RQ would be about 0.9.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 164"
+    },
+    {
+      "id": "bio-ch12-q13",
+      "topic": "Fermentation Energy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Approximately how much of the energy in glucose is released during lactic acid or alcohol fermentation?",
+      "options": [
+        "Less than 7%",
+        "About 50%",
+        "About 75%",
+        "100%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Not much energy is released—less than seven per cent of the energy in glucose is released.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 157"
+    },
+    {
+      "id": "bio-ch12-q14",
+      "topic": "Pacemaker of Glycolysis",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In glycolysis, ATP is utilised at which two steps?",
+      "options": [
+        "Hexokinase (Glucose → G-6-P) and Phosphofructokinase (F-6-P → F-1,6-BP)",
+        "Pyruvate kinase and Enolase",
+        "PGAL → 1,3-BPGA and PEP → Pyruvate",
+        "3-PGA → 2-PGA and Isomerase"
+      ],
+      "correctIndex": 0,
+      "explanation": "ATP is used in conversion of glucose to glucose-6-phosphate and fructose-6-phosphate to fructose-1,6-bisphosphate.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 156"
+    },
+    {
+      "id": "bio-ch12-q15",
+      "topic": "Complex V",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In ATP synthase (Complex V), which component contains the catalytic site for synthesis of ATP from ADP and $P_i$?",
+      "options": [
+        "$F_0$",
+        "$F_1$ headpiece",
+        "Ubiquinone",
+        "Cytochrome $a_3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "F1 headpiece is a peripheral membrane protein complex containing the site for ATP synthesis.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 161"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch12-p1",
+      "level": 1,
+      "topic": "Respiratory Substrates",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which compounds are most commonly used as respiratory substrates in plants?",
+      "options": [
+        "Proteins",
+        "Carbohydrates",
+        "Organic acids",
+        "Fats"
+      ],
+      "correctIndex": 1,
+      "explanation": "Usually carbohydrates are oxidised to release energy, though proteins, fats, and organic acids can also be used.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 154"
+    },
+    {
+      "id": "bio-ch12-p2",
+      "level": 1,
+      "topic": "Gas Exchange in Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Plants lack specialised respiratory organs and instead perform gaseous exchange through:",
+      "options": [
+        "Root hairs only",
+        "Stomata and lenticels",
+        "Tracheae",
+        "Book lungs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plants use stomata and lenticels for gaseous exchange.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 154"
+    },
+    {
+      "id": "bio-ch12-p3",
+      "level": 2,
+      "topic": "Glycolysis NADH",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In glycolysis, $\\text{NADH} + \\text{H}^+$ is formed from $\\text{NAD}^+$ during the conversion of:",
+      "options": [
+        "Glucose → Glucose-6-phosphate",
+        "PGAL (3-phosphoglyceraldehyde) → 1,3-bisphosphoglycerate",
+        "PEP → Pyruvic acid",
+        "2-PGA → PEP"
+      ],
+      "correctIndex": 1,
+      "explanation": "PGAL is oxidised to 1,3-BPGA with reduction of NAD+ to NADH + H+.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 156"
+    },
+    {
+      "id": "bio-ch12-p4",
+      "level": 2,
+      "topic": "Total NADH in Krebs",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How many $\\text{NADH} + \\text{H}^+$ molecules are generated inside the **mitochondria** (Link reaction + 2 turns of Krebs cycle) from **one molecule of glucose**?",
+      "options": [
+        "4 NADH",
+        "6 NADH",
+        "8 NADH",
+        "10 NADH"
+      ],
+      "correctIndex": 2,
+      "explanation": "Link reaction produces 2 NADH (1 per pyruvate × 2); Krebs cycle produces 6 NADH (3 per turn × 2) → 8 NADH in mitochondria (+ 2 in cytoplasm).",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 158–159"
+    },
+    {
+      "id": "bio-ch12-p5",
+      "level": 3,
+      "topic": "Amphibolic Entry Points",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Before entering the respiratory pathway, **fatty acids** are broken down into ______, while **glycerol** enters glycolysis as ______:",
+      "options": [
+        "Pyruvate and Glucose-6-P",
+        "Acetyl CoA and PGAL",
+        "OAA and Citrate",
+        "Succinyl-CoA and PEP"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fatty acids are degraded to Acetyl CoA; glycerol enters the pathway after being converted to PGAL.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 163"
+    },
+    {
+      "id": "bio-ch12-p6",
+      "level": 3,
+      "topic": "Succinate Dehydrogenase",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which enzyme is shared between the **Citric Acid Cycle** and **ETS Complex II** on the inner mitochondrial membrane?",
+      "options": [
+        "Citrate synthase",
+        "Pyruvate dehydrogenase",
+        "Succinate dehydrogenase",
+        "Cytochrome c oxidase"
+      ],
+      "correctIndex": 2,
+      "explanation": "Succinate dehydrogenase is located in the inner mitochondrial membrane and functions as ETS Complex II.",
+      "ncertRef": "NCERT Class 11, Ch. 12, p. 160"
+    }
+  ]
+}

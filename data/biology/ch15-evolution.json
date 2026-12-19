@@ -1,0 +1,18 @@
+{
+  "id": "bio-evolution",
+  "slug": "evolution",
+  "title": "Evolution",
+  "unitNumber": 13,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 6,
+  "hasFullContent": false,
+  "summary": "Origin of life, Miller-Urey experiment, homologous vs analogous organs, adaptive radiation, Hardy-Weinberg equilibrium, and human evolution.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}

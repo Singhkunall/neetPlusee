@@ -1,0 +1,869 @@
+{
+  "id": "bio-animal-kingdom",
+  "slug": "animal-kingdom",
+  "title": "Animal Kingdom",
+  "unitNumber": 4,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "4-5 Qs / yr",
+  "estimatedHours": 9,
+  "hasFullContent": true,
+  "summary": "Basis of classification (levels, symmetry, germ layers, coelom, segmentation, notochord), all 11 phyla from Porifera to Chordata, and Vertebrata classes (Cyclostomata to Mammalia).",
+  "notes": [
+    {
+      "id": "ak-1",
+      "title": "1. Basis of Classification (4.1 — Fig 4.1–4.4)",
+      "content": "- **Levels of Organisation:** **Cellular** (Sponges) → **Tissue** (Coelenterates) → **Organ** (Platyhelminthes) → **Organ system** (Annelids, Arthropods, Molluscs, Echinoderms, Chordates).\n  - *Digestive system:* **Incomplete** (single opening = mouth & anus, e.g., Platyhelminthes) vs **Complete** (two openings).\n  - *Circulatory system:* **Open** (cells/tissues directly bathed in blood) vs **Closed** (arteries, veins, capillaries).\n- **Symmetry (Fig 4.1):** **Asymmetrical** (Sponges), **Radial** (Coelenterates, Ctenophores, Adult Echinoderms), **Bilateral** (Annelids, Arthropods, etc.).\n- **Germ Layers (Fig 4.2):** **Diploblastic** (ectoderm + endoderm + undifferentiated **mesoglea**, e.g., Coelenterates) vs **Triploblastic** (ectoderm + **mesoderm** + endoderm; Platyhelminthes to Chordates).\n- **Coelom (Fig 4.3):** **Coelomates** (body cavity lined by mesoderm: Annelids to Chordates), **Pseudocoelomates** (mesoderm as scattered pouches: Aschelminthes), **Acoelomates** (no body cavity: Platyhelminthes).\n- **Segmentation & Notochord:** **Metameric segmentation** (Earthworm); **Notochord** (mesodermally derived dorsal rod; Chordates vs Non-chordates).",
+      "ncertHighlights": [
+        {
+          "title": "Echinodermata Symmetry Trap",
+          "text": "Echinoderms exhibit **radial symmetry in adults** but **bilateral symmetry in larvae** (noted in Fig 4.4 footnote).",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 40"
+        }
+      ]
+    },
+    {
+      "id": "ak-2",
+      "title": "2. Non-Chordates I: Porifera to Aschelminthes (4.2.1–4.2.5)",
+      "content": "- **Porifera (Sponges, Fig 4.5):** Marine, asymmetrical, cellular level. **Water transport / canal system** (ostia → spongocoel → osculum) lined by **choanocytes (collar cells)**. Intracellular digestion, spicules/spongin skeleton, hermaphrodite, internal fertilisation, indirect development. Examples: *Sycon (Scypha), Spongilla (fresh water sponge), Euspongia (bath sponge)*.\n- **Coelenterata / Cnidaria (Fig 4.6–4.7):** Tissue level, diploblastic, **cnidoblasts/cnidocytes** (stinging capsules/**nematocysts** for anchorage, defense, prey capture). Central gastro-vascular cavity with mouth on **hypostome**; extracellular & intracellular digestion. Corals have $\\ce{CaCO3}$ skeleton. Two body forms: **Polyp** (sessile, cylindrical: *Hydra, Adamsia*) & **Medusa** (umbrella, free-swimming: *Aurelia* / jelly fish). **Metagenesis** (*Obelia*): Polyp $\\xrightarrow{\\text{asexual}}$ Medusa $\\xrightarrow{\\text{sexual}}$ Polyp. Examples: *Physalia (Portuguese man-of-war), Adamsia (Sea anemone), Pennatula (Sea-pen), Gorgonia (Sea-fan), Meandrina (Brain coral)*.\n- **Ctenophora (Sea walnuts / Comb jellies, Fig 4.8):** Exclusively marine, radially symmetrical, diploblastic, tissue level. **8 external rows of ciliated comb plates** (locomotion). **Bioluminescence** well-marked. Sexes NOT separate; **only sexual reproduction**, external fertilisation, indirect development. Examples: *Pleurobrachia, Ctenoplana*.\n- **Platyhelminthes (Flatworms, Fig 4.9):** Bilaterally symmetrical, triploblastic, acoelomate, organ level. Mostly endoparasites with hooks & suckers. **Flame cells** (osmoregulation & excretion). High regeneration (*Planaria*). Examples: *Taenia (Tapeworm), Fasciola (Liver fluke)*.\n- **Aschelminthes (Roundworms, Fig 4.10):** Circular cross-section, **pseudocoelomate**, organ-system level. Complete alimentary canal with well-developed **muscular pharynx**. Dioecious (females longer than males), internal fertilisation. Examples: *Ascaris (Round Worm), Wuchereria (Filaria worm), Ancylostoma (Hookworm)*.",
+      "ncertHighlights": [
+        {
+          "title": "Water Canal System vs Water Vascular System",
+          "text": "- **Water transport / canal system** (with choanocytes): **Porifera**.\n- **Water vascular system** (for locomotion, food capture, respiration): **Echinodermata**. Never confuse the two!",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 40, 45"
+        }
+      ]
+    },
+    {
+      "id": "ak-3",
+      "title": "3. Non-Chordates II: Annelida to Hemichordata (4.2.6–4.2.10)",
+      "content": "- **Annelida (Fig 4.11):** **Metamerically segmented** (*annulus* = little ring); longitudinal & circular muscles; **parapodia** for swimming in aquatic *Nereis*. **Closed circulatory system**; **nephridia** (osmoregulation & excretion); paired ganglia + double ventral nerve cord. *Nereis* is dioecious; *Pheretima* (earthworm) & *Hirudinaria* (blood sucking leech) are monoecious.\n- **Arthropoda (Fig 4.12):** **Largest phylum** (>2/3rds of all named species). **Chitinous exoskeleton**, head-thorax-abdomen, **jointed appendages**. Respiratory organs: gills, book gills, book lungs, or tracheal system. Open circulatory; **statocysts** (balancing organs); **Malpighian tubules** (excretion). Mostly dioecious & oviparous.\n  - *Economically important:* *Apis* (Honey bee), *Bombyx* (Silkworm), *Laccifer* (Lac insect).\n  - *Vectors:* *Anopheles, Culex, Aedes* (Mosquitoes).\n  - *Gregarious pest:* *Locusta* (Locust). *Living fossil:* *Limulus* (King crab).\n- **Mollusca (Fig 4.13):** **2nd largest phylum**. Unsegmented, calcareous shell, head + muscular foot + visceral hump. Soft spongy **mantle** over hump; mantle cavity has feather-like gills (respiration & excretion). Mouth has file-like rasping organ **radula**. Examples: *Pila (Apple snail), Pinctada (Pearl oyster), Sepia (Cuttlefish), Loligo (Squid), Octopus (Devil fish), Aplysia (Sea-hare), Dentalium (Tusk shell), Chaetopleura (Chiton)*.\n- **Echinodermata (Fig 4.14):** Calcareous ossicles (spiny bodied), exclusively marine. **Adult = radial symmetry, larva = bilateral symmetry**. Complete digestive system (ventral mouth, dorsal anus). **Water vascular system**; **excretory system ABSENT**; external fertilisation. Examples: *Asterias (Star fish), Echinus (Sea urchin), Antedon (Sea lily), Cucumaria (Sea cucumber), Ophiura (Brittle star)*.\n- **Hemichordata (Fig 4.15):** Separate non-chordate phylum. Worm-like marine; proboscis, collar, trunk. Collar has **stomochord** (rudimentary structure similar to notochord, NOT true notochord). Open circulatory, gills, **proboscis gland** (excretion). Examples: *Balanoglossus, Saccoglossus*.",
+      "ncertHighlights": [
+        {
+          "title": "Excretory Organs Across Phyla (NEET Favorite)",
+          "text": "- Platyhelminthes: **Flame cells**\n- Annelida: **Nephridia**\n- Arthropoda: **Malpighian tubules**\n- Mollusca: **Feather-like gills** (in mantle cavity)\n- Echinodermata: **Excretory system ABSENT**\n- Hemichordata: **Proboscis gland**",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 42–45"
+        }
+      ]
+    },
+    {
+      "id": "ak-4",
+      "title": "4. Phylum Chordata, Table 4.1 & Protochordates (4.2.11)",
+      "content": "Chordates possess 4 diagnostic features (Fig 4.16): **Notochord**, **Dorsal hollow nerve cord**, **Paired pharyngeal gill slits**, and **Post-anal tail**.\n\n**Three Subphyla:**\n1. **Urochordata (Tunicata) (Fig 4.17):** Exclusively marine; notochord present **only in larval tail**.\n   - Examples: *Ascidia, Salpa, Doliolum*.\n2. **Cephalochordata:** Exclusively marine; notochord extends **from head to tail** and is **persistent throughout life**.\n   - Examples: *Branchiostoma* (Amphioxus or Lancelet).\n3. **Vertebrata:** Notochord present during embryonic period, replaced by cartilaginous or bony **vertebral column** in adult. (All vertebrates are chordates, but all chordates are NOT vertebrates).",
+      "ncertHighlights": [
+        {
+          "title": "Urochordata vs Cephalochordata Notochord",
+          "text": "In **Urochordata** (*Ascidia, Salpa, Doliolum*), notochord is ONLY in the **larval tail**. In **Cephalochordata** (*Branchiostoma*), it extends head-to-tail and persists **throughout life**.",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 46"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Table 4.1: Comparison of Chordates and Non-chordates",
+          "markdownTable": "| S.No. | Chordates | Non-chordates |\n| :--- | :--- | :--- |\n| 1. | Notochord present. | Notochord absent. |\n| 2. | Central nervous system is dorsal, hollow and single. | Central nervous system is ventral, solid and double. |\n| 3. | Pharynx perforated by gill slits. | Gill slits are absent. |\n| 4. | Heart is ventral. | Heart is dorsal (if present). |\n| 5. | A post-anal part (tail) is present. | Post-anal tail is absent. |"
+        }
+      ]
+    },
+    {
+      "id": "ak-5",
+      "title": "5. Vertebrata I: Cyclostomata, Fishes & Amphibia (4.2.11.1–4.2.11.4)",
+      "content": "- **Cyclostomata (Agnatha, Fig 4.18):** Ectoparasites on fishes; 6–15 pairs gill slits; **sucking & circular mouth without jaws**; devoid of scales & paired fins; cartilaginous cranium & vertebral column; closed circulation. Marine, but **migrate to fresh water for spawning**, die within a few days; larvae return to ocean after metamorphosis. Examples: *Petromyzon (Lamprey), Myxine (Hagfish)*.\n- **Chondrichthyes (Cartilaginous fishes, Fig 4.19):** Marine, cartilaginous endoskeleton, **ventral mouth**, persistent notochord, gill slits **without operculum**, tough skin with minute **placoid scales** (teeth are backwardly directed modified placoid scales), **no air bladder** (swim constantly to avoid sinking), **2-chambered heart**, poikilothermous, internal fertilisation, male pelvic fins bear **claspers**, many viviparous. Examples: *Scoliodon (Dog fish), Pristis (Saw fish), Carcharodon (Great white shark), Trygon (Sting ray — poison sting), Torpedo (Electric organs)*.\n- **Osteichthyes (Bony fishes, Fig 4.20):** Marine & freshwater, bony endoskeleton, **terminal mouth**, **4 pairs gills with operculum**, **cycloid/ctenoid scales**, **air bladder** (buoyancy), 2-chambered heart, poikilothermous, external fertilisation, mostly oviparous. Marine: *Exocoetus (Flying fish), Hippocampus (Sea horse)*; Freshwater: *Labeo (Rohu), Catla (Katla), Clarias (Magur)*; Aquarium: *Betta (Fighting fish), Pterophyllum (Angel fish)*.\n- **Amphibia (Fig 4.21):** Aquatic + terrestrial; 2 pairs limbs; moist skin without scales; eyelids; **tympanum** = ear; **cloaca** (common opening for alimentary, urinary, reproductive tracts); **3-chambered heart** (2 auricles, 1 ventricle); poikilothermous; external fertilisation; oviparous; indirect development. Examples: *Bufo (Toad), Rana (Frog), Hyla (Tree frog), Salamandra (Salamander), Ichthyophis (Limbless amphibia)*.",
+      "ncertHighlights": [
+        {
+          "title": "Chondrichthyes vs Osteichthyes Traps",
+          "text": "- **Chondrichthyes:** Ventral mouth, NO operculum, Placoid scales, NO air bladder, Claspers in males, Internal fertilisation.\n- **Osteichthyes:** Terminal mouth, 4 pairs gills WITH operculum, Cycloid/ctenoid scales, Air bladder present, External fertilisation.",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 47–48"
+        }
+      ]
+    },
+    {
+      "id": "ak-6",
+      "title": "6. Vertebrata II: Reptilia, Aves & Mammalia (4.2.11.5–4.2.11.7)",
+      "content": "- **Reptilia (Fig 4.22):** Creeping/crawling; dry cornified skin with epidermal **scales or scutes**; tympanum (no external ear); **3-chambered heart** (**4-chambered in *Crocodilus***); poikilothermous; snakes & lizards shed scales as skin cast; internal fertilisation, oviparous. Examples: *Chelone (Turtle), Testudo (Tortoise), Chameleon (Tree lizard), Calotes (Garden lizard), Crocodilus (Crocodile), Alligator, Hemidactylus (Wall lizard)*; Poisonous snakes: *Naja (Cobra), Bangarus (Krait), Vipera (Viper)*.\n- **Aves (Birds, Fig 4.23):** Feathers, beak, forelimbs modified into **wings**, hind limbs with scales; dry skin without glands except **oil gland** at base of tail; **pneumatic bones** (hollow with air cavities); digestive tract has **crop and gizzard**; **4-chambered heart**; **homoiothermous** (warm-blooded); lungs with **air sacs**; internal fertilisation, oviparous. Examples: *Corvus (Crow), Columba (Pigeon), Psittacula (Parrot), Struthio (Ostrich — flightless), Pavo (Peacock), Aptenodytes (Penguin), Neophron (Vulture)*.\n- **Mammalia (Fig 4.24):** **Mammary glands** (milk-producing), hair on skin, **external ears (pinnae)**, different types of teeth in jaw (heterodont), **4-chambered heart**, **homoiothermous**, pulmonary respiration, internal fertilisation, viviparous with few exceptions. **Oviparous exception:** ***Ornithorhynchus* (Platypus)**. Viviparous: *Macropus (Kangaroo), Pteropus (Flying fox), Camelus (Camel), Macaca (Monkey), Rattus (Rat), Canis (Dog), Felis (Cat), Elephas (Elephant), Equus (Horse), Delphinus (Common dolphin), Balaenoptera (Blue whale), Panthera tigris (Tiger), Panthera leo (Lion)*.",
+      "ncertHighlights": [
+        {
+          "title": "4-Chambered Heart & Oviparous Mammal Exceptions",
+          "text": "1. Among Reptiles, *Crocodilus* uniquely has a **4-chambered heart**.\n2. Among Mammals, ***Ornithorhynchus* (Platypus)** is **oviparous** (egg-laying), while *Macropus, Pteropus, Delphinus, Balaenoptera* are viviparous.",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 49–51"
+        }
+      ]
+    },
+    {
+      "id": "ak-7",
+      "title": "7. Summary Comparison: Salient Features of Different Phyla (Table 4.2)",
+      "content": "Complete NCERT comparison across all 11 animal phyla from **Porifera** to **Chordata**.",
+      "ncertHighlights": [
+        {
+          "title": "Table 4.2 High-Yield Check",
+          "text": "Notice that **Closed Circulatory System** first appears in **Annelida** (and is also in Chordata), whereas Arthropoda, Mollusca, and Hemichordata have **Open** circulation.",
+          "pageRef": "NCERT Class 11, Ch. 4, p. 52 (Table 4.2)"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Table 4.2: Salient Features of Different Phyla in the Animal Kingdom",
+          "markdownTable": "| Phylum | Level of Organisation | Symmetry | Coelom | Segmentation | Digestive System | Circulatory System | Respiratory System | Distinctive Features |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Porifera** | Cellular | Various (mostly asymmetrical) | Absent | Absent | Absent (intracellular) | Absent | Absent | Body with pores and canals in walls (choanocytes) |\n| **Coelenterata (Cnidaria)** | Tissue | Radial | Absent | Absent | Incomplete | Absent | Absent | Cnidoblasts present |\n| **Ctenophora** | Tissue | Radial | Absent | Absent | Incomplete | Absent | Absent | Comb plates for locomotion; bioluminescence |\n| **Platyhelminthes** | Organ & Organ-system | Bilateral | Absent (Acoelomate) | Absent | Incomplete | Absent | Absent | Flat body, suckers, flame cells |\n| **Aschelminthes** | Organ-system | Bilateral | Pseudocoelomate | Absent | Complete | Absent | Absent | Often worm-shaped, elongated; muscular pharynx |\n| **Annelida** | Organ-system | Bilateral | Coelomate | Present (Metameric) | Complete | Present (Closed) | Absent (cutaneous/gills) | Body segmentation like rings; nephridia |\n| **Arthropoda** | Organ-system | Bilateral | Coelomate | Present | Complete | Present (Open) | Present (gills/trachea/book lungs) | Exoskeleton of chitin, jointed appendages |\n| **Mollusca** | Organ-system | Bilateral | Coelomate | Absent | Complete | Present (Open) | Present (feather-like gills) | External skeleton of shell usually present; radula |\n| **Echinodermata** | Organ-system | Radial (adult) | Coelomate | Absent | Complete | Present (reduced) | Present | Water vascular system, radial symmetry |\n| **Hemichordata** | Organ-system | Bilateral | Coelomate | Absent | Complete | Present (Open) | Present (gills) | Worm-like with proboscis, collar and trunk; stomochord |\n| **Chordata** | Organ-system | Bilateral | Coelomate | Present | Complete | Present (Closed) | Present | Notochord, dorsal hollow nerve cord, gill slits with limbs or fins |"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "11 Animal Phyla in Order",
+        "mnemonic": "Poor Coelenterates Can't Play Against Any Arthropod; Molluscs Eat Heavy Chords",
+        "explanation": "Porifera, Coelenterata, Ctenophora, Platyhelminthes, Aschelminthes, Annelida, Arthropoda, Mollusca, Echinodermata, Hemichordata, Chordata"
+      },
+      {
+        "title": "Coelom Types",
+        "mnemonic": "Flat = Acoelomate | Round = Pseudocoelomate | Rest = Coelomate",
+        "explanation": "Platyhelminthes (Acoelomate), Aschelminthes (Pseudocoelomate), Annelida to Chordata (Coelomate)"
+      },
+      {
+        "title": "Poisonous Snakes (NCERT)",
+        "mnemonic": "N-B-V",
+        "explanation": "Naja (Cobra), Bangarus (Krait), Vipera (Viper)"
+      }
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 4.1",
+        "title": "(a) Radial symmetry (b) Bilateral symmetry",
+        "labels": [
+          "Radial symmetry",
+          "Bilateral symmetry"
+        ],
+        "explanation": "Radial symmetry allows any plane passing through the central axis to divide the organism into two identical halves; bilateral symmetry allows only one plane.",
+        "imagePath": "/figures/fig-4-1.png"
+      },
+      {
+        "figNumber": "Figure 4.2",
+        "title": "Showing germinal layers: (a) Diploblastic (b) Triploblastic",
+        "labels": [
+          "Ectoderm",
+          "Endoderm",
+          "Mesoglea (a)",
+          "Mesoderm (b)"
+        ],
+        "explanation": "Diploblastic animals (e.g. Coelenterates) have an undifferentiated mesoglea layer between ectoderm and endoderm; triploblastic animals have a third germinal layer, mesoderm.",
+        "imagePath": "/figures/fig-4-2.png"
+      },
+      {
+        "figNumber": "Figure 4.3",
+        "title": "Diagrammatic sectional view of: (a) Coelomate (b) Pseudocoelomate (c) Acoelomate",
+        "labels": [
+          "Coelom",
+          "Pseudocoelom (scattered mesoderm pouches)",
+          "Acoelomate (no cavity)"
+        ],
+        "explanation": "True coelom is lined by mesoderm (Annelida to Chordata); pseudocoelom has mesoderm as scattered pouches (Aschelminthes); acoelomates lack a body cavity (Platyhelminthes).",
+        "imagePath": "/figures/fig-4-3.png"
+      },
+      {
+        "figNumber": "Figure 4.4",
+        "title": "Broad classification of Kingdom Animalia based on common fundamental features",
+        "labels": [
+          "Cellular vs Tissue/Organ",
+          "Asymmetrical / Radial / Bilateral",
+          "Acoelomata / Pseudocoelomates / Coelomates"
+        ],
+        "explanation": "Master NCERT flowchart linking levels of organisation, symmetry, and coelom to all 11 phyla. Note footnote: *Echinodermata exhibits radial (adult) or bilateral (larva) symmetry.",
+        "imagePath": "/figures/fig-4-4.png"
+      },
+      {
+        "figNumber": "Figure 4.5",
+        "title": "Examples of Porifera: (a) Sycon (b) Euspongia (c) Spongilla",
+        "labels": [
+          "(a) Sycon",
+          "(b) Euspongia (Bath sponge)",
+          "(c) Spongilla (Freshwater sponge)"
+        ],
+        "explanation": "Shows the three NCERT sponges with osculum/ostia and porous body plan.",
+        "imagePath": "/figures/fig-4-5.png"
+      },
+      {
+        "figNumber": "Figure 4.6",
+        "title": "Examples of Coelenterata: (a) Aurelia (Medusa) (b) Adamsia (Polyp)",
+        "labels": [
+          "(a) Aurelia (Medusa — free-swimming)",
+          "(b) Adamsia (Polyp — sessile)"
+        ],
+        "explanation": "Contrasts the umbrella-shaped free-swimming medusa (*Aurelia*) with the cylindrical sessile polyp (*Adamsia*).",
+        "imagePath": "/figures/fig-4-6.png"
+      },
+      {
+        "figNumber": "Figure 4.7",
+        "title": "Diagrammatic view of Cnidoblast",
+        "labels": [
+          "Cnidoblast / Cnidocyte",
+          "Nematocyst (stinging capsule)",
+          "Trigger / Cnidocil"
+        ],
+        "explanation": "Specialised stinging cell of Cnidarians used for anchorage, defense, and capture of prey.",
+        "imagePath": "/figures/fig-4-7.png"
+      },
+      {
+        "figNumber": "Figure 4.8",
+        "title": "Example of Ctenophora (Pleurobrachia)",
+        "labels": [
+          "8 external rows of ciliated comb plates",
+          "Tentacles"
+        ],
+        "explanation": "Exclusively marine comb jelly exhibiting bioluminescence and comb plates for locomotion.",
+        "imagePath": "/figures/fig-4-8.png"
+      },
+      {
+        "figNumber": "Figure 4.9",
+        "title": "Examples of Platyhelminthes: (a) Tape worm (b) Liver fluke",
+        "labels": [
+          "(a) Taenia (Tapeworm)",
+          "(b) Fasciola (Liver fluke)"
+        ],
+        "explanation": "Dorsoventrally flattened acoelomate endoparasites with hooks/suckers and flame cells.",
+        "imagePath": "/figures/fig-4-9.png"
+      },
+      {
+        "figNumber": "Figure 4.10",
+        "title": "Example of Aschelminthes: Roundworm (Ascaris)",
+        "labels": [
+          "Male (smaller, curved tail)",
+          "Female (longer, straight tail)"
+        ],
+        "explanation": "Clearly illustrates sexual dimorphism in *Ascaris*—females are longer than males.",
+        "imagePath": "/figures/fig-4-10.png"
+      },
+      {
+        "figNumber": "Figure 4.11",
+        "title": "Examples of Annelida: (a) Nereis (b) Hirudinaria",
+        "labels": [
+          "(a) Nereis (Parapodia)",
+          "(b) Hirudinaria (Blood sucking leech)"
+        ],
+        "explanation": "Metamerically segmented coelomates; *Nereis* is aquatic and dioecious with lateral parapodia.",
+        "imagePath": "/figures/fig-4-11.png"
+      },
+      {
+        "figNumber": "Figure 4.12",
+        "title": "Examples of Arthropoda: (a) Locust (b) Butterfly (c) Scorpion (d) Prawn",
+        "labels": [
+          "(a) Locust",
+          "(b) Butterfly",
+          "(c) Scorpion",
+          "(d) Prawn"
+        ],
+        "explanation": "Diverse arthropods sharing chitinous exoskeleton and jointed appendages.",
+        "imagePath": "/figures/fig-4-12.png"
+      },
+      {
+        "figNumber": "Figure 4.13",
+        "title": "Examples of Mollusca: (a) Pila (b) Octopus",
+        "labels": [
+          "(a) Pila (Apple snail)",
+          "(b) Octopus (Devil fish)"
+        ],
+        "explanation": "Soft-bodied coelomates; *Pila* has a calcareous shell while *Octopus* has tentacles and reduced internal shell.",
+        "imagePath": "/figures/fig-4-13.png"
+      },
+      {
+        "figNumber": "Figure 4.14",
+        "title": "Examples of Echinodermata: (a) Asterias (b) Ophiura",
+        "labels": [
+          "(a) Asterias (Star fish)",
+          "(b) Ophiura (Brittle star)"
+        ],
+        "explanation": "Spiny-bodied marine animals with radial symmetry in adults and water vascular system.",
+        "imagePath": "/figures/fig-4-14.png"
+      },
+      {
+        "figNumber": "Figure 4.15",
+        "title": "Balanoglossus (Hemichordata)",
+        "labels": [
+          "Proboscis",
+          "Collar",
+          "Trunk"
+        ],
+        "explanation": "Cylindrical worm-like marine hemichordate showing the three body regions: Proboscis (contains proboscis gland), Collar (contains stomochord), and Trunk.",
+        "imagePath": "/figures/fig-4-15.png"
+      },
+      {
+        "figNumber": "Figure 4.16",
+        "title": "Chordata characteristics",
+        "labels": [
+          "Nerve cord",
+          "Notochord",
+          "Gill slits",
+          "Post-anal part"
+        ],
+        "explanation": "Shows the 4 defining diagnostic features of all chordates: dorsal hollow nerve cord, notochord, paired pharyngeal gill slits, and post-anal tail.",
+        "imagePath": "/figures/fig-4-16.png"
+      },
+      {
+        "figNumber": "Figure 4.17",
+        "title": "Ascidia (Urochordata)",
+        "labels": [
+          "Ascidia (Tunicate)"
+        ],
+        "explanation": "Protochordate in which the notochord is present ONLY in the larval tail.",
+        "imagePath": "/figures/fig-4-17.png"
+      },
+      {
+        "figNumber": "Figure 4.18",
+        "title": "A jawless vertebrate – Petromyzon (Lamprey)",
+        "labels": [
+          "Sucking circular jawless mouth",
+          "Gill slits",
+          "Body without scales/paired fins"
+        ],
+        "explanation": "Class Cyclostomata; marine ectoparasite that migrates to fresh water for spawning.",
+        "imagePath": "/figures/fig-4-18.png"
+      },
+      {
+        "figNumber": "Figure 4.19",
+        "title": "Cartilaginous fishes: (a) Scoliodon (b) Pristis",
+        "labels": [
+          "(a) Scoliodon (Dog fish)",
+          "(b) Pristis (Saw fish)"
+        ],
+        "explanation": "Class Chondrichthyes with ventral mouth, separate gill slits without operculum, and placoid scales.",
+        "imagePath": "/figures/fig-4-19.png"
+      },
+      {
+        "figNumber": "Figure 4.20",
+        "title": "Bony fishes: (a) Hippocampus (b) Catla",
+        "labels": [
+          "(a) Hippocampus (Sea horse)",
+          "(b) Catla (Katla)"
+        ],
+        "explanation": "Class Osteichthyes with terminal mouth, operculum covering 4 pairs of gills, and air bladder.",
+        "imagePath": "/figures/fig-4-20.png"
+      },
+      {
+        "figNumber": "Figure 4.21",
+        "title": "Examples of Amphibia: (a) Salamandra (b) Rana",
+        "labels": [
+          "(a) Salamandra (Salamander)",
+          "(b) Rana (Frog)"
+        ],
+        "explanation": "Moist scaleless skin, tympanum, 3-chambered heart, and cloaca.",
+        "imagePath": "/figures/fig-4-21.png"
+      },
+      {
+        "figNumber": "Figure 4.22",
+        "title": "Reptiles: (a) Chameleon (b) Crocodilus (c) Chelone (d) Naja",
+        "labels": [
+          "(a) Chameleon",
+          "(b) Crocodilus (4-chambered heart)",
+          "(c) Chelone (Turtle)",
+          "(d) Naja (Cobra)"
+        ],
+        "explanation": "Dry cornified skin with epidermal scales/scutes; *Crocodilus* is the 4-chambered heart exception.",
+        "imagePath": "/figures/fig-4-22.png"
+      },
+      {
+        "figNumber": "Figure 4.23",
+        "title": "Some birds: (a) Neophron (b) Struthio (c) Psittacula (d) Pavo",
+        "labels": [
+          "(a) Neophron (Vulture)",
+          "(b) Struthio (Ostrich — flightless)",
+          "(c) Psittacula (Parrot)",
+          "(d) Pavo (Peacock)"
+        ],
+        "explanation": "Feathered, homoiothermous vertebrates with pneumatic bones and air sacs.",
+        "imagePath": "/figures/fig-4-23.png"
+      },
+      {
+        "figNumber": "Figure 4.24",
+        "title": "Some mammals: (a) Ornithorhynchus (b) Macropus (c) Pteropus (d) Balaenoptera",
+        "labels": [
+          "(a) Ornithorhynchus (Platypus — oviparous)",
+          "(b) Macropus (Kangaroo)",
+          "(c) Pteropus (Flying fox)",
+          "(d) Balaenoptera (Blue whale)"
+        ],
+        "explanation": "Mammals with mammary glands, hair, and pinnae; *Ornithorhynchus* is the egg-laying exception.",
+        "imagePath": "/figures/fig-4-24.png"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Porifera:** Canal system (ostia → spongocoel → osculum) lined by **choanocytes**; intracellular digestion.",
+      "**Cnidaria:** Cnidoblasts/nematocysts; **metagenesis** in *Obelia* (polyp $\\xrightarrow{\\text{asexual}}$ medusa $\\xrightarrow{\\text{sexual}}$ polyp).",
+      "**Ctenophora:** Exclusively marine, 8 ciliated comb plates, **bioluminescence**, sexual reproduction only.",
+      "**Platyhelminthes:** Acoelomate flatworms with **flame cells**; **Aschelminthes:** Pseudocoelomate with **muscular pharynx**.",
+      "**Annelida:** Metameric segmentation, **closed** circulation, **nephridia**; *Nereis* has **parapodia**.",
+      "**Arthropoda** = largest phylum (chitinous exoskeleton, Malpighian tubules, *Limulus* living fossil); **Mollusca** = 2nd largest (**radula**, mantle).",
+      "**Echinodermata:** Adult radial / larva bilateral symmetry, **water vascular system**, **no excretory system**.",
+      "**Hemichordata:** Non-chordate with **stomochord** in collar and **proboscis gland**.",
+      "**Urochordata:** Notochord only in larval tail; **Cephalochordata:** Notochord head-to-tail throughout life.",
+      "**Cyclostomata:** Jawless, no scales/paired fins, migrate to fresh water to spawn and die.",
+      "**Chondrichthyes:** Ventral mouth, placoid scales, no operculum, no air bladder, claspers; **Osteichthyes:** Terminal mouth, operculum, air bladder.",
+      "**Crocodilus** = 4-chambered heart reptile; **Struthio** = flightless bird; ***Ornithorhynchus* (Platypus)** = oviparous mammal."
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ak-pyq-1",
+      "year": 2024,
+      "topic": "Phyla & Features",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) *Pleurobrachia* — (i) Flame cells\n(B) *Taenia* — (ii) Radula\n(C) *Pila* — (iii) Comb plates & Bioluminescence\n(D) *Balanoglossus* — (iv) Proboscis gland",
+      "options": [
+        "A-(iii), B-(i), C-(ii), D-(iv)",
+        "A-(iii), B-(ii), C-(i), D-(iv)",
+        "A-(i), B-(iii), C-(ii), D-(iv)",
+        "A-(iv), B-(i), C-(ii), D-(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "*Pleurobrachia* (Ctenophora) has comb plates & bioluminescence; *Taenia* (Platyhelminthes) has flame cells; *Pila* (Mollusca) has radula; *Balanoglossus* (Hemichordata) has proboscis gland.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 42–45"
+    },
+    {
+      "id": "bio-ak-pyq-2",
+      "year": 2023,
+      "topic": "Chondrichthyes vs Osteichthyes",
+      "difficulty": "Easy",
+      "format": "Statement I & II",
+      "question": "Statement I: Chondrichthyes have placoid scales, ventral mouth, and lack an air bladder.\nStatement II: Osteichthyes have four pairs of gills covered by an operculum on each side.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are exact NCERT descriptions of Chondrichthyes and Osteichthyes.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 47–48"
+    },
+    {
+      "id": "bio-ak-pyq-3",
+      "year": 2022,
+      "topic": "Cyclostomata",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which of the following is **incorrect** regarding Class Cyclostomata (*Petromyzon, Myxine*)?",
+      "options": [
+        "They have 6–15 pairs of gill slits for respiration",
+        "They have a sucking and circular mouth without jaws",
+        "Their body is covered with placoid scales and paired fins",
+        "They are marine but migrate for spawning to fresh water"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cyclostomes are **devoid of scales and paired fins**.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 47"
+    },
+    {
+      "id": "bio-ak-pyq-4",
+      "year": 2021,
+      "topic": "Cnidaria (Metagenesis)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In *Obelia*, polyps produce medusae ______ and medusae form the polyps ______, a phenomenon called metagenesis:",
+      "options": [
+        "sexually; asexually",
+        "asexually; sexually",
+        "both asexually",
+        "both sexually"
+      ],
+      "correctIndex": 1,
+      "explanation": "In *Obelia*, polyps produce medusae **asexually** and medusae form polyps **sexually** (metagenesis).",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 41"
+    },
+    {
+      "id": "bio-ak-pyq-5",
+      "year": 2020,
+      "topic": "Vertebrate Exceptions",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which among the following is an **oviparous** mammal?",
+      "options": [
+        "*Macropus* (Kangaroo)",
+        "*Ornithorhynchus* (Platypus)",
+        "*Pteropus* (Flying fox)",
+        "*Balaenoptera* (Blue whale)"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Ornithorhynchus* (Platypus) is oviparous (egg-laying), whereas *Macropus, Pteropus, Balaenoptera* are viviparous.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 51"
+    },
+    {
+      "id": "bio-ak-pyq-6",
+      "year": 2019,
+      "topic": "Echinodermata",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which phylum has radial symmetry in adults, bilateral symmetry in larvae, a water vascular system, and NO excretory system?",
+      "options": [
+        "Mollusca",
+        "Hemichordata",
+        "Echinodermata",
+        "Porifera"
+      ],
+      "correctIndex": 2,
+      "explanation": "Echinodermata has adult radial / larval bilateral symmetry, water vascular system, and no excretory system.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 45"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ak-q1",
+      "topic": "Coelom",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In which phylum is the body cavity NOT lined by mesoderm, instead mesoderm is present as scattered pouches (pseudocoelom)?",
+      "options": [
+        "Platyhelminthes",
+        "Aschelminthes",
+        "Annelida",
+        "Mollusca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aschelminthes are pseudocoelomates.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 39"
+    },
+    {
+      "id": "bio-ak-q2",
+      "topic": "Porifera",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The spongocoel and canals in sponges are lined by specialised flagellated cells called:",
+      "options": [
+        "Cnidoblasts",
+        "Choanocytes (collar cells)",
+        "Flame cells",
+        "Nephridia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Choanocytes or collar cells line the spongocoel and canals in Porifera.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 40"
+    },
+    {
+      "id": "bio-ak-q3",
+      "topic": "Arthropoda",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following arthropods is a **living fossil**?",
+      "options": [
+        "*Locusta* (Locust)",
+        "*Limulus* (King crab)",
+        "*Laccifer* (Lac insect)",
+        "*Bombyx* (Silkworm)"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Limulus* (King crab) is a living fossil; *Locusta* is a gregarious pest.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 44"
+    },
+    {
+      "id": "bio-ak-q4",
+      "topic": "Hemichordata",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The rudimentary structure in the collar region of *Balanoglossus* (similar to notochord) is called:",
+      "options": [
+        "Notochord",
+        "Stomochord",
+        "Nerve cord",
+        "Spicules"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hemichordates have a stomochord in the collar region.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 45"
+    },
+    {
+      "id": "bio-ak-q5",
+      "topic": "Protochordates",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In which subphylum is the notochord present **only in the larval tail**?",
+      "options": [
+        "Cephalochordata",
+        "Urochordata",
+        "Vertebrata",
+        "Cyclostomata"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Urochordata (*Ascidia, Salpa, Doliolum*), notochord is present only in the larval tail.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 46"
+    },
+    {
+      "id": "bio-ak-q6",
+      "topic": "Chondrichthyes",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which cartilaginous fish possesses **electric organs** and which possesses a **poison sting** respectively?",
+      "options": [
+        "*Torpedo* and *Trygon*",
+        "*Trygon* and *Torpedo*",
+        "*Pristis* and *Scoliodon*",
+        "*Carcharodon* and *Pristis*"
+      ],
+      "correctIndex": 0,
+      "explanation": "*Torpedo* has electric organs; *Trygon* has a poison sting.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 48"
+    },
+    {
+      "id": "bio-ak-q7",
+      "topic": "Reptilia",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which reptile has a **4-chambered** heart?",
+      "options": [
+        "*Chelone*",
+        "*Chameleon*",
+        "*Crocodilus*",
+        "*Naja*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reptiles usually have a 3-chambered heart, but *Crocodilus* has a 4-chambered heart.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 49"
+    },
+    {
+      "id": "bio-ak-q8",
+      "topic": "Aves",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The additional chambers in the digestive tract of birds (Aves) are:",
+      "options": [
+        "Rumen and reticulum",
+        "Crop and gizzard",
+        "Cloaca and caecum",
+        "Typhlosole and gizzard"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birds have crop and gizzard as additional digestive chambers.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 50"
+    },
+    {
+      "id": "bio-ak-q9",
+      "topic": "Aves",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following is a **flightless bird**?",
+      "options": [
+        "*Corvus*",
+        "*Neophron*",
+        "*Struthio* (Ostrich)",
+        "*Psittacula*"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Struthio* (Ostrich) is a flightless bird.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 50"
+    },
+    {
+      "id": "bio-ak-q10",
+      "topic": "Platyhelminthes",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "High regeneration capacity is seen in which flatworm?",
+      "options": [
+        "*Taenia*",
+        "*Fasciola*",
+        "*Planaria*",
+        "*Ascaris*"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Planaria* possesses high regeneration capacity.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 42"
+    },
+    {
+      "id": "bio-ak-q11",
+      "topic": "Cnidaria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The central gastro-vascular cavity of Cnidarians has a single opening, mouth on the:",
+      "options": [
+        "Osculum",
+        "Hypostome",
+        "Radula",
+        "Stomochord"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cnidarians have a central gastro-vascular cavity with a single opening, mouth on hypostome.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 41"
+    },
+    {
+      "id": "bio-ak-q12",
+      "topic": "Aschelminthes",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In Aschelminthes (roundworms), the alimentary canal is complete with a well-developed:",
+      "options": [
+        "Crop and gizzard",
+        "Muscular pharynx",
+        "Radula",
+        "Typhlosole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aschelminthes have a complete alimentary canal with a well-developed muscular pharynx.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 43"
+    },
+    {
+      "id": "bio-ak-q13",
+      "topic": "Arthropoda",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which organ serves as the balancing organ in Arthropoda?",
+      "options": [
+        "Malpighian tubule",
+        "Statocyst",
+        "Ommatidium",
+        "Parapodium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sensory organs in arthropods include antennae, eyes, and statocysts (balancing organs).",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 44"
+    },
+    {
+      "id": "bio-ak-q14",
+      "topic": "Amphibia",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In amphibians, the alimentary canal, urinary, and reproductive tracts open into a common chamber called:",
+      "options": [
+        "Spongocoel",
+        "Cloaca",
+        "Mantle cavity",
+        "Hypostome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amphibians have a cloaca opening to the exterior.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 48"
+    },
+    {
+      "id": "bio-ak-q15",
+      "topic": "Aves",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In birds (Aves), the skin is dry without glands except for the:",
+      "options": [
+        "Sweat gland",
+        "Sebaceous gland",
+        "Oil gland at the base of the tail",
+        "Mammary gland"
+      ],
+      "correctIndex": 2,
+      "explanation": "Skin in Aves is dry without glands except the oil gland at the base of the tail.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 50"
+    },
+    {
+      "id": "bio-ak-q16",
+      "topic": "Cephalochordata",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In *Branchiostoma* (Amphioxus / Lancelet), the notochord:",
+      "options": [
+        "Is present only in the larval tail",
+        "Extends from head to tail and is persistent throughout life",
+        "Is replaced by a bony vertebral column",
+        "Is absent"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Cephalochordata (*Branchiostoma*), the notochord extends from head to tail and persists throughout life.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 46"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ak-p1",
+      "level": 1,
+      "topic": "Ctenophora",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Bioluminescence is well-marked in members of phylum:",
+      "options": [
+        "Porifera",
+        "Ctenophora",
+        "Annelida",
+        "Mollusca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ctenophores (*Pleurobrachia, Ctenoplana*) are famous for bioluminescence.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 42"
+    },
+    {
+      "id": "bio-ak-p2",
+      "level": 1,
+      "topic": "Mollusca",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The file-like rasping organ for feeding in Mollusca is called:",
+      "options": [
+        "Hypostome",
+        "Radula",
+        "Parapodia",
+        "Proboscis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Molluscs have a file-like rasping organ called radula.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 44"
+    },
+    {
+      "id": "bio-ak-p3",
+      "level": 2,
+      "topic": "Annelida",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which annelid is **dioecious** and possesses lateral appendages called **parapodia** for swimming?",
+      "options": [
+        "*Pheretima*",
+        "*Hirudinaria*",
+        "*Nereis*",
+        "*Ascaris*"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Nereis* (aquatic annelid) is dioecious and has parapodia; *Pheretima* and *Hirudinaria* are monoecious.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 43"
+    },
+    {
+      "id": "bio-ak-p4",
+      "level": 2,
+      "topic": "Osteichthyes",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Bony fishes do NOT have to swim constantly to avoid sinking because they possess:",
+      "options": [
+        "Placoid scales",
+        "Claspers",
+        "Air bladder",
+        "Pneumatic bones"
+      ],
+      "correctIndex": 2,
+      "explanation": "Osteichthyes possess an air bladder that regulates buoyancy.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 48"
+    },
+    {
+      "id": "bio-ak-p5",
+      "level": 3,
+      "topic": "Table 4.1",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which set accurately describes the **Central Nervous System (CNS)** and **Heart** position in Chordates?",
+      "options": [
+        "CNS ventral, solid, double; Heart dorsal",
+        "CNS dorsal, hollow, single; Heart ventral",
+        "CNS dorsal, solid, double; Heart ventral",
+        "CNS ventral, hollow, single; Heart dorsal"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Table 4.1: Chordates have a dorsal, hollow, single CNS and a ventral heart.",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 46 (Table 4.1)"
+    },
+    {
+      "id": "bio-ak-p6",
+      "level": 3,
+      "topic": "Mammals",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which aquatic animals belong to Class **Mammalia** (and NOT Pisces)?",
+      "options": [
+        "*Exocoetus* and *Hippocampus*",
+        "*Delphinus* (Common dolphin) and *Balaenoptera* (Blue whale)",
+        "*Pristis* and *Trygon*",
+        "*Catla* and *Clarias*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Delphinus* and *Balaenoptera* are aquatic mammals (viviparous, lungs, mammary glands).",
+      "ncertRef": "NCERT Class 11, Ch. 4, p. 51"
+    }
+  ]
+}

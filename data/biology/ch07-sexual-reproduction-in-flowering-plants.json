@@ -1,0 +1,377 @@
+{
+  "id": "bio-sexual-repro-plants",
+  "slug": "sexual-reproduction-in-flowering-plants",
+  "title": "Sexual Reproduction in Flowering Plants",
+  "unitNumber": 5,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "4-5 Qs / yr",
+  "estimatedHours": 7,
+  "hasFullContent": true,
+  "summary": "Microsporogenesis, megasporogenesis, 7-celled 8-nucleate embryo sac, pollination, double fertilization, endosperm, and apomixis.",
+  "notes": [
+    {
+      "id": "srp-1",
+      "title": "1. Microsporogenesis & Female Gametophyte (Embryo Sac)",
+      "content": "- **Anther wall layers (outer to inner):** Epidermis $\\to$ Endothecium $\\to$ Middle layers $\\to$ **Tapetum** (nourishes pollen, dense cytoplasm, often multinucleate).\n- **Pollen grain:** Exine made of **sporopollenin** (most resistant organic material known, absent at **germ pores**); Intine made of cellulose & pectin.\n- **Typical Angiosperm Embryo Sac (Polygonum type):** Formed by **1 meiosis + 3 free-nuclear mitoses**, resulting in **7 cells and 8 nuclei** (3 antipodals, 1 central cell with 2 polar nuclei, 2 synergids with filiform apparatus, 1 egg cell).",
+      "ncertHighlights": [
+        {
+          "title": "Ploidy & Double Fertilization",
+          "text": "**Syngamy:** Male gamete ($n$) + Egg ($n$) $\\to$ Zygote ($2n$).\n**Triple Fusion:** Male gamete ($n$) + Secondary nucleus / 2 Polar nuclei ($n+n$) $\\to$ **Primary Endosperm Nucleus (PEN, $3n$)**.",
+          "pageRef": "NCERT Class 12, Ch. 1, p. 18"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "Anther Wall Layers (Outside to Inside)",
+        "mnemonic": "E-E-M-T",
+        "explanation": "Epidermis -> Endothecium -> Middle layers -> Tapetum"
+      },
+      {
+        "title": "Albuminous vs Non-Albuminous Seeds",
+        "mnemonic": "Albuminous = Wheat, Maize, Barley, Castor",
+        "explanation": "Non-albuminous (no residual endosperm): Pea, Groundnut, Beans"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-srp-pyq-1",
+      "year": 2024,
+      "topic": "Pollination",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Transfer of pollen grains from anther to stigma of **another flower of the same plant** is called:",
+      "options": [
+        "Autogamy",
+        "Geitonogamy",
+        "Xenogamy",
+        "Cleistogamy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Geitonogamy is functionally cross-pollination (involves pollinating agent) but genetically similar to autogamy.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 12"
+    },
+    {
+      "id": "bio-srp-pyq-2",
+      "year": 2023,
+      "topic": "Embryo Sac",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "A typical angiosperm embryo sac at maturity is:",
+      "options": [
+        "8-celled, 7-nucleate",
+        "7-celled, 8-nucleate",
+        "7-celled, 7-nucleate",
+        "8-celled, 8-nucleate"
+      ],
+      "correctIndex": 1,
+      "explanation": "The large central cell contains 2 polar nuclei, making it 7 cells and 8 nuclei.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 11"
+    },
+    {
+      "id": "bio-srp-pyq-3",
+      "year": 2022,
+      "topic": "Pollen Grain",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which structure guides the pollen tube into the synergid?",
+      "options": [
+        "Antipodals",
+        "Filiform apparatus",
+        "Generative cell",
+        "Exine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Synergids have special cellular thickenings at the micropylar tip called filiform apparatus.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 11"
+    },
+    {
+      "id": "bio-srp-pyq-4",
+      "year": 2021,
+      "topic": "Seed Development",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Persistent nucellus in the seed (as seen in black pepper and beet) is known as:",
+      "options": [
+        "Pericarp",
+        "Perisperm",
+        "Scutellum",
+        "Coleorhiza"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remnants of nucellus are persistent in black pepper and beet, called perisperm.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 20"
+    },
+    {
+      "id": "bio-srp-pyq-5",
+      "year": 2020,
+      "topic": "False Fruits",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In apple, strawberry, and cashew, the edible fleshy part develops from:",
+      "options": [
+        "Ovary",
+        "Thalamus",
+        "Endosperm",
+        "Integuments"
+      ],
+      "correctIndex": 1,
+      "explanation": "False fruits develop from thalamus along with ovary.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 21"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-srp-q1",
+      "topic": "Outbreeding Devices",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Dioecy (unisexual plants like papaya) prevents:",
+      "options": [
+        "Both autogamy and geitonogamy",
+        "Autogamy but not geitonogamy",
+        "Xenogamy",
+        "All pollination"
+      ],
+      "correctIndex": 0,
+      "explanation": "In dioecious plants (male and female flowers on different plants), both autogamy and geitonogamy are prevented.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 15"
+    },
+    {
+      "id": "bio-srp-q2",
+      "topic": "Pollen Shedding",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In over 60% of angiosperms, pollen grains are shed at the:",
+      "options": [
+        "1-celled stage",
+        "2-celled stage",
+        "3-celled stage",
+        "4-celled stage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Over 60% shed at 2-celled stage (vegetative + generative cell); remaining shed at 3-celled stage.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-srp-q3",
+      "topic": "Water Pollination",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which aquatic plant is pollinated by insects/wind rather than water?",
+      "options": [
+        "Vallisneria",
+        "Hydrilla",
+        "Water hyacinth",
+        "Zostera"
+      ],
+      "correctIndex": 2,
+      "explanation": "Water hyacinth and water lily have flowers emerging above water and are pollinated by insects or wind.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 13"
+    },
+    {
+      "id": "bio-srp-q4",
+      "topic": "Double Fertilization",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Double fertilization is a characteristic feature of:",
+      "options": [
+        "Gymnosperms",
+        "Angiosperms",
+        "Pteridophytes",
+        "Bryophytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Double fertilization (syngamy + triple fusion) is unique to angiosperms.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 18"
+    },
+    {
+      "id": "bio-srp-q5",
+      "topic": "Apomixis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Production of seed without fertilization is called:",
+      "options": [
+        "Parthenocarpy",
+        "Apomixis",
+        "Polyembryony",
+        "Emasculation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apomixis mimics sexual reproduction to form seeds without fertilization (e.g., Asteraceae & grasses).",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 22"
+    },
+    {
+      "id": "bio-srp-q6",
+      "topic": "Monocot Embryo",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The single shield-shaped cotyledon in grass family (monocots) is called:",
+      "options": [
+        "Epiblast",
+        "Scutellum",
+        "Coleoptile",
+        "Radicle"
+      ],
+      "correctIndex": 1,
+      "explanation": "In grasses, the single cotyledon is called scutellum.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 19"
+    },
+    {
+      "id": "bio-srp-q7",
+      "topic": "Viability",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Pollen grains can be stored for years in liquid nitrogen at:",
+      "options": [
+        "$-196^\\circ\\text{C}$",
+        "$-80^\\circ\\text{C}$",
+        "$0^\\circ\\text{C}$",
+        "$-273^\\circ\\text{C}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pollen banks store pollen in liquid nitrogen at $-196^\\circ\\text{C}$.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 8"
+    },
+    {
+      "id": "bio-srp-q8",
+      "topic": "Cleistogamy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Cleistogamous flowers (e.g., Viola, Oxalis, Commelina) are invariably:",
+      "options": [
+        "Cross-pollinated",
+        "Autogamous",
+        "Wind-pollinated",
+        "Sterile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cleistogamous flowers never open, ensuring assured seed-set via autogamy.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 12"
+    },
+    {
+      "id": "bio-srp-q9",
+      "topic": "Emasculation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Removal of anthers from a bisexual flower bud before dehiscence is called:",
+      "options": [
+        "Bagging",
+        "Emasculation",
+        "Tagging",
+        "Apomixis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emasculation prevents self-pollination in artificial hybridization.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 17"
+    },
+    {
+      "id": "bio-srp-q10",
+      "topic": "Polyembryony",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Nucellar polyembryony is commonly observed in:",
+      "options": [
+        "Citrus and Mango",
+        "Pea and Bean",
+        "Wheat and Rice",
+        "Castor and Coconut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Citrus and Mango varieties exhibit nucellar cells protruding into the embryo sac to form multiple embryos.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 22"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-srp-p1",
+      "level": 1,
+      "topic": "Tapetum",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which anther wall layer nourishes the developing pollen grains?",
+      "options": [
+        "Epidermis",
+        "Endothecium",
+        "Middle layers",
+        "Tapetum"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tapetum is the innermost wall layer that nourishes developing pollen.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 5"
+    },
+    {
+      "id": "bio-srp-p2",
+      "level": 1,
+      "topic": "Parthenocarpy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "A classic example of a natural parthenocarpic (seedless) fruit is:",
+      "options": [
+        "Mango",
+        "Banana",
+        "Apple",
+        "Orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Banana develops without fertilization and is seedless.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 21"
+    },
+    {
+      "id": "bio-srp-p3",
+      "level": 2,
+      "topic": "Ploidy Cross",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "If a tetraploid female plant ($4n$) is crossed with a diploid male plant ($2n$), the ploidy of the **endosperm** will be:",
+      "options": [
+        "$3n$",
+        "$4n$",
+        "$5n$",
+        "$6n$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Female polar nuclei contribute $2n + 2n = 4n$; male gamete contributes $1n$. Total PEN $= 4n + n = 5n$.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 18"
+    },
+    {
+      "id": "bio-srp-p4",
+      "level": 2,
+      "topic": "Yucca & Moth",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The mutualistic pollination relationship between *Yucca* plant and *Pronuba* moth involves the moth laying eggs in the:",
+      "options": [
+        "Anther",
+        "Locule of ovary",
+        "Petal",
+        "Sepal"
+      ],
+      "correctIndex": 1,
+      "explanation": "The moth deposits eggs in the locule of the ovary and pollinates the flower in return.",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 14"
+    },
+    {
+      "id": "bio-srp-p5",
+      "level": 3,
+      "topic": "Seed Viability",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "The oldest recorded viable seed ($10,000$ years of dormancy) excavated from Arctic Tundra belongs to:",
+      "options": [
+        "*Phoenix dactylifera*",
+        "*Lupinus arcticus*",
+        "*Strobilanthus kunthiana*",
+        "*Orobanche*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Lupinus arcticus* germinated after $10,000$ years (*Phoenix dactylifera* date palm was $2,000$ years old).",
+      "ncertRef": "NCERT Class 12, Ch. 1, p. 22"
+    }
+  ]
+}

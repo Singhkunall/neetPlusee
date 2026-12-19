@@ -1,0 +1,156 @@
+'use client';
+
+import React, { useMemo, useState } from 'react';
+import { ClipboardCheck, Play, Clock, Award, Layers, History } from 'lucide-react';
+import { buildFullMockQuestions } from '@/lib/syllabus';
+import { useStore } from '@/lib/store';
+import { QuizEngine } from '@/components/QuizEngine';
+import type { NEETQuestion } from '@/types/neet';
+
+export default function MocksPage() {
+  const { state } = useStore();
+  const [activeQuestions, setActiveQuestions] = useState<NEETQuestion[] | null>(null);
+
+  const mockHistory = useMemo(
+    () => state.quizHistory.filter((q) => q.mode === 'full-mock'),
+    [state.quizHistory]
+  );
+
+  const startFullMock = () => {
+    const qs = buildFullMockQuestions();
+    setActiveQuestions(qs);
+  };
+
+  if (activeQuestions) {
+    return (
+      <QuizEngine
+        title="Full-Length NEET (UG) Mock Test — 720 Marks"
+        mode="full-mock"
+        questions={activeQuestions}
+        durationSeconds={180 * 60}
+        onExit={() => setActiveQuestions(null)}
+      />
+    );
+  }
+
+  return (
+    <div className="space-y-6">
+      <div>
+        <span className="inline-block rounded-full bg-indigo-500/12 text-indigo-700 dark:text-indigo-300 px-3 py-1 text-[11px] font-semibold">
+          Official NTA CBT Simulation
+        </span>
+        <h1 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-50">
+          Full-Length NEET (UG) Mock Tests
+        </h1>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          180 compulsory MCQs · 180 minutes (3 hours) · 720 Marks (+4 / -1 / 0)
+        </p>
+      </div>
+
+      {/* Hero NTA Exam Card */}
+      <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-6 sm:p-7">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-4 flex-1">
+            <div className="inline-flex items-center gap-2 rounded-full bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 px-3 py-1 text-xs font-semibold">
+              <ClipboardCheck className="h-3.5 w-3.5" />
+              NTA Standard Paper Pattern
+            </div>
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-slate-100">
+              All-India NEET (UG) Grand Mock
+            </h2>
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div className="rounded-xl border border-amber-500/20 bg-amber-500/8 px-3.5 py-2.5 text-xs">
+                <p className="text-amber-700 dark:text-amber-300 font-medium">Physics</p>
+                <p className="font-bold text-slate-900 dark:text-slate-100 mt-0.5">45 Qs · 180 M</p>
+              </div>
+              <div className="rounded-xl border border-indigo-500/20 bg-indigo-500/8 px-3.5 py-2.5 text-xs">
+                <p className="text-indigo-700 dark:text-indigo-300 font-medium">Chemistry</p>
+                <p className="font-bold text-slate-900 dark:text-slate-100 mt-0.5">45 Qs · 180 M</p>
+              </div>
+              <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/8 px-3.5 py-2.5 text-xs">
+                <p className="text-emerald-700 dark:text-emerald-300 font-medium">Botany</p>
+                <p className="font-bold text-slate-900 dark:text-slate-100 mt-0.5">45 Qs · 180 M</p>
+              </div>
+              <div className="rounded-xl border border-teal-500/20 bg-teal-500/8 px-3.5 py-2.5 text-xs">
+                <p className="text-teal-700 dark:text-teal-300 font-medium">Zoology</p>
+                <p className="font-bold text-slate-900 dark:text-slate-100 mt-0.5">45 Qs · 180 M</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-col items-stretch lg:items-end gap-3 shrink-0">
+            <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
+              <span className="inline-flex items-center gap-1.5">
+                <Clock className="h-3.5 w-3.5" /> 180 Minutes
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Layers className="h-3.5 w-3.5" /> 180 Compulsory
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Award className="h-3.5 w-3.5" /> 720 Marks
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={startFullMock}
+              className="min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-6 py-3 text-sm font-semibold hover:opacity-90 transition-opacity"
+            >
+              <Play className="h-4 w-4 fill-current" />
+              Launch Full-Length CBT Mock
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Past Full Mocks */}
+      <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-6">
+        <div className="flex items-center gap-2 mb-4">
+          <History className="h-4 w-4 text-indigo-500" />
+          <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+            Past Mock Test History
+          </h3>
+        </div>
+        {mockHistory.length === 0 ? (
+          <div className="rounded-xl border border-dashed border-slate-200 dark:border-slate-800 p-8 text-center">
+            <p className="text-sm font-medium text-slate-700 dark:text-slate-300">
+              No full-length mocks completed yet
+            </p>
+            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+              Launch the 720-mark simulation above to generate subject-wise score analytics.
+            </p>
+          </div>
+        ) : (
+          <div className="space-y-3">
+            {mockHistory.map((m) => (
+              <div
+                key={m.id}
+                className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3"
+              >
+                <div>
+                  <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">{m.title}</p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 tabular-nums">
+                    {new Date(m.completedAt).toLocaleDateString()} • {m.correct}✓ {m.wrong}✗ {m.unattempted}– •{' '}
+                    {m.accuracy}% accuracy
+                  </p>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="text-base font-extrabold tabular-nums text-slate-900 dark:text-slate-100">
+                    {m.score} / {m.maxScore}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={startFullMock}
+                    className="min-h-[38px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+                  >
+                    Retake
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

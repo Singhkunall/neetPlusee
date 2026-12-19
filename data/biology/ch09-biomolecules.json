@@ -1,0 +1,619 @@
+{
+  "id": "bio-biomolecules",
+  "slug": "biomolecules",
+  "title": "Biomolecules",
+  "unitNumber": 9,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 7,
+  "hasFullContent": true,
+  "summary": "Acid-soluble vs acid-insoluble pools, primary & secondary metabolites, amino acids, lipids, proteins (4 structural levels), polysaccharides, nucleic acids, and enzymes (mechanism, Km, inhibition & 6 classes).",
+  "notes": [
+    {
+      "id": "bio9-1",
+      "title": "1. Chemical Analysis, Inorganic Ash & Metabolites (9.1–9.2 — Tables 9.1–9.4)",
+      "content": "Grinding living tissue in **trichloroacetic acid** ($\\ce{Cl3CCOOH}$) gives two fractions:\n- **Acid-soluble pool (filtrate):** Molecular weights **$18–800\\text{ Da}$** (micromolecules: amino acids, sugars, nucleotides).\n- **Acid-insoluble pool (retentate):** **Biomacromolecules** ($\\ge 10,000\\text{ Da}$: proteins, nucleic acids, polysaccharides) **PLUS Lipids** (even though lipid MW is **$< 800\\text{ Da}$**, because cell membranes break into water-insoluble vesicles!).\n- **Ash analysis:** Burning dried tissue leaves inorganic elements (Ca, Mg, etc.; Table 9.2).\n- **Primary vs Secondary Metabolites (Table 9.3):** Primary metabolites have identifiable physiological roles; secondary metabolites occur in plants, fungi, microbes (ecological importance/human welfare).",
+      "tables": [
+        {
+          "title": "Table 9.3 & 9.4: Secondary Metabolites & Cellular Composition",
+          "markdownTable": "| Category | Examples (NCERT Table 9.3) | Cell Component | % of Total Cellular Mass (Table 9.4) |\n| :--- | :--- | :--- | :--- |\n| **Pigments** | Carotenoids, Anthocyanins | **Water** | **70–90%** |\n| **Alkaloids** | Morphine, Codeine | **Proteins** | **10–15%** |\n| **Terpenoids** | Monoterpenes, Diterpenes | **Carbohydrates** | **3%** |\n| **Essential oils** | Lemon grass oil | **Lipids** | **2%** |\n| **Toxins** | Abrin, Ricin | **Nucleic acids** | **5–7%** |\n| **Lectins** | Concanavalin A | **Ions** | **1%** |\n| **Drugs** | Vinblastin, Curcumin | | |\n| **Polymeric substances** | Rubber, gums, cellulose | | |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Why Lipids Are in the Acid-Insoluble Fraction",
+          "text": "Lipids have molecular weights **not exceeding 800 Da**, yet they appear in the **acid-insoluble (macromolecular) fraction** because membrane fragments form water-insoluble vesicles during grinding.",
+          "pageRef": "NCERT Class 11, Ch. 9, p. 108–109"
+        }
+      ]
+    },
+    {
+      "id": "bio9-2",
+      "title": "2. Amino Acids, Lipids & Zwitterion (9.1, 9.4 — Fig 9.1)",
+      "content": "- **Amino Acids (Fig 9.1):** Substituted methanes with $-\\ce{NH2}$, $-\\ce{COOH}$, $-\\ce{H}$, and variable $R$-group on $\\alpha$-carbon.\n  - **Glycine** ($R = -\\ce{H}$); **Alanine** ($R = -\\ce{CH3}$); **Serine** ($R = -\\ce{CH2OH}$).\n  - **Acidic:** Glutamic acid; **Basic:** Lysine; **Neutral:** Valine; **Aromatic:** Tyrosine, Phenylalanine, Tryptophan.\n  - **Zwitterionic form:** Both $-\\ce{NH3^+}$ and $-\\ce{COO^-}$ charges simultaneously at isoelectric pH.\n- **Lipids (Fig 9.1):** Water-insoluble; fatty acids ($R-\\ce{COOH}$, 1–19 C): **Palmitic acid** (16 C incl. carboxyl C), **Arachidonic acid** (20 C incl. carboxyl C). **Glycerol** = trihydroxypropane. **Triglycerides** = 3 fatty acids esterified to glycerol (fats = higher MP, oils = lower MP like gingelly oil). **Phospholipids** (e.g., **Lecithin**) found in cell membranes.",
+      "ncertHighlights": [
+        {
+          "title": "Carbon Count in Palmitic & Arachidonic Acid",
+          "text": "**Palmitic acid** has **16 carbons** and **Arachidonic acid** has **20 carbons**, **INCLUDING** the carboxyl carbon!",
+          "pageRef": "NCERT Class 11, Ch. 9, p. 106"
+        }
+      ]
+    },
+    {
+      "id": "bio9-3",
+      "title": "3. Proteins, Polysaccharides & Nucleic Acids (9.3–9.7 — Fig 9.2–9.3, Table 9.5)",
+      "content": "- **Proteins:** Heteropolymers of amino acids linked by **peptide bonds** ($-\\ce{CONH}-$). **Collagen** = most abundant protein in animal world; **RuBisCO** = most abundant protein in the whole biosphere (Table 9.5).\n- **4 Structural Levels (Fig 9.3):**\n  1. **Primary:** Linear sequence of amino acids (left = N-terminal, right = C-terminal).\n  2. **Secondary:** Right-handed **$\\alpha$-helix** or $\\beta$-pleated sheet.\n  3. **Tertiary:** Hollow woolen ball folding (**necessary for biological activities** of proteins/enzymes).\n  4. **Quaternary:** Assembly of multiple polypeptide subunits (e.g., adult human **Haemoglobin** = 4 subunits: $2\\alpha + 2\\beta$).\n- **Polysaccharides (Fig 9.2):**\n  - **Cellulose:** Homopolymer of glucose (no complex helices, so **does NOT hold $\\ce{I2}$**).\n  - **Starch:** Plant storehouse; helical secondary structure holds $\\ce{I2}$ (blue colour).\n  - **Glycogen:** Animal storehouse (right end = **reducing end**, left end = **non-reducing end**).\n  - **Inulin:** Polymer of **fructose**.\n  - **Chitin:** Complex homopolysaccharide of **N-acetyl glucosamine** (exoskeleton of arthropods).\n- **Nucleic Acids:** Polynucleotides (nitrogenous base + pentose sugar + phosphate). **Adenine, Guanine** (purines); **Cytosine, Uracil, Thymine** (pyrimidines). **Nucleoside** = base + sugar; **Nucleotide** = nucleoside + phosphate. Linked by **3'–5' phosphodiester bond**.",
+      "ncertHighlights": [
+        {
+          "title": "RuBisCO vs Collagen & Starch vs Cellulose",
+          "text": "1. **RuBisCO** = most abundant protein in the **whole biosphere**; **Collagen** = most abundant in **animal world**.\n2. **Starch** holds $\\ce{I2}$ (blue) due to helical secondary structure; **Cellulose** lacks complex helices and does NOT hold $\\ce{I2}$.",
+          "pageRef": "NCERT Class 11, Ch. 9, p. 110–111"
+        }
+      ]
+    },
+    {
+      "id": "bio9-4",
+      "title": "4. Enzymes: Mechanism, Kinetics, Inhibition & Classification (9.8 — Fig 9.4–9.5)",
+      "content": "Almost all enzymes are proteins (**Ribozymes** = nucleic acids behaving like enzymes). Active site pockets lower **activation energy** (Fig 9.4).\n- **Factors Affecting Activity (Fig 9.5):** Optimum **temperature** & **pH**; low temp preserves enzyme temporarily inactive, high temp **denatures** protein. With increasing $[S]$, velocity rises to **$V_{\\max}$**; **$K_m$** = substrate concentration at $\\frac{1}{2} V_{\\max}$.\n- **Competitive Inhibition:** Inhibitor closely resembles substrate in molecular structure and competes for active site (e.g., **Malonate** inhibits **succinate dehydrogenase**). Used to control bacterial pathogens.\n- **6 Enzyme Classes:**\n  1. **Oxidoreductases / Dehydrogenases:** Catalyse oxidoreduction ($S\\text{ reduced} + S'\\text{ oxidised} \\to S\\text{ oxidised} + S'\\text{ reduced}$).\n  2. **Transferases:** Transfer a group $G$ (other than hydrogen): $S-G + S' \\to S + S'-G$.\n  3. **Hydrolases:** Hydrolysis of ester, ether, peptide, glycosidic, $\\ce{C-C}$, $\\ce{C-halide}$, $\\ce{P-N}$ bonds.\n  4. **Lyases:** Removal of groups by mechanisms **other than hydrolysis**, leaving **double bonds**.\n  5. **Isomerases:** Inter-conversion of optical, geometric, or positional isomers.\n  6. **Ligases:** Linking together of 2 compounds ($\\ce{C-O, C-S, C-N, P-O}$ bonds).\n- **Co-factors (bound to apoenzyme to make holoenzyme):**\n  1. **Prosthetic groups:** Organic, **tightly bound** (e.g., **Haem** in peroxidase & catalase).\n  2. **Co-enzymes:** Organic, **transient association** during catalysis; contain vitamins (e.g., **NAD, NADP** contain **niacin**).\n  3. **Metal ions:** Form coordination bonds with active site & substrate (e.g., **$\\ce{Zn^{2+}}$** for **carboxypeptidase**).",
+      "tables": [
+        {
+          "title": "Types of Enzyme Co-factors (Section 9.8.6)",
+          "markdownTable": "| Co-factor Type | Nature & Binding | Classic NCERT Example |\n| :--- | :--- | :--- |\n| **Prosthetic group** | Organic, **tightly bound** to apoenzyme | **Haem** in Peroxidase & Catalase |\n| **Co-enzyme** | Organic, **transient** association; vitamin-derived | **NAD, NADP** (contain vitamin **niacin**) |\n| **Metal ion** | Inorganic, forms coordination bonds | **$\\ce{Zn^{2+}}$** for **Carboxypeptidase** |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Lyases vs Hydrolases & Haem vs Zn2+",
+          "text": "- **Lyases** remove groups WITHOUT hydrolysis, leaving **double bonds**.\n- **Prosthetic group:** Haem (peroxidase/catalase). **Metal ion:** $\\ce{Zn^{2+}}$ (carboxypeptidase).",
+          "pageRef": "NCERT Class 11, Ch. 9, p. 117–118"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "6 Enzyme Classes",
+        "mnemonic": "O-T-H-L-I-L",
+        "breakdown": "Oxidoreductases, Transferases, Hydrolases, Lyases, Isomerases, Ligases"
+      },
+      {
+        "topic": "Aromatic Amino Acids",
+        "mnemonic": "T-T-P",
+        "breakdown": "Tyrosine, Tryptophan, Phenylalanine"
+      },
+      {
+        "topic": "Cellular Mass % (Descending)",
+        "mnemonic": "W-P-N-C-L-I",
+        "breakdown": "Water (70–90%) > Protein (10–15%) > Nucleic acid (5–7%) > Carbs (3%) > Lipid (2%) > Ions (1%)"
+      }
+    ],
+    "oneLinerRevision": [
+      "Acid-soluble pool = $18–800\\text{ Da}$; **Lipids** ($< 800\\text{ Da}$) appear in **acid-insoluble fraction** due to membrane vesicles.",
+      "**Glycine** ($R = -\\ce{H}$), **Alanine** ($R = -\\ce{CH3}$), **Serine** ($R = -\\ce{CH2OH}$).",
+      "**Palmitic acid** = 16 C; **Arachidonic acid** = 20 C (including carboxyl carbon); **Lecithin** = phospholipid.",
+      "**Concanavalin A** = lectin; **Abrin & Ricin** = toxins; **Vinblastin & Curcumin** = drugs (Table 9.3).",
+      "**RuBisCO** = most abundant protein in **biosphere**; **Collagen** = most abundant in **animal world**.",
+      "**Tertiary structure** is necessary for biological activities of proteins; **Haemoglobin** has **quaternary** ($2\\alpha + 2\\beta$).",
+      "**Inulin** = fructose polymer; **Chitin** = N-acetyl glucosamine polymer; **Cellulose** does NOT hold $\\ce{I2}$.",
+      "**Glycogen** right end = **reducing**, left end = **non-reducing**.",
+      "**Ribozymes** = catalytic nucleic acids; enzymes lower **activation energy**.",
+      "**Malonate** competitively inhibits **succinate dehydrogenase**.",
+      "**Haem** = prosthetic group (peroxidase/catalase); **NAD/NADP** = co-enzymes (niacin); **$\\ce{Zn^{2+}}$** = metal ion (carboxypeptidase)."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 9.1",
+        "title": "Diagrammatic representation of small molecular weight organic compounds in living tissues",
+        "labels": [
+          "Glucose, Ribose",
+          "Glycine, Alanine, Serine",
+          "Palmitic acid, Glycerol, Triglyceride, Lecithin",
+          "Adenine, Uracil, Adenosine, Uridine, Adenylic acid"
+        ],
+        "explanation": "Master NCERT plate of sugars, amino acids, lipids (lecithin), and nitrogen bases/nucleosides/nucleotides.",
+        "imagePath": "/figures/fig-9-1.png"
+      },
+      {
+        "figNumber": "Figure 9.2",
+        "title": "Diagrammatic representation of a portion of glycogen",
+        "labels": [
+          "α-1,4 glycosidic linkages",
+          "α-1,6 branch point",
+          "Reducing end (right)",
+          "Non-reducing end (left)"
+        ],
+        "explanation": "Shows branched animal polysaccharide glycogen.",
+        "imagePath": "/figures/fig-9-2.png"
+      },
+      {
+        "figNumber": "Figure 9.3",
+        "title": "Various levels of Protein Structure",
+        "labels": [
+          "Primary",
+          "Secondary (α-helix & β-pleated sheet)",
+          "Tertiary",
+          "Quaternary"
+        ],
+        "explanation": "Tertiary folding gives the 3D conformation essential for enzyme/protein activity.",
+        "imagePath": "/figures/fig-9-3.png"
+      },
+      {
+        "figNumber": "Figure 9.4",
+        "title": "Concept of activation energy",
+        "labels": [
+          "Transition state",
+          "Activation energy without enzyme",
+          "Activation energy with enzyme",
+          "Substrate",
+          "Product"
+        ],
+        "explanation": "Enzymes accelerate reactions by lowering the activation energy barrier.",
+        "imagePath": "/figures/fig-9-4.png"
+      },
+      {
+        "figNumber": "Figure 9.5",
+        "title": "Effect of change in: (a) pH (b) Temperature (c) Concentration of substrate on enzyme activity",
+        "labels": [
+          "Optimum pH",
+          "Optimum temperature",
+          "V_max and K_m"
+        ],
+        "explanation": "Shows bell-shaped pH/temp curves and hyperbolic Michaelis-Menten saturation curve ($K_m$ at $V_{\\max}/2$).",
+        "imagePath": "/figures/fig-9-5.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch9-pyq-1",
+      "year": 2024,
+      "topic": "Secondary Metabolites",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II (Table 9.3):\n(A) Concanavalin A — (i) Toxin\n(B) Ricin — (ii) Lectin\n(C) Vinblastin — (iii) Alkaloid\n(D) Codeine — (iv) Drug",
+      "options": [
+        "A-(ii), B-(i), C-(iv), D-(iii)",
+        "A-(i), B-(ii), C-(iv), D-(iii)",
+        "A-(ii), B-(iv), C-(i), D-(iii)",
+        "A-(iii), B-(i), C-(iv), D-(ii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Concanavalin A = lectin; Ricin = toxin; Vinblastin = drug; Codeine = alkaloid.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 108 (Table 9.3)"
+    },
+    {
+      "id": "bio-ch9-pyq-2",
+      "year": 2023,
+      "topic": "Enzyme Co-factors",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which metal ion acts as a co-factor for the proteolytic enzyme **carboxypeptidase**?",
+      "options": [
+        "$\\ce{Fe^{2+}}$",
+        "$\\ce{Zn^{2+}}$",
+        "$\\ce{Mg^{2+}}$",
+        "$\\ce{Cu^{2+}}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zinc ($\\ce{Zn^{2+}}$) is a co-factor for the proteolytic enzyme carboxypeptidase.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 118"
+    },
+    {
+      "id": "bio-ch9-pyq-3",
+      "year": 2022,
+      "topic": "Proteins",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which structure of a protein is absolutely necessary for the many **biological activities** of proteins?",
+      "options": [
+        "Primary structure",
+        "Secondary structure",
+        "Tertiary structure",
+        "Quaternary structure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tertiary structure is absolutely necessary for the many biological activities of proteins.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 112"
+    },
+    {
+      "id": "bio-ch9-pyq-4",
+      "year": 2021,
+      "topic": "Polysaccharides",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Inulin is a polymer of:",
+      "options": [
+        "Glucose",
+        "Fructose",
+        "Galactose",
+        "N-acetyl glucosamine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inulin is a polymer of fructose.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110"
+    },
+    {
+      "id": "bio-ch9-pyq-5",
+      "year": 2020,
+      "topic": "Lipids",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How many carbon atoms are present in **arachidonic acid** (including the carboxyl carbon)?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "Arachidonic acid has 20 carbon atoms including the carboxyl carbon (palmitic acid has 16).",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 106"
+    },
+    {
+      "id": "bio-ch9-pyq-6",
+      "year": 2019,
+      "topic": "Enzyme Classes",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Enzymes that catalyse removal of groups from substrates by mechanisms **other than hydrolysis** leaving **double bonds** belong to:",
+      "options": [
+        "Hydrolases",
+        "Lyases",
+        "Ligases",
+        "Transferases"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lyases remove groups without hydrolysis, leaving double bonds.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 117"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch9-q1",
+      "topic": "Abundant Proteins",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The most abundant protein in the **animal world** and in the **whole biosphere** are respectively:",
+      "options": [
+        "RuBisCO and Collagen",
+        "Collagen and RuBisCO",
+        "Haemoglobin and Insulin",
+        "Trypsin and RuBisCO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collagen is most abundant in animal world; RuBisCO is most abundant in the whole biosphere.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110 (Table 9.5)"
+    },
+    {
+      "id": "bio-ch9-q2",
+      "topic": "Amino Acids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which amino acid has $-\\ce{CH2OH}$ as its $R$-group?",
+      "options": [
+        "Glycine",
+        "Alanine",
+        "Serine",
+        "Valine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Glycine ($-\\ce{H}$), Alanine ($-\\ce{CH3}$), Serine ($-\\ce{CH2OH}$).",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 106"
+    },
+    {
+      "id": "bio-ch9-q3",
+      "topic": "Lipids in Fraction",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Why are lipids found in the acid-insoluble fraction despite having molecular weight $< 800\\text{ Da}$?",
+      "options": [
+        "They polymerise into giant chains",
+        "Membrane fragments form water-insoluble vesicles",
+        "They bind to DNA",
+        "They are soluble in trichloroacetic acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cell membranes break into vesicles that are not water soluble and stay in the acid-insoluble macromolecular fraction.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 109"
+    },
+    {
+      "id": "bio-ch9-q4",
+      "topic": "Cellular Composition",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "According to Table 9.4, what percentage of total cellular mass is made of **proteins** and **nucleic acids** respectively?",
+      "options": [
+        "70–90% and 10–15%",
+        "10–15% and 5–7%",
+        "5–7% and 10–15%",
+        "3% and 2%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Water 70–90%, Proteins 10–15%, Carbohydrates 3%, Lipids 2%, Nucleic acids 5–7%, Ions 1%.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 109 (Table 9.4)"
+    },
+    {
+      "id": "bio-ch9-q5",
+      "topic": "Chitin",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Exoskeletons of arthropods are made of a complex polysaccharide called chitin, which is a polymer of:",
+      "options": [
+        "Fructose",
+        "N-acetyl glucosamine",
+        "Glucose",
+        "Galactose"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chitin has N-acetyl glucosamine as building blocks.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 111"
+    },
+    {
+      "id": "bio-ch9-q6",
+      "topic": "Starch vs Cellulose",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Why does **cellulose** NOT give a blue colour with iodine ($\\ce{I2}$)?",
+      "options": [
+        "It is made of fructose",
+        "It does not contain complex helices and hence cannot hold $\\ce{I2}$",
+        "It is a protein",
+        "It dissolves in iodine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cellulose does not contain complex helices and hence cannot hold $\\ce{I2}$ molecules.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110"
+    },
+    {
+      "id": "bio-ch9-q7",
+      "topic": "Haemoglobin",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Adult human haemoglobin exhibits **quaternary** structure consisting of:",
+      "options": [
+        "2 subunits ($1\\alpha + 1\\beta$)",
+        "4 subunits ($2\\alpha + 2\\beta$)",
+        "3 subunits",
+        "6 subunits"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adult human haemoglobin consists of 4 subunits: two $\\alpha$-type and two $\\beta$-type.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 112"
+    },
+    {
+      "id": "bio-ch9-q8",
+      "topic": "Competitive Inhibition",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Inhibition of **succinate dehydrogenase** by **malonate** is a classic example of:",
+      "options": [
+        "Non-competitive inhibition",
+        "Competitive inhibition",
+        "Allosteric activation",
+        "Denaturation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malonate closely resembles succinate in structure and competitively inhibits succinate dehydrogenase.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 117"
+    },
+    {
+      "id": "bio-ch9-q9",
+      "topic": "Prosthetic Group",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In peroxidase and catalase (which catalyse breakdown of $\\ce{H2O2}$ to water and $\\ce{O2}$), the **prosthetic group** is:",
+      "options": [
+        "NAD",
+        "Haem",
+        "$\\ce{Zn^{2+}}$",
+        "FAD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Haem is the prosthetic group tightly bound to the apoenzyme in peroxidase and catalase.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 118"
+    },
+    {
+      "id": "bio-ch9-q10",
+      "topic": "Co-enzymes",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Co-enzymes **NAD** and **NADP** contain which vitamin?",
+      "options": [
+        "Vitamin C",
+        "Niacin",
+        "Riboflavin",
+        "Biotin"
+      ],
+      "correctIndex": 1,
+      "explanation": "NAD and NADP contain the vitamin niacin.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 118"
+    },
+    {
+      "id": "bio-ch9-q11",
+      "topic": "Ribozymes",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Nucleic acids that behave like enzymes are called:",
+      "options": [
+        "Apoenzymes",
+        "Ribozymes",
+        "Holoenzymes",
+        "Isozymes"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are some nucleic acids that behave like enzymes; these are called ribozymes.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 112"
+    },
+    {
+      "id": "bio-ch9-q12",
+      "topic": "Lecithin",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Lecithin, found in cell membranes, is a:",
+      "options": [
+        "Simple lipid",
+        "Phospholipid",
+        "Steroid",
+        "Polysaccharide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lecithin is an example of a phospholipid found in the cell membrane.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 106"
+    },
+    {
+      "id": "bio-ch9-q13",
+      "topic": "Aromatic Amino Acids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which group represents **aromatic** amino acids?",
+      "options": [
+        "Glycine, Alanine, Valine",
+        "Tyrosine, Phenylalanine, Tryptophan",
+        "Glutamic acid, Lysine, Serine",
+        "Cysteine, Methionine, Proline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tyrosine, phenylalanine, and tryptophan are aromatic amino acids.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 106"
+    },
+    {
+      "id": "bio-ch9-q14",
+      "topic": "Glycogen Ends",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In a polysaccharide chain like glycogen, the **right end** and **left end** are called respectively:",
+      "options": [
+        "Non-reducing and reducing",
+        "Reducing and non-reducing",
+        "N-terminal and C-terminal",
+        "5' and 3' ends"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a polysaccharide chain (say glycogen), the right end is called the reducing end and the left end is called the non-reducing end.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 110"
+    },
+    {
+      "id": "bio-ch9-q15",
+      "topic": "Km Definition",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In enzyme kinetics, $K_m$ is the substrate concentration at which the enzymatic reaction attains:",
+      "options": [
+        "$V_{\\max}$",
+        "$\\frac{1}{2} V_{\\max}$",
+        "$2 V_{\\max}$",
+        "Zero velocity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Km is the substrate concentration at which the reaction reaches half of its maximum velocity ($V_{\\max}/2$).",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 116"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch9-p1",
+      "level": 1,
+      "topic": "Acidic & Basic Amino Acids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following are acidic, basic, and neutral amino acids respectively?",
+      "options": [
+        "Lysine, Glutamic acid, Valine",
+        "Glutamic acid, Lysine, Valine",
+        "Valine, Lysine, Glutamic acid",
+        "Serine, Alanine, Glycine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glutamic acid (acidic), Lysine (basic), Valine (neutral).",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 106"
+    },
+    {
+      "id": "bio-ch9-p2",
+      "level": 1,
+      "topic": "Nucleoside vs Nucleotide",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Adenosine is a ______ whereas Adenylic acid is a ______:",
+      "options": [
+        "Nucleotide; nucleoside",
+        "Nucleoside; nucleotide",
+        "Nitrogen base; nucleoside",
+        "Purine; pyrimidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adenosine (sugar + adenine) = nucleoside; Adenylic acid (nucleoside + phosphate) = nucleotide.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 107"
+    },
+    {
+      "id": "bio-ch9-p3",
+      "level": 2,
+      "topic": "Protein Terminals",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In a polypeptide chain (primary structure), the first amino acid on the left and the last amino acid on the right are called respectively:",
+      "options": [
+        "C-terminal and N-terminal",
+        "N-terminal and C-terminal",
+        "5' and 3' terminals",
+        "Reducing and non-reducing ends"
+      ],
+      "correctIndex": 1,
+      "explanation": "First amino acid = N-terminal (left); last amino acid = C-terminal (right).",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 111–112"
+    },
+    {
+      "id": "bio-ch9-p4",
+      "level": 2,
+      "topic": "Temperature Effect",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "What happens to an enzyme at **low** temperature vs **high** temperature (above optimum)?",
+      "options": [
+        "Low temp denatures; high temp preserves inactive",
+        "Low temp preserves in a temporarily inactive state; high temp destroys enzymatic activity by denaturing proteins",
+        "Both irreversibly denature",
+        "Both increase activity indefinitely"
+      ],
+      "correctIndex": 1,
+      "explanation": "Low temperature preserves enzyme in temporarily inactive state; high temperature destroys activity because proteins are denatured by heat.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 116"
+    },
+    {
+      "id": "bio-ch9-p5",
+      "level": 3,
+      "topic": "Carbonic Anhydrase Rate",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Carbonic anhydrase accelerates the hydration of $\\ce{CO2}$ to $\\ce{H2CO3}$ from $200\\text{ molecules/hour}$ (uncatalysed) to:",
+      "options": [
+        "$6,000\\text{ molecules/second}$",
+        "$600,000\\text{ molecules/second}$ ($\\approx 10\\text{ million times}$)",
+        "$60\\text{ molecules/minute}$",
+        "$1,000\\text{ molecules/hour}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carbonic anhydrase speeds the reaction to 600,000 molecules formed every second—accelerating the rate by about 10 million times.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 114"
+    },
+    {
+      "id": "bio-ch9-p6",
+      "level": 3,
+      "topic": "Apoenzyme vs Holoenzyme",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "What happens to the catalytic activity of an enzyme when its **co-factor** is removed?",
+      "options": [
+        "Activity doubles",
+        "Catalytic activity is lost",
+        "Only $K_m$ changes",
+        "Activity remains unchanged"
+      ],
+      "correctIndex": 1,
+      "explanation": "Catalytic activity is lost when the co-factor is removed, showing co-factors play a crucial role in catalytic activity.",
+      "ncertRef": "NCERT Class 11, Ch. 9, p. 118"
+    }
+  ]
+}

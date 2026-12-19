@@ -1,0 +1,820 @@
+{
+  "id": "bio-morphology-of-flowering-plants",
+  "slug": "morphology-of-flowering-plants",
+  "title": "Morphology of Flowering Plants",
+  "unitNumber": 5,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": true,
+  "summary": "Root, stem, leaf (venation, compound leaves, phyllotaxy), inflorescence (racemose vs cymose), flower (symmetry, ovary position, aestivation, placentation), fruit, seed, floral formula, and Family Solanaceae.",
+  "notes": [
+    {
+      "id": "morph-1",
+      "title": "1. The Root & Regions of Root-Tip (5.1 — Fig 5.1–5.3)",
+      "content": "In most dicotyledons, direct elongation of the **radicle** forms the **primary root** (Fig 5.1). Three root systems (Fig 5.2):\n- **Tap root system:** Primary root + lateral roots (secondary, tertiary).\n  - Examples: Mustard.\n- **Fibrous root system:** In monocots, primary root is short-lived and replaced by large number of roots originating from the **base of the stem**.\n  - Examples: Wheat.\n- **Adventitious roots:** Roots arising from parts of the plant **other than the radicle**.\n  - Examples: Grass, *Monstera*, banyan tree.\n\n**Regions of the Root (Fig 5.3, apex to base):**\n1. **Root cap:** Thimble-like structure covering and protecting the tender apex.\n2. **Region of meristematic activity:** A few millimetres above root cap; very small, thin-walled cells with dense protoplasm that divide repeatedly.\n3. **Region of elongation:** Cells proximal to meristematic zone undergo rapid elongation and enlargement; responsible for **growth of root in length**.\n4. **Region of maturation:** Cells differentiate and mature; some epidermal cells form very fine, delicate thread-like **root hairs** (absorb water and minerals from soil).",
+      "tables": [
+        {
+          "title": "Comparison of Root Systems in Angiosperms",
+          "markdownTable": "| Root Type | Origin | Key Feature | Examples |\n| :--- | :--- | :--- | :--- |\n| **Tap root** | Direct elongation of radicle | Persistent primary root + lateral branches | Mustard (dicots) |\n| **Fibrous root** | Base of stem (replaces short-lived primary root) | Cluster of thin similar-sized roots | Wheat (monocots) |\n| **Adventitious root** | Parts other than radicle (stem, leaves, etc.) | Support, vegetative propagation, or anchorage | Grass, *Monstera*, Banyan tree |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Region of Elongation vs Maturation",
+          "text": "Growth of root in **length** is caused by the **region of elongation**, while **root hairs** arise from epidermal cells in the **region of maturation** (never the meristematic zone).",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 59"
+        }
+      ]
+    },
+    {
+      "id": "morph-2",
+      "title": "2. The Stem (5.2)",
+      "content": "- Develops from the **plumule** of the embryo of a germinating seed.\n- Bears **nodes** (regions where leaves are born) and **internodes** (portions between two nodes).\n- Bears **buds** (terminal or axillary); generally green when young, later woody and dark brown.\n- **Functions:** Spreading out branches bearing leaves, flowers, and fruits; conducts water, minerals, and photosynthates; some stems perform storage of food, support, protection, and vegetative propagation.",
+      "ncertHighlights": [
+        {
+          "title": "Stem vs Root Diagnostic Features",
+          "text": "Presence of **nodes and internodes**, **multicellular hair**, and **positively phototropic** nature help differentiate stems from roots (NCERT Summary).",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 69"
+        }
+      ]
+    },
+    {
+      "id": "morph-3",
+      "title": "3. The Leaf: Parts, Venation, Types & Phyllotaxy (5.3 — Fig 5.4–5.6)",
+      "content": "Lateral, generally flattened structure borne on the stem; develops at the **node** and bears a **bud in its axil** (axillary bud later develops into a branch). Originates from **shoot apical meristems** and is arranged in an **acropetal order**.\n\n**Three Main Parts (Fig 5.4a):**\n- **Leaf base:** Attaches leaf to stem; may bear two lateral small leaf-like **stipules**. In monocots, expands into a **sheath** covering the stem. In some **leguminous plants**, leaf base may become swollen, called **pulvinus**.\n- **Petiole:** Holds the blade to light; long thin flexible petioles allow leaf blades to flutter in wind (cooling leaf & bringing fresh air).\n- **Lamina (leaf blade):** Green expanded part with veins and veinlets; middle prominent vein = **midrib**. Veins provide rigidity and act as channels of transport.\n\n**Venation (Fig 5.4b–c):**\n- **Reticulate:** Veinlets form a network (generally **dicotyledons**).\n- **Parallel:** Veins run parallel to each other within a lamina (most **monocotyledons**).\n\n**Simple vs Compound Leaves (Fig 5.5):**\n- **Simple:** Lamina is entire or incisions do not touch the midrib.\n- **Compound:** Incisions reach up to the midrib breaking it into leaflets. **A bud is present in the axil of petiole in both simple and compound leaves, but NOT in the axil of leaflets.**\n  - *Pinnately compound:* Leaflets on a common axis (**rachis**, represents midrib). Examples: Neem.\n  - *Palmately compound:* Leaflets attached at a common point (tip of petiole). Examples: Silk cotton.\n\n**Phyllotaxy (Fig 5.6):** Pattern of arrangement of leaves on stem/branch:\n- **Alternate:** Single leaf arises at each node in alternate manner.\n  - Examples: China rose, mustard, sun flower.\n- **Opposite:** A pair of leaves arise at each node and lie opposite to each other.\n  - Examples: *Calotropis*, guava.\n- **Whorled:** More than two leaves arise at a node and form a whorl.\n  - Examples: *Alstonia*.",
+      "tables": [
+        {
+          "title": "Types of Phyllotaxy & Leaf Classification",
+          "markdownTable": "| Feature | Types | Key Characteristics | Examples |\n| :--- | :--- | :--- | :--- |\n| **Venation** | Reticulate | Network of veinlets | Dicotyledons |\n| **Venation** | Parallel | Parallel veins | Monocotyledons |\n| **Compound Leaf** | Pinnately compound | Leaflets on common axis (**rachis**) | Neem |\n| **Compound Leaf** | Palmately compound | Leaflets at tip of petiole | Silk cotton |\n| **Phyllotaxy** | Alternate | 1 leaf per node | China rose, Mustard, Sunflower |\n| **Phyllotaxy** | Opposite | 2 leaves per node | *Calotropis*, Guava |\n| **Phyllotaxy** | Whorled | >2 leaves per node | *Alstonia* |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Pulvinus & Axillary Bud Trap",
+          "text": "1. Swollen leaf base in some leguminous plants is **pulvinus**.\n2. An **axillary bud** is present in the axil of the **petiole** of a compound leaf, NEVER in the axil of individual **leaflets**.",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 60–61"
+        }
+      ]
+    },
+    {
+      "id": "morph-4",
+      "title": "4. The Inflorescence & The Flower (5.4–5.5 — Fig 5.7–5.10)",
+      "content": "A flower is a **modified shoot** wherein the shoot apical meristem changes to floral meristem (internodes do not elongate, axis gets condensed). Arrangement of flowers on the floral axis is **inflorescence**:\n- **Racemose (Fig 5.7):** Main axis continues to grow; flowers are borne laterally in **acropetal succession**.\n- **Cymose (Fig 5.8):** Main axis terminates in a flower (limited growth); flowers are borne in **basipetal order**.\n\n**Parts of a Flower (Fig 5.10):** 4 whorls on **thalamus/receptacle** — **Calyx** & **Corolla** (accessory organs), **Androecium** & **Gynoecium** (reproductive organs). In **lily**, calyx and corolla are not distinct and are termed **perianth**. Bisexual vs Unisexual.\n\n**Symmetry:**\n- **Actinomorphic (radial):** Divided into two equal radial halves in any radial plane passing through centre.\n  - Examples: Mustard, *Datura*, chilli.\n- **Zygomorphic (bilateral):** Divided into two similar halves only in one particular vertical plane.\n  - Examples: Pea, gulmohur, bean, *Cassia*.\n- **Asymmetric (irregular):** Cannot be divided into two similar halves by any vertical plane.\n  - Examples: Canna.\n\n**Floral Appendages:** Trimerous, tetramerous, or pentamerous. **Bracteate** (with reduced leaf at base of pedicel) vs **Ebracteate**.\n\n**Position of Ovary on Thalamus (Fig 5.9):**\n- **Hypogynous (Superior ovary):** Gynoecium at highest position; other parts below it.\n  - Examples: Mustard, china rose, brinjal.\n- **Perigynous (Half inferior ovary):** Gynoecium in centre; other parts on rim of thalamus at almost same level.\n  - Examples: Plum, rose, peach.\n- **Epigynous (Inferior ovary):** Margin of thalamus grows upward enclosing ovary completely and getting fused with it; other parts arise above ovary.\n  - Examples: Guava, cucumber, ray florets of sunflower.",
+      "tables": [
+        {
+          "title": "Flower Symmetry & Position of Ovary (Fig 5.9)",
+          "markdownTable": "| Category | Sub-type | Ovary / Plane | Examples |\n| :--- | :--- | :--- | :--- |\n| **Symmetry** | Actinomorphic ($\\oplus$) | Radial symmetry | Mustard, *Datura*, Chilli |\n| **Symmetry** | Zygomorphic ($\\%$) | Bilateral symmetry | Pea, Gulmohur, Bean, *Cassia* |\n| **Symmetry** | Asymmetric | Irregular | Canna |\n| **Ovary Position** | Hypogynous | **Superior** ($\\underline{G}$) | Mustard, China rose, Brinjal |\n| **Ovary Position** | Perigynous | **Half inferior** ($G-$) | Plum, Rose, Peach |\n| **Ovary Position** | Epigynous | **Inferior** ($\\overline{G}$) | Guava, Cucumber, Ray florets of sunflower |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Guava vs Peach vs Brinjal Ovary Trap",
+          "text": "- **Superior (Hypogynous):** Mustard, China rose, Brinjal.\n- **Half-inferior (Perigynous):** Plum, Rose, Peach.\n- **Inferior (Epigynous):** Guava, Cucumber, Ray florets of sunflower.",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 62–63"
+        }
+      ]
+    },
+    {
+      "id": "morph-5",
+      "title": "5. Parts of a Flower: Aestivation, Androecium & Placentation (5.5.1 — Fig 5.11–5.12)",
+      "content": "- **Calyx:** Outermost whorl of **sepals**; **gamosepalous** (united) or **polysepalous** (free).\n- **Corolla:** **Petals**; **gamopetalous** (united) or **polypetalous** (free).\n- **Aestivation (Fig 5.11):** Mode of arrangement of sepals or petals in floral bud:\n  1. **Valvate:** Margins just touch one another without overlapping.\n     - Examples: *Calotropis*.\n  2. **Twisted:** One margin overlaps that of the next one and so on.\n     - Examples: China rose, lady's finger, cotton.\n  3. **Imbricate:** Margins overlap one another but NOT in any particular direction.\n     - Examples: *Cassia*, gulmohur.\n  4. **Vexillary (Papilionaceous):** 5 petals — largest **standard** overlaps 2 lateral **wings**, which overlap 2 smallest anterior **keel**.\n     - Examples: Pea, bean.\n\n**Androecium (Stamens):**\n- **Epipetalous** (attached to petals, e.g., brinjal) vs **Epiphyllous** (attached to perianth, e.g., lily).\n- **Polyandrous** (free); **Monoadelphous** (1 bundle, e.g., china rose); **Diadelphous** (2 bundles, e.g., pea); **Polyadelphous** (>2 bundles, e.g., citrus).\n- Variation in filament length within a flower: *Salvia* and mustard. Sterile stamen = **staminode**.\n\n**Gynoecium & Placentation (Fig 5.12):**\n- **Apocarpous** (carpels free, e.g., lotus, rose) vs **Syncarpous** (carpels fused, e.g., mustard, tomato).\n- **Placentation (arrangement of ovules within ovary):**\n  1. **Marginal:** Placenta forms a ridge along ventral suture; ovules in two rows.\n     - Examples: Pea.\n  2. **Axile:** Placenta is axial and ovules attached in a multilocular ovary.\n     - Examples: China rose, tomato, lemon.\n  3. **Parietal:** Ovules on inner wall of ovary or peripheral part; ovary 1-chambered but becomes **2-chambered due to false septum (replum)**.\n     - Examples: Mustard, *Argemone*.\n  4. **Free central:** Ovules on central axis and septa are absent.\n     - Examples: *Dianthus*, Primrose.\n  5. **Basal:** Placenta at base of ovary and a single ovule is attached.\n     - Examples: Sunflower, marigold.",
+      "tables": [
+        {
+          "title": "Aestivation & Placentation Master Reference",
+          "markdownTable": "| Feature | Type | Diagnostic Feature | Examples |\n| :--- | :--- | :--- | :--- |\n| **Aestivation** | Valvate | Margins touch without overlapping | *Calotropis* |\n| **Aestivation** | Twisted | Regular overlap in one direction | China rose, Lady's finger, Cotton |\n| **Aestivation** | Imbricate | Overlapping without particular direction | *Cassia*, Gulmohur |\n| **Aestivation** | Vexillary | Standard → 2 Wings → 2 Keel | Pea, Bean |\n| **Placentation** | Marginal | Ridge along ventral suture | Pea |\n| **Placentation** | Axile | Axial placenta, multilocular | China rose, Tomato, Lemon |\n| **Placentation** | Parietal | Inner wall; false septum makes it 2-chambered | Mustard, *Argemone* |\n| **Placentation** | Free central | Central axis, septa absent | *Dianthus*, Primrose |\n| **Placentation** | Basal | Single ovule at base | Sunflower, Marigold |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Parietal False Septum & Apocarpous vs Syncarpous",
+          "text": "- In **parietal** placentation (*Mustard, Argemone*), an initially 1-chambered ovary becomes **2-chambered** due to formation of a **false septum**.\n- **Apocarpous:** Lotus, Rose. **Syncarpous:** Mustard, Tomato.",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 65"
+        }
+      ]
+    },
+    {
+      "id": "morph-6",
+      "title": "6. The Fruit & The Seed (5.6–5.7 — Fig 5.13–5.15)",
+      "content": "- **Fruit:** Ripened ovary after fertilisation. Formed without fertilisation = **parthenocarpic fruit**. Pericarp (dry or fleshy) differentiates into outer **epicarp**, middle **mesocarp**, inner **endocarp**.\n- **Drupe (Fig 5.13):** Develops from **monocarpellary superior ovaries** and is **one-seeded**.\n  - **Mango:** Thin epicarp, **fleshy edible mesocarp**, stony hard endocarp.\n  - **Coconut:** **Fibrous mesocarp**, stony endocarp.\n\n**Dicotyledonous Seed (Fig 5.14):**\n- Seed coat: outer **testa**, inner **tegmen**; **hilum** (scar where seed was attached to fruit); **micropyle** (small pore above hilum).\n- **Embryo:** Embryonal axis (**radicle** + **plumule**) + **two cotyledons** (store reserve food).\n- **Endospermic** (castor) vs **Non-endospermous** (bean, gram, pea; also **orchids** among monocots!).\n\n**Monocotyledonous Seed (Fig 5.15):**\n- Generally endospermic (exception: **orchids** are non-endospermic).\n- In cereals (e.g., **maize**), seed coat is membranous and generally fused with fruit wall.\n- **Aleurone layer:** Proteinaceous outer covering of endosperm separating it from embryo.\n- **Embryo:** Single large shield-shaped cotyledon (**scutellum**); short axis with **plumule** enclosed in **coleoptile** and **radicle** enclosed in **coleorhiza**.",
+      "ncertHighlights": [
+        {
+          "title": "Orchid & Mango/Coconut Traps",
+          "text": "1. Monocot seeds are generally endospermic, EXCEPT **orchids** (non-endospermic).\n2. In **coconut**, the edible part is endosperm and the **mesocarp is fibrous** (not fleshy like mango).",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 66–67"
+        }
+      ]
+    },
+    {
+      "id": "morph-7",
+      "title": "7. Semi-Technical Description & Family Solanaceae (5.8–5.9 — Fig 5.16–5.17)",
+      "content": "Floral features are summarised as a **floral diagram** (Fig 5.16) and **floral formula**. Fusion is indicated by **enclosing the figure within brackets `()`** and adhesion by a **line drawn above the symbols**.\n\n**Family Solanaceae ('Potato Family') (Fig 5.17):**\n- **Vegetative:** Mostly herbs, shrubs, rarely small trees. Stem: herbaceous, rarely woody, aerial, erect, cylindrical, branched, solid or hollow, hairy or glabrous; **underground stem in potato (*Solanum tuberosum*)**. Leaves: alternate, simple, rarely pinnately compound, exstipulate, **reticulate venation**.\n- **Inflorescence:** Solitary, axillary or cymose as in *Solanum*.\n- **Flower:** Bisexual, actinomorphic ($\\oplus$).\n- **Calyx:** 5 sepals, united, **persistent**, valvate aestivation — $K_{(5)}$.\n- **Corolla:** 5 petals, united, valvate aestivation — $C_{(5)}$.\n- **Androecium:** 5 stamens, **epipetalous** — $A_5$ (with arc connecting $C_{(5)}$ and $A_5$).\n- **Gynoecium:** Bicarpellary **obliquely placed**, syncarpous; **ovary superior**, bilocular, **placenta swollen with many ovules**, axile — $\\underline{G}_{(2)}$.\n- **Fruits:** Berry or capsule. **Seeds:** Many, **endospermous**.\n- **Floral Formula:** $\\oplus\\ \\text{bisexual}\\ K_{(5)}\\ \\widehat{C_{(5)}\\ A_5}\\ \\underline{G}_{(2)}$\n- **Economic Importance:**\n  - Examples: **Food:** Tomato, brinjal, potato; **Spice:** Chilli; **Medicine:** Belladonna, ashwagandha; **Fumigatory:** Tobacco; **Ornamentals:** *Petunia*.",
+      "tables": [
+        {
+          "title": "Standard Floral Formula Symbols (Section 5.8)",
+          "markdownTable": "| Symbol | Meaning |\n| :--- | :--- |\n| **Br** | Bracteate |\n| **K** | Calyx |\n| **C** | Corolla |\n| **P** | Perianth |\n| **A** | Androecium |\n| **G** / $\\underline{G}$ / $\\overline{G}$ | Gynoecium / Superior ovary / Inferior ovary |\n| $\\oplus$ / $\\%$ | Actinomorphic / Zygomorphic |\n| `()` | Cohesion (fusion within same whorl) |\n| Arc above symbols | Adhesion (fusion between different whorls, e.g., epipetalous) |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Solanaceae Diagnostic Features",
+          "text": "1. **Persistent calyx** ($K_{(5)}$) and **epipetalous** stamens.\n2. **Bicarpellary, obliquely placed, syncarpous, superior ovary**, bilocular with **swollen placenta** and many ovules (**axile** placentation).",
+          "pageRef": "NCERT Class 11, Ch. 5, p. 69"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Ovary Position (Hypo, Peri, Epi)",
+        "mnemonic": "MCB (Superior) | PRP (Half-Inferior) | GCS (Inferior)",
+        "breakdown": "Mustard, China rose, Brinjal | Plum, Rose, Peach | Guava, Cucumber, Sunflower ray florets"
+      },
+      {
+        "topic": "Solanaceae Economic Plants",
+        "mnemonic": "To-Br-Po (Food) | Chilli (Spice) | BA (Medicine) | Tobacco | Petunia",
+        "breakdown": "Tomato, Brinjal, Potato; Chilli; Belladonna, Ashwagandha; Tobacco; Petunia"
+      },
+      {
+        "topic": "Aestivation Types",
+        "mnemonic": "Valvate = Calotropis | Twisted = China rose, Cotton, Lady's finger | Imbricate = Cassia, Gulmohur | Vexillary = Pea, Bean",
+        "breakdown": "Exact NCERT examples for all 4 aestivation types"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Tap root** = Mustard; **Fibrous root** (from stem base) = Wheat; **Adventitious root** = Grass, *Monstera*, Banyan.",
+      "**Region of elongation** increases root length; **root hairs** arise from **region of maturation**.",
+      "**Pulvinus** = swollen leaf base in some leguminous plants; **sheathing leaf base** = monocots.",
+      "In compound leaves, a bud is present in the axil of **petiole**, NEVER in the axil of **leaflets**.",
+      "**Phyllotaxy:** Alternate (China rose, mustard, sunflower), Opposite (*Calotropis*, guava), Whorled (*Alstonia*).",
+      "**Racemose** = unlimited growth, **acropetal**; **Cymose** = limited growth (ends in flower), **basipetal**.",
+      "**Actinomorphic:** Mustard, *Datura*, chilli; **Zygomorphic:** Pea, gulmohur, bean, *Cassia*; **Asymmetric:** Canna.",
+      "**Stamens:** Epipetalous (brinjal), Epiphyllous (lily), Monoadelphous (china rose), Diadelphous (pea), Polyadelphous (citrus).",
+      "**Parietal placentation** (*Mustard, Argemone*) becomes 2-chambered due to a **false septum**.",
+      "**Drupe** (mango, coconut) develops from **monocarpellary superior ovary**; mango mesocarp is fleshy, coconut mesocarp is **fibrous**.",
+      "**Monocot seed:** **Scutellum** (shield-shaped cotyledon), **aleurone layer** (proteinaceous), **coleoptile** (plumule), **coleorhiza** (radicle).",
+      "**Solanaceae** ($\\oplus\\ K_{(5)}\\ \\widehat{C_{(5)}\\ A_5}\\ \\underline{G}_{(2)}$): Persistent calyx, epipetalous stamens, obliquely placed ovary with **swollen placenta**."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 5.1",
+        "title": "Parts of a flowering plant",
+        "labels": [
+          "Flower, Fruit, Stem, Leaf, Node, Internode, Bud",
+          "Primary root, Secondary root (Root system)"
+        ],
+        "explanation": "Distinguishes the shoot system (above ground, from plumule) and root system (from radicle).",
+        "imagePath": "/figures/fig-5-1.png"
+      },
+      {
+        "figNumber": "Figure 5.2",
+        "title": "Different types of roots: (a) Tap (b) Fibrous (c) Adventitious",
+        "labels": [
+          "(a) Tap root (Mustard)",
+          "(b) Fibrous root (Wheat)",
+          "(c) Adventitious root (Monstera/Grass)"
+        ],
+        "explanation": "Compares primary tap root, stem-base fibrous roots in monocots, and non-radicle adventitious roots.",
+        "imagePath": "/figures/fig-5-2.png"
+      },
+      {
+        "figNumber": "Figure 5.3",
+        "title": "The regions of the root-tip",
+        "labels": [
+          "Root cap",
+          "Region of meristematic activity",
+          "Region of elongation",
+          "Region of maturation",
+          "Root hairs"
+        ],
+        "explanation": "Shows the 4 zones from apex upward: protection (root cap), division (meristematic), lengthening (elongation), and absorption/differentiation (maturation + root hairs).",
+        "imagePath": "/figures/fig-5-3.png"
+      },
+      {
+        "figNumber": "Figure 5.4",
+        "title": "(a) Parts of a leaf (b) Reticulate venation (c) Parallel venation",
+        "labels": [
+          "Lamina, Petiole, Stipule, Leaf base, Axillary bud",
+          "(b) Reticulate (Dicot)",
+          "(c) Parallel (Monocot)"
+        ],
+        "explanation": "Identifies the 3 parts of a leaf + stipule and contrasts dicot reticulate venation with monocot parallel venation.",
+        "imagePath": "/figures/fig-5-4.png"
+      },
+      {
+        "figNumber": "Figure 5.5",
+        "title": "Compound leaves: (a) pinnately compound (Neem) (b) palmately compound (Silk Cotton)",
+        "labels": [
+          "(a) Neem (Rachis)",
+          "(b) Silk Cotton"
+        ],
+        "explanation": "In pinnately compound leaf (Neem), leaflets sit along the rachis; in palmately compound (Silk Cotton), leaflets attach at a single point at the petiole tip.",
+        "imagePath": "/figures/fig-5-5.png"
+      },
+      {
+        "figNumber": "Figure 5.6",
+        "title": "Different types of phyllotaxy: (a) Alternate (b) Opposite (c) Whorled",
+        "labels": [
+          "(a) China rose",
+          "(b) Guava",
+          "(c) Alstonia"
+        ],
+        "explanation": "Shows 1, 2, or >2 leaves per node in Alternate, Opposite, and Whorled arrangements.",
+        "imagePath": "/figures/fig-5-6.png"
+      },
+      {
+        "figNumber": "Figure 5.7",
+        "title": "Racemose inflorescence",
+        "labels": [
+          "Indefinite main axis growth",
+          "Acropetal floral succession"
+        ],
+        "explanation": "Older flowers are at the base and younger flowers/buds are near the continuously growing apex.",
+        "imagePath": "/figures/fig-5-7.png"
+      },
+      {
+        "figNumber": "Figure 5.8",
+        "title": "Cymose inflorescence",
+        "labels": [
+          "Terminal flower (limited growth)",
+          "Basipetal order"
+        ],
+        "explanation": "Main axis terminates in a flower; older flower is at the apex and younger ones arise below.",
+        "imagePath": "/figures/fig-5-8.png"
+      },
+      {
+        "figNumber": "Figure 5.9",
+        "title": "Position of floral parts on thalamus: (a) Hypogynous (b, c) Perigynous (d) Epigynous",
+        "labels": [
+          "(a) Hypogynous (Superior ovary)",
+          "(b, c) Perigynous (Half-inferior)",
+          "(d) Epigynous (Inferior ovary)"
+        ],
+        "explanation": "High-yield NEET diagram distinguishing superior, half-inferior, and inferior ovaries.",
+        "imagePath": "/figures/fig-5-9.png"
+      },
+      {
+        "figNumber": "Figure 5.10",
+        "title": "Parts of a flower",
+        "labels": [
+          "Calyx",
+          "Corolla",
+          "Androecium",
+          "Gynoecium",
+          "Pedicel"
+        ],
+        "explanation": "Shows the 4 floral whorls arranged on the thalamus.",
+        "imagePath": "/figures/fig-5-10.png"
+      },
+      {
+        "figNumber": "Figure 5.11",
+        "title": "Types of aestivation in corolla: (a) Valvate (b) Twisted (c) Imbricate (d) Vexillary",
+        "labels": [
+          "(a) Valvate (Calotropis)",
+          "(b) Twisted (China rose)",
+          "(c) Imbricate (Cassia)",
+          "(d) Vexillary (Pea: Standard, Wings, Keel)"
+        ],
+        "explanation": "Frequently asked NEET diagram-ID question for petal overlap patterns.",
+        "imagePath": "/figures/fig-5-11.png"
+      },
+      {
+        "figNumber": "Figure 5.12",
+        "title": "Types of placentation: (a) Marginal (b) Axile (c) Parietal (d) Free central (e) Basal",
+        "labels": [
+          "(a) Marginal (Pea)",
+          "(b) Axile (Tomato/Lemon)",
+          "(c) Parietal (Mustard)",
+          "(d) Free central (Dianthus)",
+          "(e) Basal (Sunflower)"
+        ],
+        "explanation": "Shows cross-sections of ovaries illustrating ovule attachment patterns.",
+        "imagePath": "/figures/fig-5-12.png"
+      },
+      {
+        "figNumber": "Figure 5.13",
+        "title": "Parts of a fruit: (a) Mango (b) Coconut",
+        "labels": [
+          "Epicarp",
+          "Mesocarp (fleshy in Mango, fibrous in Coconut)",
+          "Endocarp (stony)",
+          "Seed"
+        ],
+        "explanation": "Both are drupes from monocarpellary superior ovaries, differing in mesocarp texture.",
+        "imagePath": "/figures/fig-5-13.png"
+      },
+      {
+        "figNumber": "Figure 5.14",
+        "title": "Structure of dicotyledonous seed",
+        "labels": [
+          "Seed coat, Hilum, Micropyle",
+          "Cotyledon, Plumule, Radicle"
+        ],
+        "explanation": "Shows external scar (hilum), pore (micropyle), and embryo with two cotyledons.",
+        "imagePath": "/figures/fig-5-14.png"
+      },
+      {
+        "figNumber": "Figure 5.15",
+        "title": "Structure of a monocotyledonous seed",
+        "labels": [
+          "Seed coat & fruit-wall, Endosperm, Aleurone layer",
+          "Scutellum, Coleoptile, Plumule, Radicle, Coleorhiza"
+        ],
+        "explanation": "Shows the proteinaceous aleurone layer, shield-shaped scutellum, and protective sheaths (coleoptile & coleorhiza).",
+        "imagePath": "/figures/fig-5-15.png"
+      },
+      {
+        "figNumber": "Figure 5.16",
+        "title": "Floral diagram with floral formula (Brassicaceae example)",
+        "labels": [
+          "Mother axis dot",
+          "Calyx, Corolla, Androecium, Gynoecium"
+        ],
+        "explanation": "Demonstrates how floral whorls, cohesion, adhesion, and mother axis position are mapped.",
+        "imagePath": "/figures/fig-5-16.png"
+      },
+      {
+        "figNumber": "Figure 5.17",
+        "title": "Solanum nigrum (makoi) plant: (a) Flowering twig (b) Flower (c) L.S. (d) Stamens (e) Carpel (f) Floral diagram",
+        "labels": [
+          "(a) Flowering twig",
+          "(b, c) Flower & L.S.",
+          "(d) Stamens",
+          "(e) Carpel",
+          "(f) Floral diagram"
+        ],
+        "explanation": "Illustrates Family Solanaceae diagnostic traits: persistent calyx, 5 epipetalous stamens, and obliquely placed bicarpellary syncarpous ovary.",
+        "imagePath": "/figures/fig-5-17.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-morph-pyq-1",
+      "year": 2024,
+      "topic": "Ovary Position",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Epigynous flower — (i) Plum, Rose, Peach\n(B) Perigynous flower — (ii) Mustard, Brinjal\n(C) Hypogynous flower — (iii) Guava, Cucumber\n(D) Vexillary aestivation — (iv) Pea, Bean",
+      "options": [
+        "A-(iii), B-(i), C-(ii), D-(iv)",
+        "A-(i), B-(iii), C-(ii), D-(iv)",
+        "A-(iii), B-(ii), C-(i), D-(iv)",
+        "A-(ii), B-(i), C-(iii), D-(iv)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Epigynous (inferior ovary) = Guava, Cucumber; Perigynous (half-inferior) = Plum, Rose, Peach; Hypogynous (superior) = Mustard, Brinjal; Vexillary = Pea, Bean.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 62–64"
+    },
+    {
+      "id": "bio-morph-pyq-2",
+      "year": 2023,
+      "topic": "Placentation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Axile placentation is observed in:",
+      "options": [
+        "Mustard, *Argemone*",
+        "China rose, tomato, lemon",
+        "*Dianthus*, Primrose",
+        "Sunflower, marigold"
+      ],
+      "correctIndex": 1,
+      "explanation": "Axile placentation occurs in china rose, tomato, and lemon.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 65"
+    },
+    {
+      "id": "bio-morph-pyq-3",
+      "year": 2022,
+      "topic": "Aestivation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which one of the following plants shows **valvate** aestivation?",
+      "options": [
+        "China rose",
+        "*Calotropis*",
+        "*Cassia*",
+        "Pea"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valvate aestivation occurs in *Calotropis*; China rose = twisted; *Cassia* = imbricate; Pea = vexillary.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-pyq-4",
+      "year": 2021,
+      "topic": "Androecium",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Diadelphous stamens are found in:",
+      "options": [
+        "China rose",
+        "Citrus",
+        "Pea",
+        "Brinjal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stamens are monoadelphous in china rose, diadelphous in pea, and polyadelphous in citrus.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-pyq-5",
+      "year": 2020,
+      "topic": "Roots",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The roots that originate from the **base of the stem** in wheat are:",
+      "options": [
+        "Tap roots",
+        "Fibrous roots",
+        "Prop roots",
+        "Pneumatophores"
+      ],
+      "correctIndex": 1,
+      "explanation": "In monocotyledons like wheat, the primary root is short-lived and replaced by fibrous roots originating from the base of the stem.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 58"
+    },
+    {
+      "id": "bio-morph-pyq-6",
+      "year": 2019,
+      "topic": "Placentation (Parietal)",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: In parietal placentation, the ovary is one-chambered but becomes two-chambered due to the formation of the false septum.\nStatement II: Free central placentation is seen in *Dianthus* and Primrose.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are exact NCERT lines from Section 5.5.1.4.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 65"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-morph-q1",
+      "topic": "Root Regions",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which region of the root-tip is responsible for the **growth of the root in length**?",
+      "options": [
+        "Root cap",
+        "Region of meristematic activity",
+        "Region of elongation",
+        "Region of maturation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cells in the region of elongation undergo rapid elongation and enlargement, causing growth of root in length.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 59"
+    },
+    {
+      "id": "bio-morph-q2",
+      "topic": "Adventitious Roots",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Adventitious roots are found in:",
+      "options": [
+        "Mustard",
+        "Grass, *Monstera*, and banyan tree",
+        "Wheat only",
+        "Pea only"
+      ],
+      "correctIndex": 1,
+      "explanation": "In grass, *Monstera*, and banyan tree, roots arise from parts other than the radicle (adventitious roots).",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 58"
+    },
+    {
+      "id": "bio-morph-q3",
+      "topic": "Leaf Base",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In some leguminous plants, the swollen leaf base is called:",
+      "options": [
+        "Stipule",
+        "Pulvinus",
+        "Petiole",
+        "Rachis"
+      ],
+      "correctIndex": 1,
+      "explanation": "In some leguminous plants the leafbase may become swollen, which is called the pulvinus.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 60"
+    },
+    {
+      "id": "bio-morph-q4",
+      "topic": "Compound Leaves",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "A palmately compound leaf (where leaflets are attached at a common point, i.e., tip of petiole) is found in:",
+      "options": [
+        "Neem",
+        "Silk cotton",
+        "Mustard",
+        "Guava"
+      ],
+      "correctIndex": 1,
+      "explanation": "Neem has pinnately compound leaves; Silk cotton has palmately compound leaves.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 61"
+    },
+    {
+      "id": "bio-morph-q5",
+      "topic": "Phyllotaxy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Whorled phyllotaxy (more than two leaves arising at a node) is found in:",
+      "options": [
+        "*Calotropis*",
+        "Guava",
+        "*Alstonia*",
+        "China rose"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Alstonia* shows whorled phyllotaxy.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 61"
+    },
+    {
+      "id": "bio-morph-q6",
+      "topic": "Inflorescence",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In **cymose** inflorescence, the main axis terminates in a flower and flowers are borne in:",
+      "options": [
+        "Acropetal order",
+        "Basipetal order",
+        "Centripetal order",
+        "Random order"
+      ],
+      "correctIndex": 1,
+      "explanation": "In cymose inflorescence, growth is limited and flowers are borne in basipetal order.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 62"
+    },
+    {
+      "id": "bio-morph-q7",
+      "topic": "Flower Symmetry",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following flowers is **asymmetric (irregular)**?",
+      "options": [
+        "Mustard",
+        "Pea",
+        "Canna",
+        "*Datura*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Canna is asymmetric; Mustard & *Datura* are actinomorphic; Pea is zygomorphic.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 62"
+    },
+    {
+      "id": "bio-morph-q8",
+      "topic": "Perianth",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "When calyx and corolla are not distinct, as in **lily**, the whorl is termed:",
+      "options": [
+        "Staminode",
+        "Perianth",
+        "Bract",
+        "Hypanthium"
+      ],
+      "correctIndex": 1,
+      "explanation": "In lily, calyx and corolla are not distinct and are termed perianth.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 62"
+    },
+    {
+      "id": "bio-morph-q9",
+      "topic": "Stamen Length",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Variation in the length of filaments within a flower is observed in:",
+      "options": [
+        "*Salvia* and mustard",
+        "Pea and bean",
+        "China rose and cotton",
+        "Lily and brinjal"
+      ],
+      "correctIndex": 0,
+      "explanation": "There may be a variation in the length of filaments within a flower, as in *Salvia* and mustard.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-q10",
+      "topic": "Carpels",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Apocarpous gynoecium (free carpels) is found in:",
+      "options": [
+        "Mustard and tomato",
+        "Lotus and rose",
+        "Pea and bean",
+        "Brinjal and chilli"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carpels are free (apocarpous) in lotus and rose, and fused (syncarpous) in mustard and tomato.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 65"
+    },
+    {
+      "id": "bio-morph-q11",
+      "topic": "Drupe Fruit",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In coconut, the **mesocarp** is:",
+      "options": [
+        "Thin and leathery",
+        "Fleshy and edible",
+        "Fibrous",
+        "Stony hard"
+      ],
+      "correctIndex": 2,
+      "explanation": "In mango, mesocarp is fleshy edible; in coconut, mesocarp is fibrous.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 66"
+    },
+    {
+      "id": "bio-morph-q12",
+      "topic": "Monocot Seed",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The outer proteinaceous covering of endosperm that separates it from the embryo in monocot seeds is the:",
+      "options": [
+        "Scutellum",
+        "Aleurone layer",
+        "Coleoptile",
+        "Tegmen"
+      ],
+      "correctIndex": 1,
+      "explanation": "The outer covering of endosperm separates the embryo by a proteinous layer called aleurone layer.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 67"
+    },
+    {
+      "id": "bio-morph-q13",
+      "topic": "Non-endospermic Monocot",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Monocotyledonous seeds are generally endospermic, EXCEPT:",
+      "options": [
+        "Maize",
+        "Wheat",
+        "Orchids",
+        "Rice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Generally monocotyledonous seeds are endospermic but some as in orchids are non-endospermic.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 67"
+    },
+    {
+      "id": "bio-morph-q14",
+      "topic": "Solanaceae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which family is characterised by persistent calyx, epipetalous stamens, and obliquely placed bicarpellary ovary with swollen placenta?",
+      "options": [
+        "Brassicaceae",
+        "Solanaceae",
+        "Poaceae",
+        "Anacardiaceae"
+      ],
+      "correctIndex": 1,
+      "explanation": "These are the exact diagnostic floral characters of Family Solanaceae.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 69"
+    },
+    {
+      "id": "bio-morph-q15",
+      "topic": "Solanaceae Economic",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Belladonna and ashwagandha (medicinal plants) belong to which family?",
+      "options": [
+        "Solanaceae",
+        "Poaceae",
+        "Fabaceae",
+        "Liliaceae"
+      ],
+      "correctIndex": 0,
+      "explanation": "Belladonna and ashwagandha are medicinal plants of Family Solanaceae.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 69"
+    },
+    {
+      "id": "bio-morph-q16",
+      "topic": "Coleorhiza & Coleoptile",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In a monocot seed, the plumule and radicle are enclosed in sheaths called respectively:",
+      "options": [
+        "Coleorhiza and coleoptile",
+        "Coleoptile and coleorhiza",
+        "Scutellum and aleurone",
+        "Testa and tegmen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plumule is enclosed in coleoptile and radicle is enclosed in coleorhiza.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 67"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-morph-p1",
+      "level": 1,
+      "topic": "Staminode",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "A sterile stamen is known as:",
+      "options": [
+        "Epipetalous",
+        "Staminode",
+        "Syncarpous",
+        "Bract"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sterile stamen is called a staminode.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-p2",
+      "level": 1,
+      "topic": "Hilum & Micropyle",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The scar on the seed coat through which the developing seeds were attached to the fruit is called:",
+      "options": [
+        "Micropyle",
+        "Hilum",
+        "Tegmen",
+        "Scutellum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hilum is the scar on the seed coat; micropyle is the small pore above the hilum.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 66"
+    },
+    {
+      "id": "bio-morph-p3",
+      "level": 2,
+      "topic": "Epiphyllous vs Epipetalous",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Stamens attached to **petals** (as in brinjal) and attached to **perianth** (as in lily) are called respectively:",
+      "options": [
+        "Epiphyllous and epipetalous",
+        "Epipetalous and epiphyllous",
+        "Monoadelphous and diadelphous",
+        "Polyandrous and syncarpous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Attached to petals = epipetalous (brinjal); attached to perianth = epiphyllous (lily).",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-p4",
+      "level": 2,
+      "topic": "Vexillary Aestivation",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In vexillary (papilionaceous) aestivation of pea, the five petals consist of:",
+      "options": [
+        "1 large anterior keel, 2 lateral wings, 2 posterior standards",
+        "1 largest posterior standard, 2 lateral wings, 2 smallest anterior keel petals",
+        "5 equal valvate petals",
+        "5 twisted overlapping petals"
+      ],
+      "correctIndex": 1,
+      "explanation": "Largest standard overlaps 2 lateral wings, which overlap 2 smallest anterior keel petals.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 64"
+    },
+    {
+      "id": "bio-morph-p5",
+      "level": 3,
+      "topic": "Compound Leaf Bud",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "How can you distinguish a **pinnately compound leaf** (like Neem) from a branch bearing simple leaves?",
+      "options": [
+        "Leaflets have axillary buds at their base",
+        "A bud is present in the axil of the petiole, NOT in the axil of leaflets",
+        "Leaflets show parallel venation",
+        "The rachis is positively geotropic"
+      ],
+      "correctIndex": 1,
+      "explanation": "A bud is present in the axil of petiole in both simple and compound leaves, but NOT in the axil of leaflets.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 60"
+    },
+    {
+      "id": "bio-morph-p6",
+      "level": 3,
+      "topic": "Solanaceae Placentation & Fruit",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which combination accurately describes the gynoecium, fruit, and seeds of Family **Solanaceae**?",
+      "options": [
+        "Monocarpellary, inferior ovary; legume; non-endospermous",
+        "Bicarpellary obliquely placed, syncarpous, superior ovary, bilocular with swollen axile placenta; berry/capsule; many endospermous seeds",
+        "Tricarpellary, inferior ovary; drupe; single seed",
+        "Pentacarpellary, apocarpous; follicle; exalbuminous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Solanaceae has bicarpellary obliquely placed syncarpous superior ovary, bilocular, swollen placenta with many ovules (axile), berry/capsule fruit, and many endospermous seeds.",
+      "ncertRef": "NCERT Class 11, Ch. 5, p. 69"
+    }
+  ]
+}

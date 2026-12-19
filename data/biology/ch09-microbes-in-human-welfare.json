@@ -1,0 +1,18 @@
+{
+  "id": "bio-microbes",
+  "slug": "microbes-in-human-welfare",
+  "title": "Microbes in Human Welfare",
+  "unitNumber": 7,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "2-3 Qs / yr",
+  "estimatedHours": 4,
+  "hasFullContent": false,
+  "summary": "Industrial fermentation, antibiotics, bioactive molecules (cyclosporin A, statins), sewage treatment (BOD), biogas, and biofertilizers.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}

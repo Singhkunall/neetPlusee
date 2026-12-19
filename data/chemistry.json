@@ -1,0 +1,2187 @@
+{
+  "subject": "chemistry",
+  "title": "Chemistry",
+  "weightage": "25% Exam Weightage",
+  "totalQuestions": 45,
+  "totalMarks": 180,
+  "parts": [
+    {
+      "id": "physical",
+      "title": "Physical Chemistry",
+      "description": "Mole Concept, Thermodynamics, Equilibrium, Electrochemistry & Kinetics",
+      "unitsCount": 8
+    },
+    {
+      "id": "inorganic",
+      "title": "Inorganic Chemistry",
+      "description": "Periodicity, p-Block, d- & f-Block, and Coordination Compounds",
+      "unitsCount": 4
+    },
+    {
+      "id": "organic",
+      "title": "Organic Chemistry",
+      "description": "GOC, Hydrocarbons, Functional Groups, Biomolecules & Practical Chemistry",
+      "unitsCount": 8
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chem-basic-concepts",
+      "slug": "basic-concepts-of-chemistry",
+      "title": "Basic Concepts of Chemistry",
+      "unitNumber": 1,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Mole concept, stoichiometry, limiting reagent, empirical & molecular formulas, and concentration terms (Molarity, Molality).",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-atomic-structure",
+      "slug": "atomic-structure",
+      "title": "Atomic Structure",
+      "unitNumber": 2,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Bohr's model, hydrogen spectrum, de Broglie & Heisenberg uncertainty, quantum numbers, radial/angular nodes, and Aufbau principle.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-chemical-bonding",
+      "slug": "chemical-bonding",
+      "title": "Chemical Bonding & Molecular Structure",
+      "unitNumber": 3,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "VSEPR theory, hybridization, dipole moment, Fajan's rules, Molecular Orbital Theory (MOT), and hydrogen bonding.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-thermodynamics",
+      "slug": "thermodynamics",
+      "title": "Chemical Thermodynamics",
+      "unitNumber": 4,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "First law of thermodynamics, enthalpy, Hess's law, entropy, Gibbs free energy, and spontaneity criteria.",
+      "notes": [
+        {
+          "id": "thermo-1",
+          "title": "1. First Law of Thermodynamics & Sign Conventions",
+          "content": "Mathematical form: $\\Delta U = q + w$ (IUPAC convention: heat absorbed by system $q > 0$, work done **on** system $w > 0$).\n\nFor isothermal reversible expansion of $n$ moles of an ideal gas:\n$$w_{\\text{rev}} = -2.303 nRT \\log_{10}\\left(\\frac{V_2}{V_1}\\right) = -2.303 nRT \\log_{10}\\left(\\frac{P_1}{P_2}\\right)$$\nFor irreversible expansion against constant external pressure $P_{\\text{ext}}$: $w_{\\text{irrev}} = -P_{\\text{ext}}(V_2 - V_1)$.",
+          "ncertHighlights": [
+            {
+              "title": "Free Expansion in Vacuum Trap",
+              "text": "When an ideal gas expands freely into vacuum ($P_{\\text{ext}} = 0$), work done $w = 0$. For an isothermal process, $\\Delta U = 0$, hence $q = 0$ as well.",
+              "pageRef": "NCERT Class 11, Ch. 5, p. 142"
+            },
+            {
+              "title": "Enthalpy vs Internal Energy",
+              "text": "$\\Delta H = \\Delta U + \\Delta n_g RT$, where $\\Delta n_g = (\\text{moles of gaseous products}) - (\\text{moles of gaseous reactants})$. Solids and liquids are NOT counted in $\\Delta n_g$.",
+              "pageRef": "NCERT Class 11, Ch. 5, p. 145"
+            }
+          ]
+        },
+        {
+          "id": "thermo-2",
+          "title": "2. Entropy & Gibbs Free Energy (Spontaneity)",
+          "content": "Second Law: For any spontaneous process, $\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} > 0$.\n\nGibbs energy: $\\Delta G = \\Delta H - T\\Delta S$.\n- $\\Delta G < 0$: Spontaneous\n- $\\Delta G = 0$: Equilibrium\n- $\\Delta G > 0$: Non-spontaneous\n\nRelation with equilibrium constant: $\\Delta G^\\circ = -2.303 RT \\log_{10} K$.",
+          "ncertHighlights": [
+            {
+              "title": "Standard Molar Enthalpy of Formation",
+              "text": "By convention, $\\Delta_f H^\\circ$ of every element in its **reference state** (most stable form at $298\\text{ K}, 1\\text{ bar}$) is **zero** (e.g., $\\ce{C(graphite)}$, $\\ce{O2(g)}$, $\\ce{Br2(l)}$, $\\ce{S8(rhombic)}$).",
+              "pageRef": "NCERT Class 11, Ch. 5, p. 151"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "formulas": [
+          { "name": "First Law (IUPAC)", "latex": "\\Delta U = q + w", "unit": "J" },
+          { "name": "Enthalpy Relation", "latex": "\\Delta H = \\Delta U + \\Delta n_g RT", "unit": "J/mol" },
+          { "name": "Gibbs-Helmholtz Eq.", "latex": "\\Delta G = \\Delta H - T\\Delta S", "unit": "J/mol" },
+          { "name": "Equilibrium Constant", "latex": "\\Delta G^\\circ = -2.303 RT \\log K", "unit": "J/mol" },
+          { "name": "Entropy of Phase Change", "latex": "\\Delta S = \\frac{\\Delta H_{\\text{trans}}}{T_{\\text{trans}}}", "unit": "J/(K·mol)" }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-thermo-pyq-1",
+          "year": 2024,
+          "topic": "First Law & Work",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "In which of the following reactions is $\\Delta H = \\Delta U$?",
+          "options": [
+            "$\\ce{N2(g) + 3H2(g) -> 2NH3(g)}$",
+            "$\\ce{PCl5(g) -> PCl3(g) + Cl2(g)}$",
+            "$\\ce{H2(g) + I2(g) -> 2HI(g)}$",
+            "$\\ce{2SO2(g) + O2(g) -> 2SO3(g)}$"
+          ],
+          "correctIndex": 2,
+          "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$. For $\\ce{H2(g) + I2(g) -> 2HI(g)}$, $\\Delta n_g = 2 - (1 + 1) = 0$, so $\\Delta H = \\Delta U$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 145"
+        },
+        {
+          "id": "chem-thermo-pyq-2",
+          "year": 2023,
+          "topic": "Spontaneity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "For a reaction to be spontaneous at all temperatures, the signs of $\\Delta H$ and $\\Delta S$ must be:",
+          "options": [
+            "$\\Delta H < 0$ and $\\Delta S < 0$",
+            "$\\Delta H > 0$ and $\\Delta S > 0$",
+            "$\\Delta H < 0$ and $\\Delta S > 0$",
+            "$\\Delta H > 0$ and $\\Delta S < 0$"
+          ],
+          "correctIndex": 2,
+          "explanation": "$\\Delta G = \\Delta H - T\\Delta S$. When $\\Delta H < 0$ and $\\Delta S > 0$, both $\\Delta H$ and $-T\\Delta S$ are negative, ensuring $\\Delta G < 0$ at all $T$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 162"
+        },
+        {
+          "id": "chem-thermo-pyq-3",
+          "year": 2022,
+          "topic": "Isothermal Expansion",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The work done during isothermal reversible expansion of 2 moles of an ideal gas from $10\\text{ L}$ to $100\\text{ L}$ at $300\\text{ K}$ is ($R = 8.314\\text{ J/K mol}$):",
+          "options": ["$-11.49\\text{ kJ}$", "$-5.74\\text{ kJ}$", "$+11.49\\text{ kJ}$", "$-22.98\\text{ kJ}$"],
+          "correctIndex": 0,
+          "explanation": "$w = -2.303 nRT \\log_{10}(V_2/V_1) = -2.303 \\times 2 \\times 8.314 \\times 300 \\times \\log_{10}(100/10) = -11488\\text{ J} \\approx -11.49\\text{ kJ}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 142"
+        },
+        {
+          "id": "chem-thermo-pyq-4",
+          "year": 2021,
+          "topic": "Intensive vs Extensive",
+          "difficulty": "Easy",
+          "format": "Statement I & II",
+          "question": "Statement I: Enthalpy and entropy are extensive properties.\nStatement II: Molar heat capacity is an intensive property.",
+          "options": [
+            "Both Statement I and Statement II are correct",
+            "Both Statement I and Statement II are incorrect",
+            "Statement I is correct but Statement II is incorrect",
+            "Statement I is incorrect but Statement II is correct"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enthalpy ($H$) and entropy ($S$) depend on the amount of matter (extensive). Ratio of extensive property to moles (molar heat capacity) is independent of mass (intensive).",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 146"
+        },
+        {
+          "id": "chem-thermo-pyq-5",
+          "year": 2019,
+          "topic": "Equilibrium & Gibbs Energy",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "If the equilibrium constant for a reaction is $10$, what will be the value of $\\Delta G^\\circ$ at $300\\text{ K}$? ($R = 8.314\\text{ J K}^{-1}\\text{mol}^{-1}$)",
+          "options": ["$-5.744\\text{ kJ/mol}$", "$-57.44\\text{ kJ/mol}$", "$+5.744\\text{ kJ/mol}$", "$-2.494\\text{ kJ/mol}$"],
+          "correctIndex": 0,
+          "explanation": "$\\Delta G^\\circ = -2.303 RT \\log_{10} K = -2.303 \\times 8.314 \\times 300 \\times \\log_{10}(10) = -5744\\text{ J/mol} = -5.744\\text{ kJ/mol}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 163"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-thermo-q1",
+          "topic": "First Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A system absorbs $500\\text{ J}$ of heat and does $200\\text{ J}$ of work on the surroundings. What is $\\Delta U$?",
+          "options": ["$+300\\text{ J}$", "$+700\\text{ J}$", "$-300\\text{ J}$", "$-700\\text{ J}$"],
+          "correctIndex": 0,
+          "explanation": "$q = +500\\text{ J}$, $w = -200\\text{ J}$ (work done by system). $\\Delta U = q + w = 500 - 200 = +300\\text{ J}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 140"
+        },
+        {
+          "id": "chem-thermo-q2",
+          "topic": "Bond Enthalpy",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The enthalpy of reaction using bond enthalpies is given by:",
+          "options": [
+            "$\\sum \\text{BE}(\\text{products}) - \\sum \\text{BE}(\\text{reactants})$",
+            "$\\sum \\text{BE}(\\text{reactants}) - \\sum \\text{BE}(\\text{products})$",
+            "$\\sum \\text{BE}(\\text{reactants}) + \\sum \\text{BE}(\\text{products})$",
+            "Half the sum of bond enthalpies"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\Delta_r H^\\circ = \\sum \\text{Bond Enthalpy(reactants)} - \\sum \\text{Bond Enthalpy(products)}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 155"
+        },
+        {
+          "id": "chem-thermo-q3",
+          "topic": "Entropy",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "In which process does entropy decrease?",
+          "options": [
+            "Melting of ice",
+            "Crystallization of sucrose from solution",
+            "Vaporization of water",
+            "Decomposition of $\\ce{CaCO3(s)}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "Crystallization orders dissolved solute molecules into a rigid crystal lattice, decreasing randomness ($\\Delta S < 0$).",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 159"
+        },
+        {
+          "id": "chem-thermo-q4",
+          "topic": "Adiabatic Process",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "For an adiabatic process, which condition is always true?",
+          "options": ["$\\Delta T = 0$", "$\\Delta U = 0$", "$q = 0$", "$w = 0$"],
+          "correctIndex": 2,
+          "explanation": "By definition, no heat enters or leaves the system in an adiabatic process ($q = 0$).",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 140"
+        },
+        {
+          "id": "chem-thermo-q5",
+          "topic": "Heat Capacity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The relationship between $C_p$ and $C_v$ for 1 mole of an ideal gas is:",
+          "options": ["$C_p + C_v = R$", "$C_p - C_v = R$", "$C_v - C_p = R$", "$C_p / C_v = R$"],
+          "correctIndex": 1,
+          "explanation": "Mayer's relation: $C_p - C_v = R$ for 1 mole of an ideal gas.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 147"
+        },
+        {
+          "id": "chem-thermo-q6",
+          "topic": "Enthalpy of Combustion",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The enthalpy of combustion of methane, graphite and dihydrogen at $298\\text{ K}$ are $-890.3$, $-393.5$, and $-285.8\\text{ kJ mol}^{-1}$ respectively. Enthalpy of formation of $\\ce{CH4(g)}$ will be:",
+          "options": ["$-74.8\\text{ kJ mol}^{-1}$", "$-52.27\\text{ kJ mol}^{-1}$", "$+74.8\\text{ kJ mol}^{-1}$", "$+52.26\\text{ kJ mol}^{-1}$"],
+          "correctIndex": 0,
+          "explanation": "$\\ce{C + 2H2 -> CH4}$. $\\Delta_f H = \\Delta_c H(\\text{C}) + 2\\Delta_c H(\\text{H}_2) - \\Delta_c H(\\text{CH}_4) = -393.5 + 2(-285.8) - (-890.3) = -74.8\\text{ kJ mol}^{-1}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 152"
+        },
+        {
+          "id": "chem-thermo-q7",
+          "topic": "Third Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "According to the Third Law of Thermodynamics, the entropy of a perfectly crystalline substance approaches zero at:",
+          "options": ["$273\\text{ K}$", "$0\\text{ K}$", "$298\\text{ K}$", "$100\\text{ K}$"],
+          "correctIndex": 1,
+          "explanation": "At absolute zero ($0\\text{ K}$), a perfect crystal has only one microstate, so $S = 0$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 163"
+        },
+        {
+          "id": "chem-thermo-q8",
+          "topic": "Hess's Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Hess's law of constant heat summation is a direct consequence of:",
+          "options": [
+            "Second law of thermodynamics",
+            "Enthalpy being a state function",
+            "Entropy being a path function",
+            "Ideal gas law"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because enthalpy $H$ is a state function, $\\Delta H$ depends only on initial and final states, independent of the pathway.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 151"
+        },
+        {
+          "id": "chem-thermo-q9",
+          "topic": "Entropy of Vaporization",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "If $\\Delta H_{\\text{vap}}$ of water at $373\\text{ K}$ is $40.66\\text{ kJ mol}^{-1}$, what is $\\Delta S_{\\text{vap}}$?",
+          "options": ["$109\\text{ J K}^{-1}\\text{mol}^{-1}$", "$40.66\\text{ J K}^{-1}\\text{mol}^{-1}$", "$151\\text{ J K}^{-1}\\text{mol}^{-1}$", "$85\\text{ J K}^{-1}\\text{mol}^{-1}$"],
+          "correctIndex": 0,
+          "explanation": "$\\Delta S_{\\text{vap}} = \\frac{\\Delta H_{\\text{vap}}}{T_b} = \\frac{40660}{373} \\approx 109\\text{ J K}^{-1}\\text{mol}^{-1}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 160"
+        },
+        {
+          "id": "chem-thermo-q10",
+          "topic": "Standard Enthalpy",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following has $\\Delta_f H^\\circ \\ne 0$ at $298\\text{ K}$ and $1\\text{ bar}$?",
+          "options": ["$\\ce{O2(g)}$", "$\\ce{C(diamond)}$", "$\\ce{N2(g)}$", "$\\ce{Br2(l)}$"],
+          "correctIndex": 1,
+          "explanation": "The reference state of carbon is **graphite**, not diamond. Thus $\\Delta_f H^\\circ(\\text{diamond}) \\ne 0$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 151"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-thermo-p1",
+          "level": 1,
+          "topic": "State Functions",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following is NOT a state function?",
+          "options": ["Internal energy ($U$)", "Enthalpy ($H$)", "Work ($w$)", "Entropy ($S$)"],
+          "correctIndex": 2,
+          "explanation": "Heat ($q$) and work ($w$) are path functions; $U, H, S, G$ are state functions.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 139"
+        },
+        {
+          "id": "chem-thermo-p2",
+          "level": 1,
+          "topic": "Combustion",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Enthalpy of combustion is always:",
+          "options": ["Positive", "Negative", "Zero", "Either positive or negative"],
+          "correctIndex": 1,
+          "explanation": "Combustion reactions release heat, so $\\Delta_c H < 0$ (exothermic).",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 152"
+        },
+        {
+          "id": "chem-thermo-p3",
+          "level": 2,
+          "topic": "Enthalpy & Internal Energy",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "For the reaction $\\ce{2A(g) + B(g) -> 2D(g)}$, $\\Delta U^\\circ = -10.5\\text{ kJ}$ and $\\Delta S^\\circ = -44.1\\text{ J/K}$ at $298\\text{ K}$. Calculate $\\Delta G^\\circ$ ($R = 8.314\\text{ J/K mol}$).",
+          "options": ["$+0.16\\text{ kJ}$", "$-0.16\\text{ kJ}$", "$-2.48\\text{ kJ}$", "$+2.48\\text{ kJ}$"],
+          "correctIndex": 0,
+          "explanation": "$\\Delta n_g = 2 - 3 = -1$. $\\Delta H^\\circ = -10.5 + (-1)(8.314\\times 10^{-3})(298) = -12.98\\text{ kJ}$. $\\Delta G^\\circ = -12.98 - 298(-0.0441) = -12.98 + 13.14 = +0.16\\text{ kJ}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 165"
+        },
+        {
+          "id": "chem-thermo-p4",
+          "level": 2,
+          "topic": "Neutralization",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The enthalpy of neutralization of a strong acid with a strong base is $-57.1\\text{ kJ/mol}$. If $\\ce{CH3COOH}$ is neutralized with $\\ce{NaOH}$, the heat released is less than $57.1\\text{ kJ/mol}$ because:",
+          "options": [
+            "$\\ce{NaOH}$ is a weak base",
+            "Part of heat is used in ionizing weak acid $\\ce{CH3COOH}$",
+            "Reaction is endothermic",
+            "Salt precipitates out"
+          ],
+          "correctIndex": 1,
+          "explanation": "Weak acids like $\\ce{CH3COOH}$ are partially ionized; some heat is absorbed to complete their ionization.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 154"
+        },
+        {
+          "id": "chem-thermo-p5",
+          "level": 3,
+          "topic": "Gibbs Energy & Temperature",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "For a reaction $\\ce{2X(s) + Y(g) -> 2Z(g)}$, $\\Delta H = +160\\text{ kJ}$ and $\\Delta S = +400\\text{ J/K}$. Above what minimum temperature does the reaction become spontaneous?",
+          "options": ["$200\\text{ K}$", "$300\\text{ K}$", "$400\\text{ K}$", "$500\\text{ K}$"],
+          "correctIndex": 2,
+          "explanation": "At equilibrium $\\Delta G = 0 \\Rightarrow T = \\frac{\\Delta H}{\\Delta S} = \\frac{160000}{400} = 400\\text{ K}$. Since $\\Delta H > 0, \\Delta S > 0$, it is spontaneous above $400\\text{ K}$.",
+          "ncertRef": "NCERT Class 11, Ch. 5, p. 162"
+        }
+      ]
+    },
+    {
+      "id": "chem-solutions",
+      "slug": "solutions",
+      "title": "Solutions",
+      "unitNumber": 5,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Raoult's law, Henry's law, ideal & non-ideal solutions, azeotropes, colligative properties, and van't Hoff factor.",
+      "notes": [
+        {
+          "id": "sol-1",
+          "title": "1. Henry's Law & Raoult's Law",
+          "content": "**Henry's Law:** $p = K_H x$. Higher $K_H$ means **lower** solubility of the gas in liquid at the same pressure. $K_H$ increases with temperature, which is why aquatic species are more comfortable in cold water.\n\n**Raoult's Law:** $p_1 = p_1^\\circ x_1$, $p_2 = p_2^\\circ x_2$, $p_{\\text{total}} = p_1^\\circ + (p_2^\\circ - p_1^\\circ)x_2$.",
+          "ncertHighlights": [
+            {
+              "title": "Positive vs Negative Deviation & Azeotropes",
+              "text": "**Positive deviation** ($\\Delta H_{\\text{mix}} > 0, \\Delta V_{\\text{mix}} > 0$, e.g., Ethanol + Acetone) forms **minimum boiling azeotropes**. **Negative deviation** ($\\Delta H_{\\text{mix}} < 0, \\Delta V_{\\text{mix}} < 0$, e.g., Chloroform + Acetone, $\\ce{HNO3 + H2O}$) forms **maximum boiling azeotropes**.",
+              "pageRef": "NCERT Class 12, Ch. 1, p. 13"
+            }
+          ]
+        },
+        {
+          "id": "sol-2",
+          "title": "2. Colligative Properties & van't Hoff Factor ($i$)",
+          "content": "Colligative properties depend only on the **number of solute particles**:\n1. Relative lowering of vapour pressure: $\\frac{p_1^\\circ - p_1}{p_1^\\circ} = i x_2$\n2. Elevation in boiling point: $\\Delta T_b = i K_b m$\n3. Depression in freezing point: $\\Delta T_f = i K_f m$\n4. Osmotic pressure: $\\Pi = i C R T$",
+          "ncertHighlights": [
+            {
+              "title": "Osmotic Pressure for Biomolecules",
+              "text": "Osmotic pressure ($\\Pi$) is the preferred colligative property for determining molar mass of **proteins and polymers** because it is measured at room temperature and has large magnitude even for dilute solutions.",
+              "pageRef": "NCERT Class 12, Ch. 1, p. 22"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "formulas": [
+          { "name": "Henry's Law", "latex": "p = K_H x", "unit": "bar" },
+          { "name": "Boiling Point Elevation", "latex": "\\Delta T_b = i K_b m", "unit": "K" },
+          { "name": "Freezing Point Depression", "latex": "\\Delta T_f = i K_f m", "unit": "K" },
+          { "name": "Osmotic Pressure", "latex": "\\Pi = i C R T", "unit": "atm or bar" },
+          { "name": "van't Hoff Factor (Dissociation)", "latex": "i = 1 + (n - 1)\\alpha", "note": "n = ions per formula unit" }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-sol-pyq-1",
+          "year": 2024,
+          "topic": "Henry's Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "If $K_H$ values for four gases $A, B, C, D$ in water at $298\\text{ K}$ are $40.3, 1.67, 1.83 \\times 10^{-5}$ and $0.413\\text{ kbar}$ respectively, which gas has the highest solubility?",
+          "options": ["$A$", "$B$", "$C$", "$D$"],
+          "correctIndex": 2,
+          "explanation": "According to Henry's law ($p = K_H x$), solubility $x \\propto 1/K_H$. Gas $C$ has the lowest $K_H$ ($1.83 \\times 10^{-5}$), so it has the highest solubility.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 7"
+        },
+        {
+          "id": "chem-sol-pyq-2",
+          "year": 2023,
+          "topic": "Non-Ideal Solutions",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following mixtures forms a maximum boiling azeotrope?",
+          "options": [
+            "Ethanol + Water",
+            "Acetone + Carbon disulphide",
+            "Nitric acid + Water",
+            "n-Hexane + n-Heptane"
+          ],
+          "correctIndex": 2,
+          "explanation": "$\\ce{HNO3 + H2O}$ shows strong negative deviation from Raoult's law due to H-bonding/ion formation, forming a maximum boiling azeotrope ($68\\%\\ \\ce{HNO3}$).",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 14"
+        },
+        {
+          "id": "chem-sol-pyq-3",
+          "year": 2022,
+          "topic": "van't Hoff Factor",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which of the following $0.1\\text{ M}$ aqueous solutions will have the highest boiling point?",
+          "options": ["$\\ce{NaCl}$", "$\\ce{MgSO4}$", "$\\ce{K2SO4}$", "Glucose"],
+          "correctIndex": 2,
+          "explanation": "$\\Delta T_b \\propto i$. Assuming complete dissociation: Glucose ($i=1$), $\\ce{NaCl}$ ($i=2$), $\\ce{MgSO4}$ ($i=2$), $\\ce{K2SO4}$ ($i=3$). Thus $\\ce{K2SO4}$ has the highest boiling point.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 25"
+        },
+        {
+          "id": "chem-sol-pyq-4",
+          "year": 2020,
+          "topic": "Osmotic Pressure",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Isotonic solutions have the same:",
+          "options": [
+            "Density",
+            "Molarity (at same temperature for non-electrolytes)",
+            "Normality",
+            "Boiling point only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Isotonic solutions have equal osmotic pressure ($\\Pi = CRT$). At constant $T$, non-electrolytes with equal $\\Pi$ have equal molarity $C$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 22"
+        },
+        {
+          "id": "chem-sol-pyq-5",
+          "year": 2019,
+          "topic": "Freezing Point Depression",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The freezing point depression constant ($K_f$) of benzene is $5.12\\text{ K kg mol}^{-1}$. The freezing point depression for a $0.078\\text{ m}$ solution of a non-electrolyte in benzene is:",
+          "options": ["$0.40\\text{ K}$", "$0.60\\text{ K}$", "$0.20\\text{ K}$", "$0.80\\text{ K}$"],
+          "correctIndex": 0,
+          "explanation": "$\\Delta T_f = K_f m = 5.12 \\times 0.078 = 0.399\\text{ K} \\approx 0.40\\text{ K}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 19"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-sol-q1",
+          "topic": "Concentration Terms",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which concentration term is independent of temperature?",
+          "options": ["Molarity", "Normality", "Molality", "Formality"],
+          "correctIndex": 2,
+          "explanation": "Molality ($m$) depends only on mass of solvent, which does not change with temperature.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 5"
+        },
+        {
+          "id": "chem-sol-q2",
+          "topic": "van't Hoff Factor",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Benzoic acid dimerizes in benzene. If degree of association is $80\\%$, what is the van't Hoff factor $i$?",
+          "options": ["$0.6$", "$0.8$", "$1.4$", "$0.2$"],
+          "correctIndex": 0,
+          "explanation": "For dimerization ($n = 2$): $i = 1 - \\alpha(1 - 1/n) = 1 - 0.8(1 - 0.5) = 1 - 0.4 = 0.6$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 25"
+        },
+        {
+          "id": "chem-sol-q3",
+          "topic": "Ideal Solutions",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "For an ideal solution, which of the following is true?",
+          "options": [
+            "$\\Delta H_{\\text{mix}} = 0, \\Delta S_{\\text{mix}} = 0$",
+            "$\\Delta H_{\\text{mix}} = 0, \\Delta V_{\\text{mix}} = 0$",
+            "$\\Delta G_{\\text{mix}} = 0, \\Delta V_{\\text{mix}} = 0$",
+            "$\\Delta H_{\\text{mix}} > 0, \\Delta V_{\\text{mix}} = 0$"
+          ],
+          "correctIndex": 1,
+          "explanation": "For an ideal solution, $\\Delta H_{\\text{mix}} = 0$ and $\\Delta V_{\\text{mix}} = 0$, while $\\Delta S_{\\text{mix}} > 0$ and $\\Delta G_{\\text{mix}} < 0$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 12"
+        },
+        {
+          "id": "chem-sol-q4",
+          "topic": "Blood Cells",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Red blood cells (RBCs) placed in $0.9\\%\\ (\\text{w/v})\\ \\ce{NaCl}$ solution will:",
+          "options": ["Swell and burst", "Shrink (plasmolysis)", "Remain unchanged", "Dissolve"],
+          "correctIndex": 2,
+          "explanation": "$0.9\\%\\ (\\text{w/v})\\ \\ce{NaCl}$ (normal saline) is isotonic with fluid inside RBCs.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 22"
+        },
+        {
+          "id": "chem-sol-q5",
+          "topic": "Raoult's Law",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Vapour pressure of pure liquids $A$ and $B$ are $450$ and $700\\text{ mm Hg}$ respectively at $350\\text{ K}$. Total vapour pressure of an equimolar mixture is:",
+          "options": ["$575\\text{ mm Hg}$", "$550\\text{ mm Hg}$", "$600\\text{ mm Hg}$", "$1150\\text{ mm Hg}$"],
+          "correctIndex": 0,
+          "explanation": "$x_A = x_B = 0.5$. $P_{\\text{total}} = 0.5(450) + 0.5(700) = 225 + 350 = 575\\text{ mm Hg}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 10"
+        },
+        {
+          "id": "chem-sol-q6",
+          "topic": "Reverse Osmosis",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Reverse osmosis occurs when external pressure applied on the solution side is:",
+          "options": [
+            "Less than osmotic pressure",
+            "Equal to osmotic pressure",
+            "Greater than osmotic pressure",
+            "Zero"
+          ],
+          "correctIndex": 2,
+          "explanation": "When $P_{\\text{ext}} > \\Pi$, pure solvent flows out of the solution through the semipermeable membrane.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 23"
+        },
+        {
+          "id": "chem-sol-q7",
+          "topic": "Molarity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "What is the molarity of a solution containing $4\\text{ g}$ of $\\ce{NaOH}$ in $250\\text{ mL}$ of solution?",
+          "options": ["$0.2\\text{ M}$", "$0.4\\text{ M}$", "$0.8\\text{ M}$", "$1.0\\text{ M}$"],
+          "correctIndex": 1,
+          "explanation": "$M = \\frac{4 / 40}{0.25} = \\frac{0.1}{0.25} = 0.4\\text{ M}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 4"
+        },
+        {
+          "id": "chem-sol-q8",
+          "topic": "Negative Deviation",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A mixture of chloroform and acetone shows negative deviation from Raoult's law because:",
+          "options": [
+            "They form a hydrogen bond between them",
+            "They are immiscible",
+            "Their molar masses are different",
+            "Acetone dimerizes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chloroform ($\\ce{CHCl3}$) forms a hydrogen bond with the carbonyl oxygen of acetone ($\\ce{CH3COCH3}$), reducing escaping tendency.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 13"
+        },
+        {
+          "id": "chem-sol-q9",
+          "topic": "Freezing Point",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Ethylene glycol is added to car radiators in winter because it:",
+          "options": [
+            "Increases freezing point of water",
+            "Lowers freezing point of water",
+            "Increases vapour pressure",
+            "Acts as a catalyst"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adding a non-volatile solute depresses the freezing point ($\\Delta T_f = K_f m$), acting as an antifreeze.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 19"
+        },
+        {
+          "id": "chem-sol-q10",
+          "topic": "Ebullioscopic Constant",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The unit of ebullioscopic constant $K_b$ is:",
+          "options": ["$\\text{K kg mol}^{-1}$", "$\\text{K mol kg}^{-1}$", "$\\text{K kg}^{-1}\\text{mol}^{-1}$", "$\\text{J K}^{-1}\\text{mol}^{-1}$"],
+          "correctIndex": 0,
+          "explanation": "$K_b = \\frac{\\Delta T_b}{m}$, so unit is $\\text{K} / (\\text{mol kg}^{-1}) = \\text{K kg mol}^{-1}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 17"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-sol-p1",
+          "level": 1,
+          "topic": "Mole Fraction",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The sum of mole fractions of all components in a solution is always equal to:",
+          "options": ["$0$", "$1$", "$100$", "Depends on temperature"],
+          "correctIndex": 1,
+          "explanation": "$\\sum x_i = 1$ always.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 4"
+        },
+        {
+          "id": "chem-sol-p2",
+          "level": 1,
+          "topic": "Scuba Divers",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "To avoid 'bends' (painful nitrogen bubbles), scuba divers' tanks are diluted with:",
+          "options": ["Argon", "Helium", "Neon", "Carbon dioxide"],
+          "correctIndex": 1,
+          "explanation": "Helium ($11.7\\%\\ \\ce{He}, 56.2\\%\\ \\ce{N2}, 32.1\\%\\ \\ce{O2}$) has very low solubility in blood.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 8"
+        },
+        {
+          "id": "chem-sol-p3",
+          "level": 2,
+          "topic": "van't Hoff Factor",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "What is the van't Hoff factor $i$ for $0.1\\text{ M}$ $\\ce{Ba(NO3)2}$ if it is $80\\%$ dissociated?",
+          "options": ["$2.6$", "$2.8$", "$1.8$", "$3.0$"],
+          "correctIndex": 0,
+          "explanation": "$n = 3$ ions ($\\ce{Ba^{2+}} + 2\\ce{NO3^-}$). $i = 1 + (3 - 1)(0.8) = 1 + 1.6 = 2.6$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 25"
+        },
+        {
+          "id": "chem-sol-p4",
+          "level": 2,
+          "topic": "Relative Lowering of VP",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Vapour pressure of pure water at $298\\text{ K}$ is $23.8\\text{ mm Hg}$. $50\\text{ g}$ of urea ($\\text{MM} = 60$) is dissolved in $850\\text{ g}$ of water. The lowering of vapour pressure is approximately:",
+          "options": ["$0.41\\text{ mm Hg}$", "$0.82\\text{ mm Hg}$", "$1.20\\text{ mm Hg}$", "$0.20\\text{ mm Hg}$"],
+          "correctIndex": 0,
+          "explanation": "$n_2 = 50/60 = 0.833$, $n_1 = 850/18 = 47.22$. $\\Delta p \\approx p^\\circ \\frac{n_2}{n_1} = 23.8 \\times \\frac{0.833}{47.22} \\approx 0.42\\text{ mm Hg}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 16"
+        },
+        {
+          "id": "chem-sol-p5",
+          "level": 3,
+          "topic": "Vapour Phase Composition",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "An ideal solution has equal moles of $A$ ($p_A^\\circ = 200\\text{ torr}$) and $B$ ($p_B^\\circ = 400\\text{ torr}$). The mole fraction of $A$ in the **vapour** phase is:",
+          "options": ["$0.50$", "$0.33$", "$0.67$", "$0.25$"],
+          "correctIndex": 1,
+          "explanation": "$p_A = 0.5(200) = 100$, $p_B = 0.5(400) = 200$, $P_{\\text{total}} = 300$. $y_A = p_A / P_{\\text{total}} = 100/300 = 0.33$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 11"
+        }
+      ]
+    },
+    {
+      "id": "chem-equilibrium",
+      "slug": "equilibrium",
+      "title": "Equilibrium",
+      "unitNumber": 6,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Kp & Kc, Le Chatelier's principle, ionic equilibrium, pH of acids/bases, buffer solutions, and solubility product (Ksp).",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-redox-electrochemistry",
+      "slug": "redox-and-electrochemistry",
+      "title": "Redox & Electrochemistry",
+      "unitNumber": 7,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Oxidation numbers, galvanic cells, Nernst equation, conductance, Kohlrausch's law, Faraday's laws of electrolysis, and batteries.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-chemical-kinetics",
+      "slug": "chemical-kinetics",
+      "title": "Chemical Kinetics",
+      "unitNumber": 8,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Rate law, order & molecularity, zero & first-order integrated rate equations, half-life, and Arrhenius equation.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-periodicity",
+      "slug": "periodicity",
+      "title": "Classification of Elements & Periodicity",
+      "unitNumber": 9,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": true,
+      "summary": "Modern periodic law, IUPAC nomenclature (Z > 100), atomic/ionic radii, ionization enthalpy, electron gain enthalpy, and electronegativity trends.",
+      "notes": [
+        {
+          "id": "per-1",
+          "title": "1. Periodic Trends & Key Exceptions",
+          "content": "- **Atomic Radius:** Decreases across a period, increases down a group.\n- **Isoelectronic Species:** Higher nuclear charge ($Z$) $\\Rightarrow$ smaller radius: $\\ce{N^{3-} > O^{2-} > F^- > Na^+ > Mg^{2+} > Al^{3+}}$.\n- **Ionization Enthalpy ($\\Delta_i H_1$):** Increases across a period with two famous **half-filled / fully-filled** exceptions.",
+          "ncertHighlights": [
+            {
+              "title": "Period 2 Ionization Enthalpy Order (Must Memorize!)",
+              "text": "$\\text{Li} < \\text{B} < \\text{Be} < \\text{C} < \\text{O} < \\text{N} < \\text{F} < \\text{Ne}$. $\\text{Be} > \\text{B}$ (fully filled $2s^2$ vs $2p^1$) and $\\text{N} > \\text{O}$ (half-filled $2p^3$ vs $2p^4$).",
+              "pageRef": "NCERT Class 11, Ch. 3, p. 88"
+            },
+            {
+              "title": "Electron Gain Enthalpy ($\\Delta_{eg}H$) Exception",
+              "text": "$\\text{Cl}$ has **more negative** electron gain enthalpy than $\\text{F}$ ($\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$), and $\\text{S} > \\text{Se} > \\text{Te} > \\text{Po} > \\text{O}$, because the small $2p$ subshell of $\\text{F}$ and $\\text{O}$ suffers strong inter-electronic repulsion.",
+              "pageRef": "NCERT Class 11, Ch. 3, p. 90"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "exceptionalTrends": [
+          {
+            "topic": "First Ionization Enthalpy (Period 2)",
+            "expected": "B > Be and O > N",
+            "actual": "Be > B and N > O",
+            "reason": "Penetration of 2s vs 2p (Be > B) and stable half-filled 2p³ configuration (N > O)"
+          },
+          {
+            "topic": "Negative Electron Gain Enthalpy (Halogens)",
+            "expected": "F > Cl > Br > I",
+            "actual": "Cl > F > Br > I",
+            "reason": "Compact 2p orbital in F causes strong inter-electronic repulsion for incoming e⁻"
+          },
+          {
+            "topic": "Negative Electron Gain Enthalpy (Chalcogens)",
+            "expected": "O > S > Se > Te",
+            "actual": "S > Se > Te > Po > O",
+            "reason": "Compact 2p orbital of O has highest repulsion; O has the least negative value in Group 16"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-per-pyq-1",
+          "year": 2024,
+          "topic": "Ionization Enthalpy",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Arrange the following elements in increasing order of their first ionization enthalpy: $\\text{Li, Be, B, C, N, O, F}$.",
+          "options": [
+            "$\\text{Li < B < Be < C < O < N < F}$",
+            "$\\text{Li < Be < B < C < N < O < F}$",
+            "$\\text{Li < B < Be < C < N < O < F}$",
+            "$\\text{Li < Be < B < C < O < N < F}$"
+          ],
+          "correctIndex": 0,
+          "explanation": "Due to $2s^2$ stability ($\\text{Be > B}$) and $2p^3$ half-filled stability ($\\text{N > O}$), the correct order is $\\text{Li < B < Be < C < O < N < F}$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 88"
+        },
+        {
+          "id": "chem-per-pyq-2",
+          "year": 2023,
+          "topic": "IUPAC Nomenclature",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The IUPAC name of an element with atomic number $Z = 119$ is:",
+          "options": ["Ununennium", "Unnilennium", "Unununnium", "Unbinilium"],
+          "correctIndex": 0,
+          "explanation": "$1 = \\text{un}, 1 = \\text{un}, 9 = \\text{enn} + \\text{ium} \\Rightarrow \\text{Ununennium}$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 80"
+        },
+        {
+          "id": "chem-per-pyq-3",
+          "year": 2022,
+          "topic": "Oxides Nature",
+          "difficulty": "Medium",
+          "format": "Match the Following",
+          "question": "Match the oxides with their nature:\n(A) $\\ce{CO}$ — (i) Basic\n(B) $\\ce{BaO}$ — (ii) Neutral\n(C) $\\ce{Al2O3}$ — (iii) Acidic\n(D) $\\ce{Cl2O7}$ — (iv) Amphoteric",
+          "options": [
+            "A-(ii), B-(i), C-(iv), D-(iii)",
+            "A-(i), B-(ii), C-(iii), D-(iv)",
+            "A-(ii), B-(iv), C-(i), D-(iii)",
+            "A-(iii), B-(i), C-(iv), D-(ii)"
+          ],
+          "correctIndex": 0,
+          "explanation": "$\\ce{CO}$ is neutral, $\\ce{BaO}$ is basic, $\\ce{Al2O3}$ is amphoteric, and $\\ce{Cl2O7}$ is strongly acidic.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 94"
+        },
+        {
+          "id": "chem-per-pyq-4",
+          "year": 2021,
+          "topic": "Isoelectronic Radii",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following isoelectronic ions has the largest ionic radius?",
+          "options": ["$\\ce{F^-}$", "$\\ce{O^{2-}}$", "$\\ce{Na^+}$", "$\\ce{Mg^{2+}}$"],
+          "correctIndex": 1,
+          "explanation": "All have $10\\ e^-$. Lower nuclear charge $Z$ gives larger radius: $\\ce{O^{2-}}$ ($Z=8$) is largest.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 87"
+        },
+        {
+          "id": "chem-per-pyq-5",
+          "year": 2020,
+          "topic": "Electron Gain Enthalpy",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which element has the most negative electron gain enthalpy?",
+          "options": ["Fluorine", "Chlorine", "Oxygen", "Sulphur"],
+          "correctIndex": 1,
+          "explanation": "Chlorine has the most negative electron gain enthalpy ($-349\\text{ kJ/mol}$) in the entire periodic table.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 90"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-per-q1",
+          "topic": "Periodic Table",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "An element with atomic number $35$ belongs to:",
+          "options": ["Group 17, Period 4", "Group 16, Period 4", "Group 17, Period 3", "Group 15, Period 4"],
+          "correctIndex": 0,
+          "explanation": "$Z=35$ is Bromine ($\\ce{[Ar]} 3d^{10} 4s^2 4p^5$), which is in Period 4, Group 17.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 82"
+        },
+        {
+          "id": "chem-per-q2",
+          "topic": "Diagonal Relationship",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Lithium shows diagonal similarity with:",
+          "options": ["Sodium", "Magnesium", "Aluminium", "Beryllium"],
+          "correctIndex": 1,
+          "explanation": "$\\text{Li}$ (Period 2, Group 1) shows diagonal relationship with $\\text{Mg}$ (Period 3, Group 2) due to similar charge/radius ratio.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 93"
+        },
+        {
+          "id": "chem-per-q3",
+          "topic": "Electronegativity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The most electronegative element on the Pauling scale is:",
+          "options": ["Chlorine", "Oxygen", "Fluorine", "Nitrogen"],
+          "correctIndex": 2,
+          "explanation": "Fluorine has the highest electronegativity ($4.0$ on the Pauling scale).",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 91"
+        },
+        {
+          "id": "chem-per-q4",
+          "topic": "Lanthanoid Contraction",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The almost identical atomic radii of $\\text{Zr}$ ($160\\text{ pm}$) and $\\text{Hf}$ ($159\\text{ pm}$) is due to:",
+          "options": ["Actinoid contraction", "Lanthanoid contraction", "Inert pair effect", "Shielding by s-electrons"],
+          "correctIndex": 1,
+          "explanation": "Poor shielding of $4f$ electrons causes lanthanoid contraction, making $4d$ and $5d$ series radii nearly equal.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 86"
+        },
+        {
+          "id": "chem-per-q5",
+          "topic": "Successive IE",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "An element has $IE_1 = 577, IE_2 = 1816, IE_3 = 2744, IE_4 = 11577\\text{ kJ/mol}$. The number of valence electrons is:",
+          "options": ["1", "2", "3", "4"],
+          "correctIndex": 2,
+          "explanation": "The huge jump between $IE_3$ and $IE_4$ indicates 3 valence electrons (like $\\text{Al}$).",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 88"
+        },
+        {
+          "id": "chem-per-q6",
+          "topic": "Amphoteric Oxides",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following is an amphoteric oxide?",
+          "options": ["$\\ce{Na2O}$", "$\\ce{ZnO}$", "$\\ce{SO3}$", "$\\ce{N2O}$"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{ZnO, Al2O3, BeO, PbO, SnO}$ are amphoteric.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 94"
+        },
+        {
+          "id": "chem-per-q7",
+          "topic": "Group 13 Radii",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "The correct order of atomic radii in Group 13 is:",
+          "options": [
+            "$\\text{B < Al < Ga < In < Tl}$",
+            "$\\text{B < Ga < Al < In < Tl}$",
+            "$\\text{Al < B < Ga < In < Tl}$",
+            "$\\text{B < Al < In < Ga < Tl}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gallium ($135\\text{ pm}$) is smaller than Aluminium ($143\\text{ pm}$) due to poor shielding of $3d^{10}$ electrons.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 86"
+        },
+        {
+          "id": "chem-per-q8",
+          "topic": "Ionization Enthalpy",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which has the highest second ionization enthalpy?",
+          "options": ["$\\text{Li}$", "$\\text{Be}$", "$\\text{B}$", "$\\text{C}$"],
+          "correctIndex": 0,
+          "explanation": "After losing 1 electron, $\\ce{Li^+}$ attains stable $1s^2$ (He) configuration, giving an enormous $IE_2$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 88"
+        },
+        {
+          "id": "chem-per-q9",
+          "topic": "Electron Gain Enthalpy",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "For which process is $\\Delta_{eg}H$ positive (endothermic)?",
+          "options": [
+            "$\\ce{O(g) + e^- -> O^-(g)}$",
+            "$\\ce{O^-(g) + e^- -> O^{2-}(g)}$",
+            "$\\ce{Cl(g) + e^- -> Cl^-(g)}$",
+            "$\\ce{F(g) + e^- -> F^-(g)}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adding an electron to a negatively charged ion ($\\ce{O^-}$) faces electrostatic repulsion, so second electron gain enthalpy is always positive.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 90"
+        },
+        {
+          "id": "chem-per-q10",
+          "topic": "IUPAC Symbol",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The IUPAC symbol for element $Z = 107$ is:",
+          "options": ["Uns", "Uno", "Uus", "Unb"],
+          "correctIndex": 0,
+          "explanation": "$1 = \\text{un}, 0 = \\text{nil}, 7 = \\text{sept} \\Rightarrow \\text{Unnilseptium (Uns)}$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 80"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-per-p1",
+          "level": 1,
+          "topic": "Blocks",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "General outer electronic configuration of $d$-block elements is:",
+          "options": ["$(n-1)d^{1-10} ns^{0-2}$", "$nd^{1-10} ns^2$", "$(n-2)f^{1-14} ns^2$", "$ns^2 np^{1-6}$"],
+          "correctIndex": 0,
+          "explanation": "$d$-block elements have general configuration $(n-1)d^{1-10} ns^{0-2}$ (Pd is $4d^{10} 5s^0$).",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 83"
+        },
+        {
+          "id": "chem-per-p2",
+          "level": 1,
+          "topic": "Metallic Character",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Metallic character across a period from left to right:",
+          "options": ["Increases", "Decreases", "Remains constant", "First increases then decreases"],
+          "correctIndex": 1,
+          "explanation": "Ionization enthalpy increases across a period, so tendency to lose electrons (metallic character) decreases.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 85"
+        },
+        {
+          "id": "chem-per-p3",
+          "level": 2,
+          "topic": "Effective Nuclear Charge",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which cation has the highest polarizing power?",
+          "options": ["$\\ce{Na^+}$", "$\\ce{Mg^{2+}}$", "$\\ce{Al^{3+}}$", "$\\ce{K^+}$"],
+          "correctIndex": 2,
+          "explanation": "Polarizing power $\\propto \\frac{\\text{charge}}{\\text{size}}$. $\\ce{Al^{3+}}$ has highest charge ($+3$) and smallest size.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 87"
+        },
+        {
+          "id": "chem-per-p4",
+          "level": 2,
+          "topic": "Chalcogen EGE",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "In Group 16, which element has the least negative electron gain enthalpy?",
+          "options": ["Oxygen", "Sulphur", "Selenium", "Tellurium"],
+          "correctIndex": 0,
+          "explanation": "Oxygen has the least negative electron gain enthalpy ($-141\\text{ kJ/mol}$) in Group 16.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 90"
+        },
+        {
+          "id": "chem-per-p5",
+          "level": 3,
+          "topic": "Hydration Enthalpy",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "In aqueous solution, the ionic mobility of alkali metal ions follows the order:",
+          "options": [
+            "$\\ce{Li^+ > Na^+ > K^+ > Rb^+}$",
+            "$\\ce{Rb^+ > K^+ > Na^+ > Li^+}$",
+            "$\\ce{Na^+ > K^+ > Li^+ > Rb^+}$",
+            "$\\ce{Li^+ > Rb^+ > K^+ > Na^+}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\ce{Li^+}$ has the highest charge density and gets heavily hydrated, giving it the largest hydrated radius and lowest ionic mobility.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 87"
+        }
+      ]
+    },
+    {
+      "id": "chem-p-block",
+      "slug": "p-block-elements",
+      "title": "p-Block Elements",
+      "unitNumber": 10,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Groups 13 to 18: inert pair effect, anomalous behavior of first elements, oxides, oxoacids, and interhalogen compounds.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-d-f-block",
+      "slug": "d-and-f-block-elements",
+      "title": "d- & f-Block Elements",
+      "unitNumber": 11,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Transition metal properties, magnetic moment, KMnO4 & K2Cr2O7 preparation & oxidizing reactions, and lanthanoid/actinoid contraction.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-coordination",
+      "slug": "coordination-compounds",
+      "title": "Coordination Compounds",
+      "unitNumber": 12,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Werner's theory, IUPAC nomenclature, isomerism, Valence Bond Theory (VBT), Crystal Field Theory (CFT), and spectrochemical series.",
+      "notes": [
+        {
+          "id": "coord-1",
+          "title": "1. Crystal Field Theory (CFT) & Spectrochemical Series",
+          "content": "In an **octahedral** field, $d$-orbitals split into lower-energy $t_{2g}$ ($d_{xy}, d_{yz}, d_{xz}$) and higher-energy $e_g$ ($d_{x^2-y^2}, d_{z^2}$), separated by $\\Delta_o$.\nIn a **tetrahedral** field, splitting is inverted ($e$ lower, $t_2$ higher) and $\\Delta_t = \\frac{4}{9}\\Delta_o$. Because $\\Delta_t < P$, tetrahedral complexes are almost always **high spin**.",
+          "ncertHighlights": [
+            {
+              "title": "Spectrochemical Series (Weak to Strong Field)",
+              "text": "$\\ce{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < OH^- < C2O4^{2-} < H2O < NCS^- < edta^{4-} < NH3 < en < CN^- < CO}$. Strong-field ligands ($\\Delta_o > P$) force pairing (low spin).",
+              "pageRef": "NCERT Class 12, Ch. 5, p. 131"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "formulas": [
+          { "name": "Spin-Only Magnetic Moment", "latex": "\\mu = \\sqrt{n(n+2)}\\text{ BM}", "unit": "BM", "note": "n = unpaired electrons" },
+          { "name": "Tetrahedral vs Octahedral Splitting", "latex": "\\Delta_t = \\frac{4}{9}\\Delta_o" },
+          { "name": "CFSE (Octahedral)", "latex": "\\text{CFSE} = (-0.4 n_{t_{2g}} + 0.6 n_{e_g})\\Delta_o + mP" }
+        ],
+        "exceptionalTrends": [
+          {
+            "topic": "[Co(NH3)6]3+ vs [CoF6]3-",
+            "expected": "Both paramagnetic",
+            "actual": "[Co(NH3)6]3+ is diamagnetic (d2sp3), [CoF6]3- is paramagnetic (sp3d2)",
+            "reason": "NH3 is a strong-field ligand (Δo > P) for Co3+ (d6), whereas F- is weak-field"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-coord-pyq-1",
+          "year": 2024,
+          "topic": "VBT & Hybridization",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The hybridization and magnetic nature of $\\ce{[Ni(CN)4]^{2-}}$ are respectively:",
+          "options": [
+            "$sp^3$, paramagnetic",
+            "$dsp^2$, diamagnetic",
+            "$dsp^2$, paramagnetic",
+            "$sp^3$, diamagnetic"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\ce{Ni^{2+}}$ is $3d^8$. $\\ce{CN^-}$ is a strong-field ligand causing pairing of all 8 electrons in 4 orbitals, leaving one $3d$ orbital empty for $dsp^2$ (square planar, diamagnetic).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 129"
+        },
+        {
+          "id": "chem-coord-pyq-2",
+          "year": 2023,
+          "topic": "Isomerism",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which complex shows **linkage isomerism**?",
+          "options": [
+            "$\\ce{[Co(NH3)5(NO2)]Cl2}$",
+            "$\\ce{[Co(NH3)5Cl]SO4}$",
+            "$\\ce{[Cr(H2O)6]Cl3}$",
+            "$\\ce{[Pt(NH3)2Cl2]}$"
+          ],
+          "correctIndex": 0,
+          "explanation": "$\\ce{NO2^-}$ is an ambidentate ligand (can bind through $\\text{N}$ or $\\text{O}$), giving linkage isomerism.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 125"
+        },
+        {
+          "id": "chem-coord-pyq-3",
+          "year": 2022,
+          "topic": "IUPAC Naming",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The IUPAC name of $\\ce{K3[Fe(C2O4)3]}$ is:",
+          "options": [
+            "Potassium trioxalatoferrate(III)",
+            "Potassium tris(oxalato)iron(III)",
+            "Tripotassium trioxalatoferrate(III)",
+            "Potassium trioxalatoferrate(II)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Anionic complex ends with '-ferrate(III)'; oxidation state of Fe is $+3$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 122"
+        },
+        {
+          "id": "chem-coord-pyq-4",
+          "year": 2021,
+          "topic": "Magnetic Moment",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which complex has a spin-only magnetic moment of $4.90\\text{ BM}$?",
+          "options": [
+            "$\\ce{[Fe(CN)6]^{4-}}$",
+            "$\\ce{[Fe(H2O)6]^{2+}}$",
+            "$\\ce{[Co(NH3)6]^{3+}}$",
+            "$\\ce{[Ni(H2O)6]^{2+}}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\mu = 4.90\\text{ BM}$ corresponds to $n = 4$ unpaired electrons ($\\sqrt{4(6)} = \\sqrt{24} \\approx 4.90$). $\\ce{Fe^{2+}}$ ($d^6$) with weak-field $\\ce{H2O}$ has 4 unpaired electrons.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 131"
+        },
+        {
+          "id": "chem-coord-pyq-5",
+          "year": 2020,
+          "topic": "Werner's Theory",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "How many moles of $\\ce{AgCl}$ precipitate when 1 mole of $\\ce{CoCl3\\cdot 5NH3}$ reacts with excess $\\ce{AgNO3}$?",
+          "options": ["1", "2", "3", "0"],
+          "correctIndex": 1,
+          "explanation": "Formula is $\\ce{[Co(NH3)5Cl]Cl2}$, which has 2 ionizable $\\ce{Cl^-}$ ions outside the coordination sphere.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 119"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-coord-q1",
+          "topic": "Ligands",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "What is the denticity of $\\text{EDTA}^{4-}$?",
+          "options": ["2", "4", "6", "1"],
+          "correctIndex": 2,
+          "explanation": "Ethylenediaminetetraacetate ion is a hexadentate ligand (2 N + 4 O donor atoms).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 120"
+        },
+        {
+          "id": "chem-coord-q2",
+          "topic": "Optical Isomerism",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which complex exhibits optical isomerism?",
+          "options": [
+            "$\\text{trans-}[\\ce{Co(en)2Cl2}]^+$",
+            "$\\text{cis-}[\\ce{Co(en)2Cl2}]^+$",
+            "$[\\ce{Co(NH3)4Cl2}]^+$",
+            "$[\\ce{Pt(NH3)2Cl2}]$"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\text{cis-}[\\ce{Co(en)2Cl2}]^+$ lacks a plane of symmetry and is optically active ($d$ and $l$ forms).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 125"
+        },
+        {
+          "id": "chem-coord-q3",
+          "topic": "Metal Carbonyls",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The geometry of $\\ce{[Ni(CO)4]}$ is:",
+          "options": ["Square planar", "Tetrahedral", "Octahedral", "Linear"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{Ni(0)}$ is $3d^8 4s^2$. Strong-field $\\ce{CO}$ pairs $4s^2$ into $3d$, making $3d^{10}$ and $sp^3$ tetrahedral.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 134"
+        },
+        {
+          "id": "chem-coord-q4",
+          "topic": "CFT",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "For a $d^4$ ion in a strong-field octahedral complex ($\\Delta_o > P$), the electronic configuration is:",
+          "options": ["$t_{2g}^3 e_g^1$", "$t_{2g}^4 e_g^0$", "$t_{2g}^2 e_g^2$", "$e_g^4 t_{2g}^0$"],
+          "correctIndex": 1,
+          "explanation": "Since $\\Delta_o > P$, the 4th electron pairs in $t_{2g}$ giving $t_{2g}^4 e_g^0$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 132"
+        },
+        {
+          "id": "chem-coord-q5",
+          "topic": "Coordination Number",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The coordination number of $\\ce{Fe}$ in $\\ce{[Fe(C2O4)3]^{3-}}$ is:",
+          "options": ["3", "4", "6", "5"],
+          "correctIndex": 2,
+          "explanation": "Oxalate ($\\ce{C2O4^{2-}}$) is bidentate, so 3 oxalate ligands give CN $= 3 \\times 2 = 6$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 121"
+        },
+        {
+          "id": "chem-coord-q6",
+          "topic": "Applications",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Cis-platin is used in the treatment of:",
+          "options": ["Malaria", "Cancer", "Lead poisoning", "Diabetes"],
+          "correctIndex": 1,
+          "explanation": "Cis-platin ($\\text{cis-}[\\ce{Pt(NH3)2Cl2}]$) is a well-known chemotherapy drug for tumours.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 136"
+        },
+        {
+          "id": "chem-coord-q7",
+          "topic": "Geometrical Isomerism",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Tetrahedral complexes do not show geometrical isomerism because:",
+          "options": [
+            "Relative positions of all 4 ligands are identical",
+            "They are always colored",
+            "They have weak-field ligands",
+            "CN is 4"
+          ],
+          "correctIndex": 0,
+          "explanation": "In a tetrahedron, every vertex is adjacent to every other vertex at $109.5^\\circ$, so cis/trans cannot exist.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 124"
+        },
+        {
+          "id": "chem-coord-q8",
+          "topic": "Oxidation State",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "What is the oxidation state of $\\ce{Fe}$ in $\\ce{[Fe(CO)5]}$?",
+          "options": ["$+2$", "$+3$", "$0$", "$-1$"],
+          "correctIndex": 2,
+          "explanation": "$\\ce{CO}$ is a neutral ligand, so Fe has oxidation state $0$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 134"
+        },
+        {
+          "id": "chem-coord-q9",
+          "topic": "Ionization Isomerism",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "$\\ce{[Co(NH3)5SO4]Br}$ and $\\ce{[Co(NH3)5Br]SO4}$ are:",
+          "options": ["Linkage isomers", "Ionization isomers", "Hydrate isomers", "Coordination isomers"],
+          "correctIndex": 1,
+          "explanation": "They yield different ions in solution ($\\ce{Br^-}$ vs $\\ce{SO4^{2-}}$).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 125"
+        },
+        {
+          "id": "chem-coord-q10",
+          "topic": "Colour",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which complex is colourless?",
+          "options": ["$\\ce{[Ti(H2O)6]^{3+}}$", "$\\ce{[Sc(H2O)6]^{3+}}$", "$\\ce{[Cu(H2O)4]^{2+}}$", "$\\ce{[Fe(H2O)6]^{3+}}$"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{Sc^{3+}}$ has $3d^0$ configuration, so no $d$-$d$ transition is possible.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 133"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-coord-p1",
+          "level": 1,
+          "topic": "Chelation",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following is a chelating ligand?",
+          "options": ["$\\ce{NH3}$", "$\\ce{Cl^-}$", "Ethylenediamine ($\\text{en}$)", "$\\ce{CN^-}$"],
+          "correctIndex": 2,
+          "explanation": "Bidentate or polydentate ligands like $\\text{en}$ form stable 5- or 6-membered rings (chelate effect).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 120"
+        },
+        {
+          "id": "chem-coord-p2",
+          "level": 1,
+          "topic": "Homoleptic",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following is a homoleptic complex?",
+          "options": [
+            "$\\ce{[Co(NH3)4Cl2]^+}$",
+            "$\\ce{[Co(NH3)6]^{3+}}$",
+            "$\\ce{[Pt(NH3)2Cl2]}$",
+            "$\\ce{[Fe(H2O)5(NO)]^{2+}}$"
+          ],
+          "correctIndex": 1,
+          "explanation": "Homoleptic complexes have only one kind of donor group/ligand ($\\ce{NH3}$ only).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 121"
+        },
+        {
+          "id": "chem-coord-p3",
+          "level": 2,
+          "topic": "CFSE",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Calculate the CFSE (in terms of $\\Delta_o$) for a high-spin $d^5$ octahedral complex.",
+          "options": ["$0\\Delta_o$", "$-0.4\\Delta_o$", "$-2.0\\Delta_o$", "$-0.8\\Delta_o$"],
+          "correctIndex": 0,
+          "explanation": "High-spin $d^5$ is $t_{2g}^3 e_g^2$. $\\text{CFSE} = 3(-0.4) + 2(0.6) = -1.2 + 1.2 = 0\\Delta_o$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 132"
+        },
+        {
+          "id": "chem-coord-p4",
+          "level": 2,
+          "topic": "Synergic Bonding",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "In metal carbonyls, the $\\text{M}-\\text{C}$ $\\pi$-bond is formed by donation of electrons from:",
+          "options": [
+            "Filled $d$-orbitals of metal to vacant $\\pi^*$ orbital of $\\ce{CO}$",
+            "Filled $\\sigma$ orbital of $\\ce{CO}$ to metal",
+            "Vacant $d$-orbitals of metal to $\\ce{CO}$",
+            "$s$-orbital of metal to $\\ce{CO}$"
+          ],
+          "correctIndex": 0,
+          "explanation": "Synergic back-bonding involves $\\pi$ donation from filled metal $d$-orbitals into empty antibonding $\\pi^*$ orbitals of $\\ce{CO}$.",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 134"
+        },
+        {
+          "id": "chem-coord-p5",
+          "level": 3,
+          "topic": "Stereoisomers",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "The total number of geometrical isomers possible for $\\ce{[Co(NH3)3(NO2)3]}$ is:",
+          "options": ["2 (fac and mer)", "3", "4", "1"],
+          "correctIndex": 0,
+          "explanation": "An $\\text{MA}_3\\text{B}_3$ octahedral complex exists in two geometrical forms: facial (fac) and meridional (mer).",
+          "ncertRef": "NCERT Class 12, Ch. 5, p. 124"
+        }
+      ]
+    },
+    {
+      "id": "chem-purification",
+      "slug": "purification-and-characterisation",
+      "title": "Purification & Characterisation",
+      "unitNumber": 13,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Sublimation, crystallization, distillation, chromatography, Lassaigne's test (N, S, X), Kjeldahl & Dumas methods.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-goc",
+      "slug": "goc",
+      "title": "GOC (Basic Principles & Techniques)",
+      "unitNumber": 14,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": false,
+      "summary": "IUPAC naming, structural & stereoisomerism, inductive, resonance, hyperconjugation, carbocation/carbanion/radical stability, and acidity/basicity.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-hydrocarbons",
+      "slug": "hydrocarbons",
+      "title": "Hydrocarbons",
+      "unitNumber": 15,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Alkanes (conformations, Wurtz, halogenation), Alkenes (Markovnikov/Kharasch, ozonolysis, Baeyer's test), Alkynes, and Benzene (EAS).",
+      "notes": [
+        {
+          "id": "hc-1",
+          "title": "1. Alkanes: Wurtz Reaction & Conformations",
+          "content": "- **Wurtz Reaction:** $\\ce{2R-X + 2Na ->[dry\\ ether] R-R + 2NaX}$. Works best for **symmetrical** alkanes with even number of carbons; $3^\\circ$ alkyl halides undergo elimination instead.\n- **Conformations of Ethane:** Staggered is more stable than eclipsed by $12.55\\text{ kJ/mol}$ due to minimum torsional strain.",
+          "ncertHighlights": [
+            {
+              "title": "Boiling Point of Isomeric Alkanes",
+              "text": "Branching decreases surface area and van der Waals forces, so boiling point order is: **n-pentane > isopentane > neopentane**.",
+              "pageRef": "NCERT Class 11, Ch. 9, p. 302"
+            }
+          ]
+        },
+        {
+          "id": "hc-2",
+          "title": "2. Alkenes: Markovnikov vs Peroxide Effect & Ozonolysis",
+          "content": "- **Markovnikov Addition:** $\\ce{HBr}$ adds via the more stable **carbocation** intermediate (rearrangement is possible!).\n- **Peroxide Effect (Kharasch):** $\\ce{HBr}$ + $\\ce{(RCOO)2}$ gives anti-Markovnikov product via **free radical** mechanism. Works ONLY with $\\ce{HBr}$, NOT with $\\ce{HCl}$ or $\\ce{HI}$.\n- **Reductive Ozonolysis:** $\\ce{O3 / Zn-H2O}$ cleaves $\\ce{C=C}$ into aldehydes/ketones.",
+          "ncertHighlights": [
+            {
+              "title": "Why Only HBr Shows Peroxide Effect",
+              "text": "In $\\ce{HCl}$, the $\\ce{H-Cl}$ bond is too strong (propagation step is endothermic). In $\\ce{HI}$, the second propagation step ($\\ce{I^.}$ addition) is endothermic and iodine radicals combine to form $\\ce{I2}$.",
+              "pageRef": "NCERT Class 11, Ch. 9, p. 312"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "namedReactions": [
+          {
+            "name": "Wurtz Reaction",
+            "equation": "\\ce{2R-X + 2Na ->[dry\\ ether] R-R + 2NaX}",
+            "reagent": "Na / dry ether",
+            "note": "Synthesizes symmetrical alkanes; methane cannot be prepared"
+          },
+          {
+            "name": "Kolbe's Electrolysis",
+            "equation": "\\ce{2RCOONa + 2H2O ->[Electrolysis] R-R + 2CO2 + H2 + 2NaOH}",
+            "reagent": "Aqueous Na/K carboxylate, electrolysis",
+            "note": "Alkane + CO₂ liberated at anode; H₂ + NaOH at cathode"
+          },
+          {
+            "name": "Friedel-Crafts Alkylation",
+            "equation": "\\ce{C6H6 + R-Cl ->[anhyd.\\ AlCl3] C6H5-R + HCl}",
+            "reagent": "R-Cl / anhyd. AlCl₃",
+            "note": "Carbocation rearrangement occurs; fails on strongly deactivated rings (-NO₂) and aniline"
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "diag-alkene",
+            "title": "Markovnikov vs Anti-Markovnikov Addition on Propene",
+            "caption": "Carbocation pathway (HBr) yields 2-bromopropane; free radical pathway (HBr + Peroxide) yields 1-bromopropane.",
+            "svgType": "alkene-addition"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-hc-pyq-1",
+          "year": 2024,
+          "topic": "Ozonolysis",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "An alkene on reductive ozonolysis gives **propanone** and **methanal**. The alkene is:",
+          "options": ["2-Methylpropene", "But-1-ene", "But-2-ene", "2-Methylbut-2-ene"],
+          "correctIndex": 0,
+          "explanation": "Joining $\\ce{(CH3)2C=O}$ and $\\ce{O=CH2}$ by removing oxygen gives $\\ce{(CH3)2C=CH2}$ (2-Methylpropene).",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 314"
+        },
+        {
+          "id": "chem-hc-pyq-2",
+          "year": 2023,
+          "topic": "Wurtz Reaction",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which alkane CANNOT be prepared in good yield by Wurtz reaction?",
+          "options": ["Ethane", "n-Butane", "n-Hexane", "n-Heptane"],
+          "correctIndex": 3,
+          "explanation": "Wurtz reaction of a single alkyl halide gives even-carbon symmetrical alkanes; odd-carbon alkanes like n-heptane give a mixture of 3 alkanes.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 301"
+        },
+        {
+          "id": "chem-hc-pyq-3",
+          "year": 2022,
+          "topic": "Alkyne Acidity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following compounds reacts with ammoniacal $\\ce{AgNO3}$ (Tollens' reagent) to give a white precipitate?",
+          "options": ["But-2-yne", "But-1-yne", "But-2-ene", "2-Methylpropene"],
+          "correctIndex": 1,
+          "explanation": "Terminal alkynes ($\\ce{R-C#C-H}$, like But-1-yne) have acidic $sp$-hybridized $\\text{C}-\\text{H}$ proton and form white silver acetylide.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 317"
+        },
+        {
+          "id": "chem-hc-pyq-4",
+          "year": 2021,
+          "topic": "Aromaticity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "According to Hückel's rule, an aromatic compound must be planar, cyclic, conjugated and have:",
+          "options": [
+            "$4n\\ \\pi$-electrons",
+            "$(4n + 2)\\ \\pi$-electrons",
+            "$(2n + 1)\\ \\pi$-electrons",
+            "$2n\\ \\pi$-electrons"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hückel's rule requires $(4n + 2)\\ \\pi$-electrons ($n = 0, 1, 2, \\dots$).",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 321"
+        },
+        {
+          "id": "chem-hc-pyq-5",
+          "year": 2020,
+          "topic": "Alkene Addition",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Reaction of propene with $\\ce{HBr}$ in the presence of benzoyl peroxide yields predominantly:",
+          "options": ["2-Bromopropane", "1-Bromopropane", "1,2-Dibromopropane", "Allyl bromide"],
+          "correctIndex": 1,
+          "explanation": "Kharasch peroxide effect gives anti-Markovnikov addition via the more stable $2^\\circ$ radical, yielding 1-bromopropane.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 312"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-hc-q1",
+          "topic": "Lindlar's Catalyst",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Reduction of alkyne with $\\ce{H2}$ in presence of $\\ce{Pd/CaCO3}$ (Lindlar's catalyst) yields:",
+          "options": ["trans-Alkene", "cis-Alkene", "Alkane", "Alcohol"],
+          "correctIndex": 1,
+          "explanation": "Lindlar's catalyst performs syn-addition to give cis-alkene (whereas $\\ce{Na/liq. NH3}$ gives trans-alkene).",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 308"
+        },
+        {
+          "id": "chem-hc-q2",
+          "topic": "Nitration of Benzene",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The attacking electrophile in nitration of benzene using conc. $\\ce{HNO3 + H2SO4}$ is:",
+          "options": ["$\\ce{NO2^-}$", "$\\ce{NO2^+}$", "$\\ce{NO^+}$", "$\\ce{HNO3}$"],
+          "correctIndex": 1,
+          "explanation": "Nitronium ion ($\\ce{NO2^+}$) is the active electrophile.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 323"
+        },
+        {
+          "id": "chem-hc-q3",
+          "topic": "Baeyer's Reagent",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Cold dilute alkaline $\\ce{KMnO4}$ (Baeyer's reagent) converts ethene into:",
+          "options": ["Oxalic acid", "Ethane-1,2-diol", "Acetic acid", "Formic acid"],
+          "correctIndex": 1,
+          "explanation": "Baeyer's reagent performs syn-dihydroxylation to give vicinal diol (ethane-1,2-diol) and decolourizes pink $\\ce{KMnO4}$.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 313"
+        },
+        {
+          "id": "chem-hc-q4",
+          "topic": "Decarboxylation",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Heating sodium propanoate with soda lime ($\\ce{NaOH + CaO}$) gives:",
+          "options": ["Methane", "Ethane", "Propane", "Butane"],
+          "correctIndex": 1,
+          "explanation": "Soda-lime decarboxylation removes 1 carbon as $\\ce{Na2CO3}$, turning propanoate (3C) into ethane (2C).",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 301"
+        },
+        {
+          "id": "chem-hc-q5",
+          "topic": "Trimerization",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Ethyne passed through a red-hot iron tube at $873\\text{ K}$ polymerizes to form:",
+          "options": ["Polythene", "Benzene", "Naphthalene", "Toluene"],
+          "correctIndex": 1,
+          "explanation": "Cyclic trimerization: $3\\ce{C2H2 ->[red\\ hot\\ Fe,\\ 873\\ K] C6H6}$.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 319"
+        },
+        {
+          "id": "chem-hc-q6",
+          "topic": "Directing Groups",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which group is meta-directing in electrophilic aromatic substitution?",
+          "options": ["$-\\ce{OH}$", "$-\\ce{NH2}$", "$-\\ce{CHO}$", "$-\\ce{CH3}$"],
+          "correctIndex": 2,
+          "explanation": "$-\\ce{CHO}$ is an electron-withdrawing ($-R, -I$) group and directs incoming electrophiles to the meta position.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 324"
+        },
+        {
+          "id": "chem-hc-q7",
+          "topic": "Saytzeff Rule",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Dehydrohalogenation of 2-bromobutane with alcoholic $\\ce{KOH}$ gives predominantly:",
+          "options": ["But-1-ene", "But-2-ene", "Butan-2-ol", "Butyne"],
+          "correctIndex": 1,
+          "explanation": "According to Saytzeff's rule, the more substituted alkene (But-2-ene) is the major product.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 309"
+        },
+        {
+          "id": "chem-hc-q8",
+          "topic": "Conformations",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The dihedral angle between $\\text{C}-\\text{H}$ bonds on adjacent carbons in the **staggered** conformation of ethane is:",
+          "options": ["$0^\\circ$", "$60^\\circ$", "$120^\\circ$", "$180^\\circ$"],
+          "correctIndex": 1,
+          "explanation": "In staggered ethane, the dihedral angle is $60^\\circ$.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 304"
+        },
+        {
+          "id": "chem-hc-q9",
+          "topic": "BHC / Gammexane",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Benzene reacts with $\\ce{Cl2}$ in presence of UV light at $500\\text{ K}$ to form:",
+          "options": ["Chlorobenzene", "Hexachlorobenzene", "Benzene hexachloride ($\\ce{C6H6Cl6}$)", "DDT"],
+          "correctIndex": 2,
+          "explanation": "Free-radical addition gives BHC ($\\ce{C6H6Cl6}$), also known as Gammexane.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 324"
+        },
+        {
+          "id": "chem-hc-q10",
+          "topic": "Kucherov's Reaction",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Hydration of propyne in presence of $\\ce{HgSO4 / H2SO4}$ at $333\\text{ K}$ gives:",
+          "options": ["Propanal", "Propanone", "Propan-1-ol", "Propanoic acid"],
+          "correctIndex": 1,
+          "explanation": "Markovnikov addition of $\\ce{H2O}$ forms prop-1-en-2-ol, which tautomerizes to propanone.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 318"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-hc-p1",
+          "level": 1,
+          "topic": "Alkanes",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which halogen is most selective in free-radical halogenation of alkanes?",
+          "options": ["$\\ce{F2}$", "$\\ce{Cl2}$", "$\\ce{Br2}$", "$\\ce{I2}$"],
+          "correctIndex": 2,
+          "explanation": "$\\ce{Br2}$ is much less reactive than $\\ce{Cl2}$ and hence highly selective toward $3^\\circ > 2^\\circ > 1^\\circ$ hydrogens.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 303"
+        },
+        {
+          "id": "chem-hc-p2",
+          "level": 1,
+          "topic": "Alkenes",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which alkene does NOT show geometrical (cis-trans) isomerism?",
+          "options": ["But-2-ene", "Pent-2-ene", "2-Methylpropene", "Hex-3-ene"],
+          "correctIndex": 2,
+          "explanation": "2-Methylpropene has two identical $-\\ce{CH3}$ groups on one doubly bonded carbon.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 307"
+        },
+        {
+          "id": "chem-hc-p3",
+          "level": 2,
+          "topic": "Carbocation Rearrangement",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Addition of $\\ce{HCl}$ to 3-methylbut-1-ene gives predominantly:",
+          "options": [
+            "2-Chloro-3-methylbutane",
+            "2-Chloro-2-methylbutane",
+            "1-Chloro-3-methylbutane",
+            "1-Chloro-2-methylbutane"
+          ],
+          "correctIndex": 1,
+          "explanation": "Initial $2^\\circ$ carbocation undergoes 1,2-hydride shift to form a more stable $3^\\circ$ carbocation, yielding 2-chloro-2-methylbutane.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 311"
+        },
+        {
+          "id": "chem-hc-p4",
+          "level": 2,
+          "topic": "Birch Reduction",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "But-2-yne on treatment with $\\ce{Na / liq. NH3}$ gives:",
+          "options": ["cis-But-2-ene", "trans-But-2-ene", "Butane", "But-1-ene"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{Na / liq. NH3}$ (Birch reduction) performs anti-addition to yield trans-alkene.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 308"
+        },
+        {
+          "id": "chem-hc-p5",
+          "level": 3,
+          "topic": "Aromaticity",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "Which of the following species is aromatic?",
+          "options": [
+            "Cyclooctatetraene",
+            "Cyclopentadienyl anion ($\\ce{C5H5^-}$)",
+            "Cyclopropenyl anion",
+            "Cyclobutadiene"
+          ],
+          "correctIndex": 1,
+          "explanation": "$\\ce{C5H5^-}$ is planar, cyclic, conjugated with $6\\ \\pi$-electrons ($n=1$ in $4n+2$), making it aromatic.",
+          "ncertRef": "NCERT Class 11, Ch. 9, p. 321"
+        }
+      ]
+    },
+    {
+      "id": "chem-haloalkanes",
+      "slug": "haloalkanes-and-haloarenes",
+      "title": "Haloalkanes & Haloarenes",
+      "unitNumber": 16,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "SN1 vs SN2 mechanisms, stereochemistry (inversion & racemization), Swarts & Finkelstein reactions, haloarenes reactivity, and polyhalogen compounds.",
+      "notes": [
+        {
+          "id": "halo-1",
+          "title": "1. $S_N1$ vs $S_N2$ Nucleophilic Substitution",
+          "content": "- **$S_N2$:** Single-step concerted bimolecular ($r = k[\\text{RX}][\\text{Nu}^-]$), **100% inversion** (Walden inversion), reactivity: $\\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ > 3^\\circ$. Favoured by polar **aprotic** solvents (DMSO, acetone).\n- **$S_N1$:** Two-step unimolecular ($r = k[\\text{RX}]$) via **carbocation**, **racemization**, reactivity: $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3\\text{X}$. Favoured by polar **protic** solvents ($\\ce{H2O, EtOH}$).",
+          "ncertHighlights": [
+            {
+              "title": "Why Aryl & Vinyl Halides Resist SN1/SN2",
+              "text": "1. Partial double bond character of $\\text{C}-\\text{X}$ due to resonance. 2. $sp^2$-hybridized carbon holds electrons tightly. 3. Instability of phenyl cation.",
+              "pageRef": "NCERT Class 12, Ch. 6, p. 180"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "namedReactions": [
+          {
+            "name": "Finkelstein Reaction",
+            "equation": "\\ce{R-X + NaI ->[dry\\ acetone] R-I + NaX v}",
+            "reagent": "NaI in dry acetone",
+            "note": "Halide exchange (X = Cl, Br) driven forward by precipitation of NaCl/NaBr"
+          },
+          {
+            "name": "Swarts Reaction",
+            "equation": "\\ce{CH3-Br + AgF -> CH3-F + AgBr}",
+            "reagent": "AgF / Hg₂F₂ / CoF₂ / SbF₃",
+            "note": "Best method for synthesizing alkyl fluorides"
+          },
+          {
+            "name": "Wurtz-Fittig Reaction",
+            "equation": "\\ce{Ar-X + 2Na + R-X ->[dry\\ ether] Ar-R + 2NaX}",
+            "reagent": "Na / dry ether",
+            "note": "Couples aryl halide with alkyl halide to form alkylarene"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "chem-halo-pyq-1",
+          "year": 2024,
+          "topic": "SN1 Reactivity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which of the following compounds will undergo $S_N1$ reaction fastest?",
+          "options": ["$\\ce{(CH3)3C-Cl}$", "$\\ce{CH3-CH2-Cl}$", "$\\ce{(CH3)2CH-Cl}$", "$\\ce{CH3-Cl}$"],
+          "correctIndex": 0,
+          "explanation": "$S_N1$ reactivity depends on carbocation stability: $3^\\circ$ ($\\ce{(CH3)3C^+}$) is the most stable.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 173"
+        },
+        {
+          "id": "chem-halo-pyq-2",
+          "year": 2023,
+          "topic": "Ambident Nucleophiles",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Reaction of $\\ce{R-Br}$ with $\\ce{AgCN}$ gives predominantly:",
+          "options": ["Alkyl cyanide ($\\ce{R-CN}$)", "Alkyl isocyanide ($\\ce{R-NC}$)", "Alkene", "Alcohol"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{AgCN}$ is mainly covalent, so lone pair on Nitrogen attacks to form isocyanide ($\\ce{R-NC}$). $\\ce{KCN}$ is ionic and gives cyanide ($\\ce{R-CN}$).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 170"
+        },
+        {
+          "id": "chem-halo-pyq-3",
+          "year": 2022,
+          "topic": "Named Reactions",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The synthesis of alkyl fluorides is best accomplished by:",
+          "options": ["Finkelstein reaction", "Swarts reaction", "Sandmeyer reaction", "Wurtz reaction"],
+          "correctIndex": 1,
+          "explanation": "Swarts reaction uses metallic fluorides like $\\ce{AgF, Hg2F2, SbF3}$ to prepare alkyl fluorides.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 166"
+        },
+        {
+          "id": "chem-halo-pyq-4",
+          "year": 2021,
+          "topic": "Chirality",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "An $S_N2$ reaction at an asymmetric carbon of a compound always gives:",
+          "options": [
+            "An enantiomer of the substrate",
+            "A product with opposite optical rotation",
+            "A mixture of diastereomers",
+            "A single stereoisomer with inverted configuration"
+          ],
+          "correctIndex": 3,
+          "explanation": "$S_N2$ proceeds via backside attack causing 100% inversion of configuration.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 176"
+        },
+        {
+          "id": "chem-halo-pyq-5",
+          "year": 2019,
+          "topic": "Polyhalogen Compounds",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Chloroform is stored in dark coloured bottles filled up to the brim to prevent oxidation in sunlight to a poisonous gas called:",
+          "options": ["Carbon monoxide", "Phosgene ($\\ce{COCl2}$)", "Mustard gas", "Phosphine"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{2CHCl3 + O2 ->[light] 2COCl2\\text{ (Phosgene)} + 2HCl}$.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 186"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "chem-halo-q1",
+          "topic": "SN2 Reactivity",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which alkyl halide undergoes $S_N2$ reaction fastest?",
+          "options": ["$\\ce{CH3F}$", "$\\ce{CH3Cl}$", "$\\ce{CH3Br}$", "$\\ce{CH3I}$"],
+          "correctIndex": 3,
+          "explanation": "$\\ce{I^-}$ is the best leaving group, so $\\ce{CH3I}$ reacts fastest.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 174"
+        },
+        {
+          "id": "chem-halo-q2",
+          "topic": "Dow's Process",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Chlorobenzene is converted to phenol by heating with aqueous $\\ce{NaOH}$ at:",
+          "options": ["$298\\text{ K}, 1\\text{ atm}$", "$623\\text{ K}, 300\\text{ atm}$", "$373\\text{ K}, 1\\text{ atm}$", "$473\\text{ K}, 10\\text{ atm}$"],
+          "correctIndex": 1,
+          "explanation": "Dow's process requires drastic conditions ($623\\text{ K}, 300\\text{ atm}$) followed by acidification.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 181"
+        },
+        {
+          "id": "chem-halo-q3",
+          "topic": "Grignard Reagent",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Grignard reagents must be prepared under anhydrous conditions because they react with water to form:",
+          "options": ["Alcohols", "Alkanes", "Alkenes", "Ethers"],
+          "correctIndex": 1,
+          "explanation": "$\\ce{RMgX + H2O -> R-H + Mg(OH)X}$.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 179"
+        },
+        {
+          "id": "chem-halo-q4",
+          "topic": "Lucas Test",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Which alcohol reacts immediately with Lucas reagent ($\\ce{conc. HCl + anhyd. ZnCl2}$) to give turbidity?",
+          "options": ["$1^\\circ$ alcohol", "$2^\\circ$ alcohol", "$3^\\circ$ alcohol", "Methanol"],
+          "correctIndex": 2,
+          "explanation": "$3^\\circ$ alcohols form stable $3^\\circ$ carbocations and give immediate turbidity.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 164"
+        },
+        {
+          "id": "chem-halo-q5",
+          "topic": "Racemic Mixture",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A racemic mixture is optically inactive due to:",
+          "options": [
+            "Internal compensation",
+            "External compensation",
+            "Absence of chiral carbon",
+            "Presence of plane of symmetry in each molecule"
+          ],
+          "correctIndex": 1,
+          "explanation": "Equimolar $d$ and $l$ enantiomers cancel each other's optical rotation (external compensation).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 176"
+        },
+        {
+          "id": "chem-halo-q6",
+          "topic": "Dipole Moment",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Which of the following has the highest dipole moment?",
+          "options": ["$\\ce{CH3F}$", "$\\ce{CH3Cl}$", "$\\ce{CH3Br}$", "$\\ce{CH3I}$"],
+          "correctIndex": 1,
+          "explanation": "Although $\\text{F}$ is more electronegative, the $\\text{C}-\\text{Cl}$ bond length is larger, making $\\ce{CH3Cl}$ ($1.86\\text{ D}$) slightly higher than $\\ce{CH3F}$ ($1.85\\text{ D}$).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 163"
+        },
+        {
+          "id": "chem-halo-q7",
+          "topic": "Fittig Reaction",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Heating chlorobenzene with $\\ce{Na}$ in dry ether yields:",
+          "options": ["Benzene", "Diphenyl (Biphenyl)", "Toluene", "Phenol"],
+          "correctIndex": 1,
+          "explanation": "Fittig reaction couples two aryl halides to give diphenyl.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 184"
+        },
+        {
+          "id": "chem-halo-q8",
+          "topic": "Freons",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The chemical formula of Freon-12 is:",
+          "options": ["$\\ce{CCl2F2}$", "$\\ce{CHCl3}$", "$\\ce{CCl4}$", "$\\ce{CF4}$"],
+          "correctIndex": 0,
+          "explanation": "Freon-12 is dichlorodifluoromethane ($\\ce{CCl2F2}$).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 187"
+        },
+        {
+          "id": "chem-halo-q9",
+          "topic": "Allylic Halide",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Allyl chloride ($\\ce{CH2=CH-CH2Cl}$) undergoes $S_N1$ faster than propyl chloride because:",
+          "options": [
+            "Allyl carbocation is resonance-stabilized",
+            "It has lower boiling point",
+            "Cl is attached to sp2 carbon",
+            "It is a 3° halide"
+          ],
+          "correctIndex": 0,
+          "explanation": "$\\ce{CH2=CH-CH2^+}$ is stabilized by resonance.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 173"
+        },
+        {
+          "id": "chem-halo-q10",
+          "topic": "SOCl2 Method",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Why is $\\ce{SOCl2}$ preferred over $\\ce{PCl5}$ for converting alcohols to alkyl chlorides?",
+          "options": [
+            "It is cheaper",
+            "By-products $\\ce{SO2}$ and $\\ce{HCl}$ are gases that escape easily",
+            "Reaction happens at 0 K",
+            "It gives 100% racemization"
+          ],
+          "correctIndex": 1,
+          "explanation": "Darzen's process gives gaseous $\\ce{SO2}$ and $\\ce{HCl}$, leaving pure $\\ce{R-Cl}$.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 164"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "chem-halo-p1",
+          "level": 1,
+          "topic": "Classification",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "In vinyl halides, the halogen atom is bonded to:",
+          "options": ["$sp^3$ carbon", "$sp^2$ carbon", "$sp$ carbon", "Aromatic ring"],
+          "correctIndex": 1,
+          "explanation": "In vinyl halides ($\\ce{CH2=CH-X}$), $\\text{X}$ is attached to an $sp^2$-hybridized vinylic carbon.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 161"
+        },
+        {
+          "id": "chem-halo-p2",
+          "level": 1,
+          "topic": "Boiling Point",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Among isomeric bromobutanes, the lowest boiling point is of:",
+          "options": ["1-Bromobutane", "2-Bromobutane", "1-Bromo-2-methylpropane", "2-Bromo-2-methylpropane"],
+          "correctIndex": 3,
+          "explanation": "2-Bromo-2-methylpropane is most branched (spherical), hence has smallest surface area and lowest boiling point.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 168"
+        },
+        {
+          "id": "chem-halo-p3",
+          "level": 2,
+          "topic": "SNAr",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Presence of $-\\ce{NO2}$ group at ortho/para positions in chlorobenzene:",
+          "options": [
+            "Decreases reactivity toward nucleophilic substitution",
+            "Increases reactivity toward nucleophilic substitution",
+            "Has no effect",
+            "Prevents reaction with NaOH"
+          ],
+          "correctIndex": 1,
+          "explanation": "$-\\ce{NO2}$ at o/p stabilizes the intermediate carbanion by resonance, accelerating $S_N\\text{Ar}$.",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 181"
+        },
+        {
+          "id": "chem-halo-p4",
+          "level": 2,
+          "topic": "KNO2 vs AgNO2",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Reaction of bromoethane with $\\ce{KNO2}$ yields mainly:",
+          "options": ["Nitroethane", "Ethyl nitrite", "Ethanol", "Ethylamine"],
+          "correctIndex": 1,
+          "explanation": "Ionic $\\ce{KNO2}$ attacks through the negatively charged oxygen atom to form alkyl nitrite ($\\ce{C2H5-O-N=O}$).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 170"
+        },
+        {
+          "id": "chem-halo-p5",
+          "level": 3,
+          "topic": "Bredt's Rule / Bridgehead",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "1-Chlorobicyclo[2.2.2]octane is unreactive in both $S_N1$ and $S_N2$ reactions because:",
+          "options": [
+            "Bridgehead carbon cannot undergo backside attack or become planar $sp^2$",
+            "It is aromatic",
+            "Cl is a poor leaving group",
+            "It forms a stable carbanion"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bridgehead carbon is sterically blocked from backside attack ($S_N2$) and cannot flatten to $sp^2$ carbocation ($S_N1$).",
+          "ncertRef": "NCERT Class 12, Ch. 6, p. 173"
+        }
+      ]
+    },
+    {
+      "id": "chem-oxygen-compounds",
+      "slug": "oxygen-containing-compounds",
+      "title": "Oxygen-containing Compounds",
+      "unitNumber": 17,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 10,
+      "hasFullContent": false,
+      "summary": "Alcohols, Phenols, Ethers, Aldehydes, Ketones & Carboxylic Acids: Aldol, Cannizzaro, Reimer-Tiemann, Kolbe, Williamson synthesis.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-nitrogen-compounds",
+      "slug": "nitrogen-containing-compounds",
+      "title": "Nitrogen-containing Compounds",
+      "unitNumber": 18,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Amines basicity in aqueous & gas phase, Gabriel phthalimide, Hoffmann bromamide, Hinsberg test, and Diazonium salts.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-biomolecules",
+      "slug": "biomolecules",
+      "title": "Biomolecules",
+      "unitNumber": 19,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Carbohydrates (glucose, fructose, sucrose), amino acids & zwitterion, protein structures, nucleic acids (DNA/RNA), and vitamins.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "chem-practical",
+      "slug": "practical-chemistry",
+      "title": "Principles Related to Practical Chemistry",
+      "unitNumber": 20,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Salt analysis (cation/anion groups), functional group detection tests, and volumetric titrations (KMnO4 vs oxalic acid / Mohr's salt).",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "id": "ch17-locomotion-and-movement",
+  "slug": "locomotion-and-movement",
+  "title": "Locomotion and Movement",
+  "unitNumber": 17,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "High Yield • 2–3 Qs/year",
+  "estimatedHours": 4,
+  "hasFullContent": true,
+  "summary": "Types of movement, skeletal/visceral/cardiac muscles, sarcomere & contractile proteins, sliding filament theory, red vs white fibres, 206 bones, joints, and disorders.",
+  "notes": [
+    {
+      "id": "ch17-sec-1",
+      "title": "17.1 Types of Movement & 17.2 Muscle Structure (Fig 17.1–17.3)",
+      "content": "- **Locomotion vs Movement:** *All locomotions are movements, but all movements are not locomotions.* (e.g. *Paramoecium* cilia move food & cause locomotion; *Hydra* tentacles capture prey & aid locomotion).\n- **Three Types of Movement in Human Cells:**\n  1. **Amoeboid:** Macrophages and leucocytes (via pseudopodia & microfilaments).\n  2. **Ciliary:** Internal tubular organs lined by ciliated epithelium — **trachea** (removes dust) and **female reproductive tract** (passage of ova).\n  3. **Muscular:** Limbs, jaws, tongue. (Note: **Flagellar movement** helps swimming of spermatozoa, water current in sponge canal system, and locomotion of *Euglena*).\n- **Muscle Tissue (Mesodermal origin; 40–50% of adult body weight):**\n  - Special properties: **excitability, contractility, extensibility, elasticity**.\n  - **Skeletal:** Attached to skeleton, **striated**, **voluntary**.\n  - **Visceral (Smooth):** Inner walls of hollow visceral organs (alimentary canal, reproductive tract), **non-striated**, **involuntary**.\n  - **Cardiac:** Heart muscle, branching pattern, **striated**, **involuntary**.\n- **Skeletal Muscle Ultrastructure (Fig 17.1–17.2):**\n  - Muscle bundles (**fascicles**) held together by collagenous **fascia**; each fascicle contains muscle fibres.\n  - **Muscle fibre:** Lined by **sarcolemma** enclosing **sarcoplasm** (**syncitium** — multinucleated); **sarcoplasmic reticulum** stores **$\\ce{Ca^{2+}}$ ions**.\n  - **Myofibrils:** Parallel filaments with alternate light (**I-band / Isotropic** = actin) and dark (**A-band / Anisotropic** = myosin) bands.\n  - **Z-line** bisects I-band (thin filaments attached); **M-line** holds thick filaments in middle of A-band.\n  - **Sarcomere (functional unit of contraction):** Portion between two successive **Z-lines** (1 A-band + two half I-bands).\n  - **H-zone:** Central part of thick filament not overlapped by thin filaments in resting state.\n- **Contractile Proteins (Fig 17.3):**\n  - **Actin (Thin filament):** Two **'F' (filamentous) actins** helically wound (polymers of **'G' globular actins**) + two filaments of **tropomyosin** + **troponin** complex (a subunit masks myosin-binding sites on actin in resting state).\n  - **Myosin (Thick filament):** Polymer of **meromyosins**; each has **HMM** (globular head + short arm = **cross arm**) and **LMM** (tail). Globular head is an **active ATPase enzyme** with **ATP-binding sites** and **active sites for actin**.",
+      "ncertHighlights": [
+        {
+          "title": "Sarcomere Boundaries & H-Zone",
+          "text": "A **sarcomere** lies between two successive **Z-lines**. During contraction, **I-bands and H-zone reduce/disappear**, while the **A-band retains its length**.",
+          "pageRef": "NCERT Class 11, Ch. 17, p. 220–222"
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-2",
+      "title": "17.2.2 Sliding Filament Theory & Red vs White Fibres (Fig 17.4–17.5)",
+      "content": "- **Mechanism of Contraction (Fig 17.4–17.5):**\n  1. CNS sends signal via **motor neuron** (**motor unit** = motor neuron + connected muscle fibres) to **neuromuscular junction (motor-end plate)**.\n  2. **Acetylcholine** released $\\rightarrow$ action potential in sarcolemma $\\rightarrow$ **$\\ce{Ca^{2+}}$ released** from sarcoplasmic reticulum into sarcoplasm.\n  3. $\\ce{Ca^{2+}}$ binds to **troponin subunit**, unmasking active sites on actin.\n  4. Myosin head hydrolyses ATP and binds actin to form **cross bridge**, pulling actin filaments towards centre of A-band; Z-lines pulled inwards $\\rightarrow$ sarcomere shortens.\n  5. Myosin releases **ADP + $\\text{P}_i$**; binding of **new ATP breaks cross-bridge**.\n  6. Relaxation: $\\ce{Ca^{2+}}$ pumped back to sarcoplasmic cisternae $\\rightarrow$ actin sites masked again $\\rightarrow$ Z-lines return.\n- **Muscle Fatigue:** Repeated activation leads to **lactic acid accumulation** due to anaerobic breakdown of glycogen.\n- **Red vs White Muscle Fibres:**\n  - **Red Fibres (Aerobic):** High **myoglobin** (red pigment), plenty of **mitochondria**.\n  - **White Fibres (Anaerobic):** Very less myoglobin (pale/whitish), few mitochondria, **high sarcoplasmic reticulum**.",
+      "ncertHighlights": [
+        {
+          "title": "ATP Required for Both Contraction & Relaxation",
+          "text": "ATP hydrolysis powers cross-bridge formation/sliding, and binding of a **new ATP** is required to **break the cross-bridge**.",
+          "pageRef": "NCERT Class 11, Ch. 17, p. 222"
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-3",
+      "title": "17.3 Human Skeletal System: 206 Bones (Fig 17.6–17.10)",
+      "content": "- **Bone vs Cartilage:** Bone has hard matrix (**calcium salts**); cartilage has pliable matrix (**chondroitin salts**). Total **206 bones** divided into **Axial (80)** and **Appendicular (126)**.\n- **Axial Skeleton (80 bones):**\n  - **Skull (22 bones + hyoid + 6 ear ossicles):** **8 cranial** + **14 facial** bones (Fig 17.6). **Hyoid** (single U-shaped bone at base of buccal cavity). **Ear ossicles** (3 per middle ear: **Malleus, Incus, Stapes**). **Dicondylic skull** (2 occipital condyles articulate with **atlas**).\n  - **Vertebral Column (26 units, Fig 17.7):** **Cervical (7)** (7 in almost all mammals), **Thoracic (12)**, **Lumbar (5)**, **Sacral (1-fused)**, **Coccygeal (1-fused)**. Central hollow **neural canal** houses spinal cord.\n  - **Sternum (1):** Flat bone on ventral midline of thorax.\n  - **Ribs (12 pairs = 24 bones, Fig 17.8):** **Bicephalic** (2 dorsal articulation surfaces).\n    - **1st–7th pairs (True ribs):** Dorsally to thoracic vertebrae, ventrally to sternum via **hyaline cartilage**.\n    - **8th–10th pairs (Vertebrochondral / False ribs):** Join 7th rib via hyaline cartilage.\n    - **11th–12th pairs (Floating ribs):** Not connected ventrally.\n- **Appendicular Skeleton (126 bones):**\n  - **Forelimb (30 bones each, Fig 17.9):** Humerus (1), Radius (1), Ulna (1), **Carpals (8)**, Metacarpals (5), Phalanges (14).\n  - **Hindlimb (30 bones each, Fig 17.10):** **Femur (1, longest bone)**, Tibia (1), Fibula (1), **Tarsals (7)**, Metatarsals (5), Phalanges (14), **Patella (1, knee cap)**.\n  - **Pectoral Girdle (2 halves, Fig 17.9):** Each half has **clavicle** (collar bone, 2 curvatures) and **scapula** (triangular flat bone between 2nd & 7th ribs; dorsal **spine** projects as **acromion** articulating with clavicle; **glenoid cavity** below acromion articulates with humerus head).\n  - **Pelvic Girdle (2 coxal bones, Fig 17.10):** Each coxal bone = fusion of **ilium, ischium, pubis**; **acetabulum** cavity articulates with femur; two halves meet ventrally at **pubic symphysis** (**fibrous cartilage**).",
+      "ncertHighlights": [
+        {
+          "title": "Carpals (8) vs Tarsals (7) & Glenoid vs Acetabulum",
+          "text": "Wrist has **8 carpals**, ankle has **7 tarsals** (plus **1 patella** so both limbs total 30 bones). **Glenoid cavity** (scapula) articulates with humerus; **Acetabulum** (coxal bone) articulates with femur.",
+          "pageRef": "NCERT Class 11, Ch. 17, p. 226"
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-4",
+      "title": "17.4 Joints & 17.5 Disorders of Muscular & Skeletal System",
+      "content": "- **Three Structural Types of Joints:**\n  1. **Fibrous Joints:** Immovable; flat skull bones fused end-to-end as **sutures** to form cranium.\n  2. **Cartilaginous Joints:** Limited movement; bones joined by cartilage (e.g., **adjacent vertebrae**, **pubic symphysis**).\n  3. **Synovial Joints:** Fluid-filled **synovial cavity**, considerable movement:\n     - **Ball and socket:** Humerus and pectoral girdle (also femur and acetabulum).\n     - **Hinge joint:** Knee joint.\n     - **Pivot joint:** Between **atlas and axis**.\n     - **Gliding joint:** Between **carpals**.\n     - **Saddle joint:** Between **carpal and metacarpal of thumb**.\n- **Disorders:**\n  - **Myasthenia gravis:** **Autoimmune disorder** affecting **neuromuscular junction** $\\rightarrow$ fatigue, weakening, and paralysis of skeletal muscle.\n  - **Muscular dystrophy:** Progressive degeneration of skeletal muscle mostly due to **genetic disorder**.\n  - **Tetany:** Rapid spasms (wild contractions) in muscle due to **low $\\ce{Ca^{2+}}$ in body fluid**.\n  - **Arthritis:** Inflammation of joints.\n  - **Osteoporosis:** Age-related decreased bone mass and increased fracture risk; **decreased estrogen** is a common cause.\n  - **Gout:** Inflammation of joints due to **accumulation of uric acid crystals**.",
+      "ncertHighlights": [
+        {
+          "title": "Tetany vs Osteoporosis vs Myasthenia Gravis",
+          "text": "**Tetany** = low $\\ce{Ca^{2+}}$ in body fluid; **Osteoporosis** = low estrogen; **Myasthenia gravis** = autoimmune attack on NMJ; **Gout** = uric acid crystals.",
+          "pageRef": "NCERT Class 11, Ch. 17, p. 227"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Synovial Joint Examples",
+        "mnemonic": "BHP-GS",
+        "breakdown": "Ball&Socket (shoulder), Hinge (knee), Pivot (atlas-axis), Gliding (carpals), Saddle (thumb)"
+      }
+    ],
+    "formulaOrReactionSheet": [],
+    "scientistTable": [],
+    "oneLinerRevision": [
+      "Macrophages/leucocytes show amoeboid movement; trachea & oviduct show ciliary movement.",
+      "Skeletal muscle = striated & voluntary; Visceral = non-striated & involuntary; Cardiac = striated, branched & involuntary.",
+      "Sarcomere = region between two successive Z-lines; during contraction A-band length stays constant while I-band & H-zone shorten.",
+      "Troponin masks myosin-binding sites on actin in resting state; Ca2+ unmasks them; new ATP breaks the cross-bridge.",
+      "Axial skeleton = 80 bones (Skull 22 + Hyoid 1 + Ear ossicles 6 + Vertebrae 26 + Sternum 1 + Ribs 24).",
+      "1st–7th ribs = true; 8th–10th = vertebrochondral (false); 11th–12th = floating ribs.",
+      "Almost all mammals have 7 cervical vertebrae; first vertebra (atlas) articulates with dicondylic skull.",
+      "Carpals = 8, Tarsals = 7, Patella = 1 (knee cap); Femur is the longest bone.",
+      "Glenoid cavity (scapula) holds humerus; Acetabulum (ilium+ischium+pubis) holds femur.",
+      "Myasthenia gravis = autoimmune NMJ disorder; Muscular dystrophy = genetic; Tetany = low Ca2+; Gout = uric acid crystals."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 17.1",
+        "title": "Cross sectional view of skeletal muscle",
+        "imagePath": "/figures/fig-17-1.png",
+        "labels": [
+          "Fascicle",
+          "Muscle fibre",
+          "Sarcolemma",
+          "Blood capillary"
+        ],
+        "explanation": "Fascicles are held together by collagenous fascia."
+      },
+      {
+        "figNumber": "Figure 17.2",
+        "title": "Anatomy of a muscle fibre and sarcomere",
+        "imagePath": "/figures/fig-17-2.png",
+        "labels": [
+          "Z line",
+          "A band",
+          "I band",
+          "H zone",
+          "Sarcomere"
+        ],
+        "explanation": "Sarcomere extends from one Z-line to the next."
+      },
+      {
+        "figNumber": "Figure 17.3",
+        "title": "(a) Actin filament (b) Meromyosin",
+        "imagePath": "/figures/fig-17-3.png",
+        "labels": [
+          "F-actin",
+          "Tropomyosin",
+          "Troponin",
+          "HMM",
+          "LMM",
+          "ATP binding site"
+        ],
+        "explanation": "HMM head has ATPase activity and actin/ATP binding sites."
+      },
+      {
+        "figNumber": "Figure 17.4",
+        "title": "Stages in cross bridge formation",
+        "imagePath": "/figures/fig-17-4.png",
+        "labels": [
+          "Cross bridge",
+          "Rotation of head",
+          "Breaking of cross bridge"
+        ],
+        "explanation": "New ATP binding breaks the cross-bridge."
+      },
+      {
+        "figNumber": "Figure 17.5",
+        "title": "Sliding-filament theory of muscle contraction",
+        "imagePath": "/figures/fig-17-5.png",
+        "labels": [
+          "Relaxed",
+          "Contracting",
+          "Maximally contracted"
+        ],
+        "explanation": "A-band stays constant; I-band and H-zone shorten."
+      },
+      {
+        "figNumber": "Figure 17.6",
+        "title": "Human skull",
+        "imagePath": "/figures/fig-17-6.png",
+        "labels": [
+          "Frontal",
+          "Parietal",
+          "Temporal",
+          "Occipital condyle",
+          "Mandible",
+          "Hyoid"
+        ],
+        "explanation": "8 cranial + 14 facial = 22 skull bones."
+      },
+      {
+        "figNumber": "Figure 17.7",
+        "title": "Vertebral column",
+        "imagePath": "/figures/fig-17-7.png",
+        "labels": [
+          "Cervical (7)",
+          "Thoracic (12)",
+          "Lumbar (5)",
+          "Sacrum",
+          "Coccyx"
+        ],
+        "explanation": "26 serially arranged units."
+      },
+      {
+        "figNumber": "Figure 17.8",
+        "title": "Ribs and rib cage",
+        "imagePath": "/figures/fig-17-8.png",
+        "labels": [
+          "Sternum",
+          "True ribs",
+          "False ribs",
+          "Floating ribs"
+        ],
+        "explanation": "1-7 true, 8-10 vertebrochondral, 11-12 floating."
+      },
+      {
+        "figNumber": "Figure 17.9",
+        "title": "Right pectoral girdle and upper arm",
+        "imagePath": "/figures/fig-17-9.png",
+        "labels": [
+          "Clavicle",
+          "Scapula",
+          "Humerus",
+          "Radius",
+          "Ulna",
+          "Carpals (8)"
+        ],
+        "explanation": "Acromion articulates with clavicle; glenoid cavity with humerus."
+      },
+      {
+        "figNumber": "Figure 17.10",
+        "title": "Right pelvic girdle and lower limb",
+        "imagePath": "/figures/fig-17-10.png",
+        "labels": [
+          "Ilium",
+          "Ischium",
+          "Pubis",
+          "Femur",
+          "Patella",
+          "Tibia",
+          "Fibula",
+          "Tarsals (7)"
+        ],
+        "explanation": "Pubic symphysis contains fibrous cartilage."
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "ch17-pyq-1",
+      "topic": "17.2.2 Sliding Filament",
+      "difficulty": "Medium",
+      "question": "During skeletal muscle contraction, which of the following retains its original length?",
+      "options": [
+        "I-band",
+        "H-zone",
+        "Sarcomere",
+        "A-band"
+      ],
+      "correctIndex": 3,
+      "explanation": "During contraction, I-bands and H-zone get reduced and sarcomere shortens, whereas A-bands retain their length.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 222",
+      "year": 2023,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-pyq-2",
+      "topic": "17.4 Joints",
+      "difficulty": "Easy",
+      "question": "The joint between atlas and axis is an example of:",
+      "options": [
+        "Hinge joint",
+        "Pivot joint",
+        "Saddle joint",
+        "Gliding joint"
+      ],
+      "correctIndex": 1,
+      "explanation": "Atlas and axis form a pivot joint; thumb is saddle; carpals are gliding; knee is hinge.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "year": 2022,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-pyq-3",
+      "topic": "17.5 Disorders",
+      "difficulty": "Easy",
+      "question": "Which autoimmune disorder affects the neuromuscular junction leading to fatigue, weakening, and paralysis of skeletal muscle?",
+      "options": [
+        "Tetany",
+        "Muscular dystrophy",
+        "Myasthenia gravis",
+        "Gout"
+      ],
+      "correctIndex": 2,
+      "explanation": "Myasthenia gravis is an autoimmune disorder affecting the neuromuscular junction.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "year": 2021,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-pyq-4",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Medium",
+      "question": "Which pairs of ribs are called vertebrochondral (false) ribs?",
+      "options": [
+        "1st to 7th pairs",
+        "8th, 9th and 10th pairs",
+        "11th and 12th pairs",
+        "7th and 8th pairs"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 8th, 9th, and 10th pairs join the 7th rib via hyaline cartilage and are called vertebrochondral (false) ribs.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 225",
+      "year": 2020,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-pyq-5",
+      "topic": "17.5 Disorders",
+      "difficulty": "Easy",
+      "question": "Decreased levels of which hormone is a common cause of age-related osteoporosis?",
+      "options": [
+        "Testosterone",
+        "Estrogen",
+        "Thyroxine",
+        "Melatonin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Osteoporosis is an age-related disorder characterised by decreased bone mass; decreased estrogen is a common cause.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "year": 2024,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-pyq-6",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Medium",
+      "question": "The glenoid cavity is a depression in the scapula that articulates with the:",
+      "options": [
+        "Clavicle",
+        "Head of humerus",
+        "Femur",
+        "Sternum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glenoid cavity articulates with the head of humerus to form the shoulder joint.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "year": 2019,
+      "format": "Standard MCQ"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "ch17-q-1",
+      "topic": "17.1 Types of Movement",
+      "difficulty": "Easy",
+      "question": "Which cells in the human body exhibit amoeboid movement?",
+      "options": [
+        "Erythrocytes",
+        "Macrophages and leucocytes",
+        "Ciliated epithelial cells",
+        "Spermatozoa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Macrophages and leucocytes in blood exhibit amoeboid movement using pseudopodia and microfilaments.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 218",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-2",
+      "topic": "17.2 Muscle",
+      "difficulty": "Easy",
+      "question": "What percentage of body weight of a human adult is contributed by muscles?",
+      "options": [
+        "10–20%",
+        "25–30%",
+        "40–50%",
+        "60–70%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Muscle is of mesodermal origin and contributes 40–50% of adult human body weight.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 218",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-3",
+      "topic": "17.2 Muscle",
+      "difficulty": "Easy",
+      "question": "Muscle bundles (fascicles) are held together by a common collagenous connective tissue layer called:",
+      "options": [
+        "Sarcolemma",
+        "Fascia",
+        "Sarcoplasmic reticulum",
+        "Perimysium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Muscle bundles or fascicles are held together by a common collagenous connective tissue layer called fascia.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 219",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-4",
+      "topic": "17.2.1 Contractile Proteins",
+      "difficulty": "Medium",
+      "question": "In the resting state, active binding sites for myosin on actin filaments are masked by a subunit of:",
+      "options": [
+        "Tropomyosin",
+        "Troponin",
+        "Meromyosin",
+        "F-actin"
+      ],
+      "correctIndex": 1,
+      "explanation": "A subunit of troponin masks the active binding sites for myosin on the actin filaments in the resting state.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 221",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-5",
+      "topic": "17.2.1 Contractile Proteins",
+      "difficulty": "Medium",
+      "question": "Which part of meromyosin acts as an active ATPase enzyme?",
+      "options": [
+        "Light meromyosin (LMM)",
+        "Globular head of HMM",
+        "Tail region",
+        "Tropomyosin"
+      ],
+      "correctIndex": 1,
+      "explanation": "The globular head of HMM is an active ATPase enzyme with binding sites for ATP and active sites for actin.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 221",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-6",
+      "topic": "17.2.2 Contraction",
+      "difficulty": "Medium",
+      "question": "Which neurotransmitter is released at the neuromuscular junction to initiate muscle contraction?",
+      "options": [
+        "Dopamine",
+        "Acetylcholine",
+        "GABA",
+        "Serotonin"
+      ],
+      "correctIndex": 1,
+      "explanation": "A neural signal reaching the neuromuscular junction releases acetylcholine, generating an action potential in sarcolemma.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 222",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-7",
+      "topic": "17.2.2 Contraction",
+      "difficulty": "Easy",
+      "question": "White muscle fibres differ from red muscle fibres in having:",
+      "options": [
+        "High myoglobin and many mitochondria",
+        "Low myoglobin, few mitochondria, and high sarcoplasmic reticulum",
+        "Aerobic metabolism only",
+        "No sarcoplasmic reticulum"
+      ],
+      "correctIndex": 1,
+      "explanation": "White fibres have very less myoglobin, few mitochondria, high sarcoplasmic reticulum, and rely on anaerobic metabolism.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 223",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-8",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Easy",
+      "question": "How many bones constitute the axial skeleton in humans?",
+      "options": [
+        "22",
+        "80",
+        "126",
+        "206"
+      ],
+      "correctIndex": 1,
+      "explanation": "Axial skeleton comprises 80 bones; appendicular skeleton comprises 126 bones (total 206).",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 224",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-9",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Easy",
+      "question": "Which single U-shaped bone is present at the base of the buccal cavity?",
+      "options": [
+        "Vomer",
+        "Hyoid",
+        "Mandible",
+        "Sphenoid"
+      ],
+      "correctIndex": 1,
+      "explanation": "A single U-shaped bone called hyoid is present at the base of the buccal cavity.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 224",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-10",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Medium",
+      "question": "Which three bones fuse to form each coxal bone of the pelvic girdle?",
+      "options": [
+        "Clavicle, scapula, sternum",
+        "Ilium, ischium, pubis",
+        "Tibia, fibula, patella",
+        "Sacrum, coccyx, lumbar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each coxal bone is formed by the fusion of three bones — ilium, ischium, and pubis.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-11",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Easy",
+      "question": "How many tarsals are present in each hind limb of a human?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each hind limb has 7 tarsals (ankle), whereas each forelimb has 8 carpals (wrist).",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-12",
+      "topic": "17.4 Joints",
+      "difficulty": "Medium",
+      "question": "The pubic symphysis between the two halves of the pelvic girdle contains:",
+      "options": [
+        "Hyaline cartilage",
+        "Fibrous cartilage",
+        "Synovial fluid",
+        "Elastic cartilage"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two halves of the pelvic girdle meet ventrally to form the pubic symphysis containing fibrous cartilage.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-13",
+      "topic": "17.4 Joints",
+      "difficulty": "Easy",
+      "question": "The saddle joint is found between:",
+      "options": [
+        "Humerus and pectoral girdle",
+        "Carpal and metacarpal of thumb",
+        "Adjacent vertebrae",
+        "Flat skull bones"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saddle joint is between carpal and metacarpal of thumb.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-14",
+      "topic": "17.5 Disorders",
+      "difficulty": "Easy",
+      "question": "Rapid spasms (wild contractions) in muscle due to low Ca++ in body fluid is called:",
+      "options": [
+        "Gout",
+        "Tetany",
+        "Arthritis",
+        "Muscular dystrophy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tetany is rapid spasms in muscle due to low Ca++ in body fluid.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-q-15",
+      "topic": "17.5 Disorders",
+      "difficulty": "Easy",
+      "question": "Gout is inflammation of joints caused by accumulation of:",
+      "options": [
+        "Calcium oxalate",
+        "Uric acid crystals",
+        "Lactic acid",
+        "Chondroitin salts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gout is inflammation of joints due to accumulation of uric acid crystals.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 227",
+      "format": "Standard MCQ"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "ch17-p-1",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Easy",
+      "question": "How many cranial and facial bones are present in the human skull?",
+      "options": [
+        "8 cranial, 14 facial",
+        "14 cranial, 8 facial",
+        "6 cranial, 16 facial",
+        "10 cranial, 12 facial"
+      ],
+      "correctIndex": 0,
+      "explanation": "The skull has 8 cranial bones and 14 facial bones, totalling 22 bones.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 224",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-p-2",
+      "topic": "17.2 Muscle",
+      "difficulty": "Easy",
+      "question": "Which ion is stored in the sarcoplasmic reticulum of muscle fibres?",
+      "options": [
+        "Na+",
+        "K+",
+        "Ca++",
+        "Mg++"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sarcoplasmic reticulum is the storehouse of calcium ions (Ca++).",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 219",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-p-3",
+      "topic": "17.2.2 Contraction",
+      "difficulty": "Medium",
+      "question": "Assertion (A): Repeated activation of muscles leads to fatigue.\nReason (R): Fatigue is caused by accumulation of lactic acid due to anaerobic breakdown of glycogen.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Repeated activation causes anaerobic breakdown of glycogen and lactic acid accumulation, leading to fatigue.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 223",
+      "level": 2,
+      "format": "Assertion-Reason"
+    },
+    {
+      "id": "ch17-p-4",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Medium",
+      "question": "Between which ribs is the scapula situated dorsally?",
+      "options": [
+        "1st and 5th ribs",
+        "2nd and 7th ribs",
+        "5th and 10th ribs",
+        "7th and 12th ribs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scapula is a large triangular flat bone situated in the dorsal part of thorax between the 2nd and 7th ribs.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 226",
+      "level": 2,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch17-p-5",
+      "topic": "17.3 Skeletal System",
+      "difficulty": "Hard",
+      "question": "Statement I: Ribs are called bicephalic because they articulate with two different thoracic vertebrae.\nStatement II: The 1st to 7th pairs of ribs are attached ventrally to the sternum via fibrous cartilage.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ribs are bicephalic because they have two articulation surfaces on their dorsal end; true ribs attach ventrally via HYALINE cartilage (not fibrous).",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 225",
+      "level": 3,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch17-p-6",
+      "topic": "17.2.2 Contraction",
+      "difficulty": "Hard",
+      "question": "Which event immediately causes the breaking of the cross-bridge during muscle contraction?",
+      "options": [
+        "Release of Ca++ from sarcoplasmic reticulum",
+        "Binding of a new ATP molecule to the myosin head",
+        "Hydrolysis of ATP to ADP + Pi",
+        "Binding of Ca++ to troponin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Myosin releases ADP and Pi and returns to relaxed state; a NEW ATP binds to break the cross-bridge.",
+      "ncertRef": "NCERT Class 11, Ch. 17, p. 222",
+      "level": 3,
+      "format": "Standard MCQ"
+    }
+  ]
+}

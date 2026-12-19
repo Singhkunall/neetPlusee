@@ -1,0 +1,623 @@
+{
+  "id": "ch16-excretory-products-and-their-elimination",
+  "slug": "excretory-products-and-their-elimination",
+  "title": "Excretory Products and their Elimination",
+  "unitNumber": 16,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "High Yield • 2–3 Qs/year",
+  "estimatedHours": 4,
+  "hasFullContent": true,
+  "summary": "Modes of nitrogenous excretion, human excretory system & nephron structure, urine formation, counter current mechanism, RAAS/ADH/ANF regulation, and disorders.",
+  "notes": [
+    {
+      "id": "ch16-sec-1",
+      "title": "16.1 Nitrogenous Wastes, Excretory Organs & Human Kidney (Fig 16.1–16.3)",
+      "content": "- **Modes of Excretion (based on water availability & toxicity):**\n  - **Ammonotelism (Ammonia):** Most toxic, requires large amount of water; readily soluble, excreted by diffusion across body/gill surface as $\\ce{NH4+}$ ions (kidneys play no significant role).\n    - **Examples:** Many bony fishes, aquatic amphibians, aquatic insects.\n  - **Ureotelism (Urea):** Lesser toxic; ammonia converted to urea in **liver**, released into blood, filtered by kidneys (some urea retained in kidney matrix to maintain osmolarity).\n    - **Examples:** Mammals, many terrestrial amphibians, marine fishes.\n  - **Uricotelism (Uric acid):** Least toxic; excreted as **pellet or paste** with minimum water loss.\n    - **Examples:** Reptiles, birds, land snails, insects.\n- **Invertebrate & Chordate Excretory Structures:**\n  - **Protonephridia / Flame cells:** Osmoregulation (ionic & fluid volume regulation) in Platyhelminthes (flatworms e.g. *Planaria*), rotifers, some annelids, and cephalochordate (*Amphioxus*).\n  - **Nephridia:** Earthworms and other annelids.\n  - **Malpighian tubules:** Most insects including cockroaches.\n  - **Antennal glands / Green glands:** Crustaceans like prawns.\n- **Human Excretory System (Fig 16.1):** Pair of kidneys, pair of ureters, urinary bladder, urethra.\n  - **Kidneys:** Reddish-brown, bean-shaped, between **last thoracic and 3rd lumbar vertebra** close to dorsal inner abdominal wall; **10–12 cm** length, **5–7 cm** width, **2–3 cm** thickness, **120–170 g** weight.\n  - **Anatomy (Fig 16.2):** **Hilum** (notch for ureter, vessels, nerves) $\\rightarrow$ **Renal pelvis** with **calyces**. Outer **cortex** and inner **medulla** (conical **medullary pyramids**). Cortex extends between medullary pyramids as **Columns of Bertini**.\n- **Nephron (~1 million per kidney, Fig 16.3):**\n  - **Glomerulus** (capillary tuft formed by **afferent arteriole**, drained by **efferent arteriole**) + **Bowman's capsule** = **Malpighian body / Renal corpuscle**.\n  - **Renal Tubule:** **PCT** $\\rightarrow$ **Henle's loop** (descending & ascending limbs) $\\rightarrow$ **DCT** $\\rightarrow$ **Collecting duct** (opens into renal pelvis via medullary pyramids in calyces).\n  - **Cortical Nephrons (majority):** Loop of Henle short; **vasa recta absent or highly reduced**.\n  - **Juxta Medullary Nephrons:** Loop of Henle very long, runs deep into medulla; well-developed **vasa recta** (U-shaped capillary running parallel to Henle's loop).",
+      "ncertHighlights": [
+        {
+          "title": "Columns of Bertini & Cortical vs Juxtamedullary Nephrons",
+          "text": "**Columns of Bertini** are cortical extensions between medullary pyramids. **Vasa recta** is absent or highly reduced in **cortical nephrons** (majority of nephrons).",
+          "pageRef": "NCERT Class 11, Ch. 16, p. 207–208"
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-2",
+      "title": "16.2 Urine Formation & 16.3 Function of Tubules (Fig 16.4–16.5)",
+      "content": "- **Three Steps:** (1) Glomerular filtration, (2) Reabsorption, (3) Secretion.\n- **Glomerular Filtration (Ultrafiltration, Fig 16.4):**\n  - Kidneys filter **1100–1200 mL blood/min** (~1/5th of cardiac output).\n  - **3 Filtration Layers:** Endothelium of glomerular blood vessels, epithelium of Bowman's capsule (**podocytes** leaving **filtration slits / slit pores**), and basement membrane between them.\n  - All plasma constituents **except proteins** pass into Bowman's capsule.\n  - **GFR (Glomerular Filtration Rate):** **~125 mL/min** = **180 L/day**.\n  - **JGA Autoregulation:** **Juxta Glomerular Apparatus (JGA)** formed by cellular modifications in **DCT and afferent arteriole** at their point of contact. Fall in GFR activates JG cells to release **renin** $\\rightarrow$ increases glomerular blood flow & GFR.\n- **Reabsorption & Secretion:** Of **180 L/day** filtrate, **~99%** is reabsorbed (urine output **~1.5 L/day**). Glucose, amino acids, $\\ce{Na+}$ are reabsorbed **actively**; nitrogenous wastes **passively**; water **passively** in initial segments. Tubular cells secrete $\\ce{H+}$, $\\ce{K+}$, and $\\ce{NH3}$ for ionic & acid-base balance.\n- **Segment-wise Functions (Fig 16.5):**\n  - **PCT:** Simple **cuboidal brush border epithelium** (increases surface area). Reabsorbs nearly all essential nutrients and **70–80% of electrolytes and water**; selectively secretes $\\ce{H+}$, $\\ce{NH3}$ and absorbs $\\ce{HCO3-}$.\n  - **Henle's Loop:** Minimum reabsorption in ascending limb. **Descending limb:** permeable to water, almost impermeable to electrolytes (concentrates filtrate). **Ascending limb:** impermeable to water, transports electrolytes actively/passively (dilutes filtrate).\n  - **DCT:** **Conditional reabsorption** of $\\ce{Na+}$ and water; reabsorbs $\\ce{HCO3-}$; selectively secretes $\\ce{H+}$, $\\ce{K+}$, $\\ce{NH3}$.\n  - **Collecting Duct:** Large water reabsorption for concentrated urine; allows small amount of **urea** into medullary interstitium to maintain osmolarity; secretes $\\ce{H+}$ and $\\ce{K+}$.",
+      "ncertHighlights": [
+        {
+          "title": "Permeability of Loop of Henle",
+          "text": "**Descending limb** = permeable to **water**, impermeable to electrolytes (filtrate becomes **concentrated**). **Ascending limb** = impermeable to **water**, permeable to electrolytes (filtrate becomes **diluted**).",
+          "pageRef": "NCERT Class 11, Ch. 16, p. 209"
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-3",
+      "title": "16.4 Counter Current Mechanism & 16.5 Regulation (Fig 16.6)",
+      "content": "- **Counter Current Mechanism (Fig 16.6):**\n  - Opposite flow in the two limbs of **Henle's loop** and the two limbs of **vasa recta** creates a counter current.\n  - Maintains increasing medullary interstitial osmolarity from **300 mOsmol/L** (cortex) to **1200 mOsmol/L** (inner medulla), mainly caused by **$\\ce{NaCl}$ and urea**.\n  - $\\ce{NaCl}$ transported by ascending limb of Henle's loop is exchanged with descending limb of vasa recta and returned to interstitium by ascending vasa recta.\n  - Small amounts of urea enter thin ascending limb of Henle's loop and are transported back to interstitium by collecting tubule.\n  - Human kidneys produce urine nearly **4 times concentrated** than initial filtrate.\n- **Hormonal Regulation of Kidney Function:**\n  - **ADH (Vasopressin):** Released from **neurohypophysis** (stimulated by hypothalamic osmoreceptors during fluid loss). Facilitates **water reabsorption** from latter parts of tubule (prevents diuresis) and causes **vasoconstriction** $\\rightarrow$ increases BP & GFR.\n  - **RAAS (Renin-Angiotensin-Aldosterone System):** Fall in GFR/BP activates JG cells $\\rightarrow$ **renin** converts **angiotensinogen** to **angiotensin I** $\\rightarrow$ **angiotensin II** (powerful vasoconstrictor, increases GFR) $\\rightarrow$ stimulates **adrenal cortex** to release **aldosterone** ($\\ce{Na+}$ and water reabsorption from distal parts of tubule).\n  - **ANF (Atrial Natriuretic Factor):** Released by heart atria on increased blood flow $\\rightarrow$ **vasodilation** $\\rightarrow$ decreases BP. Acts as a **check on the renin-angiotensin mechanism**.",
+      "ncertHighlights": [
+        {
+          "title": "4x Concentration & ANF Check",
+          "text": "Medullary osmolarity rises from **300 to 1200 mOsmol/L** (4x concentration) via **$\\ce{NaCl}$ and urea**. **ANF** acts as an antagonistic check on **RAAS**.",
+          "pageRef": "NCERT Class 11, Ch. 16, p. 211–212"
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-4",
+      "title": "16.6 Micturition, 16.7 Other Organs & 16.8 Disorders",
+      "content": "- **Micturition:** Stretching of urinary bladder sends signals to CNS $\\rightarrow$ motor messages contract **smooth muscles of bladder** and simultaneously relax **urethral sphincter** (**micturition reflex**).\n- **Urine Properties:** **1–1.5 L/day**, light yellow, slightly acidic (**pH 6.0**), **25–30 g urea/day**. **Glycosuria** (glucose in urine) and **ketonuria** (ketone bodies) indicate **diabetes mellitus**.\n- **Role of Other Organs:**\n  - **Lungs:** Remove **~200 mL $\\ce{CO2}$/min** and significant water.\n  - **Liver:** Largest gland; secretes bile containing **bilirubin, biliverdin, cholesterol, degraded steroid hormones, vitamins, drugs** (eliminated with digestive wastes).\n  - **Skin:** **Sweat glands** eliminate $\\ce{NaCl}$, small urea, lactic acid (primary function: cooling). **Sebaceous glands** eliminate **sterols, hydrocarbons, waxes** via sebum.\n  - **Saliva:** Eliminates small amounts of nitrogenous wastes.\n- **Disorders:**\n  - **Uremia:** Accumulation of urea in blood due to kidney malfunction; treated by **hemodialysis** (artificial kidney: blood drained from artery + **heparin**, passed through **cellophane tube** in dialysing fluid lacking nitrogenous wastes, returned to vein + **anti-heparin**).\n  - **Kidney transplantation:** Ultimate method for acute renal failure (preferably from close relative to minimise rejection).\n  - **Renal calculi:** Stone or insoluble mass of crystallised salts (**oxalates**, etc.) in kidney.\n  - **Glomerulonephritis:** Inflammation of glomeruli of kidney.",
+      "ncertHighlights": [
+        {
+          "title": "Hemodialysis Anticoagulants & Sweat/Sebum",
+          "text": "Blood is drained from an **artery** with **heparin** and returned to a **vein** with **anti-heparin**. Dialysing fluid has the same composition as plasma **except nitrogenous wastes**.",
+          "pageRef": "NCERT Class 11, Ch. 16, p. 213–214"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Invertebrate Excretory Organs",
+        "mnemonic": "Pro-Flat, Neph-Earth, Mal-Cock, Green-Prawn",
+        "breakdown": "Protonephridia (Flatworms/Amphioxus), Nephridia (Earthworm), Malpighian tubules (Cockroach), Green glands (Prawn)"
+      }
+    ],
+    "formulaOrReactionSheet": [
+      {
+        "name": "RAAS Pathway",
+        "expression": "$$\\text{Angiotensinogen} \\xrightarrow{\\text{Renin (JGA)}} \\text{Angiotensin I} \\rightarrow \\text{Angiotensin II} \\rightarrow \\text{Aldosterone (Adrenal cortex)}$$",
+        "conditionOrNote": "Triggered by fall in GFR / glomerular BP; checked by ANF"
+      }
+    ],
+    "scientistTable": [],
+    "oneLinerRevision": [
+      "Bony fishes = ammonotelic; mammals/marine fishes = ureotelic; reptiles/birds/land snails/insects = uricotelic.",
+      "Protonephridia (flame cells) occur in flatworms, rotifers, some annelids, and Amphioxus (a cephalochordate).",
+      "Kidneys lie between last thoracic and 3rd lumbar vertebra (120–170 g); Columns of Bertini are cortical extensions between pyramids.",
+      "GFR = 125 mL/min (180 L/day); ~99% is reabsorbed; urine output = 1–1.5 L/day (pH 6.0, 25–30 g urea/day).",
+      "PCT has cuboidal brush border epithelium and reabsorbs 70–80% of electrolytes and water.",
+      "Descending limb of Henle's loop is permeable to water; ascending limb is impermeable to water.",
+      "Counter current mechanism maintains 300 to 1200 mOsmol/L gradient using NaCl and urea.",
+      "ADH increases water reabsorption in distal tubules; aldosterone increases Na+ and water reabsorption.",
+      "ANF causes vasodilation and checks the renin-angiotensin mechanism.",
+      "Glycosuria + ketonuria indicate diabetes mellitus; renal calculi are crystallised oxalate stones."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 16.1",
+        "title": "Human Urinary system",
+        "imagePath": "/figures/fig-16-1.png",
+        "labels": [
+          "Adrenal gland",
+          "Renal artery/vein",
+          "Kidney",
+          "Ureter",
+          "Urinary bladder",
+          "Urethra"
+        ],
+        "explanation": "Kidneys are retroperitoneal between T12 and L3 vertebrae."
+      },
+      {
+        "figNumber": "Figure 16.2",
+        "title": "Longitudinal section of Kidney",
+        "imagePath": "/figures/fig-16-2.png",
+        "labels": [
+          "Cortex",
+          "Medullary pyramid",
+          "Columns of Bertini",
+          "Calyx",
+          "Renal pelvis",
+          "Ureter"
+        ],
+        "explanation": "Columns of Bertini are cortical tissue extending between medullary pyramids."
+      },
+      {
+        "figNumber": "Figure 16.3",
+        "title": "Nephron showing blood vessels, duct and tubule",
+        "imagePath": "/figures/fig-16-3.png",
+        "labels": [
+          "Bowman's capsule",
+          "PCT",
+          "Henle's loop",
+          "DCT",
+          "Collecting duct",
+          "Vasa recta"
+        ],
+        "explanation": "Vasa recta runs parallel to Henle's loop in juxtamedullary nephrons."
+      },
+      {
+        "figNumber": "Figure 16.4",
+        "title": "Malpighian body (renal corpuscle)",
+        "imagePath": "/figures/fig-16-4.png",
+        "labels": [
+          "Afferent arteriole",
+          "Efferent arteriole",
+          "Bowman's capsule",
+          "PCT"
+        ],
+        "explanation": "Afferent arteriole is wider than efferent arteriole, generating filtration pressure."
+      },
+      {
+        "figNumber": "Figure 16.5",
+        "title": "Reabsorption and secretion at different parts of nephron",
+        "imagePath": "/figures/fig-16-5.png",
+        "labels": [
+          "PCT",
+          "Descending limb",
+          "Ascending limb",
+          "DCT",
+          "Collecting duct"
+        ],
+        "explanation": "Know exact direction of H2O, NaCl, HCO3-, H+, K+, NH3, and urea movement."
+      },
+      {
+        "figNumber": "Figure 16.6",
+        "title": "Nephron and vasa recta showing counter current mechanism",
+        "imagePath": "/figures/fig-16-6.png",
+        "labels": [
+          "300 mOsmol/L cortex",
+          "1200 mOsmol/L inner medulla",
+          "NaCl",
+          "Urea"
+        ],
+        "explanation": "Osmolarity increases 4-fold from cortex to inner medulla."
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "ch16-pyq-1",
+      "topic": "16.1 Excretory Organs",
+      "difficulty": "Easy",
+      "question": "Which chordate animal possesses flame cells (protonephridia) as its excretory structure?",
+      "options": [
+        "Petromyzon",
+        "Amphioxus",
+        "Balanoglossus",
+        "Ascidia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Protonephridia are found in Platyhelminthes, rotifers, some annelids, and the cephalochordate Amphioxus.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 206",
+      "year": 2023,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-pyq-2",
+      "topic": "16.3 Function of Tubules",
+      "difficulty": "Medium",
+      "question": "Which part of the nephron is lined by simple cuboidal brush border epithelium to increase surface area for reabsorption?",
+      "options": [
+        "Bowman's capsule",
+        "Proximal Convoluted Tubule (PCT)",
+        "Loop of Henle",
+        "Collecting duct"
+      ],
+      "correctIndex": 1,
+      "explanation": "PCT is lined by simple cuboidal brush border epithelium and reabsorbs 70–80% of electrolytes and water.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "year": 2022,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-pyq-3",
+      "topic": "16.5 Regulation",
+      "difficulty": "Medium",
+      "question": "Which hormone acts as a check on the renin-angiotensin mechanism by causing vasodilation?",
+      "options": [
+        "ADH",
+        "Aldosterone",
+        "Atrial Natriuretic Factor (ANF)",
+        "Epinephrine"
+      ],
+      "correctIndex": 2,
+      "explanation": "ANF released by heart atria causes vasodilation, decreases BP, and checks the renin-angiotensin mechanism.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 212",
+      "year": 2021,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-pyq-4",
+      "topic": "16.4 Counter Current",
+      "difficulty": "Medium",
+      "question": "The osmolarity gradient in the medullary interstitium (300 to 1200 mOsmol/L) is mainly maintained by:",
+      "options": [
+        "Glucose and amino acids",
+        "NaCl and urea",
+        "K+ and bicarbonate",
+        "Proteins and phosphates"
+      ],
+      "correctIndex": 1,
+      "explanation": "The medullary gradient is mainly caused by NaCl and urea via the counter current mechanism.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 211",
+      "year": 2020,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-pyq-5",
+      "topic": "16.6 Micturition",
+      "difficulty": "Easy",
+      "question": "Presence of glucose (glycosuria) and ketone bodies (ketonuria) in urine are indicative of:",
+      "options": [
+        "Uremia",
+        "Renal calculi",
+        "Diabetes mellitus",
+        "Glomerulonephritis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Glycosuria and ketonuria in urine are clinical indicators of diabetes mellitus.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 213",
+      "year": 2024,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-pyq-6",
+      "topic": "16.2 Urine Formation",
+      "difficulty": "Medium",
+      "question": "What is the normal Glomerular Filtration Rate (GFR) in a healthy human?",
+      "options": [
+        "125 mL/min (~180 L/day)",
+        "1.5 L/day",
+        "1100 mL/min",
+        "5 L/min"
+      ],
+      "correctIndex": 0,
+      "explanation": "Normal GFR is ~125 mL/minute or 180 litres/day, of which ~99% is reabsorbed.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "year": 2019,
+      "format": "Standard MCQ"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "ch16-q-1",
+      "topic": "16.1 Nitrogenous Wastes",
+      "difficulty": "Easy",
+      "question": "Which group of animals is predominantly uricotelic?",
+      "options": [
+        "Bony fishes and aquatic amphibians",
+        "Mammals and marine fishes",
+        "Reptiles, birds, land snails, and insects",
+        "Earthworms and prawns"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reptiles, birds, land snails, and insects excrete uric acid as pellet or paste.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 205",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-2",
+      "topic": "16.1 Human Kidney",
+      "difficulty": "Easy",
+      "question": "Cortical extensions projecting between the medullary pyramids in the kidney are called:",
+      "options": [
+        "Podocytes",
+        "Columns of Bertini",
+        "Calyces",
+        "Vasa recta"
+      ],
+      "correctIndex": 1,
+      "explanation": "The cortex extends between medullary pyramids as renal columns called Columns of Bertini.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 207",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-3",
+      "topic": "16.1 Nephron",
+      "difficulty": "Medium",
+      "question": "In cortical nephrons:",
+      "options": [
+        "Loop of Henle is very long and vasa recta is well-developed",
+        "Loop of Henle is short and vasa recta is absent or highly reduced",
+        "Malpighian corpuscle lies in the medulla",
+        "Collecting duct is absent"
+      ],
+      "correctIndex": 1,
+      "explanation": "In cortical nephrons (majority), Henle's loop is short and vasa recta is absent or highly reduced.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 208",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-4",
+      "topic": "16.2 Urine Formation",
+      "difficulty": "Medium",
+      "question": "Epithelial cells of Bowman's capsule that leave filtration slits are called:",
+      "options": [
+        "JG cells",
+        "Podocytes",
+        "Brush border cells",
+        "Kupffer cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Podocytes are epithelial cells of Bowman's capsule arranged to leave filtration slits (slit pores).",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 208",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-5",
+      "topic": "16.2 Urine Formation",
+      "difficulty": "Medium",
+      "question": "Juxta Glomerular Apparatus (JGA) is formed by cellular modifications at the point of contact between:",
+      "options": [
+        "PCT and efferent arteriole",
+        "DCT and afferent arteriole",
+        "Henle's loop and vasa recta",
+        "Collecting duct and renal pelvis"
+      ],
+      "correctIndex": 1,
+      "explanation": "JGA is formed by modifications in the DCT and afferent arteriole at the location of their contact.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-6",
+      "topic": "16.3 Function of Tubules",
+      "difficulty": "Medium",
+      "question": "Which segment of the nephron is impermeable to water but allows active or passive transport of electrolytes?",
+      "options": [
+        "Descending limb of Henle's loop",
+        "Ascending limb of Henle's loop",
+        "PCT",
+        "Collecting duct"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ascending limb of Henle's loop is impermeable to water and transports electrolytes, diluting the filtrate.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-7",
+      "topic": "16.3 Function of Tubules",
+      "difficulty": "Easy",
+      "question": "Conditional reabsorption of Na+ and water takes place in:",
+      "options": [
+        "PCT",
+        "Descending limb of Henle's loop",
+        "DCT",
+        "Bowman's capsule"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conditional reabsorption of Na+ and water occurs in the Distal Convoluted Tubule (DCT).",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-8",
+      "topic": "16.5 Regulation",
+      "difficulty": "Medium",
+      "question": "Angiotensin II increases glomerular blood pressure and stimulates the adrenal cortex to release:",
+      "options": [
+        "ADH",
+        "Aldosterone",
+        "ANF",
+        "Cortisol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Angiotensin II stimulates the adrenal cortex to secrete aldosterone, promoting Na+ and water reabsorption.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 212",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-9",
+      "topic": "16.5 Regulation",
+      "difficulty": "Easy",
+      "question": "ADH (vasopressin) is released from:",
+      "options": [
+        "Adrenal cortex",
+        "JG cells",
+        "Neurohypophysis (posterior pituitary)",
+        "Heart atria"
+      ],
+      "correctIndex": 2,
+      "explanation": "Osmoreceptors stimulate hypothalamus to release ADH from the neurohypophysis.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 212",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-10",
+      "topic": "16.6 Micturition",
+      "difficulty": "Easy",
+      "question": "How much urea is excreted on average per day by a healthy adult human?",
+      "options": [
+        "5–10 g",
+        "25–30 g",
+        "50–60 g",
+        "100–120 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "On an average, 25–30 g of urea is excreted per day in 1–1.5 L of slightly acidic urine (pH 6.0).",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 213",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-11",
+      "topic": "16.7 Other Organs",
+      "difficulty": "Medium",
+      "question": "Sebaceous glands eliminate which substances through sebum?",
+      "options": [
+        "Bilirubin and biliverdin",
+        "Sterols, hydrocarbons, and waxes",
+        "Lactic acid and urea",
+        "CO2 and water"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sebaceous glands eliminate sterols, hydrocarbons, and waxes through sebum; sweat glands eliminate NaCl, urea, lactic acid.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 213",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-12",
+      "topic": "16.8 Disorders",
+      "difficulty": "Medium",
+      "question": "During hemodialysis, dialysing fluid has the same composition as plasma EXCEPT:",
+      "options": [
+        "Glucose",
+        "Electrolytes",
+        "Nitrogenous wastes",
+        "Water"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dialysing fluid lacks nitrogenous wastes so they diffuse freely out of the patient's blood across the cellophane membrane.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 214",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-13",
+      "topic": "16.8 Disorders",
+      "difficulty": "Easy",
+      "question": "Renal calculi are insoluble masses of crystallised salts such as:",
+      "options": [
+        "Oxalates",
+        "Bilirubin",
+        "Cholesterol",
+        "Glycogen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Renal calculi are stones or insoluble masses of crystallised salts (oxalates, etc.) formed within the kidney.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 214",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-14",
+      "topic": "16.1 Excretory Organs",
+      "difficulty": "Easy",
+      "question": "Antennal glands or green glands perform excretory function in:",
+      "options": [
+        "Insects",
+        "Flatworms",
+        "Crustaceans like prawns",
+        "Annelids"
+      ],
+      "correctIndex": 2,
+      "explanation": "Antennal/green glands are the excretory organs in crustaceans like prawns.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 206",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-q-15",
+      "topic": "16.2 Urine Formation",
+      "difficulty": "Medium",
+      "question": "Which substances are reabsorbed actively in the renal tubules?",
+      "options": [
+        "Urea and uric acid",
+        "Glucose, amino acids, and Na+",
+        "Water only",
+        "CO2 and NH3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glucose, amino acids, Na+ are reabsorbed actively; nitrogenous wastes and water (initial segments) are absorbed passively.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "format": "Standard MCQ"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "ch16-p-1",
+      "topic": "16.1 Human Kidney",
+      "difficulty": "Easy",
+      "question": "Human kidneys are situated between the levels of:",
+      "options": [
+        "1st and 5th thoracic vertebrae",
+        "Last thoracic and 3rd lumbar vertebrae",
+        "4th and 6th lumbar vertebrae",
+        "Sacral and coccygeal vertebrae"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kidneys lie between the last thoracic and 3rd lumbar vertebra close to the dorsal inner abdominal wall.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 206",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-p-2",
+      "topic": "16.7 Other Organs",
+      "difficulty": "Easy",
+      "question": "Approximately how much CO2 is removed by our lungs per minute?",
+      "options": [
+        "20 mL/min",
+        "200 mL/min",
+        "500 mL/min",
+        "1200 mL/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Our lungs remove approximately 200 mL/minute of CO2.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 213",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-p-3",
+      "topic": "16.2 Urine Formation",
+      "difficulty": "Medium",
+      "question": "If GFR is 125 mL/min and urine output is 1.5 L/day, roughly what percentage of the glomerular filtrate is reabsorbed?",
+      "options": [
+        "75%",
+        "85%",
+        "95%",
+        "99%"
+      ],
+      "correctIndex": 3,
+      "explanation": "180 L/day filtered vs 1.5 L/day excreted => ~99% reabsorbed.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "level": 2,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch16-p-4",
+      "topic": "16.3 Function of Tubules",
+      "difficulty": "Medium",
+      "question": "Assertion (A): Filtrate becomes concentrated as it moves down the descending limb of Henle's loop.\nReason (R): The descending limb is permeable to water and almost impermeable to electrolytes.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Water moves out passively into the hyperosmotic medulla while electrolytes stay inside, concentrating the filtrate.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 209",
+      "level": 2,
+      "format": "Assertion-Reason"
+    },
+    {
+      "id": "ch16-p-5",
+      "topic": "16.5 Regulation",
+      "difficulty": "Hard",
+      "question": "Statement I: Renin converts angiotensinogen directly into angiotensin II.\nStatement II: Aldosterone acts on the PCT to reabsorb Na+ and water.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both are incorrect: Renin converts angiotensinogen to angiotensin I (which is further converted to angiotensin II), and aldosterone acts on distal parts of the tubule.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 212",
+      "level": 3,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch16-p-6",
+      "topic": "16.8 Disorders",
+      "difficulty": "Hard",
+      "question": "During hemodialysis, blood is:",
+      "options": [
+        "Drained from a vein with anti-heparin and returned to an artery with heparin",
+        "Drained from an artery with heparin and returned to a vein with anti-heparin",
+        "Drained from a vein with heparin and returned to a vein with heparin",
+        "Drained from an artery without any anticoagulant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blood is drained from a convenient artery after adding heparin and pumped back through a vein after adding anti-heparin.",
+      "ncertRef": "NCERT Class 11, Ch. 16, p. 213–214",
+      "level": 3,
+      "format": "Standard MCQ"
+    }
+  ]
+}

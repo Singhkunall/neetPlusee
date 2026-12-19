@@ -1,0 +1,18 @@
+{
+  "id": "bio-genetics",
+  "slug": "genetics",
+  "title": "Genetics (Mendelian & Molecular)",
+  "unitNumber": 6,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "8-10 Qs / yr",
+  "estimatedHours": 12,
+  "hasFullContent": false,
+  "summary": "Mendel's laws, linkage & recombination, pedigree analysis, DNA structure, replication, transcription, genetic code, lac operon & HGP.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}

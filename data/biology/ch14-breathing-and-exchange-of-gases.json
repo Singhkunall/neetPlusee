@@ -1,0 +1,634 @@
+{
+  "id": "ch14-breathing-and-exchange-of-gases",
+  "slug": "breathing-and-exchange-of-gases",
+  "title": "Breathing and Exchange of Gases",
+  "unitNumber": 14,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "High Yield • 2–3 Qs/year",
+  "estimatedHours": 4,
+  "hasFullContent": true,
+  "summary": "Mechanism of breathing, respiratory volumes & capacities, partial pressure gradients, O2/CO2 transport, neural regulation, and respiratory disorders.",
+  "notes": [
+    {
+      "id": "ch14-sec-1",
+      "title": "14.1 Respiratory Organs & Human Respiratory System (Fig 14.1)",
+      "content": "- **Breathing (Respiration):** Process of exchange of $\\ce{O2}$ from the atmosphere with $\\ce{CO2}$ produced by cells during catabolic breakdown of glucose, amino acids, and fatty acids.\n- **Respiratory Organs Across Animals (vary by habitat & level of organisation):**\n  - **Simple diffusion over entire body surface:** Lower invertebrates.\n    - **Examples:** Sponges, coelenterates, flatworms.\n  - **Moist cuticle:** Earthworms.\n  - **Tracheal tubes (network of tubes):** Insects.\n  - **Gills (Branchial respiration):** Most aquatic arthropods, molluscs, and fishes.\n  - **Lungs (Pulmonary respiration):** Terrestrial forms — amphibians, reptiles, birds, and mammals.\n  - **Moist skin (Cutaneous respiration):** Amphibians like frogs (in addition to lungs).\n- **Human Respiratory System (Fig 14.1):**\n  - **External nostrils** (above upper lips) $\\rightarrow$ **Nasal passage** $\\rightarrow$ **Nasal chamber** $\\rightarrow$ **Pharynx** (common passage for food and air) $\\rightarrow$ **Larynx** (cartilaginous **sound box**) $\\rightarrow$ **Trachea**.\n  - **Epiglottis:** Thin elastic cartilaginous flap covering the **glottis** during swallowing to prevent entry of food into the larynx.\n  - **Trachea:** Straight tube extending up to the mid-thoracic cavity; divides at the level of the **5th thoracic vertebra** into right and left **primary bronchi**.\n  - **Bronchial Tree:** Primary bronchi $\\rightarrow$ secondary bronchi $\\rightarrow$ tertiary bronchi $\\rightarrow$ bronchioles $\\rightarrow$ very thin **terminal bronchioles** $\\rightarrow$ **alveoli** (thin, irregular-walled, vascularised bag-like structures).\n  - **Cartilaginous Rings:** Trachea, primary, secondary, tertiary bronchi, and **initial bronchioles** are supported by **incomplete cartilaginous rings**.\n  - **Lungs & Pleura:** Covered by double-layered **pleura** with **pleural fluid** (reduces friction). Outer pleural membrane contacts thoracic lining; inner pleural membrane contacts lung surface.\n  - **Conducting Part (External nostrils to terminal bronchioles):** Transports atmospheric air to alveoli, clears foreign particles, humidifies, and brings air to body temperature.\n  - **Respiratory / Exchange Part (Alveoli and their ducts):** Site of actual diffusion of $\\ce{O2}$ and $\\ce{CO2}$ between blood and atmospheric air.\n  - **Thoracic Chamber (air-tight):** Formed **dorsally** by vertebral column, **ventrally** by sternum, **laterally** by ribs, and **on lower side** by dome-shaped diaphragm. Any change in thoracic volume reflects in pulmonary volume (essential because we cannot directly alter pulmonary volume).\n- **Five Steps of Respiration:** (i) Pulmonary ventilation (breathing), (ii) Diffusion across alveolar membrane, (iii) Transport by blood, (iv) Diffusion between blood and tissues, (v) Utilisation of $\\ce{O2}$ by cells (cellular respiration).",
+      "ncertHighlights": [
+        {
+          "title": "Tracheal Bifurcation & Cartilaginous Rings",
+          "text": "Trachea divides at the **5th thoracic vertebra**. Incomplete cartilaginous rings extend up to **initial bronchioles** (NOT terminal bronchioles or alveoli).",
+          "pageRef": "NCERT Class 11, Ch. 14, p. 184"
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-2",
+      "title": "14.2 Mechanism of Breathing & Respiratory Volumes (Fig 14.2)",
+      "content": "- **Pressure Gradient Principle:** Air moves along a pressure gradient created by the **diaphragm** and **external & internal intercostal muscles** between the ribs.\n- **Inspiration (Active process, Fig 14.2a):**\n  - Occurs when **intra-pulmonary pressure < atmospheric pressure** (negative pressure in lungs).\n  - **Diaphragm contracts** $\\rightarrow$ increases thoracic volume in **antero-posterior axis**.\n  - **External intercostal muscles contract** $\\rightarrow$ lifts ribs and sternum $\\rightarrow$ increases thoracic volume in **dorso-ventral axis**.\n  - Overall increase in thoracic/pulmonary volume decreases intra-pulmonary pressure $\\rightarrow$ air rushes in.\n- **Expiration (Fig 14.2b):**\n  - Occurs when **intra-pulmonary pressure > atmospheric pressure**.\n  - **Relaxation** of diaphragm and intercostal muscles returns them to normal position $\\rightarrow$ reduces thoracic and pulmonary volume $\\rightarrow$ increases intra-pulmonary pressure slightly above atmospheric $\\rightarrow$ air expelled.\n  - **Additional abdominal muscles** help increase the strength of inspiration and expiration (forced breathing).\n- **Normal Breathing Rate:** Healthy human breathes **12–16 times/minute**.\n- **Spirometer:** Estimates volume of air involved in breathing movements for clinical assessment (note: cannot directly measure **RV**, **FRC**, or **TLC**).\n\n**Respiratory Volumes and Capacities (NCERT Values)**\n\n| Parameter | Definition / Formula | Normal Value |\n| :--- | :--- | :--- |\n| **Tidal Volume (TV)** | Air inspired or expired during normal respiration | **~500 mL** (6000–8000 mL/min) |\n| **Inspiratory Reserve Volume (IRV)** | Additional air inspired by forcible inspiration | **2500–3000 mL** |\n| **Expiratory Reserve Volume (ERV)** | Additional air expired by forcible expiration | **1000–1100 mL** |\n| **Residual Volume (RV)** | Air remaining in lungs even after forcible expiration | **1100–1200 mL** |\n| **Inspiratory Capacity (IC)** | Total air inspired after normal expiration ($\\text{TV} + \\text{IRV}$) | **3000–3500 mL** |\n| **Expiratory Capacity (EC)** | Total air expired after normal inspiration ($\\text{TV} + \\text{ERV}$) | **1500–1600 mL** |\n| **Functional Residual Capacity (FRC)** | Air remaining in lungs after normal expiration ($\\text{ERV} + \\text{RV}$) | **2100–2300 mL** |\n| **Vital Capacity (VC)** | Max air breathed in after forced expiration ($\\text{ERV} + \\text{TV} + \\text{IRV}$) | **4000–4600 mL** |\n| **Total Lung Capacity (TLC)** | Total air in lungs at end of forced inspiration ($\\text{VC} + \\text{RV}$) | **5100–5800 mL** |",
+      "ncertHighlights": [
+        {
+          "title": "Axis of Thoracic Expansion",
+          "text": "**Diaphragm** contraction increases volume in the **antero-posterior axis**; **external intercostals** contraction increases volume in the **dorso-ventral axis**.",
+          "pageRef": "NCERT Class 11, Ch. 14, p. 185–186"
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-3",
+      "title": "14.3 Exchange of Gases (Fig 14.3–14.4, Table 14.1)",
+      "content": "- **Primary Site:** **Alveoli**; exchange also occurs between blood and tissues by **simple diffusion**.\n- **Factors Affecting Rate of Diffusion:** (1) Pressure/concentration gradient ($p\\text{O}_2$, $p\\text{CO}_2$), (2) **Solubility of gases**, (3) **Thickness of diffusion membrane**.\n- **Solubility:** Solubility of $\\ce{CO2}$ is **20–25 times higher** than that of $\\ce{O2}$, so $\\ce{CO2}$ diffuses much faster per unit partial pressure difference (Fig 14.3).\n- **Three Layers of Diffusion Membrane (Fig 14.4):**\n  1. Thin **squamous epithelium** of alveoli.\n  2. **Endothelium** of alveolar capillaries.\n  3. **Basement substance** in between them (composed of thin basement membrane supporting squamous epithelium + basement membrane surrounding single-layer capillary endothelial cells).\n- **Total Thickness:** Much less than **1 millimetre** ($<1\\text{ mm}$), making diffusion highly efficient.\n\n**Table 14.1: Partial Pressures (in mm Hg) of O2 and CO2 at Different Parts**\n\n| Respiratory Gas | Atmospheric Air | Alveoli | Blood (Deoxygenated) | Blood (Oxygenated) | Tissues |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **$\\ce{O2}$** | 159 | 104 | 40 | 95 | 40 |\n| **$\\ce{CO2}$** | 0.3 | 40 | 45 | 40 | 45 |",
+      "ncertHighlights": [
+        {
+          "title": "Exact Partial Pressure Numbers (Table 14.1)",
+          "text": "Notice that **deoxygenated blood** and **tissues** share the exact same values ($p\\text{O}_2 = 40$, $p\\text{CO}_2 = 45\\text{ mm Hg}$), while **alveolar** $p\\text{CO}_2$ equals **oxygenated blood** $p\\text{CO}_2$ ($40\\text{ mm Hg}$).",
+          "pageRef": "NCERT Class 11, Ch. 14, p. 187"
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-4",
+      "title": "14.4 Transport of Gases (Fig 14.5)",
+      "content": "- **Transport of $\\ce{O2}$:**\n  - **97%** transported by **RBCs** (as oxyhaemoglobin); **3%** in dissolved state through **plasma**.\n  - **Haemoglobin (Hb):** Red iron-containing pigment in RBCs; each Hb binds maximum **4 molecules of $\\ce{O2}$** reversibly to form **oxyhaemoglobin**.\n  - **Oxygen Dissociation Curve (Fig 14.5):** **Sigmoid curve** obtained when % saturation of Hb with $\\ce{O2}$ is plotted against $p\\text{O}_2$.\n  - **Alveoli (Association — left shift):** High $p\\text{O}_2$, low $p\\text{CO}_2$, lesser $\\ce{H+}$ (higher pH), lower temperature.\n  - **Tissues (Dissociation — right shift / Bohr effect):** Low $p\\text{O}_2$, high $p\\text{CO}_2$, high $\\ce{H+}$ (lower pH), higher temperature.\n  - **Delivery:** Every **100 mL of oxygenated blood** delivers **~5 mL of $\\ce{O2}$** to tissues under normal physiological conditions.\n- **Transport of $\\ce{CO2}$:**\n  - **~70%** carried as **bicarbonate ($\\ce{HCO3-}$)**.\n  - **20–25%** carried by RBCs (haemoglobin) as **carbamino-haemoglobin** (favoured by high $p\\text{CO}_2$ and low $p\\text{O}_2$ in tissues; dissociates at alveoli).\n  - **~7%** carried in dissolved state through **plasma**.\n  - **Carbonic Anhydrase (high in RBCs, minute in plasma):**\n    $$\\ce{CO2 + H2O <=> H2CO3 <=> HCO3- + H+}$$\n  - **Delivery:** Every **100 mL of deoxygenated blood** delivers **~4 mL of $\\ce{CO2}$** to the alveoli.",
+      "ncertHighlights": [
+        {
+          "title": "Gas Delivery Per 100 mL Blood",
+          "text": "**100 mL oxygenated blood** $\\rightarrow$ **5 mL $\\ce{O2}$** to tissues. **100 mL deoxygenated blood** $\\rightarrow$ **4 mL $\\ce{CO2}$** to alveoli. Do not swap 5 mL and 4 mL!",
+          "pageRef": "NCERT Class 11, Ch. 14, p. 189–190"
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-5",
+      "title": "14.5 Regulation of Respiration & 14.6 Disorders",
+      "content": "- **Neural Regulation:**\n  - **Respiratory Rhythm Centre (Medulla):** Primarily responsible for maintaining respiratory rhythm.\n  - **Pneumotaxic Centre (Pons):** Moderates rhythm centre; neural signals **reduce the duration of inspiration** and thereby alter respiratory rate.\n  - **Chemosensitive Area (adjacent to rhythm centre in medulla):** Highly sensitive to **$\\ce{CO2}$ and $\\ce{H+}$**; signals rhythm centre to eliminate them.\n  - **Peripheral Chemoreceptors (Aortic arch and Carotid artery):** Recognise changes in **$\\ce{CO2}$ and $\\ce{H+}$** concentration.\n  - **Role of $\\ce{O2}$:** Role of oxygen in regulating respiratory rhythm is **quite insignificant**.\n- **Disorders of Respiratory System:**\n  - **Asthma:** Difficulty in breathing causing **wheezing** due to **inflammation of bronchi and bronchioles**.\n  - **Emphysema:** Chronic disorder where **alveolar walls are damaged**, decreasing respiratory surface; major cause is **cigarette smoking**.\n  - **Occupational Respiratory Disorders:** Caused by long exposure to dust in **grinding or stone-breaking** industries $\\rightarrow$ inflammation leading to **fibrosis** (proliferation of fibrous tissues) and serious lung damage. Prevention: wear protective masks.",
+      "ncertHighlights": [
+        {
+          "title": "Insignificant Role of O2 in Regulation",
+          "text": "Both central (medullary) and peripheral (aortic arch & carotid artery) chemoreceptors respond primarily to **$\\ce{CO2}$ and $\\ce{H+}$**. NCERT explicitly states the role of **$\\ce{O2}$** in regulating respiratory rhythm is **quite insignificant**.",
+          "pageRef": "NCERT Class 11, Ch. 14, p. 190"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Three Layers of Diffusion Membrane",
+        "mnemonic": "SEB",
+        "breakdown": "Squamous epithelium of alveoli + Endothelium of capillary + Basement substance in between"
+      },
+      {
+        "topic": "CO2 Transport Percentages",
+        "mnemonic": "70 - 25 - 7 (B - C - P)",
+        "breakdown": "70% Bicarbonate, 20-25% Carbamino-haemoglobin, 7% Plasma (dissolved)"
+      }
+    ],
+    "formulaOrReactionSheet": [
+      {
+        "name": "Bicarbonate Transport Reaction",
+        "expression": "$$\\ce{CO2 + H2O <=>[\\text{Carbonic anhydrase}] H2CO3 <=> HCO3- + H+}$$",
+        "conditionOrNote": "Enzyme is abundant in RBCs and in minute quantities in plasma"
+      },
+      {
+        "name": "Vital Capacity & Total Lung Capacity",
+        "expression": "$$\\text{VC} = \\text{ERV} + \\text{TV} + \\text{IRV}, \\quad \\text{TLC} = \\text{VC} + \\text{RV}$$",
+        "conditionOrNote": "RV cannot be measured by a simple spirometer"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Alfonso Corti",
+        "year": "1822–1888 (paper 1851)",
+        "discovery": "Italian anatomist who described the organ of Corti on the basilar membrane of the cochlea (Unit 5 opening biography)."
+      }
+    ],
+    "oneLinerRevision": [
+      "Earthworms use moist cuticle; insects use tracheal tubes; aquatic arthropods/molluscs use gills.",
+      "Trachea divides at the 5th thoracic vertebra; incomplete cartilaginous rings extend up to initial bronchioles.",
+      "Diaphragm increases thoracic volume antero-posteriorly; external intercostals increase it dorso-ventrally.",
+      "Normal breathing rate is 12–16 breaths/min; Tidal Volume ~500 mL; Residual Volume 1100–1200 mL.",
+      "FRC = ERV + RV (2100–2300 mL); Vital Capacity = ERV + TV + IRV.",
+      "CO2 is 20–25 times more soluble than O2; diffusion membrane thickness is < 1 mm.",
+      "Alveolar pO2 = 104 mm Hg, pCO2 = 40 mm Hg; Tissue pO2 = 40 mm Hg, pCO2 = 45 mm Hg.",
+      "97% O2 is carried by RBCs (100 mL oxygenated blood delivers ~5 mL O2 to tissues).",
+      "70% CO2 is carried as HCO3-, 20–25% as carbamino-Hb, 7% dissolved in plasma (100 mL deoxygenated blood delivers ~4 mL CO2).",
+      "Pneumotaxic centre (pons) reduces duration of inspiration; O2 has insignificant role in respiratory rhythm regulation.",
+      "Emphysema damages alveolar walls (cigarette smoking); occupational dust exposure causes fibrosis."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 14.1",
+        "title": "Diagrammatic view of human respiratory system",
+        "imagePath": "/figures/fig-14-1.png",
+        "labels": [
+          "Epiglottis",
+          "Larynx",
+          "Trachea",
+          "Bronchus",
+          "Pleural membranes",
+          "Alveoli",
+          "Diaphragm"
+        ],
+        "explanation": "Conducting part ends at terminal bronchioles; double-layered pleura encloses pleural fluid."
+      },
+      {
+        "figNumber": "Figure 14.2",
+        "title": "Mechanism of breathing: (a) inspiration (b) expiration",
+        "imagePath": "/figures/fig-14-2.png",
+        "labels": [
+          "Ribs and sternum raised",
+          "Diaphragm contracted",
+          "Diaphragm relaxed"
+        ],
+        "explanation": "Diaphragm flattens (contracts) during inspiration and arches up (relaxes) during expiration."
+      },
+      {
+        "figNumber": "Figure 14.3",
+        "title": "Exchange of gases at alveolus and body tissues",
+        "imagePath": "/figures/fig-14-3.png",
+        "labels": [
+          "Alveolus pO2=104",
+          "Systemic arteries pO2=95",
+          "Body tissues pO2=40, pCO2=45"
+        ],
+        "explanation": "Know exact partial pressure numbers for pulmonary artery vs pulmonary vein vs systemic vessels."
+      },
+      {
+        "figNumber": "Figure 14.4",
+        "title": "Section of an alveolus with a pulmonary capillary",
+        "imagePath": "/figures/fig-14-4.png",
+        "labels": [
+          "Alveolar cavity",
+          "Squamous epithelium",
+          "Basement substance",
+          "Endothelium of capillary",
+          "RBC"
+        ],
+        "explanation": "Three layers of diffusion membrane total < 1 mm thickness."
+      },
+      {
+        "figNumber": "Figure 14.5",
+        "title": "Oxygen dissociation curve",
+        "imagePath": "/figures/fig-14-5.png",
+        "labels": [
+          "Percentage saturation of Hb",
+          "Partial pressure of O2 (mm Hg)",
+          "Sigmoid curve"
+        ],
+        "explanation": "Left shift in alveoli (high pO2, low pCO2/H+/temp); right shift in tissues."
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "ch14-pyq-1",
+      "topic": "14.2 Respiratory Volumes",
+      "difficulty": "Easy",
+      "question": "Select the correct formula for Functional Residual Capacity (FRC):",
+      "options": [
+        "TV + IRV",
+        "ERV + RV",
+        "TV + ERV",
+        "ERV + TV + IRV"
+      ],
+      "correctIndex": 1,
+      "explanation": "FRC is the volume of air remaining in the lungs after a normal expiration, equal to ERV + RV (2100–2300 mL).",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 187",
+      "year": 2023,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-pyq-2",
+      "topic": "14.4 Transport of Gases",
+      "difficulty": "Medium",
+      "question": "Under normal physiological conditions, every 100 mL of oxygenated blood delivers approximately how much O2 to the tissues?",
+      "options": [
+        "4 mL",
+        "5 mL",
+        "15 mL",
+        "20 mL"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every 100 mL of oxygenated blood delivers around 5 mL of O2 to tissues, whereas 100 mL of deoxygenated blood delivers ~4 mL of CO2 to alveoli.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 189",
+      "year": 2022,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-pyq-3",
+      "topic": "14.3 Exchange of Gases",
+      "difficulty": "Medium",
+      "question": "What is the partial pressure of oxygen (pO2) and carbon dioxide (pCO2) in alveolar air respectively (in mm Hg)?",
+      "options": [
+        "104 and 40",
+        "159 and 0.3",
+        "95 and 40",
+        "40 and 45"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Table 14.1, alveolar pO2 is 104 mm Hg and pCO2 is 40 mm Hg.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 187",
+      "year": 2021,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-pyq-4",
+      "topic": "14.6 Disorders",
+      "difficulty": "Easy",
+      "question": "Which chronic respiratory disorder is characterised by damaged alveolar walls and decreased respiratory surface, mainly caused by cigarette smoking?",
+      "options": [
+        "Asthma",
+        "Emphysema",
+        "Fibrosis",
+        "Pleurisy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emphysema is a chronic disorder in which alveolar walls are damaged, decreasing respiratory surface; cigarette smoking is a major cause.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 190",
+      "year": 2020,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-pyq-5",
+      "topic": "14.5 Regulation",
+      "difficulty": "Medium",
+      "question": "Statement I: The pneumotaxic centre in the pons can reduce the duration of inspiration.\nStatement II: Oxygen plays the primary role in regulating the respiratory rhythm.",
+      "options": [
+        "Both Statement I and II are correct",
+        "Both Statement I and II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pneumotaxic centre in the pons moderates the medullary rhythm centre by reducing inspiration duration. However, the role of O2 in regulating respiratory rhythm is quite insignificant; CO2 and H+ are the main drivers.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 190",
+      "year": 2024,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch14-pyq-6",
+      "topic": "14.1 Respiratory System",
+      "difficulty": "Medium",
+      "question": "Incomplete cartilaginous rings support all of the following EXCEPT:",
+      "options": [
+        "Trachea",
+        "Primary bronchi",
+        "Tertiary bronchi",
+        "Terminal bronchioles"
+      ],
+      "correctIndex": 3,
+      "explanation": "Trachea, primary, secondary, tertiary bronchi, and initial bronchioles are supported by incomplete cartilaginous rings — not terminal bronchioles.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 184",
+      "year": 2019,
+      "format": "Standard MCQ"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "ch14-q-1",
+      "topic": "14.1 Respiratory Organs",
+      "difficulty": "Easy",
+      "question": "Which group of animals uses tracheal tubes for respiration?",
+      "options": [
+        "Earthworms",
+        "Insects",
+        "Aquatic molluscs",
+        "Flatworms"
+      ],
+      "correctIndex": 1,
+      "explanation": "Insects have a network of tracheal tubes; earthworms use moist cuticle; flatworms use simple body surface diffusion.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 183",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-2",
+      "topic": "14.1 Human Respiratory System",
+      "difficulty": "Easy",
+      "question": "At which vertebral level does the human trachea divide into right and left primary bronchi?",
+      "options": [
+        "3rd thoracic",
+        "5th thoracic",
+        "7th cervical",
+        "1st lumbar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trachea divides at the level of the 5th thoracic vertebra into right and left primary bronchi.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 184",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-3",
+      "topic": "14.1 Human Respiratory System",
+      "difficulty": "Medium",
+      "question": "Which part of the human respiratory system constitutes the conducting part?",
+      "options": [
+        "External nostrils to alveoli",
+        "External nostrils to terminal bronchioles",
+        "Trachea to alveolar ducts",
+        "Alveoli and their ducts"
+      ],
+      "correctIndex": 1,
+      "explanation": "External nostrils up to terminal bronchioles form the conducting part; alveoli and their ducts form the respiratory/exchange part.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 185",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-4",
+      "topic": "14.2 Mechanism of Breathing",
+      "difficulty": "Medium",
+      "question": "Contraction of external intercostal muscles increases the volume of the thoracic chamber in the:",
+      "options": [
+        "Antero-posterior axis",
+        "Dorso-ventral axis",
+        "Transverse axis only",
+        "Cranio-caudal axis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diaphragm contraction increases volume in the antero-posterior axis, while external intercostal contraction lifts ribs and sternum to increase volume in the dorso-ventral axis.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 185–186",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-5",
+      "topic": "14.2 Respiratory Volumes",
+      "difficulty": "Easy",
+      "question": "What is the approximate Inspiratory Reserve Volume (IRV) in a healthy adult human?",
+      "options": [
+        "500 mL",
+        "1000–1100 mL",
+        "1100–1200 mL",
+        "2500–3000 mL"
+      ],
+      "correctIndex": 3,
+      "explanation": "IRV averages 2500–3000 mL; ERV is 1000–1100 mL; RV is 1100–1200 mL.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 186",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-6",
+      "topic": "14.2 Respiratory Volumes",
+      "difficulty": "Medium",
+      "question": "Which of the following volumes CANNOT be directly measured by a simple spirometer?",
+      "options": [
+        "Tidal Volume",
+        "Inspiratory Reserve Volume",
+        "Residual Volume",
+        "Vital Capacity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Residual Volume (RV) remains in lungs even after forcible expiration and cannot be measured by spirometry.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 186–187",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-7",
+      "topic": "14.3 Exchange of Gases",
+      "difficulty": "Medium",
+      "question": "How much higher is the solubility of CO2 compared to O2 across the diffusion membrane?",
+      "options": [
+        "2–5 times",
+        "10–12 times",
+        "20–25 times",
+        "50–60 times"
+      ],
+      "correctIndex": 2,
+      "explanation": "Solubility of CO2 is 20–25 times higher than that of O2.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 188",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-8",
+      "topic": "14.3 Exchange of Gases",
+      "difficulty": "Medium",
+      "question": "Which of the following is NOT one of the three major layers of the alveolar diffusion membrane?",
+      "options": [
+        "Thin squamous epithelium of alveoli",
+        "Basement substance",
+        "Endothelium of alveolar capillaries",
+        "Ciliated columnar epithelium"
+      ],
+      "correctIndex": 3,
+      "explanation": "The three layers are alveolar squamous epithelium, basement substance, and capillary endothelium.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 188",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-9",
+      "topic": "14.4 Transport of Gases",
+      "difficulty": "Easy",
+      "question": "What percentage of CO2 is transported in blood as bicarbonate (HCO3-)?",
+      "options": [
+        "7%",
+        "20–25%",
+        "70%",
+        "97%"
+      ],
+      "correctIndex": 2,
+      "explanation": "About 70% of CO2 is carried as bicarbonate, 20–25% as carbamino-haemoglobin, and 7% dissolved in plasma.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 189",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-10",
+      "topic": "14.4 Transport of Gases",
+      "difficulty": "Medium",
+      "question": "Which set of conditions shifts the oxygen dissociation curve to the RIGHT (favouring dissociation)?",
+      "options": [
+        "High pO2, low pCO2, low H+, low temperature",
+        "Low pO2, high pCO2, high H+, high temperature",
+        "High pO2, high pCO2, low H+, low temperature",
+        "Low pO2, low pCO2, low H+, high temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "At tissues, low pO2, high pCO2, high H+, and higher temperature favour dissociation of oxyhaemoglobin.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 189",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-11",
+      "topic": "14.4 Transport of Gases",
+      "difficulty": "Medium",
+      "question": "The enzyme carbonic anhydrase is present in:",
+      "options": [
+        "Plasma only",
+        "RBCs in very high concentration and minute quantities in plasma",
+        "Alveolar epithelium only",
+        "WBCs only"
+      ],
+      "correctIndex": 1,
+      "explanation": "RBCs contain very high concentration of carbonic anhydrase and minute quantities are present in plasma too.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 190",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-12",
+      "topic": "14.5 Regulation",
+      "difficulty": "Easy",
+      "question": "Where is the primary respiratory rhythm centre located?",
+      "options": [
+        "Pons",
+        "Medulla",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "correctIndex": 1,
+      "explanation": "The respiratory rhythm centre is in the medulla; the pneumotaxic centre is in the pons.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 190",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-13",
+      "topic": "14.5 Regulation",
+      "difficulty": "Medium",
+      "question": "Peripheral chemoreceptors sensitive to CO2 and H+ are located in:",
+      "options": [
+        "Pulmonary veins and vena cava",
+        "Aortic arch and carotid artery",
+        "Renal cortex and adrenal medulla",
+        "Left atrium and coronary sinus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Receptors associated with aortic arch and carotid artery recognise changes in CO2 and H+ concentration.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 190",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-14",
+      "topic": "14.6 Disorders",
+      "difficulty": "Easy",
+      "question": "Long exposure to dust in stone-breaking industries can lead to:",
+      "options": [
+        "Asthma",
+        "Fibrosis",
+        "Erythroblastosis",
+        "Uremia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Long exposure to industrial dust causes inflammation leading to fibrosis (proliferation of fibrous tissues).",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 191",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-q-15",
+      "topic": "14.1 Human Respiratory System",
+      "difficulty": "Medium",
+      "question": "Which of the following prevents the entry of food into the larynx during swallowing?",
+      "options": [
+        "Pleura",
+        "Epiglottis",
+        "Pharynx",
+        "Uvula"
+      ],
+      "correctIndex": 1,
+      "explanation": "During swallowing, glottis is covered by a thin elastic cartilaginous flap called epiglottis.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 184",
+      "format": "Standard MCQ"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "ch14-p-1",
+      "topic": "14.2 Mechanism of Breathing",
+      "difficulty": "Easy",
+      "question": "A healthy human breathes on an average how many times per minute?",
+      "options": [
+        "6–8 times/min",
+        "12–16 times/min",
+        "20–25 times/min",
+        "70–75 times/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Healthy human breathes 12–16 times/minute.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 186",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-p-2",
+      "topic": "14.3 Exchange of Gases",
+      "difficulty": "Easy",
+      "question": "What is the partial pressure of O2 in oxygenated blood?",
+      "options": [
+        "40 mm Hg",
+        "95 mm Hg",
+        "104 mm Hg",
+        "159 mm Hg"
+      ],
+      "correctIndex": 1,
+      "explanation": "In oxygenated blood, pO2 = 95 mm Hg and pCO2 = 40 mm Hg.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 187",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-p-3",
+      "topic": "14.2 Respiratory Volumes",
+      "difficulty": "Medium",
+      "question": "If TV = 500 mL, IRV = 2800 mL, ERV = 1100 mL, and RV = 1200 mL, what is the Vital Capacity?",
+      "options": [
+        "3300 mL",
+        "4400 mL",
+        "5600 mL",
+        "2300 mL"
+      ],
+      "correctIndex": 1,
+      "explanation": "VC = ERV + TV + IRV = 1100 + 500 + 2800 = 4400 mL.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 187",
+      "level": 2,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch14-p-4",
+      "topic": "14.4 Transport of Gases",
+      "difficulty": "Medium",
+      "question": "Assertion (A): Carbamino-haemoglobin formation is favoured in body tissues.\nReason (R): Tissues have high pCO2 and low pO2.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Binding of CO2 to haemoglobin depends on pCO2 and pO2; high pCO2 and low pO2 in tissues promote carbamino-Hb formation.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 189",
+      "level": 2,
+      "format": "Assertion-Reason"
+    },
+    {
+      "id": "ch14-p-5",
+      "topic": "14.1 Thoracic Chamber",
+      "difficulty": "Hard",
+      "question": "Statement I: We can directly alter the pulmonary volume by contracting lung alveoli.\nStatement II: The thoracic chamber is formed dorsally by the sternum and ventrally by the vertebral column.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both are incorrect: we cannot directly alter pulmonary volume, and the thoracic chamber is formed dorsally by the vertebral column and ventrally by the sternum.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 185",
+      "level": 3,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch14-p-6",
+      "topic": "14.2 Respiratory Volumes",
+      "difficulty": "Hard",
+      "question": "Which of the following equations is INCORRECT?",
+      "options": [
+        "IC = TV + IRV",
+        "EC = TV + ERV",
+        "FRC = ERV + RV",
+        "TLC = VC - RV"
+      ],
+      "correctIndex": 3,
+      "explanation": "TLC = VC + RV (or RV + ERV + TV + IRV), not VC - RV.",
+      "ncertRef": "NCERT Class 11, Ch. 14, p. 187",
+      "level": 3,
+      "format": "Standard MCQ"
+    }
+  ]
+}

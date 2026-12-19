@@ -1,0 +1,592 @@
+{
+  "id": "bio-living-world",
+  "slug": "the-living-world",
+  "title": "The Living World",
+  "unitNumber": 1,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "1-2 Qs / yr",
+  "estimatedHours": 3,
+  "hasFullContent": true,
+  "summary": "Biodiversity (1.7–1.8 million species), Binomial Nomenclature (ICBN/ICZN), Taxonomy vs Systematics, and the 7-rank Taxonomic Hierarchy (Species to Kingdom).",
+  "notes": [
+    {
+      "id": "lw-1",
+      "title": "1. Ernst Mayr & Diversity in the Living World (1.1)",
+      "content": "**Ernst Mayr (1904–2004):** Born in Kempten, Germany; Harvard evolutionary biologist called **'The Darwin of the 20th century'**. He pioneered the currently accepted definition of a **biological species** and won the **Triple Crown of Biology**: Balzan Prize (1983), International Prize for Biology (1994), and Crafoord Prize (1999).\n\n**Biodiversity:** The number and types of organisms present on earth. Currently, **1.7–1.8 million** species are known and described.",
+      "ncertHighlights": [
+        {
+          "title": "What is Life? — Two Implicit Questions",
+          "text": "1. **Technical question:** What is living as opposed to non-living? (Addressed by scientists).\n2. **Philosophical question:** What is the purpose of life? (NOT attempted by scientists).",
+          "pageRef": "NCERT Class 11, Ch. 1, p. 3"
+        },
+        {
+          "title": "1.7–1.8 Million Species Trap",
+          "text": "Always remember the exact NCERT range: **1.7–1.8 million** known and described species (do not confuse with Robert May's global estimate of 7 million in Class 12 Ecology).",
+          "pageRef": "NCERT Class 11, Ch. 1, p. 3"
+        }
+      ]
+    },
+    {
+      "id": "lw-2",
+      "title": "2. Nomenclature, ICBN/ICZN & Universal Rules of Binomial Nomenclature",
+      "content": "- **Identification:** Describing an organism correctly so we know what organism the name is attached to.\n- **Nomenclature:** Standardising naming so a particular organism is known by the same name worldwide.\n  - Plants: **ICBN** (International Code for Botanical Nomenclature)\n  - Animals: **ICZN** (International Code of Zoological Nomenclature)\n- **Binomial Nomenclature** (given by **Carolus Linnaeus**): Each name has two components — **Generic name** + **specific epithet** (e.g., *Mangifera indica*).\n\n**4 Universal Rules:**\n1. Biological names are generally in **Latin** and written in **italics** (Latinised irrespective of origin).\n2. First word = **Genus**, second word = **specific epithet**.\n3. When handwritten, both words are **separately underlined**, or printed in italics to indicate Latin origin.\n4. Genus starts with a **capital letter**, specific epithet starts with a **small letter**.",
+      "ncertHighlights": [
+        {
+          "title": "Author Citation Rule (NEET Favorite!)",
+          "text": "Name of the author appears **after the specific epithet** in abbreviated **roman** (non-italic) form, e.g., *Mangifera indica* **Linn.** (indicates species was first described by Linnaeus). Do NOT underline or italicize the author's name.",
+          "pageRef": "NCERT Class 11, Ch. 1, p. 5"
+        }
+      ]
+    },
+    {
+      "id": "lw-3",
+      "title": "3. Classification, Taxonomy & Systematics",
+      "content": "- **Classification:** Grouping anything into convenient categories (**taxa**, singular: **taxon**) based on easily observable characters.\n- **4 Basic Processes of Taxonomy:** **Characterisation, Identification, Classification, and Nomenclature**.\n- **Basis of Modern Taxonomy:** External & internal structure, cell structure, development process, and ecological information.\n- **Systematics** (from Latin *systema* = systematic arrangement of organisms): Linnaeus used *Systema Naturae* as the title of his publication. Modern systematics includes identification, nomenclature, classification, AND **evolutionary relationships** between organisms.",
+      "ncertHighlights": [
+        {
+          "title": "Taxa Are Biological Entities, Not Aggregates",
+          "text": "'Animals', 'mammals', and 'dogs' represent **taxa at different levels**. Taxonomic groups/categories are **distinct biological entities** and NOT merely morphological aggregates.",
+          "pageRef": "NCERT Class 11, Ch. 1, p. 5–6"
+        }
+      ]
+    },
+    {
+      "id": "lw-4",
+      "title": "4. Taxonomic Categories & Hierarchy (1.2 — Fig 1.1 & Table 1.1)",
+      "content": "Ascending order of 7 obligate categories (Fig 1.1): **Species → Genus → Family → Order → Class → Phylum (animals) / Division (plants) → Kingdom**.\n\n- **Species (Lowest):** Group of individual organisms with fundamental similarities.\n  - Examples: *Mangifera indica*, *Solanum tuberosum* (potato), *Panthera leo* (lion), *Homo sapiens*.\n- **Genus:** Aggregate of closely related species.\n  - Examples: *Solanum* (*tuberosum*, *nigrum*, *melongena*); *Panthera* (*leo*, *pardus*, *tigris*); *Felis* (cats).\n- **Family:** Related genera characterised on vegetative and reproductive features.\n  - Examples: Solanaceae (*Solanum, Petunia, Datura*); Felidae (*Panthera, Felis*); Canidae (dogs).\n- **Order:** Assemblage of families exhibiting a few similar characters.\n  - Examples: Polymoniales (Convolvulaceae, Solanaceae based on floral characters); Carnivora (Felidae, Canidae).\n- **Class:** Related orders.\n  - Examples: Mammalia (Primata [monkey, gorilla, gibbon] + Carnivora [tiger, cat, dog]).\n- **Phylum / Division:** Chordata (notochord + dorsal hollow neural system: fishes, amphibians, reptiles, birds, mammals); Angiospermae (plants).\n- **Kingdom (Highest):** Animalia and Plantae.",
+      "ncertHighlights": [
+        {
+          "title": "Common Characteristics Trend (High-Yield Rule!)",
+          "text": "As we go **higher from Species to Kingdom**, the number of **common characteristics goes on DECREASING**. Lower the taxa, more are the characteristics shared. Higher the category, greater is the difficulty of determining relationship to other taxa at the same level.",
+          "pageRef": "NCERT Class 11, Ch. 1, p. 8"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Table 1.1: Organisms with their Taxonomic Categories",
+          "markdownTable": "| Common Name | Biological Name | Genus | Family | Order | Class | Phylum/Division |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Man | *Homo sapiens* | *Homo* | Hominidae | Primata | Mammalia | Chordata |\n| Housefly | *Musca domestica* | *Musca* | Muscidae | Diptera | Insecta | Arthropoda |\n| Mango | *Mangifera indica* | *Mangifera* | Anacardiaceae | Sapindales | Dicotyledonae | Angiospermae |\n| Wheat | *Triticum aestivum* | *Triticum* | Poaceae | Poales | Monocotyledonae | Angiospermae |"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "7 Taxonomic Categories (Descending)",
+        "mnemonic": "Keep Pots Clean Or Family Gets Sick",
+        "explanation": "Kingdom → Phylum/Division → Class → Order → Family → Genus → Species"
+      },
+      {
+        "title": "Genera in Family Solanaceae (NCERT)",
+        "mnemonic": "She Put Dates",
+        "explanation": "Solanum, Petunia, Datura (all placed in Solanaceae; Order Polymoniales)"
+      },
+      {
+        "title": "Table 1.1 Orders",
+        "mnemonic": "Man-Pri | Fly-Di | Mango-Sap | Wheat-Po",
+        "explanation": "Primata (Man), Diptera (Housefly), Sapindales (Mango), Poales (Wheat)"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Carolus Linnaeus",
+        "year": "1753 / 1758",
+        "contribution": "Binomial Nomenclature; author of Systema Naturae"
+      },
+      {
+        "scientist": "Ernst Mayr",
+        "year": "1904–2004",
+        "contribution": "'Darwin of the 20th century'; Biological Species Concept; Triple Crown (Balzan 1983, Intl. Biology 1994, Crafoord 1999)"
+      }
+    ],
+    "diagrams": [
+      {
+        "id": "diag-tax-hierarchy",
+        "title": "Figure 1.1: Taxonomic Categories (Ascending Order)",
+        "caption": "Species is the lowest category with maximum common characters; Kingdom is the highest with minimum common characters.",
+        "svgType": "taxonomic-hierarchy"
+      }
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 1.1",
+        "title": "Taxonomic categories showing hierarchical arrangement in ascending order",
+        "labels": [
+          "Species",
+          "Genus",
+          "Family",
+          "Order",
+          "Class",
+          "Phylum or Division",
+          "Kingdom"
+        ],
+        "explanation": "Shows the 7 obligate taxonomic ranks in ascending order from Species (bottom) to Kingdom (top). As we move upward, common characteristics decrease and difficulty in determining relationships at the same level increases.",
+        "imagePath": "/figures/fig-1-1.png"
+      }
+    ],
+    "oneLinerRevision": [
+      "Known and described species on earth range between **1.7–1.8 million** (biodiversity).",
+      "**Ernst Mayr** (1904–2004): 'Darwin of the 20th century'; pioneered biological species concept; won Triple Crown (Balzan 1983, International Biology 1994, Crafoord 1999).",
+      "Plants are named under **ICBN** (International Code for Botanical Nomenclature); animals under **ICZN**.",
+      "Binomial nomenclature (**Carolus Linnaeus**): Generic name (Capital) + specific epithet (small), in Latin/italics, **separately underlined** when handwritten.",
+      "Author name appears at the end in abbreviated **roman** form, e.g., *Mangifera indica* **Linn.**",
+      "4 basic processes of taxonomy: **Characterisation, Identification, Classification, Nomenclature**.",
+      "**Systematics** (Latin *systema*) takes into account **evolutionary relationships**; Linnaeus wrote *Systema Naturae*.",
+      "Taxa are **distinct biological entities**, not merely morphological aggregates.",
+      "**Species** is the lowest obligate category; **Kingdom** is the highest.",
+      "Moving **higher** from Species to Kingdom, **common characteristics decrease** and classification complexity increases."
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-lw-pyq-1",
+      "year": 2024,
+      "topic": "Binomial Nomenclature",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Select the **correctly** written scientific name of Mango which was first described by Carolus Linnaeus:",
+      "options": [
+        "*Mangifera indica* Car. Linn.",
+        "*Mangifera indica* Linn.",
+        "*Mangifera Indica* Linn.",
+        "*Mangifera indica*"
+      ],
+      "correctIndex": 1,
+      "explanation": "According to binomial nomenclature rules, the genus (*Mangifera*) starts with a capital letter, specific epithet (*indica*) starts with a small letter, both are italicized, and the abbreviated author name (**Linn.**) follows in roman (non-italic) script.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4–5"
+    },
+    {
+      "id": "bio-lw-pyq-2",
+      "year": 2023,
+      "topic": "Taxonomic Hierarchy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In the taxonomic categories, which hierarchical arrangement in **ascending** order is correct in case of animals?",
+      "options": [
+        "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+        "Species, Genus, Family, Order, Class, Phylum, Kingdom",
+        "Species, Order, Family, Genus, Class, Phylum, Kingdom",
+        "Genus, Species, Family, Order, Class, Phylum, Kingdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "NCERT Figure 1.1 shows the ascending order starting from the lowest category: Species → Genus → Family → Order → Class → Phylum → Kingdom.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8 (Fig 1.1)"
+    },
+    {
+      "id": "bio-lw-pyq-3",
+      "year": 2022,
+      "topic": "Table 1.1 (Housefly)",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match Column I with Column II for **Housefly** classification:\n(A) Family — (i) Diptera\n(B) Order — (ii) Arthropoda\n(C) Class — (iii) Muscidae\n(D) Phylum — (iv) Insecta",
+      "options": [
+        "A-(iii), B-(i), C-(iv), D-(ii)",
+        "A-(iii), B-(ii), C-(iv), D-(i)",
+        "A-(iv), B-(iii), C-(ii), D-(i)",
+        "A-(iv), B-(ii), C-(i), D-(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "From NCERT Table 1.1 for Housefly (*Musca domestica*): Family = Muscidae, Order = Diptera, Class = Insecta, Phylum = Arthropoda.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8 (Table 1.1)"
+    },
+    {
+      "id": "bio-lw-pyq-4",
+      "year": 2021,
+      "topic": "Taxonomic Hierarchy Trend",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: As we go higher from species to kingdom, the number of common characteristics goes on increasing.\nStatement II: Lower the taxa, more are the characteristics that the members within the taxon share.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 3,
+      "explanation": "As we go higher from species to kingdom, common characteristics go on **decreasing** (so Statement I is incorrect). Lower the taxa, more characteristics members share (Statement II is correct).",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8"
+    },
+    {
+      "id": "bio-lw-pyq-5",
+      "year": 2019,
+      "topic": "Universal Rules",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which one of the following is contrary to the rules of nomenclature?",
+      "options": [
+        "The first word in a biological name represents the genus and the second is a specific epithet.",
+        "The names are written in Latin and are italicised.",
+        "When written by hand, the names are to be underlined.",
+        "Biological names can be written in any language."
+      ],
+      "correctIndex": 3,
+      "explanation": "Biological names are universally in **Latin** (or Latinised irrespective of their origin), never in any arbitrary language.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4"
+    },
+    {
+      "id": "bio-lw-pyq-6",
+      "year": 2018,
+      "topic": "Systematics & Ernst Mayr",
+      "difficulty": "Medium",
+      "format": "Assertion-Reason",
+      "question": "Assertion (A): Systematics takes into account evolutionary relationships between organisms.\nReason (R): The word systematics is derived from the Latin word 'systema', which means systematic arrangement of organisms.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both statements are directly true from NCERT p. 5–6, but the Latin etymology ('systema') does not explain why modern systematics includes evolutionary relationships.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5–6"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-lw-q1",
+      "topic": "Biodiversity",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The number of species that are known and described on earth ranges between:",
+      "options": [
+        "1.1–1.2 million",
+        "1.7–1.8 million",
+        "2.5–3.0 million",
+        "5.0–7.0 million"
+      ],
+      "correctIndex": 1,
+      "explanation": "NCERT states that known and described species range between 1.7–1.8 million.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 3"
+    },
+    {
+      "id": "bio-lw-q2",
+      "topic": "Ernst Mayr",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Who among the following has been called 'The Darwin of the 20th century' and pioneered the currently accepted definition of a biological species?",
+      "options": [
+        "Carolus Linnaeus",
+        "Ernst Mayr",
+        "R.H. Whittaker",
+        "Aristotle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ernst Mayr (1904–2004) of Harvard University is called 'The Darwin of the 20th century' and won the Triple Crown of Biology.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 2 (Unit Intro)"
+    },
+    {
+      "id": "bio-lw-q3",
+      "topic": "ICBN & ICZN",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "ICBN stands for:",
+      "options": [
+        "International Code of Botanical Nomenclature",
+        "International Code for Botanical Nomenclature",
+        "Indian Congress of Biological Names",
+        "International Committee for Biological Nomenclature"
+      ],
+      "correctIndex": 1,
+      "explanation": "ICBN stands for International Code **for** Botanical Nomenclature (note 'for', not 'of').",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4"
+    },
+    {
+      "id": "bio-lw-q4",
+      "topic": "Table 1.1 (Wheat)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Wheat (*Triticum aestivum*) belongs to the Family and Order respectively:",
+      "options": [
+        "Poaceae and Poales",
+        "Anacardiaceae and Sapindales",
+        "Solanaceae and Polymoniales",
+        "Poales and Poaceae"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Table 1.1: Wheat belongs to Family **Poaceae**, Order **Poales**, Class **Monocotyledonae**, Division **Angiospermae**.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8 (Table 1.1)"
+    },
+    {
+      "id": "bio-lw-q5",
+      "topic": "Order Polymoniales",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Plant families like Convolvulaceae and Solanaceae are included in the order Polymoniales mainly based on:",
+      "options": [
+        "Vegetative characters only",
+        "Root and stem anatomy",
+        "Floral characters",
+        "Habitat and ecological niche"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convolvulaceae and Solanaceae are placed in Order Polymoniales mainly based on **floral characters**.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-q6",
+      "topic": "Family Solanaceae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which group of three genera is placed in the family Solanaceae?",
+      "options": [
+        "*Solanum, Panthera, Felis*",
+        "*Solanum, Petunia, Datura*",
+        "*Mangifera, Triticum, Solanum*",
+        "*Petunia, Datura, Musca*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genera *Solanum*, *Petunia*, and *Datura* are placed in the plant family Solanaceae.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-q7",
+      "topic": "Table 1.1 (Mango)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following is the correct Order and Family for Mango (*Mangifera indica*)?",
+      "options": [
+        "Sapindales, Anacardiaceae",
+        "Poales, Poaceae",
+        "Polymoniales, Solanaceae",
+        "Dicotyledonae, Angiospermae"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mango: Family = Anacardiaceae, Order = Sapindales, Class = Dicotyledonae, Division = Angiospermae.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8 (Table 1.1)"
+    },
+    {
+      "id": "bio-lw-q8",
+      "topic": "Class Mammalia",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Order Primata (monkey, gorilla, gibbon) and Order Carnivora (tiger, cat, dog) are both placed in:",
+      "options": [
+        "Family Felidae",
+        "Class Mammalia",
+        "Order Carnivora",
+        "Phylum Arthropoda"
+      ],
+      "correctIndex": 1,
+      "explanation": "Related orders Primata and Carnivora are grouped together under Class **Mammalia**.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-q9",
+      "topic": "Basic Processes of Taxonomy",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which four processes are basic to taxonomy?",
+      "options": [
+        "Characterisation, identification, classification, nomenclature",
+        "Growth, reproduction, metabolism, consciousness",
+        "Replication, transcription, translation, mutation",
+        "Observation, experimentation, hypothesis, theory"
+      ],
+      "correctIndex": 0,
+      "explanation": "NCERT p. 5 states: Characterisation, identification, classification and nomenclature are the processes that are basic to taxonomy.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5"
+    },
+    {
+      "id": "bio-lw-q10",
+      "topic": "Systema Naturae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "*Systema Naturae* was the title of the publication written by:",
+      "options": [
+        "Ernst Mayr",
+        "Carolus Linnaeus",
+        "Charles Darwin",
+        "Theophrastus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Linnaeus used *Systema Naturae* as the title of his publication.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 6"
+    },
+    {
+      "id": "bio-lw-q11",
+      "topic": "Table 1.1 (Housefly)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Housefly (*Musca domestica*) belongs to Order and Class respectively:",
+      "options": [
+        "Diptera and Insecta",
+        "Primata and Mammalia",
+        "Poales and Monocotyledonae",
+        "Sapindales and Dicotyledonae"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Table 1.1: Housefly belongs to Order Diptera and Class Insecta.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8 (Table 1.1)"
+    },
+    {
+      "id": "bio-lw-q12",
+      "topic": "Genus Panthera",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following species does NOT belong to the genus *Panthera*?",
+      "options": [
+        "*leo* (lion)",
+        "*tigris* (tiger)",
+        "*pardus* (leopard)",
+        "*melongena* (brinjal)"
+      ],
+      "correctIndex": 3,
+      "explanation": "*melongena* belongs to the plant genus *Solanum*.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-q13",
+      "topic": "Family Felidae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Genera *Panthera* (lion, tiger, leopard) and *Felis* (cats) are placed together in Family:",
+      "options": [
+        "Canidae",
+        "Felidae",
+        "Hominidae",
+        "Muscidae"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Panthera* and *Felis* are placed in Family Felidae (dogs are in Canidae).",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-q14",
+      "topic": "Modern Taxonomy",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which of the following form the basis of modern taxonomic studies?",
+      "options": [
+        "External and internal structure only",
+        "External & internal structure, cell structure, development process, and ecological information",
+        "Morphological habitat only",
+        "Uses of organisms for food, clothing, and shelter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modern taxonomy uses external & internal structure, cell structure, development process, and ecological information.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 5"
+    },
+    {
+      "id": "bio-lw-q15",
+      "topic": "Identification",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Nomenclature is only possible when the organism is described correctly and we know to what organism the name is attached. This is called:",
+      "options": [
+        "Classification",
+        "Identification",
+        "Systematics",
+        "Taxon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct description and attachment of name to the organism is identification.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-lw-p1",
+      "level": 1,
+      "topic": "Species & Genus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Potato (*Solanum tuberosum*) and brinjal (*Solanum melongena*) belong to two different species but share the same:",
+      "options": [
+        "Specific epithet",
+        "Genus",
+        "Family Poaceae",
+        "Order Sapindales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both potato and brinjal belong to the same genus *Solanum*.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7"
+    },
+    {
+      "id": "bio-lw-p2",
+      "level": 1,
+      "topic": "Lowest Category",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "All organisms, including those in the plant and animal kingdoms, have which taxonomic rank as their **lowest** category?",
+      "options": [
+        "Genus",
+        "Family",
+        "Species",
+        "Variety"
+      ],
+      "correctIndex": 2,
+      "explanation": "Species is the lowest obligate taxonomic category for all organisms.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 6"
+    },
+    {
+      "id": "bio-lw-p3",
+      "level": 2,
+      "topic": "Handwriting Rule",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "When a biological name is handwritten, how should it be formatted?",
+      "options": [
+        "Both words underlined together by a single continuous line",
+        "Both words separately underlined",
+        "Only the genus underlined",
+        "Written in bold capital letters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule 3: Both the words in a biological name, when handwritten, are **separately underlined** to indicate their Latin origin.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 4"
+    },
+    {
+      "id": "bio-lw-p4",
+      "level": 2,
+      "topic": "Phylum Chordata",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Classes comprising fishes, amphibians, reptiles, birds, and mammals are placed in Phylum Chordata based on:",
+      "options": [
+        "Jointed appendages and chitinous exoskeleton",
+        "Presence of notochord and dorsal hollow neural system",
+        "Presence of mammary glands and external ears",
+        "Water vascular system"
+      ],
+      "correctIndex": 1,
+      "explanation": "They share the presence of notochord and dorsal hollow neural system.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 7–8"
+    },
+    {
+      "id": "bio-lw-p5",
+      "level": 3,
+      "topic": "Ernst Mayr Triple Crown",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which set of three awards is widely regarded as the **Triple Crown of Biology**, all won by Ernst Mayr?",
+      "options": [
+        "Nobel Prize, Fields Medal, Wolf Prize",
+        "Balzan Prize (1983), International Prize for Biology (1994), Crafoord Prize (1999)",
+        "Lasker Award, Shaw Prize, Turing Award",
+        "Padma Vibhushan, Balzan Prize, Nobel Prize"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ernst Mayr won the Balzan Prize (1983), International Prize for Biology (1994), and Crafoord Prize (1999).",
+      "ncertRef": "NCERT Class 11, Unit 1 Intro, p. 2"
+    },
+    {
+      "id": "bio-lw-p6",
+      "level": 3,
+      "topic": "Taxonomic Complexity",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which pair of organisms shares the **maximum** number of common characteristics?",
+      "options": [
+        "Two organisms in the same Class",
+        "Two organisms in the same Family",
+        "Two organisms in the same Genus",
+        "Two organisms in the same Phylum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lower the taxon, more are the common characteristics shared. Among Class, Family, Genus, and Phylum, **Genus** is the lowest.",
+      "ncertRef": "NCERT Class 11, Ch. 1, p. 8"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bio-biotechnology",
+  "slug": "biotechnology",
+  "title": "Biotechnology (Principles & Applications)",
+  "unitNumber": 15,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "5-6 Qs / yr",
+  "estimatedHours": 7,
+  "hasFullContent": false,
+  "summary": "Restriction enzymes, pBR322 vector, PCR, gel electrophoresis, Bt cotton, RNAi, gene therapy (ADA deficiency), and transgenic animals.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}

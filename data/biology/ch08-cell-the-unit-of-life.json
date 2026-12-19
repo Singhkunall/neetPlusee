@@ -1,0 +1,755 @@
+{
+  "id": "bio-cell-unit-of-life",
+  "slug": "cell-the-unit-of-life",
+  "title": "Cell: The Unit of Life",
+  "unitNumber": 8,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": true,
+  "summary": "Cell theory, prokaryotic vs eukaryotic cells, plasma membrane (fluid mosaic model), endomembrane system (ER, Golgi, lysosomes, vacuoles), mitochondria, plastids, ribosomes, cytoskeleton, cilia/flagella, centrosome, nucleus & chromosomes.",
+  "notes": [
+    {
+      "id": "ch8-1",
+      "title": "1. Cell Theory & Overview of Cell (8.1–8.3 — Fig 8.1)",
+      "content": "- **G.N. Ramachandran:** Triple helical structure of **collagen**; Ramachandran plot.\n- **Robert Hooke** (dead cork cells); **Antonie van Leeuwenhoek** (first saw and described a live cell); **Robert Brown** (discovered nucleus).\n- **Cell Theory:** **Matthias Schleiden (1838)** (German botanist: all plants composed of different kinds of cells) & **Theodore Schwann (1839)** (British zoologist: animal cells had thin outer layer = plasma membrane; plant cells uniquely have cell wall).\n- **Rudolf Virchow (1855):** *Omnis cellula-e cellula* (new cells arise from pre-existing cells), completing modern cell theory.\n- **Overview (Fig 8.1):** Cytoplasm = main arena of cellular activities. **Ribosomes** are **non-membrane bound** organelles found in **both prokaryotic and eukaryotic** cells (also inside chloroplasts, mitochondria, and on RER). Animal cells have another non-membrane bound organelle **centrosome**.\n- **Sizes:** **Mycoplasmas** = $0.3\\ \\mu\\text{m}$ (smallest cells); Bacteria = $3–5\\ \\mu\\text{m}$; Ostrich egg = largest isolated single cell; Human RBC = $7.0\\ \\mu\\text{m}$ diameter; Nerve cells = longest.",
+      "ncertHighlights": [
+        {
+          "title": "Non-Membrane Bound Organelles",
+          "text": "**Ribosomes** (70S & 80S) and **Centrosome (centrioles)** are **non-membrane bound** organelles. Ribosomes occur in both prokaryotes and eukaryotes.",
+          "pageRef": "NCERT Class 11, Ch. 8, p. 88"
+        }
+      ]
+    },
+    {
+      "id": "ch8-2",
+      "title": "2. Prokaryotic Cells (8.4 — Fig 8.2)",
+      "content": "Represented by bacteria, blue-green algae, mycoplasma, and **PPLO** (Pleuro Pneumonia Like Organisms). Generally smaller and multiply more rapidly than eukaryotic cells (Fig 8.2). 4 basic shapes: **bacillus** (rod), **coccus** (spherical), **vibrio** (comma), **spirillum** (spiral).\n- **Genomic DNA** (single chromosome/circular DNA) + **Plasmids** (small circular DNA outside genomic DNA; confer **antibiotic resistance** and used in genetic engineering).\n- **Cell Envelope (3 tightly bound layers):**\n  1. **Glycocalyx:** Loose sheath (**slime layer**) or thick & tough (**capsule**).\n  2. **Cell wall:** Determines shape, provides structural support.\n  3. **Plasma membrane:** Selectively permeable; structurally similar to eukaryotes.\n- **Gram-positive vs Gram-negative** based on Gram staining.\n- **Mesosomes:** Special membranous infoldings of plasma membrane (vesicles, tubules, lamellae); help in **cell wall formation, DNA replication & distribution, respiration, secretion, increasing surface area**.\n- **Chromatophores:** Membranous extensions into cytoplasm in cyanobacteria containing pigments.\n- **Motility & Surface Structures:** **Flagellum** (filament, hook, basal body; longest = filament). **Pili** (elongated tubular structures of special protein) & **Fimbriae** (small bristle-like fibres for attachment to rocks/host tissues; do NOT play a role in motility).\n- **Ribosomes & Inclusion Bodies:** **70S** ribosomes (**50S + 30S**); several ribosomes attach to a single mRNA forming **polyribosome / polysome**. **Inclusion bodies** (not bound by membrane, free in cytoplasm): phosphate granules, cyanophycean granules, glycogen granules; **gas vacuoles** in blue-green, purple, and green photosynthetic bacteria.",
+      "ncertHighlights": [
+        {
+          "title": "Pili & Fimbriae vs Flagella",
+          "text": "**Pili** and **fimbriae** are surface structures of bacteria that **do NOT play a role in motility** (fimbriae help attach to rocks in streams and host tissues).",
+          "pageRef": "NCERT Class 11, Ch. 8, p. 91"
+        }
+      ]
+    },
+    {
+      "id": "ch8-3",
+      "title": "3. Eukaryotic Cells: Plasma Membrane & Cell Wall (8.5.1–8.5.2 — Fig 8.3–8.4)",
+      "content": "Extensive compartmentalisation via membrane-bound organelles (Fig 8.3). Plant cells have cell walls, plastids, and large central vacuole (absent in animal cells); animal cells have **centrioles** (absent in almost all plant cells).\n- **Plasma Membrane (Fig 8.4):** Chemical studies on **human RBCs** showed **52% protein and 40% lipids** (mainly **phosphoglycerides**). **Fluid Mosaic Model (Singer & Nicolson, 1972):** Quasi-fluid nature of lipid enables lateral movement of proteins within overall bilayer; **fluidity** is important for cell growth, intercellular junctions, secretion, endocytosis, cell division.\n  - **Passive transport:** Simple diffusion, osmosis (water along gradient), facilitated diffusion (carrier proteins for polar molecules).\n  - **Active transport:** Against concentration gradient using ATP (e.g., $\\ce{Na^+/K^+}$ pump).\n- **Cell Wall:** Non-living rigid structure outside plasma membrane in fungi and plants. **Algae** = cellulose, galactans, mannans, minerals ($\\ce{CaCO3}$). **Other plants** = cellulose, hemicellulose, pectins, proteins. **Middle lamella** = **calcium pectate** holding neighbouring cells together. **Plasmodesmata** traverse cell wall & middle lamella connecting cytoplasm of neighbouring cells.",
+      "ncertHighlights": [
+        {
+          "title": "Human RBC Membrane Composition",
+          "text": "In human erythrocytes (RBCs), the plasma membrane has approximately **52% protein** and **40% lipids**.",
+          "pageRef": "NCERT Class 11, Ch. 8, p. 93"
+        }
+      ]
+    },
+    {
+      "id": "ch8-4",
+      "title": "4. Endomembrane System (GERL-V) (8.5.3 — Fig 8.5–8.6)",
+      "content": "Includes **Endoplasmic Reticulum (ER), Golgi apparatus, Lysosomes, and Vacuoles** because their functions are coordinated (**Mitochondria, Chloroplast, Peroxisomes** are NOT part of it).\n1. **Endoplasmic Reticulum (Fig 8.5):** Divides intracellular space into **luminal** (inside ER) and **extra-luminal** (cytoplasm).\n   - **RER (Rough ER):** Bears **ribosomes**; actively involved in **protein synthesis and secretion**; continuous with outer nuclear membrane.\n   - **SER (Smooth ER):** Lacks ribosomes; major site for **synthesis of lipid** (and **lipid-like steroidal hormones** in animal cells).\n2. **Golgi Apparatus (Fig 8.6):** Observed by **Camillo Golgi (1898)**; flat disc-shaped sacs (**cisternae**, $0.5–1.0\\ \\mu\\text{m}$) stacked parallel with **cis (forming)** convex face and **trans (maturing)** concave face. Performs packaging & is the important site of **formation of glycoproteins and glycolipids**.\n3. **Lysosomes:** Membrane-bound vesicular structures formed by packaging in Golgi; rich in **hydrolytic enzymes (hydrolases — lipases, proteases, carbohydrases)** optimally active at **acidic pH**.\n4. **Vacuoles:** Bound by single membrane **tonoplast** (in plants can occupy up to **90% of cell volume**; transports ions against concentration gradient). **Contractile vacuole** in *Amoeba* (osmoregulation & excretion); **food vacuoles** in protists.",
+      "ncertHighlights": [
+        {
+          "title": "Endomembrane Exclusion Trap",
+          "text": "Only **ER, Golgi, Lysosomes, and Vacuoles** belong to the endomembrane system. **Mitochondria, Chloroplasts, and Peroxisomes** do NOT.",
+          "pageRef": "NCERT Class 11, Ch. 8, p. 95"
+        }
+      ]
+    },
+    {
+      "id": "ch8-5",
+      "title": "5. Mitochondria, Plastids, Ribosomes, Cilia & Nucleus (8.5.4–8.5.10 — Fig 8.7–8.13)",
+      "content": "- **Mitochondria (Fig 8.7):** Powerhouses of cell (ATP via aerobic respiration). Double-membrane; inner membrane forms infoldings called **cristae** (increase surface area). Matrix contains **single circular DNA**, few RNA molecules, **70S ribosomes**, and protein synthesis machinery. Divide by **fission**.\n- **Plastids (Fig 8.8):** In all plant cells & euglenoids.\n  - **Chloroplasts:** Chl & carotenoids (photosynthesis); double-membrane; **stroma** + flattened sacs **thylakoids** stacked as **grana**, connected by **stroma lamellae**. Stroma has **small double-stranded circular DNA** and **70S ribosomes**.\n  - **Chromoplasts:** Fat-soluble **carotenoid** pigments (carotene, xanthophylls) → yellow/orange/red.\n  - **Leucoplasts:** Colourless, store nutrients: **Amyloplasts** (starch, e.g., potato), **Elaioplasts** (oils & fats), **Aleuroplasts** (proteins).\n- **Ribosomes (Fig 8.9):** **George Palade (1953)**; composed of **rRNA and proteins**; **80S** (60S + 40S) in eukaryotes, **70S** (50S + 30S) in prokaryotes ('S' = **Svedberg's unit**, sedimentation coefficient).\n- **Cytoskeleton:** Microtubules, microfilaments, intermediate filaments (mechanical support, motility, shape).\n- **Cilia & Flagella (Fig 8.10):** Core = **axoneme** with **9 + 2** arrangement (9 peripheral doublets + 2 central singlets connected by central sheath & radial spokes). Emerge from centriole-like **basal bodies**.\n- **Centrosome & Centrioles:** 2 cylindrical centrioles perpendicular to each other; **9 + 0** arrangement (**9 evenly spaced peripheral triplets of tubulin**, central **hub** connected by spokes = cartwheel).\n- **Nucleus (Fig 8.11):** **Robert Brown (1831)**; **chromatin** stained by basic dyes named by **Flemming**. Interphase nucleus: nuclear envelope (perinuclear space $10–50\\text{ nm}$), nuclear pores, nucleoplasm, **nucleolus** (non-membrane bound, site for **active rRNA synthesis**).\n- **Chromosomes (Fig 8.12–8.13):** Primary constriction = **centromere** with disc-shaped **kinetochores**. 4 types by centromere position: **Metacentric** (middle, 2 equal arms), **Sub-metacentric** (slightly away, 1 shorter + 1 longer arm), **Acrocentric** (close to end, 1 extremely short + 1 very long arm), **Telocentric** (terminal). **Satellite** = non-staining secondary constriction.\n- **Microbodies:** Membrane-bound minute vesicles containing enzymes in both plant and animal cells.",
+      "tables": [
+        {
+          "title": "Comparison of Plastids, Ribosomes & Microtubule Arrays",
+          "markdownTable": "| Structure | Sub-type / Feature | Key Detail |\n| :--- | :--- | :--- |\n| **Leucoplasts** | Amyloplast / Elaioplast / Aleuroplast | Starch (potato) / Oils & fats / Proteins |\n| **Ribosomes** | 80S (Eukaryotic) vs 70S (Prokaryotic/Mito/Chloro) | 60S + 40S vs 50S + 30S ('S' = Svedberg unit) |\n| **Cilia & Flagella (Axoneme)** | **9 + 2** array | 9 peripheral doublets + 2 central singlets |\n| **Centriole** | **9 + 0** array (Cartwheel) | 9 peripheral triplets + proteinaceous central hub |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "9 + 2 vs 9 + 0 & Nucleolus",
+          "text": "1. **Axoneme** of cilia/flagella = **9 + 2** (doublets); **Centriole** = **9 + 0** (triplets).\n2. **Nucleolus** is **non-membrane bound** and is the site for **active rRNA synthesis**.",
+          "pageRef": "NCERT Class 11, Ch. 8, p. 99–100"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Endomembrane System",
+        "mnemonic": "GERL-V",
+        "breakdown": "Golgi, Endoplasmic Reticulum, Lysosomes, Vacuoles"
+      },
+      {
+        "topic": "Leucoplasts Storage",
+        "mnemonic": "A-E-A = Starch, Oil, Protein",
+        "breakdown": "Amyloplast (starch), Elaioplast (oil/fat), Aleuroplast (protein)"
+      },
+      {
+        "topic": "Chromosome Types",
+        "mnemonic": "M-S-A-T",
+        "breakdown": "Metacentric (middle) → Sub-metacentric → Acrocentric (sub-terminal) → Telocentric (terminal)"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Matthias Schleiden & Theodore Schwann",
+        "year": "1838–1839",
+        "contribution": "Formulated the Cell Theory"
+      },
+      {
+        "scientist": "Rudolf Virchow",
+        "year": "1855",
+        "contribution": "Omnis cellula-e cellula (cells arise from pre-existing cells)"
+      },
+      {
+        "scientist": "Singer & Nicolson",
+        "year": "1972",
+        "contribution": "Fluid Mosaic Model of plasma membrane"
+      },
+      {
+        "scientist": "Camillo Golgi",
+        "year": "1898",
+        "contribution": "Discovered Golgi apparatus"
+      },
+      {
+        "scientist": "George Palade",
+        "year": "1953",
+        "contribution": "Observed ribosomes as dense particles"
+      },
+      {
+        "scientist": "Robert Brown",
+        "year": "1831",
+        "contribution": "Discovered the nucleus"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Mycoplasma** ($0.3\\ \\mu\\text{m}$) = smallest cell; **Human RBC** = $7.0\\ \\mu\\text{m}$; **Ostrich egg** = largest isolated single cell.",
+      "**Ribosomes** and **Centrosome** are **non-membrane bound** organelles.",
+      "Bacterial **plasmids** confer **antibiotic resistance**; **mesosomes** aid cell wall formation, DNA replication, respiration.",
+      "**Pili** and **fimbriae** do NOT play a role in motility.",
+      "Human RBC membrane = **52% protein + 40% lipids**; **Fluid Mosaic Model** by **Singer & Nicolson (1972)**.",
+      "Plant **middle lamella** = **calcium pectate**; **plasmodesmata** connect cytoplasm of neighbouring cells.",
+      "**RER** = protein synthesis; **SER** = lipid & steroidal hormone synthesis.",
+      "**Golgi apparatus** forms **glycoproteins and glycolipids**; **Lysosomes** have hydrolases active at **acidic pH**.",
+      "Plant **tonoplast** vacuole occupies up to **90% volume** and transports ions **against** concentration gradient.",
+      "Mitochondria & Chloroplasts both have **circular DNA** and **70S ribosomes**.",
+      "**Cilia/Flagella** = **9 + 2**; **Centriole** = **9 + 0**; **Nucleolus** = active **rRNA** synthesis."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 8.1",
+        "title": "Diagram showing different shapes of the cell",
+        "labels": [
+          "RBCs (round & biconcave)",
+          "WBCs (amoeboid)",
+          "Columnar epithelial",
+          "Nerve cell (branched & long)",
+          "Tracheid",
+          "Mesophyll cells"
+        ],
+        "explanation": "Illustrates how cell shape correlates with specific function.",
+        "imagePath": "/figures/fig-8-1.png"
+      },
+      {
+        "figNumber": "Figure 8.2",
+        "title": "Diagram showing comparison of eukaryotic cell with other organisms",
+        "labels": [
+          "Typical eukaryotic cell (10–20 μm)",
+          "Typical bacteria (1–2 μm)",
+          "PPLO (~0.1 μm)",
+          "Viruses (0.02–0.2 μm)"
+        ],
+        "explanation": "High-yield NCERT size scale comparison.",
+        "imagePath": "/figures/fig-8-2.png"
+      },
+      {
+        "figNumber": "Figure 8.3",
+        "title": "Diagram showing: (a) Plant cell (b) Animal cell",
+        "labels": [
+          "Cell wall, Chloroplast, Large central vacuole (Plant)",
+          "Centriole, Microvilli (Animal)"
+        ],
+        "explanation": "Contrasts plant-only structures (cell wall, plastids, central vacuole) with animal centrioles.",
+        "imagePath": "/figures/fig-8-3.png"
+      },
+      {
+        "figNumber": "Figure 8.4",
+        "title": "Fluid mosaic model of plasma membrane",
+        "labels": [
+          "Phospholipid bilayer",
+          "Integral protein",
+          "Peripheral protein",
+          "Sugar",
+          "Cholesterol"
+        ],
+        "explanation": "Singer & Nicolson (1972) model showing quasi-fluid lipid bilayer allowing lateral movement of proteins.",
+        "imagePath": "/figures/fig-8-4.png"
+      },
+      {
+        "figNumber": "Figure 8.5",
+        "title": "Endoplasmic reticulum",
+        "labels": [
+          "Nucleus",
+          "Nuclear pore",
+          "Rough ER (with ribosomes)",
+          "Smooth ER"
+        ],
+        "explanation": "Shows RER continuous with the outer nuclear membrane.",
+        "imagePath": "/figures/fig-8-5.png"
+      },
+      {
+        "figNumber": "Figure 8.6",
+        "title": "Golgi apparatus",
+        "labels": [
+          "Cisternae"
+        ],
+        "explanation": "Parallel stacked disc-shaped cisternae ($0.5–1.0\\ \\mu\\text{m}$) with cis (forming) and trans (maturing) faces.",
+        "imagePath": "/figures/fig-8-6.png"
+      },
+      {
+        "figNumber": "Figure 8.7",
+        "title": "Structure of mitochondrion (Longitudinal section)",
+        "labels": [
+          "Outer membrane",
+          "Inner membrane",
+          "Crista",
+          "Matrix",
+          "Inter-membrane space"
+        ],
+        "explanation": "Inner membrane infoldings (cristae) increase surface area for ATP synthesis.",
+        "imagePath": "/figures/fig-8-7.png"
+      },
+      {
+        "figNumber": "Figure 8.8",
+        "title": "Sectional view of chloroplast",
+        "labels": [
+          "Outer membrane",
+          "Inner membrane",
+          "Granum",
+          "Thylakoid",
+          "Stroma lamella",
+          "Stroma"
+        ],
+        "explanation": "Double-membrane organelle containing thylakoid stacks (grana) in stroma.",
+        "imagePath": "/figures/fig-8-8.png"
+      },
+      {
+        "figNumber": "Figure 8.9",
+        "title": "Ribosome",
+        "labels": [
+          "Large subunit",
+          "Small subunit"
+        ],
+        "explanation": "70S = 50S + 30S; 80S = 60S + 40S.",
+        "imagePath": "/figures/fig-8-9.png"
+      },
+      {
+        "figNumber": "Figure 8.10",
+        "title": "Section of cilia/flagella showing different parts",
+        "labels": [
+          "Plasma membrane",
+          "Peripheral microtubules (doublets)",
+          "Central sheath",
+          "Radial spoke",
+          "Central microtubule",
+          "Interdoublet bridge"
+        ],
+        "explanation": "Classic 9 + 2 axoneme cross-section.",
+        "imagePath": "/figures/fig-8-10.png"
+      },
+      {
+        "figNumber": "Figure 8.11",
+        "title": "Structure of nucleus",
+        "labels": [
+          "Nucleoplasm",
+          "Nucleolus",
+          "Nuclear pore",
+          "Nuclear membrane"
+        ],
+        "explanation": "Shows double nuclear envelope interrupted by nuclear pores and dense nucleolus (rRNA synthesis).",
+        "imagePath": "/figures/fig-8-11.png"
+      },
+      {
+        "figNumber": "Figure 8.12",
+        "title": "Chromosome with kinetochore",
+        "labels": [
+          "Centromere",
+          "Kinetochore",
+          "Chromatid"
+        ],
+        "explanation": "Disc-shaped kinetochores on sides of primary constriction (centromere) attach to spindle fibres.",
+        "imagePath": "/figures/fig-8-12.png"
+      },
+      {
+        "figNumber": "Figure 8.13",
+        "title": "Types of chromosomes based on the position of centromere",
+        "labels": [
+          "Metacentric",
+          "Sub-metacentric",
+          "Acrocentric",
+          "Telocentric",
+          "Satellite",
+          "Secondary constriction"
+        ],
+        "explanation": "Shows the 4 centromere positions and non-staining secondary constriction forming satellite.",
+        "imagePath": "/figures/fig-8-13.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch8-pyq-1",
+      "year": 2024,
+      "topic": "Endomembrane System",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following organelles is NOT a part of the endomembrane system?",
+      "options": [
+        "Endoplasmic reticulum",
+        "Golgi complex",
+        "Peroxisome",
+        "Vacuole"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mitochondria, chloroplasts, and peroxisomes are not part of the endomembrane system.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 95"
+    },
+    {
+      "id": "bio-ch8-pyq-2",
+      "year": 2023,
+      "topic": "Golgi Apparatus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Golgi apparatus is the important site for the formation of:",
+      "options": [
+        "ATP and NADPH",
+        "Glycoproteins and glycolipids",
+        "Ribosomal RNA",
+        "Steroidal hormones"
+      ],
+      "correctIndex": 1,
+      "explanation": "Golgi apparatus is the important site of formation of glycoproteins and glycolipids.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 96"
+    },
+    {
+      "id": "bio-ch8-pyq-3",
+      "year": 2022,
+      "topic": "Prokaryotic Structures",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which bacterial structures help attach the bacteria to rocks in streams and to host tissues, but do NOT play a role in motility?",
+      "options": [
+        "Flagella",
+        "Mesosomes",
+        "Fimbriae",
+        "Chromatophores"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fimbriae are small bristle-like fibres that help attach bacteria to rocks/host tissues and do not play a role in motility.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 91"
+    },
+    {
+      "id": "bio-ch8-pyq-4",
+      "year": 2021,
+      "topic": "Plastids",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Amyloplast — (i) Proteins\n(B) Elaioplast — (ii) Starch\n(C) Aleuroplast — (iii) Oils and fats\n(D) Chromoplast — (iv) Carotenoids",
+      "options": [
+        "A-(ii), B-(iii), C-(i), D-(iv)",
+        "A-(ii), B-(i), C-(iii), D-(iv)",
+        "A-(iii), B-(ii), C-(i), D-(iv)",
+        "A-(i), B-(iii), C-(ii), D-(iv)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amyloplasts store starch; Elaioplasts store oils/fats; Aleuroplasts store proteins; Chromoplasts have carotenoids.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 97–98"
+    },
+    {
+      "id": "bio-ch8-pyq-5",
+      "year": 2020,
+      "topic": "Chromosomes",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In which type of chromosome is the centromere situated close to its end, forming one extremely short and one very long arm?",
+      "options": [
+        "Metacentric",
+        "Sub-metacentric",
+        "Acrocentric",
+        "Telocentric"
+      ],
+      "correctIndex": 2,
+      "explanation": "Acrocentric chromosome has centromere close to its end forming one extremely short and one very long arm.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 101"
+    },
+    {
+      "id": "bio-ch8-pyq-6",
+      "year": 2019,
+      "topic": "Plasma Membrane",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In human erythrocytes (RBCs), the membrane has approximately how much protein and lipid respectively?",
+      "options": [
+        "40% protein and 52% lipids",
+        "52% protein and 40% lipids",
+        "70% protein and 30% lipids",
+        "50% protein and 50% lipids"
+      ],
+      "correctIndex": 1,
+      "explanation": "Human erythrocyte membrane has approximately 52 per cent protein and 40 per cent lipids.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 93"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch8-q1",
+      "topic": "Cell Theory",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Who first explained that cells divided and new cells are formed from pre-existing cells (*Omnis cellula-e cellula*)?",
+      "options": [
+        "Matthias Schleiden (1838)",
+        "Theodore Schwann (1839)",
+        "Rudolf Virchow (1855)",
+        "Robert Brown (1831)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rudolf Virchow (1855) formulated Omnis cellula-e cellula.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 88"
+    },
+    {
+      "id": "bio-ch8-q2",
+      "topic": "Non-membrane Organelles",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which non-membrane bound organelle is found in **both** prokaryotic and eukaryotic cells?",
+      "options": [
+        "Centrosome",
+        "Ribosome",
+        "Lysosome",
+        "Peroxisome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ribosomes are non-membrane bound organelles found in all cells—both eukaryotic and prokaryotic.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 88"
+    },
+    {
+      "id": "bio-ch8-q3",
+      "topic": "Plasmids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Small circular DNA outside the genomic DNA in bacteria that confers unique phenotypic characters like resistance to antibiotics is:",
+      "options": [
+        "Mesosome",
+        "Plasmid",
+        "Polysome",
+        "Nucleoid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plasmids confer resistance to antibiotics and are used to monitor bacterial transformation.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 90"
+    },
+    {
+      "id": "bio-ch8-q4",
+      "topic": "Inclusion Bodies",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Gas vacuoles are found in:",
+      "options": [
+        "Blue-green, purple, and green photosynthetic bacteria",
+        "Animal cells only",
+        "Fungi only",
+        "Plant root hairs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gas vacuoles are found in blue green and purple and green photosynthetic bacteria.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 91"
+    },
+    {
+      "id": "bio-ch8-q5",
+      "topic": "Middle Lamella",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The middle lamella that holds different neighbouring plant cells together is mainly composed of:",
+      "options": [
+        "Suberin",
+        "Calcium pectate",
+        "Chitin",
+        "Peptidoglycan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle lamella is a layer mainly of calcium pectate.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 94"
+    },
+    {
+      "id": "bio-ch8-q6",
+      "topic": "SER Function",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The smooth endoplasmic reticulum (SER) is the major site for synthesis of:",
+      "options": [
+        "Proteins",
+        "Lipids (and lipid-like steroidal hormones)",
+        "rRNA",
+        "Cellulose"
+      ],
+      "correctIndex": 1,
+      "explanation": "SER is the major site for synthesis of lipid and lipid-like steroidal hormones in animal cells.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 95"
+    },
+    {
+      "id": "bio-ch8-q7",
+      "topic": "Lysosomes",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Hydrolytic enzymes (hydrolases) inside lysosomes are optimally active at:",
+      "options": [
+        "Basic pH",
+        "Neutral pH",
+        "Acidic pH",
+        "Zero pH"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lysosomal hydrolases are optimally active at the acidic pH.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 96"
+    },
+    {
+      "id": "bio-ch8-q8",
+      "topic": "Vacuoles",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In plant cells, the single membrane bounding the vacuole that facilitates ion transport against concentration gradients is:",
+      "options": [
+        "Plasmalemma",
+        "Tonoplast",
+        "Middle lamella",
+        "Nuclear envelope"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tonoplast facilitates transport of ions and materials against concentration gradients into the vacuole.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 96"
+    },
+    {
+      "id": "bio-ch8-q9",
+      "topic": "Mitochondria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which type of ribosomes and DNA are found inside the matrix of mitochondria?",
+      "options": [
+        "80S ribosomes and linear DNA",
+        "70S ribosomes and single circular DNA",
+        "80S ribosomes and circular DNA",
+        "70S ribosomes and linear DNA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitochondrial matrix possesses single circular DNA molecule and 70S ribosomes.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 97"
+    },
+    {
+      "id": "bio-ch8-q10",
+      "topic": "Axoneme",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The axoneme of eukaryotic cilia and flagella shows which arrangement of microtubules?",
+      "options": [
+        "9 + 0",
+        "9 + 2",
+        "9 + 1",
+        "8 + 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Axoneme has 9 doublets of radially arranged peripheral microtubules and a pair of centrally located microtubules (9 + 2 array).",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 99"
+    },
+    {
+      "id": "bio-ch8-q11",
+      "topic": "Centriole",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Each centriole has a 'cartwheel' organisation consisting of:",
+      "options": [
+        "9 peripheral doublets + 2 central singlets",
+        "9 evenly spaced peripheral triplets of tubulin + central proteinaceous hub",
+        "8 peripheral triplets + 1 central doublet",
+        "9 peripheral singlets only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Centrioles have 9 peripheral triplets of tubulin and a central proteinaceous hub (9 + 0).",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 100"
+    },
+    {
+      "id": "bio-ch8-q12",
+      "topic": "Nucleolus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The nucleolus is a non-membrane bound spherical structure in nucleoplasm that is the site for active:",
+      "options": [
+        "DNA replication",
+        "Ribosomal RNA (rRNA) synthesis",
+        "Lipid synthesis",
+        "Glycolysis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nucleolus is a site for active ribosomal RNA synthesis.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 100"
+    },
+    {
+      "id": "bio-ch8-q13",
+      "topic": "Kinetochore",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Disc-shaped structures present on the sides of the centromere (primary constriction) are called:",
+      "options": [
+        "Satellites",
+        "Kinetochores",
+        "Telomeres",
+        "Chromomeres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every chromosome has a primary constriction (centromere) on the sides of which disc-shaped kinetochores are present.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 101"
+    },
+    {
+      "id": "bio-ch8-q14",
+      "topic": "Algal Cell Wall",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Algae have a cell wall made of:",
+      "options": [
+        "Chitin and peptidoglycan",
+        "Cellulose, galactans, mannans, and minerals like calcium carbonate",
+        "Suberin and lignin only",
+        "Silica only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Algae have cell wall made of cellulose, galactans, mannans and minerals like calcium carbonate.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 94"
+    },
+    {
+      "id": "bio-ch8-q15",
+      "topic": "Svedberg Unit",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In 70S and 80S ribosomes, the letter 'S' stands for Svedberg's unit, which is indirectly a measure of:",
+      "options": [
+        "Surface area only",
+        "Density and size",
+        "Electrical charge",
+        "Lipid content"
+      ],
+      "correctIndex": 1,
+      "explanation": "'S' (Svedberg's Unit) stands for the sedimentation coefficient; it is indirectly a measure of density and size.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 98"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch8-p1",
+      "level": 1,
+      "topic": "Live Cell",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Who first saw and described a **live** cell?",
+      "options": [
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Robert Brown",
+        "Flemming"
+      ],
+      "correctIndex": 1,
+      "explanation": "Antonie van Leeuwenhoek first saw and described a live cell.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 87"
+    },
+    {
+      "id": "bio-ch8-p2",
+      "level": 1,
+      "topic": "Contractile Vacuole",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In *Amoeba*, the **contractile vacuole** is important for:",
+      "options": [
+        "Photosynthesis",
+        "Osmoregulation and excretion",
+        "Protein synthesis",
+        "Cell division"
+      ],
+      "correctIndex": 1,
+      "explanation": "In *Amoeba*, the contractile vacuole is important for osmoregulation and excretion.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 96"
+    },
+    {
+      "id": "bio-ch8-p3",
+      "level": 2,
+      "topic": "Fluidity of Membrane",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "According to Singer and Nicolson's Fluid Mosaic Model, the quasi-fluid nature of lipid enables:",
+      "options": [
+        "Flip-flop of proteins across the membrane",
+        "Lateral movement of proteins within the overall bilayer",
+        "Rigidity of the cell wall",
+        "Active transport without ATP"
+      ],
+      "correctIndex": 1,
+      "explanation": "The quasi-fluid nature of lipid enables lateral movement of proteins within the overall bilayer.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 94"
+    },
+    {
+      "id": "bio-ch8-p4",
+      "level": 2,
+      "topic": "Mitochondria Division",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Mitochondria divide by:",
+      "options": [
+        "Mitosis",
+        "Meiosis",
+        "Fission",
+        "Budding"
+      ],
+      "correctIndex": 2,
+      "explanation": "The mitochondria divide by fission.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 97"
+    },
+    {
+      "id": "bio-ch8-p5",
+      "level": 3,
+      "topic": "Chromosome Satellite",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "A few chromosomes have non-staining **secondary constrictions** at a constant location, which give the appearance of a small fragment called:",
+      "options": [
+        "Kinetochore",
+        "Satellite",
+        "Centrosome",
+        "Chromatid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Non-staining secondary constrictions at a constant location give the appearance of a small fragment called the satellite.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 101"
+    },
+    {
+      "id": "bio-ch8-p6",
+      "level": 3,
+      "topic": "Active vs Passive",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which transport mechanism across the plasma membrane moves polar molecules **against** their concentration gradient using ATP?",
+      "options": [
+        "Simple diffusion",
+        "Osmosis",
+        "Active transport (e.g., $\\ce{Na^+/K^+}$ pump)",
+        "Facilitated diffusion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Active transport moves ions/molecules against their concentration gradient (lower to higher) using ATP, e.g., $\\ce{Na^+/K^+}$ pump.",
+      "ncertRef": "NCERT Class 11, Ch. 8, p. 94"
+    }
+  ]
+}

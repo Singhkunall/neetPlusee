@@ -1,0 +1,588 @@
+{
+  "id": "ch18-neural-control-and-coordination",
+  "slug": "neural-control-and-coordination",
+  "title": "Neural Control and Coordination",
+  "unitNumber": 18,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "High Yield • 2–3 Qs/year",
+  "estimatedHours": 4,
+  "hasFullContent": true,
+  "summary": "Human neural system (CNS/PNS), neuron types, resting & action potential, electrical vs chemical synapses, meninges, and forebrain, midbrain & hindbrain functions.",
+  "notes": [
+    {
+      "id": "ch18-sec-1",
+      "title": "18.1 Neural System & 18.2 Human Neural System",
+      "content": "- **Coordination:** Neural system provides **point-to-point** quick coordination; endocrine system provides **chemical integration** via hormones.\n- **Evolution of Neural System:**\n  - **Lower invertebrates (*Hydra*):** Simple network of neurons.\n  - **Insects:** Brain along with a number of ganglia and neural tissues.\n  - **Vertebrates:** More developed neural system.\n- **Divisions of Human Neural System:**\n  - **CNS (Central Neural System):** **Brain + Spinal cord** (site of information processing and control).\n  - **PNS (Peripheral Neural System):** All nerves associated with CNS:\n    - **Afferent fibres:** Transmit impulses from tissues/organs $\\rightarrow$ CNS.\n    - **Efferent fibres:** Transmit regulatory impulses from CNS $\\rightarrow$ peripheral tissues/organs.\n  - **Divisions of PNS:**\n    - **Somatic neural system:** CNS $\\rightarrow$ **skeletal muscles**.\n    - **Autonomic neural system (ANS):** CNS $\\rightarrow$ **involuntary organs and smooth muscles**; subdivided into **sympathetic** and **parasympathetic** systems.\n  - **Visceral nervous system:** Part of PNS comprising nerves, fibres, ganglia, and plexuses carrying impulses between CNS and viscera.",
+      "ncertHighlights": [
+        {
+          "title": "Visceral Nervous System",
+          "text": "NCERT explicitly defines the **visceral nervous system** as part of the **PNS** (bidirectional impulses between CNS and viscera).",
+          "pageRef": "NCERT Class 11, Ch. 18, p. 231"
+        }
+      ]
+    },
+    {
+      "id": "ch18-sec-2",
+      "title": "18.3 Neuron Structure, Impulse Generation & Synaptic Transmission (Fig 18.1–18.3)",
+      "content": "- **Parts of a Neuron (Fig 18.1):**\n  - **Cell body:** Contains cytoplasm, organelles, and granular **Nissl's granules**.\n  - **Dendrites:** Short branched fibres **also containing Nissl's granules**; transmit impulses **towards** cell body.\n  - **Axon:** Long fibre (lacks Nissl's granules); distal branches end in **synaptic knobs** containing **synaptic vesicles** with **neurotransmitters**; transmits impulses **away** from cell body.\n- **Types of Neurons (by number of axon & dendrites):**\n  - **Multipolar:** 1 axon + 2 or more dendrites (**cerebral cortex**).\n  - **Bipolar:** 1 axon + 1 dendrite (**retina of eye**).\n  - **Unipolar:** Cell body with 1 axon only (**embryonic stage**).\n- **Myelinated vs Non-myelinated Axons:**\n  - **Myelinated:** **Schwann cells** form **myelin sheath**; gaps between sheaths = **nodes of Ranvier**. Found in **spinal and cranial nerves**.\n  - **Unmyelinated:** Enclosed by Schwann cell that **does NOT form myelin sheath**. Found in **autonomous and somatic neural systems**.\n- **Generation & Conduction of Nerve Impulse (Fig 18.2):**\n  - **Resting Potential (Polarised):** Axonal membrane is **more permeable to $\\ce{K+}$**, **nearly impermeable to $\\ce{Na+}$**, and impermeable to negatively charged axoplasmic proteins. Maintained by **$\\ce{Na+}$–$\\ce{K+}$ pump** (**$3\\,\\ce{Na+}$ outwards for $2\\,\\ce{K+}$ inwards**). Outer surface **+ve**, inner surface **–ve**.\n  - **Depolarisation (Action Potential):** Stimulus at site A makes membrane **freely permeable to $\\ce{Na+}$** $\\rightarrow$ rapid $\\ce{Na+}$ influx $\\rightarrow$ outer **–ve**, inner **+ve**.\n  - **Conduction:** Inner current flows **A $\\rightarrow$ B**; outer current flows **B $\\rightarrow$ A**.\n  - **Repolarisation:** $\\ce{Na+}$ permeability is short-lived $\\rightarrow$ rapid rise in **$\\ce{K+}$ permeability** $\\rightarrow$ $\\ce{K+}$ diffuses outside $\\rightarrow$ restores resting potential.\n- **Synapses:**\n  - **Electrical Synapses:** Pre- and post-synaptic membranes in very close proximity; direct current flow; **always faster** than chemical synapses; **rare in our system**.\n  - **Chemical Synapses (Fig 18.3):** Fluid-filled **synaptic cleft** separates membranes; impulse triggers synaptic vesicles to fuse and release **neurotransmitters** $\\rightarrow$ bind post-synaptic receptors $\\rightarrow$ open ion channels $\\rightarrow$ new **excitatory or inhibitory** potential.",
+      "ncertHighlights": [
+        {
+          "title": "Unmyelinated Axons Still Have Schwann Cells!",
+          "text": "An **unmyelinated nerve fibre** IS enclosed by a **Schwann cell**, which simply **does not form a myelin sheath** around the axon. Also remember **3 Na+ out : 2 K+ in**.",
+          "pageRef": "NCERT Class 11, Ch. 18, p. 232"
+        }
+      ]
+    },
+    {
+      "id": "ch18-sec-3",
+      "title": "18.4 Central Neural System: Brain & Its Regions (Fig 18.4)",
+      "content": "- **Cranial Meninges (outside $\\rightarrow$ inside):** **Dura mater** (outer) $\\rightarrow$ **Arachnoid** (very thin middle) $\\rightarrow$ **Pia mater** (inner, in contact with brain tissue).\n- **1. Forebrain (Fig 18.4):**\n  - **Cerebrum:** Major part of brain; two **cerebral hemispheres** connected by nerve fibre tract **corpus callosum**.\n    - **Cerebral cortex (Grey matter):** Outer folded layer; high concentration of **neuron cell bodies**; contains motor areas, sensory areas, and **association areas** (intersensory associations, memory, communication).\n    - **Inner part (White matter):** Myelinated tracts giving opaque white appearance.\n  - **Thalamus:** Wrapped by cerebrum; major coordinating centre for **sensory and motor signaling**.\n  - **Hypothalamus:** At base of thalamus; controls **body temperature**, **urge for eating and drinking**, **circadian rhythms**, and has neurosecretory cells secreting **hypothalamic hormones**.\n  - **Limbic System (Limbic lobe):** Inner parts of cerebral hemispheres + deep structures (**amygdala, hippocampus**, etc.). With hypothalamus, regulates **sexual behaviour**, **emotional reactions** (excitement, pleasure, rage, fear), **motivation**, **olfaction**, and autonomic responses.\n- **2. Midbrain:** Between thalamus/hypothalamus and pons; **cerebral aqueduct** passes through it. Dorsal portion has four round swellings called **corpora quadrigemina** (receives/integrates visual, tactile, auditory inputs).\n- **3. Hindbrain:**\n  - **Pons:** Fibre tracts interconnecting different brain regions.\n  - **Cerebellum:** Very convoluted surface (space for many neurons); maintains balance/posture, integrates semicircular canal & auditory info.\n  - **Medulla (Medulla oblongata):** Connected to spinal cord; controls **respiration, cardiovascular reflexes, and gastric secretions**.\n- **Brain Stem:** Formed by **Midbrain + Pons + Medulla oblongata** (connects brain and spinal cord).",
+      "ncertHighlights": [
+        {
+          "title": "Brain Stem Components & Limbic System",
+          "text": "**Brain stem = Midbrain + Pons + Medulla oblongata** (does NOT include cerebellum). **Limbic system + Hypothalamus** = sexual behaviour, emotions, motivation.",
+          "pageRef": "NCERT Class 11, Ch. 18, p. 236"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Cranial Meninges (Outer to Inner)",
+        "mnemonic": "DAP",
+        "breakdown": "Dura mater (outer) -> Arachnoid (middle) -> Pia mater (inner, touching brain)"
+      },
+      {
+        "topic": "Neuron Types by Location",
+        "mnemonic": "Multi-Cortex, Bi-Retina, Uni-Embryo",
+        "breakdown": "Multipolar (cerebral cortex), Bipolar (retina of eye), Unipolar (embryonic stage)"
+      }
+    ],
+    "formulaOrReactionSheet": [],
+    "scientistTable": [],
+    "oneLinerRevision": [
+      "Hydra has a simple neuron network; insects have brain + ganglia; vertebrates have a well-developed neural system.",
+      "Nissl's granules are present in the cell body and dendrites, but absent in the axon.",
+      "Multipolar = cerebral cortex; Bipolar = retina of eye; Unipolar = embryonic stage.",
+      "Unmyelinated nerve fibres (autonomic & somatic systems) are enclosed by Schwann cells without a myelin sheath.",
+      "Resting potential is maintained by the Na+-K+ pump transporting 3 Na+ outwards for 2 K+ inwards.",
+      "Depolarisation = rapid Na+ influx; Repolarisation = K+ efflux.",
+      "Electrical synapses are faster than chemical synapses and are rare in our system.",
+      "Meninges from outside to inside: Dura mater -> Arachnoid -> Pia mater.",
+      "Corpus callosum connects left and right cerebral hemispheres; association areas handle memory & communication.",
+      "Hypothalamus controls body temperature, hunger, thirst; Limbic system (amygdala, hippocampus) + hypothalamus regulate emotions & sexual behaviour.",
+      "Corpora quadrigemina are 4 dorsal lobes in midbrain; Brain stem = Midbrain + Pons + Medulla oblongata."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 18.1",
+        "title": "Structure of a neuron",
+        "imagePath": "/figures/fig-18-1.png",
+        "labels": [
+          "Dendrites",
+          "Nissl's granules",
+          "Cell body",
+          "Schwann cell",
+          "Myelin sheath",
+          "Node of Ranvier",
+          "Synaptic knob"
+        ],
+        "explanation": "Nissl's granules are in cell body & dendrites; Schwann cells form myelin sheath with gaps at nodes of Ranvier."
+      },
+      {
+        "figNumber": "Figure 18.2",
+        "title": "Impulse conduction through an axon",
+        "imagePath": "/figures/fig-18-2.png",
+        "labels": [
+          "Site A (depolarised)",
+          "Site B (polarised)",
+          "Na+ influx",
+          "Current flow"
+        ],
+        "explanation": "Inside current flows A -> B; outside current flows B -> A."
+      },
+      {
+        "figNumber": "Figure 18.3",
+        "title": "Axon terminal and synapse",
+        "imagePath": "/figures/fig-18-3.png",
+        "labels": [
+          "Synaptic vesicles",
+          "Pre-synaptic membrane",
+          "Synaptic cleft",
+          "Neurotransmitters",
+          "Receptors"
+        ],
+        "explanation": "Neurotransmitters bind receptors on post-synaptic membrane to open ion channels."
+      },
+      {
+        "figNumber": "Figure 18.4",
+        "title": "Sagittal section of human brain",
+        "imagePath": "/figures/fig-18-4.png",
+        "labels": [
+          "Cerebral hemisphere",
+          "Corpus callosum",
+          "Thalamus",
+          "Hypothalamus",
+          "Midbrain",
+          "Pons",
+          "Cerebellum",
+          "Medulla"
+        ],
+        "explanation": "Cerebral aqueduct passes through midbrain; corpus callosum connects cerebral hemispheres."
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "ch18-pyq-1",
+      "topic": "18.3 Neuron Types",
+      "difficulty": "Easy",
+      "question": "Bipolar neurons with one axon and one dendrite are found in the:",
+      "options": [
+        "Cerebral cortex",
+        "Retina of eye",
+        "Embryonic stage",
+        "Spinal cord"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bipolar neurons are found in the retina of eye; multipolar in cerebral cortex; unipolar in embryonic stage.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "year": 2023,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-pyq-2",
+      "topic": "18.4 Central Neural System",
+      "difficulty": "Easy",
+      "question": "Which of the following regions together constitute the brain stem?",
+      "options": [
+        "Cerebrum, thalamus, hypothalamus",
+        "Midbrain, pons, medulla oblongata",
+        "Pons, cerebellum, medulla oblongata",
+        "Thalamus, midbrain, cerebellum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Three major regions make up the brain stem: midbrain, pons, and medulla oblongata.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "year": 2022,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-pyq-3",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Medium",
+      "question": "Which structure connects the left and right cerebral hemispheres?",
+      "options": [
+        "Cerebral aqueduct",
+        "Corpus callosum",
+        "Corpora quadrigemina",
+        "Pons"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two cerebral hemispheres are connected by a tract of nerve fibres called the corpus callosum.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "year": 2021,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-pyq-4",
+      "topic": "18.3.1 Nerve Impulse",
+      "difficulty": "Medium",
+      "question": "During the resting state, the sodium-potassium pump actively transports:",
+      "options": [
+        "2 Na+ outwards for 3 K+ into the cell",
+        "3 Na+ outwards for 2 K+ into the cell",
+        "3 Na+ inwards for 2 K+ out of the cell",
+        "2 Na+ inwards for 3 K+ out of the cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Na+-K+ pump transports 3 Na+ outwards for 2 K+ into the cell.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "year": 2020,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-pyq-5",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Medium",
+      "question": "Along with the hypothalamus, which structures form the limbic system regulating emotional reactions and sexual behaviour?",
+      "options": [
+        "Pons and cerebellum",
+        "Amygdala and hippocampus",
+        "Thalamus and corpora quadrigemina",
+        "Medulla and spinal cord"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inner parts of cerebral hemispheres and deep structures like amygdala and hippocampus form the limbic system.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "year": 2024,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-pyq-6",
+      "topic": "18.3 Neuron Structure",
+      "difficulty": "Easy",
+      "question": "Nissl's granules are present in:",
+      "options": [
+        "Axon and synaptic knob",
+        "Cell body and dendrites",
+        "Myelin sheath only",
+        "Schwann cells only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nissl's granules are present in the cell body and dendrites, and absent in the axon.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231–232",
+      "year": 2019,
+      "format": "Standard MCQ"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "ch18-q-1",
+      "topic": "18.1 Neural System",
+      "difficulty": "Easy",
+      "question": "A simple neural system composed of a network of neurons is seen in:",
+      "options": [
+        "Insects",
+        "Hydra",
+        "Earthworm",
+        "Mammals"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Hydra, the neural system is composed of a simple network of neurons.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-2",
+      "topic": "18.2 Human Neural System",
+      "difficulty": "Easy",
+      "question": "The somatic neural system relays impulses from the CNS to:",
+      "options": [
+        "Smooth muscles",
+        "Involuntary organs",
+        "Skeletal muscles",
+        "Cardiac muscle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Somatic neural system relays impulses from CNS to skeletal muscles; ANS relays to involuntary organs and smooth muscles.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-3",
+      "topic": "18.3 Neuron Structure",
+      "difficulty": "Medium",
+      "question": "Unmyelinated nerve fibres are enclosed by Schwann cells without forming a myelin sheath, and are commonly found in:",
+      "options": [
+        "Cranial nerves",
+        "Spinal nerves",
+        "Autonomous and somatic neural systems",
+        "Cerebral cortex only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unmyelinated fibres are commonly found in autonomous and somatic neural systems; myelinated fibres in spinal and cranial nerves.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-4",
+      "topic": "18.3.1 Nerve Impulse",
+      "difficulty": "Medium",
+      "question": "When a stimulus is applied at a site on a polarised axonal membrane, it becomes freely permeable to:",
+      "options": [
+        "K+",
+        "Na+",
+        "Cl-",
+        "Negatively charged proteins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stimulus causes the membrane at that site to become freely permeable to Na+, leading to rapid Na+ influx (depolarisation).",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 233",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-5",
+      "topic": "18.3.1 Nerve Impulse",
+      "difficulty": "Medium",
+      "question": "Restoration of the resting membrane potential after depolarisation is due to:",
+      "options": [
+        "Influx of Na+",
+        "Efflux of K+",
+        "Influx of Cl-",
+        "Efflux of proteins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Within a fraction of a second, K+ permeability rises and K+ diffuses outside, restoring the resting potential.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 233",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-6",
+      "topic": "18.3.2 Synapses",
+      "difficulty": "Easy",
+      "question": "Compared to chemical synapses, impulse transmission across electrical synapses is:",
+      "options": [
+        "Always slower",
+        "Always faster",
+        "Equal in speed",
+        "Unidirectional only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Electrical synapses allow direct current flow and transmission is always faster than across chemical synapses.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 234",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-7",
+      "topic": "18.4 Meninges",
+      "difficulty": "Easy",
+      "question": "What is the correct sequence of cranial meninges from outside to inside?",
+      "options": [
+        "Pia mater -> Arachnoid -> Dura mater",
+        "Dura mater -> Arachnoid -> Pia mater",
+        "Arachnoid -> Dura mater -> Pia mater",
+        "Dura mater -> Pia mater -> Arachnoid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Outer dura mater, very thin middle arachnoid, and inner pia mater (in contact with brain tissue).",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 235",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-8",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Medium",
+      "question": "Association areas of the cerebral cortex are responsible for:",
+      "options": [
+        "Reflex arcs only",
+        "Intersensory associations, memory, and communication",
+        "Respiration and gastric secretions",
+        "Balance and posture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Association areas are neither clearly sensory nor motor, and handle intersensory associations, memory, and communication.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-9",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Easy",
+      "question": "Which part of the brain acts as a major coordinating centre for sensory and motor signaling?",
+      "options": [
+        "Thalamus",
+        "Hypothalamus",
+        "Pons",
+        "Medulla"
+      ],
+      "correctIndex": 0,
+      "explanation": "The cerebrum wraps around the thalamus, which is a major coordinating centre for sensory and motor signaling.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-10",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Easy",
+      "question": "Body temperature, urge for eating and drinking are controlled by:",
+      "options": [
+        "Cerebellum",
+        "Hypothalamus",
+        "Midbrain",
+        "Medulla oblongata"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hypothalamus lies at the base of thalamus and controls body temperature, eating, and drinking.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-11",
+      "topic": "18.4 Midbrain",
+      "difficulty": "Easy",
+      "question": "The dorsal portion of the midbrain consists of four round swellings called:",
+      "options": [
+        "Cerebral peduncles",
+        "Corpora quadrigemina",
+        "Corpus callosum",
+        "Hippocampus"
+      ],
+      "correctIndex": 1,
+      "explanation": "The dorsal midbrain consists mainly of four round swellings (lobes) called corpora quadrigemina.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-12",
+      "topic": "18.4 Midbrain",
+      "difficulty": "Easy",
+      "question": "Which canal passes through the midbrain?",
+      "options": [
+        "Central canal",
+        "Neural canal",
+        "Cerebral aqueduct",
+        "Eustachian tube"
+      ],
+      "correctIndex": 2,
+      "explanation": "A canal called the cerebral aqueduct passes through the midbrain.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-13",
+      "topic": "18.4 Hindbrain",
+      "difficulty": "Easy",
+      "question": "Which part of the hindbrain has a very convoluted surface to provide additional space for many more neurons?",
+      "options": [
+        "Pons",
+        "Cerebellum",
+        "Medulla",
+        "Thalamus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cerebellum has a very convoluted surface in order to provide additional space for many more neurons.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-14",
+      "topic": "18.4 Hindbrain",
+      "difficulty": "Easy",
+      "question": "Centres controlling respiration, cardiovascular reflexes, and gastric secretions are located in:",
+      "options": [
+        "Hypothalamus",
+        "Cerebellum",
+        "Medulla oblongata",
+        "Corpora quadrigemina"
+      ],
+      "correctIndex": 2,
+      "explanation": "The medulla contains centres controlling respiration, cardiovascular reflexes, and gastric secretions.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-q-15",
+      "topic": "18.3 Neuron Structure",
+      "difficulty": "Medium",
+      "question": "Gaps between two adjacent myelin sheaths on an axon are called:",
+      "options": [
+        "Synaptic clefts",
+        "Nodes of Ranvier",
+        "Synaptic knobs",
+        "Nissl's granules"
+      ],
+      "correctIndex": 1,
+      "explanation": "The gaps between two adjacent myelin sheaths are called nodes of Ranvier.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "format": "Standard MCQ"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "ch18-p-1",
+      "topic": "18.2 Human Neural System",
+      "difficulty": "Easy",
+      "question": "Which nerve fibres transmit impulses from tissues/organs to the CNS?",
+      "options": [
+        "Efferent fibres",
+        "Afferent fibres",
+        "Sympathetic fibres",
+        "Motor fibres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Afferent fibres transmit impulses from tissues/organs to CNS; efferent fibres transmit from CNS to peripheral organs.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 231",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-p-2",
+      "topic": "18.3.2 Synapses",
+      "difficulty": "Easy",
+      "question": "Neurotransmitters at a chemical synapse are stored inside:",
+      "options": [
+        "Nissl's granules",
+        "Synaptic vesicles in synaptic knobs",
+        "Nodes of Ranvier",
+        "Dendritic spines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Synaptic knobs possess synaptic vesicles containing neurotransmitters.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-p-3",
+      "topic": "18.3.1 Nerve Impulse",
+      "difficulty": "Medium",
+      "question": "During impulse conduction from site A (depolarised) to site B (polarised), current flows on the INNER surface from:",
+      "options": [
+        "B to A",
+        "A to B",
+        "Outside to inside at B",
+        "Does not flow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inner surface current flows from A to B; outer surface current flows from B to A to complete the circuit.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 233",
+      "level": 2,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch18-p-4",
+      "topic": "18.4 Forebrain",
+      "difficulty": "Medium",
+      "question": "Assertion (A): The cerebral cortex is referred to as grey matter.\nReason (R): Neuron cell bodies are concentrated in the cerebral cortex, giving it a greyish appearance.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Concentration of neuron cell bodies gives the cerebral cortex its greyish appearance.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236",
+      "level": 2,
+      "format": "Assertion-Reason"
+    },
+    {
+      "id": "ch18-p-5",
+      "topic": "18.3 Neuron Structure",
+      "difficulty": "Hard",
+      "question": "Statement I: Schwann cells are completely absent around unmyelinated nerve fibres.\nStatement II: Unipolar neurons are commonly found in the retina of the eye.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both are incorrect: Schwann cells DO enclose unmyelinated fibres (without forming myelin sheath), and bipolar neurons (not unipolar) are found in the retina.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 232",
+      "level": 3,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch18-p-6",
+      "topic": "18.4 Brain",
+      "difficulty": "Hard",
+      "question": "Which of the following functions is NOT correctly matched with its brain region?",
+      "options": [
+        "Cerebellum – integrates semicircular canal & auditory info",
+        "Midbrain – receives visual, tactile, and auditory inputs",
+        "Limbic system – olfaction and emotional reactions",
+        "Thalamus – secretes hypothalamic hormones"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hypothalamus (not thalamus) contains neurosecretory cells secreting hypothalamic hormones.",
+      "ncertRef": "NCERT Class 11, Ch. 18, p. 236–237",
+      "level": 3,
+      "format": "Standard MCQ"
+    }
+  ]
+}

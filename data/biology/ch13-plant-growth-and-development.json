@@ -1,0 +1,640 @@
+{
+  "id": "bio-plant-growth",
+  "slug": "plant-growth-and-development",
+  "title": "Plant Growth and Development",
+  "unitNumber": 13,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "2-3 Qs / yr",
+  "estimatedHours": 6,
+  "hasFullContent": true,
+  "summary": "Indeterminate growth, arithmetic vs geometric growth rates (sigmoid curve), differentiation/dedifferentiation/redifferentiation, plasticity (heterophylly), and the 5 Plant Growth Regulators (Auxin, Gibberellins, Cytokinins, Ethylene, ABA).",
+  "notes": [
+    {
+      "id": "ch13-1",
+      "title": "1. Growth Phases, Rates & Differentiation (13.1–13.3 — Fig 13.1–13.9)",
+      "content": "- **Indeterminate Growth:** Plants retain capacity for unlimited growth via **meristems** (open form of growth). Primary growth (root/shoot apical meristems) vs Secondary growth (vascular cambium, cork cambium).\n- **Phases of Growth (Fig 13.3):** (1) **Meristematic** (rich protoplasm, large nuclei, thin cellulosic primary walls with abundant plasmodesmata), (2) **Elongation** (increased vacuolation, cell enlargement, new cell wall deposition), (3) **Maturation** (maximal size, wall thickening, protoplasmic modifications).\n- **Growth Rates (Fig 13.5–13.6):**\n  - **Arithmetic:** $L_t = L_0 + rt$ (linear curve, e.g., root elongating at constant rate).\n  - **Geometric:** $W_1 = W_0 e^{rt}$ (**sigmoid / S-curve** with lag, log/exponential, and stationary phases; $r$ = relative growth rate / efficiency index).\n  - **Absolute Growth Rate (AGR)** vs **Relative Growth Rate (RGR)**.\n- **Differentiation → Dedifferentiation → Redifferentiation (Fig 13.8):**\n  - **Differentiation:** Meristematic cells mature for specific functions (e.g., tracheary elements lose protoplasm, develop strong elastic lignocellulosic secondary walls).\n  - **Dedifferentiation:** Differentiated living cells regain capacity to divide (e.g., formation of **interfascicular cambium** and **cork cambium** from parenchyma).\n  - **Redifferentiation:** Dedifferentiated cells divide and mature again for specific functions (secondary xylem, secondary phloem, cork).\n- **Plasticity & Heterophylly (Fig 13.9):** Plants follow different pathways in response to environment/life phases.\n  - **Developmental heterophylly:** Cotton, coriander, **larkspur** (juvenile vs adult leaf shapes).\n  - **Environmental heterophylly:** **Buttercup (*Ranunculus*)** (air vs water leaf shapes).",
+      "ncertHighlights": [
+        {
+          "title": "Dedifferentiation & Heterophylly Examples",
+          "text": "1. **Dedifferentiation** = formation of **interfascicular cambium** and **cork cambium** from parenchyma.\n2. **Developmental heterophylly:** Cotton, coriander, larkspur. **Environmental heterophylly:** Buttercup.",
+          "pageRef": "NCERT Class 11, Ch. 13, p. 172–173"
+        }
+      ]
+    },
+    {
+      "id": "ch13-2",
+      "title": "2. Plant Growth Regulators (PGRs): Discovery & Physiological Effects (13.4 — Fig 13.10–13.11)",
+      "content": "5 PGRs grouped into **Growth Promoters** (Auxins, Gibberellins, Cytokinins) and **Growth Inhibitors** (Abscisic acid; **Ethylene** fits both, largely inhibitor).\n\n1. **Auxins (Indole compounds, e.g., IAA, IBA; synthetic: NAA, 2,4-D):**\n   - **Discovery:** **Charles Darwin & Francis Darwin** (phototropism in canary grass coleoptiles); isolated by **F.W. Went** from oat (*Avena*) coleoptile tips (Fig 13.10). First isolated from **human urine**.\n   - **Effects:** Rooting in stem cuttings, **apical dominance** (removed by **decapitation** in tea plantations & hedge-making, Fig 13.11), **parthenocarpy** in tomatoes, **2,4-D** kills **dicot weeds** (does not affect mature monocots), xylem differentiation, prevents premature fruit/leaf drop (promotes abscission of older mature leaves/fruits).\n2. **Gibberellins (Terpenes, e.g., $\\text{GA}_3$):**\n   - **Discovery:** **E. Kurosawa (1926)** — *bakanae* (foolish seedling) disease of rice caused by fungus ***Gibberella fujikuroi***.\n   - **Effects:** Increases axis length (grapes stalks), elongates & improves shape of **apple**, delays senescence, speeds up **malting process** in brewing, increases **sugarcane** stem length (**+20 tonnes/acre**), hastens maturity in juvenile conifers, promotes **bolting** (internode elongation prior to flowering) in **beet, cabbages** (rosette plants).\n3. **Cytokinins (Adenine derivatives, e.g., Kinetin, Zeatin):**\n   - **Discovery:** **F. Skoog** & **Miller et al. (1955)** crystallised **kinetin** from autoclaved **herring sperm DNA** (does not occur naturally in plants); natural **zeatin** from corn-kernels & coconut milk.\n   - **Effects:** New leaves, chloroplasts in leaves, lateral shoot growth & adventitious shoot formation, **overcome apical dominance**, **nutrient mobilisation** delaying leaf senescence (**Richmond-Lang effect**).\n4. **Ethylene (Gaseous PGR, $\\ce{C2H4}$):**\n   - **Discovery:** **Cousins (1910)** confirmed volatile substance from ripened oranges hastened ripening of bananas.\n   - **Effects:** Horizontal growth of seedlings, swelling of axis, apical hook formation in dicot seedlings; **senescence & abscission**; **fruit ripening** (**respiratory climactic**); breaks seed/bud dormancy (peanut seeds, potato tubers); rapid internode/petiole elongation in **deep water rice**; root growth & root hair formation; **flowering & fruit-set synchrony in pineapple**, flowering in **mango**; **Ethephon** (aqueous source) hastens ripening in tomatoes/apples, accelerates abscission in **cotton, cherry, walnut**, promotes **female flowers in cucumbers** (increases yield).\n5. **Abscisic Acid (ABA — Carotenoid derivative, 'Stress Hormone'):**\n   - **Effects:** General plant growth & metabolism inhibitor; inhibits seed germination; **stimulates closure of stomata**; increases tolerance to various stresses (**stress hormone**); seed development, maturation, and **dormancy** (helps withstand desiccation); **antagonist to GAs**.",
+      "tables": [
+        {
+          "title": "Master Summary of the 5 Plant Growth Regulators (PGRs)",
+          "markdownTable": "| PGR | Chemical Nature | Key Discoverer | Signature NEET Functions |\n| :--- | :--- | :--- | :--- |\n| **Auxin** (IAA, IBA, NAA, 2,4-D) | Indole compound | Darwin & Darwin; **F.W. Went** | Rooting, **apical dominance**, parthenocarpy (tomato), **2,4-D dicot weedicide** |\n| **Gibberellin** ($\\text{GA}_3$) | Terpene | **E. Kurosawa (1926)** (*Gibberella fujikuroi*) | **Bolting** (beet, cabbage), sugarcane yield (**+20 t/acre**), malting, apple elongation |\n| **Cytokinin** (Kinetin, Zeatin) | Adenine derivative | **Skoog & Miller (1955)** | **Overcomes apical dominance**, **delays senescence** (nutrient mobilisation), chloroplasts |\n| **Ethylene** (Ethephon) | **Gas** ($\\ce{C2H4}$) | **Cousins (1910)** | **Fruit ripening** (respiratory climactic), **deep water rice** elongation, **female flowers in cucumber**, pineapple synchrony |\n| **Abscisic Acid (ABA)** | Carotenoid derivative | 3 independent inhibitors (1960s) | **Stress hormone**, **closes stomata**, induces **seed dormancy**, **antagonist to GAs** |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Antagonistic & Synergistic PGR Pairs",
+          "text": "- **Apical dominance:** Promoted by **Auxin**; overcome by **Cytokinin**.\n- **Seed dormancy / germination:** **ABA** induces dormancy (inhibits germination) and is **antagonistic to Gibberellins** (which promote germination/bolting).",
+          "pageRef": "NCERT Class 11, Ch. 13, p. 176–178"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "PGR Chemical Natures",
+        "mnemonic": "I-T-A-G-C",
+        "breakdown": "Auxin (Indole), GA (Terpene), Cytokinin (Adenine), Ethylene (Gas), ABA (Carotenoid)"
+      },
+      {
+        "topic": "Heterophylly",
+        "mnemonic": "Co-Co-L = Developmental | Buttercup = Environmental",
+        "breakdown": "Cotton, Coriander, Larkspur | Buttercup"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Charles & Francis Darwin",
+        "year": "1880",
+        "contribution": "Canary grass coleoptile phototropism (tip perceives light)"
+      },
+      {
+        "scientist": "F.W. Went",
+        "year": "1928",
+        "contribution": "Isolated auxin from tips of oat (Avena) coleoptiles"
+      },
+      {
+        "scientist": "E. Kurosawa",
+        "year": "1926",
+        "contribution": "Identified gibberellic acid from Gibberella fujikuroi (foolish seedling rice)"
+      },
+      {
+        "scientist": "Skoog & Miller",
+        "year": "1955",
+        "contribution": "Identified and crystallised Kinetin (cytokinesis-promoting substance)"
+      },
+      {
+        "scientist": "Cousins",
+        "year": "1910",
+        "contribution": "Confirmed volatile substance (ethylene) from ripened oranges hastened banana ripening"
+      }
+    ],
+    "oneLinerRevision": [
+      "Arithmetic growth: $L_t = L_0 + rt$ (linear); Geometric growth: $W_1 = W_0 e^{rt}$ (**sigmoid** curve).",
+      "**Interfascicular cambium** and **cork cambium** form by **dedifferentiation** of parenchyma.",
+      "Plasticity (**heterophylly**): **Cotton, coriander, larkspur** (developmental); **Buttercup** (environmental).",
+      "**F.W. Went** isolated **auxin** from **oat (*Avena*) coleoptile** tips.",
+      "**Decapitation** removes apical dominance (used in **tea plantations & hedge-making**); **2,4-D** kills **dicot weeds**.",
+      "**Gibberellins ($\\text{GA}_3$)** cause **bolting** in beet/cabbages and increase sugarcane yield by **20 tonnes/acre**.",
+      "**Kinetin** (from herring sperm DNA) does not occur naturally in plants; **zeatin** is natural cytokinin.",
+      "**Cytokinins** overcome **apical dominance** and delay leaf senescence via **nutrient mobilisation**.",
+      "**Ethylene** causes **respiratory climactic** during fruit ripening and elongates internodes in **deep water rice**.",
+      "**Ethephon** increases **female flowers in cucumbers** and accelerates thinning in cotton/cherry/walnut.",
+      "**ABA** is the **stress hormone** — closes stomata, induces seed dormancy, and acts **antagonistically to GAs**."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 13.1",
+        "title": "Germination and seedling development in bean",
+        "labels": [
+          "Hypocotyl, Epicotyl, Cotyledons, Soil line"
+        ],
+        "explanation": "Shows epigeal germination and seedling growth.",
+        "imagePath": "/figures/fig-13-1.png"
+      },
+      {
+        "figNumber": "Figure 13.2",
+        "title": "Diagrammatic representation of locations of root apical meristem, shoot apical meristem and vascular cambium",
+        "labels": [
+          "Shoot apical meristem",
+          "Root apical meristem",
+          "Vascular cambium"
+        ],
+        "explanation": "Illustrates open, indeterminate growth via meristems.",
+        "imagePath": "/figures/fig-13-2.png"
+      },
+      {
+        "figNumber": "Figure 13.3",
+        "title": "Detection of zones of elongation by the parallel line technique",
+        "labels": [
+          "Zones A, B, C, D",
+          "Maximum elongation just behind apex"
+        ],
+        "explanation": "Proves maximum cell elongation occurs in the zone immediately proximal to the meristematic apex.",
+        "imagePath": "/figures/fig-13-3.png"
+      },
+      {
+        "figNumber": "Figure 13.5",
+        "title": "Constant linear growth, a plot of length L against time t",
+        "labels": [
+          "L_t = L_0 + rt"
+        ],
+        "explanation": "Arithmetic growth where only one daughter cell continues to divide.",
+        "imagePath": "/figures/fig-13-5.png"
+      },
+      {
+        "figNumber": "Figure 13.6",
+        "title": "An idealised sigmoid growth curve",
+        "labels": [
+          "Lag phase",
+          "Exponential (log) phase",
+          "Stationary phase"
+        ],
+        "explanation": "Characteristic of living organisms growing in a natural environment ($W_1 = W_0 e^{rt}$).",
+        "imagePath": "/figures/fig-13-6.png"
+      },
+      {
+        "figNumber": "Figure 13.8",
+        "title": "Sequence of the developmental process in a plant cell",
+        "labels": [
+          "Meristematic cell -> Plasmatic growth -> Differentiation -> Maturation -> Senescence -> Death"
+        ],
+        "explanation": "Shows development = growth + differentiation.",
+        "imagePath": "/figures/fig-13-8.png"
+      },
+      {
+        "figNumber": "Figure 13.9",
+        "title": "Heterophylly in (a) larkspur and (b) buttercup",
+        "labels": [
+          "(a) Juvenile vs Adult (Larkspur)",
+          "(b) Terrestrial vs Water habitat (Buttercup)"
+        ],
+        "explanation": "Classic visual example of plant plasticity.",
+        "imagePath": "/figures/fig-13-9.png"
+      },
+      {
+        "figNumber": "Figure 13.10",
+        "title": "Experiment used to demonstrate that tip of the coleoptile is the source of auxin",
+        "labels": [
+          "Tip bends towards unilateral light",
+          "Decapitated tip does not bend"
+        ],
+        "explanation": "Basis of Darwin & Went's auxin experiments.",
+        "imagePath": "/figures/fig-13-10.png"
+      },
+      {
+        "figNumber": "Figure 13.11",
+        "title": "Apical dominance in plants",
+        "labels": [
+          "(a) Intact apical bud suppresses lateral buds",
+          "(b) Decapitated shoot grows lateral buds"
+        ],
+        "explanation": "Demonstrates auxin-mediated apical dominance; widely applied in tea plantations.",
+        "imagePath": "/figures/fig-13-11.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch13-pyq-1",
+      "year": 2024,
+      "topic": "PGRs Matching",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Auxin — (i) Stress hormone, closes stomata\n(B) Gibberellin — (ii) Bolting in rosette plants\n(C) Cytokinin — (iii) Overcomes apical dominance\n(D) Abscisic acid — (iv) 2,4-D kills dicot weeds",
+      "options": [
+        "A-(iv), B-(ii), C-(iii), D-(i)",
+        "A-(ii), B-(iv), C-(iii), D-(i)",
+        "A-(iv), B-(iii), C-(ii), D-(i)",
+        "A-(i), B-(ii), C-(iii), D-(iv)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auxin = 2,4-D weedicide; Gibberellin = bolting; Cytokinin = overcomes apical dominance; ABA = stress hormone.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176–178"
+    },
+    {
+      "id": "bio-ch13-pyq-2",
+      "year": 2023,
+      "topic": "Ethylene (Ethephon)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which PGR promotes **female flowers in cucumbers** thereby increasing the yield?",
+      "options": [
+        "Gibberellic acid",
+        "Ethylene (Ethephon)",
+        "Abscisic acid",
+        "2,4-D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethephon (ethylene) promotes female flowers in cucumbers thereby increasing the yield.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    },
+    {
+      "id": "bio-ch13-pyq-3",
+      "year": 2022,
+      "topic": "Heterophylly",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Difference in shapes of leaves produced in air and those produced in water (**environmental heterophylly**) is seen in:",
+      "options": [
+        "Cotton",
+        "Coriander",
+        "Larkspur",
+        "Buttercup"
+      ],
+      "correctIndex": 3,
+      "explanation": "Buttercup shows environmental heterophylly; cotton, coriander, larkspur show developmental heterophylly.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 173"
+    },
+    {
+      "id": "bio-ch13-pyq-4",
+      "year": 2021,
+      "topic": "Dedifferentiation",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Formation of **interfascicular cambium** and **cork cambium** from fully differentiated parenchyma cells is an example of:",
+      "options": [
+        "Differentiation",
+        "Dedifferentiation",
+        "Redifferentiation",
+        "Senescence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Living differentiated cells regaining the capacity to divide under certain conditions is dedifferentiation.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 172"
+    },
+    {
+      "id": "bio-ch13-pyq-5",
+      "year": 2020,
+      "topic": "Gibberellins",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Spraying sugarcane crop with **gibberellins** increases the length of the stem, thus increasing yield by as much as:",
+      "options": [
+        "2 tonnes per acre",
+        "20 tonnes per acre",
+        "100 tonnes per acre",
+        "5 tonnes per acre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spraying sugarcane with gibberellins increases yield by as much as 20 tonnes per acre.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-pyq-6",
+      "year": 2019,
+      "topic": "Respiratory Climactic",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Rise in the rate of respiration during ripening of fruits (**respiratory climactic**) is enhanced by:",
+      "options": [
+        "Auxin",
+        "Cytokinin",
+        "Ethylene",
+        "ABA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ethylene enhances the respiration rate during ripening of the fruits (respiratory climactic).",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch13-q1",
+      "topic": "Auxin Discovery",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Auxin was isolated by **F.W. Went** from tips of coleoptiles of:",
+      "options": [
+        "Canary grass",
+        "Oat (*Avena*) seedlings",
+        "Rice seedlings",
+        "Pea seedlings"
+      ],
+      "correctIndex": 1,
+      "explanation": "F.W. Went isolated auxin from tips of coleoptiles of oat seedlings (Darwins used canary grass).",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 175"
+    },
+    {
+      "id": "bio-ch13-q2",
+      "topic": "2,4-D",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "2,4-D (a synthetic auxin) is widely used by gardeners to prepare weed-free lawns because it:",
+      "options": [
+        "Kills monocot weeds only",
+        "Kills broad-leaved dicotyledonous weeds without affecting mature monocotyledonous plants",
+        "Induces dormancy in grass",
+        "Closes stomata in weeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "2,4-D kills dicot weeds and does not affect mature monocotyledonous plants.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-q3",
+      "topic": "Decapitation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Removal of shoot tips (**decapitation**) to overcome apical dominance is widely applied in:",
+      "options": [
+        "Sugarcane harvesting",
+        "Tea plantations and hedge-making",
+        "Pineapple flowering",
+        "Apple elongation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decapitation promotes lateral bud growth and is widely applied in tea plantations and hedge-making.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-q4",
+      "topic": "Gibberella fujikuroi",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The 'bakanae' (foolish seedling) disease of rice seedlings was caused by a fungal pathogen:",
+      "options": [
+        "*Aspergillus niger*",
+        "*Gibberella fujikuroi*",
+        "*Puccinia graminis*",
+        "*Rhizopus*"
+      ],
+      "correctIndex": 1,
+      "explanation": "E. Kurosawa (1926) identified gibberellic acid from the fungus *Gibberella fujikuroi*.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 175"
+    },
+    {
+      "id": "bio-ch13-q5",
+      "topic": "Bolting",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Internode elongation just prior to flowering (**bolting**) in beet, cabbages, and plants with rosette habit is promoted by:",
+      "options": [
+        "Auxin",
+        "Gibberellins",
+        "ABA",
+        "Cytokinin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gibberellins promote bolting in beet, cabbages and many plants with rosette habit.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-q6",
+      "topic": "Kinetin",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Kinetin (a modified form of adenine) was first isolated from:",
+      "options": [
+        "Corn-kernels",
+        "Autoclaved herring sperm DNA",
+        "Human urine",
+        "Ripened oranges"
+      ],
+      "correctIndex": 1,
+      "explanation": "Miller et al. (1955) crystallised kinetin from autoclaved herring sperm DNA.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 175"
+    },
+    {
+      "id": "bio-ch13-q7",
+      "topic": "Cytokinin Delay Senescence",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Cytokinins help delay leaf senescence by promoting:",
+      "options": [
+        "Stomatal closure",
+        "Nutrient mobilisation",
+        "Abscission layer formation",
+        "Bolting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cytokinins promote nutrient mobilisation which helps in the delay of leaf senescence.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    },
+    {
+      "id": "bio-ch13-q8",
+      "topic": "Deep Water Rice",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which PGR promotes rapid internode/petiole elongation in **deep water rice** plants so leaves/upper shoots remain above water?",
+      "options": [
+        "ABA",
+        "Ethylene",
+        "Auxin",
+        "Cytokinin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethylene promotes rapid internode/petiole elongation in deep water rice plants.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    },
+    {
+      "id": "bio-ch13-q9",
+      "topic": "ABA Antagonist",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In most situations, **Abscisic Acid (ABA)** acts as an antagonist to:",
+      "options": [
+        "Ethylene",
+        "Gibberellic acids (GAs)",
+        "Auxins",
+        "Cytokinins"
+      ],
+      "correctIndex": 1,
+      "explanation": "ABA acts as an antagonist to GAs.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 178"
+    },
+    {
+      "id": "bio-ch13-q10",
+      "topic": "Stress Hormone",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which PGR stimulates closure of stomata and increases tolerance of plants to various kinds of stresses?",
+      "options": [
+        "Auxin",
+        "Abscisic acid (ABA)",
+        "Gibberellin",
+        "Cytokinin"
+      ],
+      "correctIndex": 1,
+      "explanation": "ABA is called the stress hormone because it stimulates stomatal closure and increases stress tolerance.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 178"
+    },
+    {
+      "id": "bio-ch13-q11",
+      "topic": "Geometric Formula",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In the geometric growth equation $W_1 = W_0 e^{rt}$, the symbol '$r$' represents:",
+      "options": [
+        "Final size",
+        "Relative growth rate (efficiency index)",
+        "Time",
+        "Initial weight"
+      ],
+      "correctIndex": 1,
+      "explanation": "r is the relative growth rate and is also the measure of the ability of the plant to produce new plant material (efficiency index).",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 170–171"
+    },
+    {
+      "id": "bio-ch13-q12",
+      "topic": "Tracheary Differentiation",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "During differentiation to form a **tracheary element**, plant cells:",
+      "options": [
+        "Divide rapidly",
+        "Lose their protoplasm and develop very strong, elastic, lignocellulosic secondary cell walls",
+        "Become meristematic",
+        "Store starch in pyrenoids"
+      ],
+      "correctIndex": 1,
+      "explanation": "To form a tracheary element, cells lose protoplasm and develop strong elastic lignocellulosic secondary walls.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 172"
+    },
+    {
+      "id": "bio-ch13-q13",
+      "topic": "Pineapple & Mango",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Ethylene is used to initiate flowering and for synchronising fruit-set in:",
+      "options": [
+        "Apple",
+        "Pineapple",
+        "Sugarcane",
+        "Beet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethylene initiates flowering and synchronises fruit-set in pineapples (also induces flowering in mango).",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    },
+    {
+      "id": "bio-ch13-q14",
+      "topic": "Chemical Nature",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Gibberellins are chemically:",
+      "options": [
+        "Indole compounds",
+        "Terpenes",
+        "Adenine derivatives",
+        "Carotenoid derivatives"
+      ],
+      "correctIndex": 1,
+      "explanation": "Auxins = indole; Gibberellins = terpenes; Cytokinins = adenine derivatives; ABA = carotenoid derivatives; Ethylene = gas.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 174"
+    },
+    {
+      "id": "bio-ch13-q15",
+      "topic": "Parthenocarpy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which PGR induces **parthenocarpy** in tomatoes?",
+      "options": [
+        "Auxin",
+        "ABA",
+        "Ethylene",
+        "Kinetin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auxins induce parthenocarpy, e.g., in tomatoes.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch13-p1",
+      "level": 1,
+      "topic": "Arithmetic Equation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Arithmetic growth is mathematically expressed as:",
+      "options": [
+        "$W_1 = W_0 e^{rt}$",
+        "$L_t = L_0 + rt$",
+        "$L_t = L_0 e^{rt}$",
+        "$W_1 = W_0 + rt^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Arithmetic growth is expressed as $L_t = L_0 + rt$.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 170"
+    },
+    {
+      "id": "bio-ch13-p2",
+      "level": 1,
+      "topic": "Seedling Hook",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Horizontal growth of seedlings, swelling of the axis, and apical hook formation in dicot seedlings are caused by:",
+      "options": [
+        "Auxin",
+        "Ethylene",
+        "Gibberellin",
+        "Cytokinin"
+      ],
+      "correctIndex": 1,
+      "explanation": "This triple response in dicot seedlings is caused by ethylene.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    },
+    {
+      "id": "bio-ch13-p3",
+      "level": 2,
+      "topic": "Malting & Apple",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which PGR is used to speed up the **malting process** in the brewing industry and to cause **fruits like apple to elongate and improve its shape**?",
+      "options": [
+        "Auxin",
+        "Gibberellins",
+        "Cytokinin",
+        "ABA"
+      ],
+      "correctIndex": 1,
+      "explanation": "GA3 speeds up malting and causes apple fruits to elongate and improve shape.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-p4",
+      "level": 2,
+      "topic": "Natural Cytokinin",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which cytokinin was isolated from **corn-kernels and coconut milk** (unlike kinetin)?",
+      "options": [
+        "IAA",
+        "Zeatin",
+        "Ethephon",
+        "NAA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zeatin is the natural cytokinin isolated from corn-kernels and coconut milk.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 176"
+    },
+    {
+      "id": "bio-ch13-p5",
+      "level": 3,
+      "topic": "Turgidity & Water",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Why is **water** essential for plant growth?",
+      "options": [
+        "Provides turgidity for cell extension/enlargement and acts as medium for enzymatic activities",
+        "Only cools leaves",
+        "Provides nitrogen directly",
+        "Inhibits gibberellin synthesis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turgidity of cells helps in extension growth; water also provides the medium for enzymatic activities needed for growth.",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 171"
+    },
+    {
+      "id": "bio-ch13-p6",
+      "level": 3,
+      "topic": "Ethephon Abscission",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Ethephon accelerates abscission in flowers and fruits (thinning) in which set of plants?",
+      "options": [
+        "Sugarcane and beet",
+        "Cotton, cherry, and walnut",
+        "Tomato and apple only",
+        "Pea and bean"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethephon accelerates abscission in flowers and fruits (thinning of cotton, cherry, walnut).",
+      "ncertRef": "NCERT Class 11, Ch. 13, p. 177"
+    }
+  ]
+}

@@ -1,0 +1,1023 @@
+{
+  "subject": "physics",
+  "title": "Physics",
+  "weightage": "25% Exam Weightage",
+  "totalQuestions": 45,
+  "totalMarks": 180,
+  "parts": [
+    {
+      "id": "physics-11",
+      "title": "Class 11 Physics",
+      "description": "Mechanics, Properties of Matter, Thermodynamics, KTG, Oscillations & Waves",
+      "unitsCount": 10
+    },
+    {
+      "id": "physics-12",
+      "title": "Class 12 Physics",
+      "description": "Electromagnetism, Optics, Modern Physics, Semiconductors & Experimental Skills",
+      "unitsCount": 10
+    }
+  ],
+  "chapters": [
+    {
+      "id": "phy-units-measurement",
+      "slug": "units-and-measurement",
+      "title": "Units & Measurement",
+      "unitNumber": 1,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "SI units, dimensional analysis, significant figures, and error propagation in Vernier Callipers and Screw Gauge.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-kinematics",
+      "slug": "kinematics",
+      "title": "Kinematics",
+      "unitNumber": 2,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Motion in a straight line, relative velocity, projectile motion, uniform circular motion, and graphical analysis of motion.",
+      "notes": [
+        {
+          "id": "kin-1",
+          "title": "1. Motion in 1D: Instantaneous vs Average Quantities & Calculus",
+          "content": "Position $x(t)$ completely defines 1D motion. Instantaneous velocity is $v = \\frac{dx}{dt}$ and instantaneous acceleration is $a = \\frac{dv}{dt} = v\\frac{dv}{dx}$.\n\nFor **uniformly accelerated motion**:\n- $v = u + at$\n- $s = ut + \\frac{1}{2}at^2$\n- $v^2 - u^2 = 2as$\n- Distance in $n^{\\text{th}}$ second: $s_n = u + \\frac{a}{2}(2n - 1)$",
+          "ncertHighlights": [
+            {
+              "title": "Distance vs Displacement Trap",
+              "text": "Distance $\\ge |\\text{Displacement}|$. Equality holds ONLY when the particle moves in a straight line without reversing direction. When velocity changes sign ($v = 0$ at turning point), split the integral $\\int |v|\\,dt$ to find distance.",
+              "pageRef": "NCERT Class 11, Ch. 2, p. 15"
+            },
+            {
+              "title": "Average Speed for Equal Distances vs Equal Times",
+              "text": "For two equal distances covered at $v_1$ and $v_2$, average speed is the harmonic mean: $v_{\\text{avg}} = \\frac{2v_1v_2}{v_1+v_2}$. For equal time intervals, it is the arithmetic mean: $\\frac{v_1+v_2}{2}$.",
+              "pageRef": "NCERT Class 11, Ch. 2, p. 17"
+            }
+          ]
+        },
+        {
+          "id": "kin-2",
+          "title": "2. Graphical Analysis ($x$-$t$, $v$-$t$, $a$-$t$)",
+          "content": "Graphs are a favorite NEET visual tool:\n- Slope of $x$-$t$ curve gives instantaneous velocity $v$.\n- Slope of $v$-$t$ curve gives instantaneous acceleration $a$.\n- Area under $v$-$t$ curve gives **displacement** (algebraic sum) or **distance** (sum of magnitudes).\n- Area under $a$-$t$ curve gives **change in velocity** $\\Delta v = v_f - v_i$.",
+          "ncertHighlights": [
+            {
+              "title": "Galileo's Law of Odd Numbers",
+              "text": "For a body starting from rest ($u=0$) under constant acceleration, distances traversed in successive equal intervals of time stand in the ratio $1 : 3 : 5 : 7 : \\dots$",
+              "pageRef": "NCERT Class 11, Ch. 2, p. 22"
+            }
+          ]
+        },
+        {
+          "id": "kin-3",
+          "title": "3. Projectile Motion & Relative Velocity in 2D",
+          "content": "For a projectile launched with speed $u$ at angle $\\theta$ with horizontal:\n- Horizontal component $u_x = u\\cos\\theta$ remains constant ($a_x = 0$).\n- Vertical component $u_y = u\\sin\\theta$ experiences $a_y = -g$.\n- **Time of flight:** $T = \\frac{2u\\sin\\theta}{g}$\n- **Maximum height:** $H = \\frac{u^2\\sin^2\\theta}{2g}$\n- **Horizontal range:** $R = \\frac{u^2\\sin 2\\theta}{g}$\n- **Equation of trajectory:** $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta} = x\\tan\\theta\\left(1 - \\frac{x}{R}\\right)$",
+          "ncertHighlights": [
+            {
+              "title": "Complementary Angles & Maximum Range",
+              "text": "Range $R$ is identical for launch angles $\\theta$ and $(90^\\circ - \\theta)$ for the same speed $u$. Maximum range $R_{\\max} = \\frac{u^2}{g}$ occurs at $\\theta = 45^\\circ$, where $R_{\\max} = 4H$.",
+              "pageRef": "NCERT Class 11, Ch. 3, p. 40"
+            },
+            {
+              "title": "Minimum Speed & Radius of Curvature at Peak",
+              "text": "At the highest point of trajectory, velocity is purely horizontal ($v = u\\cos\\theta$) and perpendicular to acceleration $\\vec{g}$. Thus radius of curvature at peak is $r = \\frac{u^2\\cos^2\\theta}{g}$.",
+              "pageRef": "NCERT Class 11, Ch. 3, p. 41"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "formulas": [
+          { "name": "Time of Flight (Oblique Projectile)", "latex": "T = \\frac{2u\\sin\\theta}{g}", "unit": "s" },
+          { "name": "Maximum Height", "latex": "H = \\frac{u^2\\sin^2\\theta}{2g}", "unit": "m" },
+          { "name": "Horizontal Range", "latex": "R = \\frac{u^2\\sin 2\\theta}{g}", "unit": "m", "note": "Max at 45°" },
+          { "name": "Relative Velocity", "latex": "\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B", "unit": "m/s" },
+          { "name": "Centripetal Acceleration", "latex": "a_c = \\frac{v^2}{R} = \\omega^2 R", "unit": "m/s²" },
+          { "name": "River-Boat Shortest Time", "latex": "t_{\\min} = \\frac{d}{v_{br}}", "unit": "s", "note": "Swim perpendicular to bank" }
+        ],
+        "dimensionalFormulas": [
+          { "quantity": "Velocity / Speed", "dimension": "[M^0 L^1 T^{-1}]", "unit": "m/s" },
+          { "quantity": "Acceleration", "dimension": "[M^0 L^1 T^{-2}]", "unit": "m/s²" },
+          { "quantity": "Angular Velocity (ω)", "dimension": "[M^0 L^0 T^{-1}]", "unit": "rad/s" },
+          { "quantity": "Centripetal Acceleration", "dimension": "[M^0 L^1 T^{-2}]", "unit": "m/s²" }
+        ],
+        "diagrams": [
+          {
+            "id": "diag-proj",
+            "title": "Oblique Projectile Trajectory",
+            "caption": "Parabolic path showing u_x = u cosθ (constant), peak velocity u cosθ, H_max, and Range R.",
+            "svgType": "projectile-motion"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "phy-kin-pyq-1",
+          "year": 2024,
+          "topic": "Projectile Motion",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A ball is projected from the ground with speed $u$ at an angle $\\theta$ with the horizontal. If the maximum height attained is $H$ and the horizontal range is $R$, what is the relation between $H$ and $R$ when $R$ is maximum?",
+          "options": ["$R = 2H$", "$R = 4H$", "$R = H$", "$R = 8H$"],
+          "correctIndex": 1,
+          "explanation": "Horizontal range $R = \\frac{u^2\\sin 2\\theta}{g}$ is maximum at $\\theta = 45^\\circ$, giving $R_{\\max} = \\frac{u^2}{g}$. At $\\theta = 45^\\circ$, $H = \\frac{u^2\\sin^2 45^\\circ}{2g} = \\frac{u^2}{4g}$. Therefore, $R_{\\max} = 4H$.",
+          "ncertRef": "NCERT Class 11, Ch. 3 (Motion in a Plane), p. 40"
+        },
+        {
+          "id": "phy-kin-pyq-2",
+          "year": 2023,
+          "topic": "1D Motion & Free Fall",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A vehicle travels half the distance with speed $v$ and the remaining half distance with speed $2v$. Its average speed is:",
+          "options": ["$\\frac{2v}{3}$", "$\\frac{4v}{3}$", "$\\frac{3v}{4}$", "$\\frac{v}{3}$"],
+          "correctIndex": 1,
+          "explanation": "For equal distances $d/2$ and $d/2$: $v_{\\text{avg}} = \\frac{2 v_1 v_2}{v_1 + v_2} = \\frac{2(v)(2v)}{v + 2v} = \\frac{4v^2}{3v} = \\frac{4v}{3}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2 (Motion in a Straight Line), p. 17"
+        },
+        {
+          "id": "phy-kin-pyq-3",
+          "year": 2022,
+          "topic": "Stopping Distance",
+          "difficulty": "Easy",
+          "format": "Statement I & II",
+          "question": "Statement I: When a particle moves with constant acceleration, the $v$-$t$ graph is a straight line inclined to the time axis.\nStatement II: The area under the $a$-$t$ graph gives the displacement of the particle.",
+          "options": [
+            "Both Statement I and Statement II are correct",
+            "Both Statement I and Statement II are incorrect",
+            "Statement I is correct but Statement II is incorrect",
+            "Statement I is incorrect but Statement II is correct"
+          ],
+          "correctIndex": 2,
+          "explanation": "Statement I is true ($v = u + at$ is linear in $t$). Statement II is false because the area under the $a$-$t$ graph gives **change in velocity** ($\\Delta v$), whereas the area under the $v$-$t$ graph gives displacement.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 19"
+        },
+        {
+          "id": "phy-kin-pyq-4",
+          "year": 2020,
+          "topic": "Relative Velocity",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The speed of a swimmer in still water is $20\\text{ m/s}$. The speed of river water is $10\\text{ m/s}$ and is flowing due east. If he is standing on the south bank and wishes to cross the river along the shortest path, the angle at which he should make his strokes w.r.t. north is given by:",
+          "options": ["$30^\\circ$ west", "$0^\\circ$", "$60^\\circ$ west", "$45^\\circ$ west"],
+          "correctIndex": 0,
+          "explanation": "For shortest path (zero drift along east), horizontal component of swimmer's velocity must cancel river velocity: $v_s \\sin\\theta = v_r \\Rightarrow 20\\sin\\theta = 10 \\Rightarrow \\sin\\theta = 0.5 \\Rightarrow \\theta = 30^\\circ$ west of north.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 38"
+        },
+        {
+          "id": "phy-kin-pyq-5",
+          "year": 2019,
+          "topic": "Calculus in Kinematics",
+          "difficulty": "Hard",
+          "format": "Assertion-Reason",
+          "question": "Assertion (A): At the highest point of an oblique projectile, velocity and acceleration are perpendicular to each other.\nReason (R): At the highest point, the vertical component of velocity becomes zero while acceleration $\\vec{g}$ acts vertically downwards.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correctIndex": 0,
+          "explanation": "At the peak, $v_y = 0$, so $\\vec{v} = (u\\cos\\theta)\\hat{i}$ is purely horizontal. Acceleration $\\vec{a} = -g\\hat{j}$ is vertically downward, making $\\vec{v} \\perp \\vec{a}$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 40"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "phy-kin-q1",
+          "topic": "1D Calculus",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The displacement $x$ of a particle varies with time $t$ as $x = ae^{-\\alpha t} + be^{\\beta t}$, where $a, b, \\alpha, \\beta$ are positive constants. The velocity of the particle will:",
+          "options": [
+            "Be independent of $\\beta$",
+            "Drop to zero when $\\alpha = \\beta$",
+            "Go on decreasing with time",
+            "Go on increasing with time"
+          ],
+          "correctIndex": 3,
+          "explanation": "$v = \\frac{dx}{dt} = -a\\alpha e^{-\\alpha t} + b\\beta e^{\\beta t}$. As $t$ increases, $e^{-\\alpha t}$ decreases (making the negative term smaller in magnitude) while $e^{\\beta t}$ increases, so $v$ increases monotonically with time.",
+          "ncertRef": "NCERT Class 11, Ch. 2"
+        },
+        {
+          "id": "phy-kin-q2",
+          "topic": "Free Fall",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A stone falls freely under gravity. It covers distances $h_1, h_2, h_3$ in the first 5 seconds, the next 5 seconds, and the next 5 seconds respectively. The relation between $h_1, h_2, h_3$ is:",
+          "options": [
+            "$h_1 = 2h_2 = 3h_3$",
+            "$h_1 = \\frac{h_2}{3} = \\frac{h_3}{5}$",
+            "$h_2 = 3h_1$ and $h_3 = 3h_2$",
+            "$h_1 = h_2 = h_3$"
+          ],
+          "correctIndex": 1,
+          "explanation": "By Galileo's law of odd numbers for equal time intervals (5 s each) starting from rest: $h_1 : h_2 : h_3 = 1 : 3 : 5 \\Rightarrow h_1 = h_2/3 = h_3/5$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 22"
+        },
+        {
+          "id": "phy-kin-q3",
+          "topic": "Projectile Motion",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A projectile is fired at an angle of $45^\\circ$ with the horizontal. Elevation angle of the projectile at its highest point as seen from the point of projection is:",
+          "options": ["$45^\\circ$", "$60^\\circ$", "$\\tan^{-1}(1/2)$", "$\\tan^{-1}(\\sqrt{3}/2)$"],
+          "correctIndex": 2,
+          "explanation": "At the highest point, coordinates are $(R/2, H)$. Thus $\\tan\\phi = \\frac{H}{R/2} = \\frac{2H}{R}$. Since $\\theta = 45^\\circ$, $R = 4H$, so $\\tan\\phi = \\frac{2H}{4H} = \\frac{1}{2} \\Rightarrow \\phi = \\tan^{-1}(1/2)$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 40"
+        },
+        {
+          "id": "phy-kin-q4",
+          "topic": "Relative Motion",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Two trains $120\\text{ m}$ and $80\\text{ m}$ long are running in opposite directions with velocities $42\\text{ km/h}$ and $30\\text{ km/h}$. In what time will they completely cross each other?",
+          "options": ["$10\\text{ s}$", "$12\\text{ s}$", "$8\\text{ s}$", "$15\\text{ s}$"],
+          "correctIndex": 0,
+          "explanation": "Total distance $= 120 + 80 = 200\\text{ m}$. Relative speed $= 42 + 30 = 72\\text{ km/h} = 72 \\times \\frac{5}{18} = 20\\text{ m/s}$. Time $= 200 / 20 = 10\\text{ s}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 23"
+        },
+        {
+          "id": "phy-kin-q5",
+          "topic": "Equations of Motion",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A car moving with a speed of $50\\text{ km/h}$ can be stopped by brakes after at least $6\\text{ m}$. If the same car is moving at a speed of $100\\text{ km/h}$, the minimum stopping distance is:",
+          "options": ["$12\\text{ m}$", "$18\\text{ m}$", "$24\\text{ m}$", "$6\\text{ m}$"],
+          "correctIndex": 2,
+          "explanation": "Stopping distance $s = \\frac{u^2}{2a} \\propto u^2$. Doubling $u$ increases $s$ by $2^2 = 4$ times: $4 \\times 6 = 24\\text{ m}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 22"
+        },
+        {
+          "id": "phy-kin-q6",
+          "topic": "Circular Motion",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A particle moves in a circle of radius $5\\text{ cm}$ with constant speed and time period $0.2\\pi\\text{ s}$. The acceleration of the particle is:",
+          "options": ["$5\\text{ m/s}^2$", "$15\\text{ m/s}^2$", "$25\\text{ m/s}^2$", "$36\\text{ m/s}^2$"],
+          "correctIndex": 0,
+          "explanation": "$\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{0.2\\pi} = 10\\text{ rad/s}$. $a_c = \\omega^2 r = 10^2 \\times 0.05 = 5\\text{ m/s}^2$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 42"
+        },
+        {
+          "id": "phy-kin-q7",
+          "topic": "Graphs",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A particle starts from rest and has an acceleration of $2\\text{ m/s}^2$ for $10\\text{ s}$. After that, it travels for $30\\text{ s}$ with constant speed and then undergoes a retardation of $4\\text{ m/s}^2$ and comes back to rest. The total distance covered is:",
+          "options": ["$650\\text{ m}$", "$750\\text{ m}$", "$700\\text{ m}$", "$800\\text{ m}$"],
+          "correctIndex": 1,
+          "explanation": "Max velocity $v = 0 + 2(10) = 20\\text{ m/s}$. Retardation time $t_3 = 20/4 = 5\\text{ s}$. Area of $v$-$t$ trapezium $= \\frac{1}{2}(30 + 45)\\times 20 = 750\\text{ m}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 19"
+        },
+        {
+          "id": "phy-kin-q8",
+          "topic": "Vectors",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "If $|\\vec{A} + \\vec{B}| = |\\vec{A} - \\vec{B}|$, then the angle between $\\vec{A}$ and $\\vec{B}$ is:",
+          "options": ["$0^\\circ$", "$45^\\circ$", "$90^\\circ$", "$180^\\circ$"],
+          "correctIndex": 2,
+          "explanation": "Squaring both sides: $A^2 + B^2 + 2AB\\cos\\theta = A^2 + B^2 - 2AB\\cos\\theta \\Rightarrow 4AB\\cos\\theta = 0 \\Rightarrow \\theta = 90^\\circ$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 33"
+        },
+        {
+          "id": "phy-kin-q9",
+          "topic": "Trajectory Equation",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "The equation of a projectile is $y = \\sqrt{3}x - \\frac{gx^2}{2}$. The angle of projection is:",
+          "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+          "correctIndex": 2,
+          "explanation": "Comparing with $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta}$, we get $\\tan\\theta = \\sqrt{3} \\Rightarrow \\theta = 60^\\circ$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 39"
+        },
+        {
+          "id": "phy-kin-q10",
+          "topic": "Rain-Man Problem",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Rain is falling vertically with a speed of $30\\text{ m/s}$. A woman rides a bicycle with a speed of $10\\text{ m/s}$ in the north to south direction. What is the direction in which she should hold her umbrella?",
+          "options": [
+            "$\\tan^{-1}(1/3)$ with vertical towards south",
+            "$\\tan^{-1}(1/3)$ with vertical towards north",
+            "$\\tan^{-1}(3)$ with vertical towards south",
+            "$45^\\circ$ with vertical towards north"
+          ],
+          "correctIndex": 0,
+          "explanation": "$\\vec{v}_{rw} = \\vec{v}_r - \\vec{v}_w$. Since woman moves south, $-\\vec{v}_w$ points north. Rain appears to come from south at angle $\\theta = \\tan^{-1}(v_w/v_r) = \\tan^{-1}(10/30) = \\tan^{-1}(1/3)$ with vertical towards south.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 37"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "phy-kin-p1",
+          "level": 1,
+          "topic": "Distance & Displacement",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A person moves $30\\text{ m}$ north, then $20\\text{ m}$ east, and finally $30\\sqrt{2}\\text{ m}$ south-west. His displacement from the origin is:",
+          "options": ["$10\\text{ m}$ west", "$10\\text{ m}$ east", "$14\\text{ m}$ south-west", "Zero"],
+          "correctIndex": 0,
+          "explanation": "Net vector $= 30\\hat{j} + 20\\hat{i} - 30\\sqrt{2}(\\frac{1}{\\sqrt{2}}\\hat{i} + \\frac{1}{\\sqrt{2}}\\hat{j}) = 30\\hat{j} + 20\\hat{i} - 30\\hat{i} - 30\\hat{j} = -10\\hat{i}$, i.e., $10\\text{ m}$ west.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+        },
+        {
+          "id": "phy-kin-p2",
+          "level": 1,
+          "topic": "Free Fall",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "A ball is thrown vertically upward with velocity $40\\text{ m/s}$. Taking $g = 10\\text{ m/s}^2$, the total time taken to return to the ground is:",
+          "options": ["$4\\text{ s}$", "$6\\text{ s}$", "$8\\text{ s}$", "$10\\text{ s}$"],
+          "correctIndex": 2,
+          "explanation": "$T = \\frac{2u}{g} = \\frac{2 \\times 40}{10} = 8\\text{ s}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 21"
+        },
+        {
+          "id": "phy-kin-p3",
+          "level": 2,
+          "topic": "Variable Acceleration",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "The acceleration of a particle starting from rest varies with time according to $a = 3t^2 + 2t + 2$. The velocity of the particle at $t = 2\\text{ s}$ is:",
+          "options": ["$12\\text{ m/s}$", "$16\\text{ m/s}$", "$18\\text{ m/s}$", "$24\\text{ m/s}$"],
+          "correctIndex": 1,
+          "explanation": "$v = \\int_0^2 (3t^2 + 2t + 2)\\,dt = [t^3 + t^2 + 2t]_0^2 = 8 + 4 + 4 = 16\\text{ m/s}$.",
+          "ncertRef": "NCERT Class 11, Ch. 2, p. 18"
+        },
+        {
+          "id": "phy-kin-p4",
+          "level": 2,
+          "topic": "Horizontal Projectile",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A bomber plane moves horizontally with a speed of $500\\text{ m/s}$ and a bomb released from it strikes the ground in $10\\text{ s}$. Angle at which it strikes the ground with the horizontal is ($g = 10\\text{ m/s}^2$):",
+          "options": ["$\\tan^{-1}(1/5)$", "$\\tan^{-1}(1/2)$", "$\\tan^{-1}(1)$", "$\\tan^{-1}(5)$"],
+          "correctIndex": 0,
+          "explanation": "$v_x = 500\\text{ m/s}$, $v_y = gt = 10 \\times 10 = 100\\text{ m/s}$. Angle with horizontal $\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{100}{500} = \\frac{1}{5}$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 39"
+        },
+        {
+          "id": "phy-kin-p5",
+          "level": 3,
+          "topic": "Multi-Concept (Projectile + Impulse)",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "A particle is projected with velocity $v$ at angle $\\theta$ with horizontal. The magnitude of change in velocity between the point of projection and the point of landing on the same horizontal level is:",
+          "options": ["$2v\\cos\\theta$", "$2v\\sin\\theta$", "$v\\sin\\theta$", "$0$"],
+          "correctIndex": 1,
+          "explanation": "Initial velocity $\\vec{v}_i = v\\cos\\theta\\,\\hat{i} + v\\sin\\theta\\,\\hat{j}$. Final velocity $\\vec{v}_f = v\\cos\\theta\\,\\hat{i} - v\\sin\\theta\\,\\hat{j}$. Thus $|\\Delta\\vec{v}| = |-2v\\sin\\theta\\,\\hat{j}| = 2v\\sin\\theta$.",
+          "ncertRef": "NCERT Class 11, Ch. 3, p. 40"
+        }
+      ]
+    },
+    {
+      "id": "phy-laws-of-motion",
+      "slug": "laws-of-motion",
+      "title": "Laws of Motion",
+      "unitNumber": 3,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Newton's laws, impulse, conservation of linear momentum, friction, and dynamics of circular motion (banking of roads).",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-work-energy-power",
+      "slug": "work-energy-power",
+      "title": "Work, Energy & Power",
+      "unitNumber": 4,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Work-energy theorem, conservative vs non-conservative forces, vertical circular motion, and elastic/inelastic collisions.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-rotational-motion",
+      "slug": "rotational-motion",
+      "title": "Rotational Motion",
+      "unitNumber": 5,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": false,
+      "summary": "Center of mass, moment of inertia, parallel & perpendicular axes theorems, torque, angular momentum, and rolling motion.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-gravitation",
+      "slug": "gravitation",
+      "title": "Gravitation",
+      "unitNumber": 6,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Kepler's laws, variation of g with altitude and depth, gravitational potential energy, escape velocity, and orbital velocity.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-properties-solids-liquids",
+      "slug": "properties-of-solids-and-liquids",
+      "title": "Properties of Solids & Liquids",
+      "unitNumber": 7,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Elasticity, Young's modulus, Pascal's law, Bernoulli's principle, viscosity, Stokes' law, surface tension, and thermal expansion.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-thermodynamics",
+      "slug": "thermodynamics",
+      "title": "Thermodynamics",
+      "unitNumber": 8,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Zeroth, First & Second laws of thermodynamics, isothermal, adiabatic, isobaric & isochoric processes, and Carnot engine efficiency.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-ktg",
+      "slug": "kinetic-theory-of-gases",
+      "title": "Kinetic Theory of Gases (KTG)",
+      "unitNumber": 9,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Ideal gas equation, rms/average/most probable speeds, degrees of freedom, equipartition of energy, and mean free path.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-oscillations-waves",
+      "slug": "oscillations-and-waves",
+      "title": "Oscillations & Waves",
+      "unitNumber": 10,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "SHM kinematics & energy, simple pendulum, spring combinations, progressive waves, organ pipes, beats, and Doppler effect.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-electrostatics",
+      "slug": "electrostatics",
+      "title": "Electrostatics",
+      "unitNumber": 11,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": true,
+      "summary": "Coulomb's law, electric field & flux, Gauss's law, electric potential, electric dipole, and parallel plate capacitors with dielectrics.",
+      "notes": [
+        {
+          "id": "elec-1",
+          "title": "1. Coulomb's Law & Electric Field",
+          "content": "Force between two point charges $q_1, q_2$ separated by $r$ in a medium of dielectric constant $K$:\n$$F = \\frac{1}{4\\pi\\varepsilon_0 K}\\frac{q_1 q_2}{r^2}$$\nwhere $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{C}^{-2}$.\n\nElectric field due to a point charge: $\\vec{E} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}\\hat{r}$.",
+          "ncertHighlights": [
+            {
+              "title": "Electric Field Inside a Conductor",
+              "text": "Under electrostatic conditions, the electric field inside the bulk of a conductor is **always zero**, and any excess charge resides strictly on its outer surface. The surface of a conductor is an **equipotential surface**.",
+              "pageRef": "NCERT Class 12, Ch. 2, p. 61"
+            }
+          ]
+        },
+        {
+          "id": "elec-2",
+          "title": "2. Gauss's Law & Electric Dipole",
+          "content": "Total electric flux through a closed Gaussian surface: $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enclosed}}}{\\varepsilon_0}$.\n\nFor an electric dipole ($p = q \\cdot 2a$):\n- Axial field: $E_{\\text{axial}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2p}{r^3}$ (parallel to $\\vec{p}$)\n- Equatorial field: $E_{\\text{eq}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^3}$ (anti-parallel to $\\vec{p}$)\n- Torque in uniform $\\vec{E}$: $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$, Potential energy: $U = -\\vec{p}\\cdot\\vec{E}$.",
+          "ncertHighlights": [
+            {
+              "title": "Flux Independence from Shape & Size",
+              "text": "Electric flux through a closed surface depends ONLY on the net charge enclosed inside it, NOT on the shape, size, or position of the charge inside the surface.",
+              "pageRef": "NCERT Class 12, Ch. 1, p. 30"
+            }
+          ]
+        },
+        {
+          "id": "elec-3",
+          "title": "3. Electric Potential & Capacitors",
+          "content": "Relation between field and potential: $\\vec{E} = -\\nabla V$ (in 1D, $E = -\\frac{dV}{dr}$).\n\nParallel plate capacitor: $C = \\frac{K\\varepsilon_0 A}{d}$.\nEnergy stored: $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$.\nEnergy density in electric field: $u = \\frac{1}{2}\\varepsilon_0 E^2$.",
+          "ncertHighlights": [
+            {
+              "title": "Battery Connected vs Disconnected (Dielectric Insertion)",
+              "text": "If battery stays **connected**: $V$ is constant, $Q$ becomes $KQ$, $C$ becomes $KC$, $U$ becomes $KU$. If battery is **disconnected**: $Q$ is constant, $V$ becomes $V/K$, $E$ becomes $E/K$, and $U$ decreases to $U/K$.",
+              "pageRef": "NCERT Class 12, Ch. 2, p. 76"
+            }
+          ]
+        }
+      ],
+      "quickRef": {
+        "formulas": [
+          { "name": "Coulomb's Law", "latex": "F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}", "unit": "N" },
+          { "name": "Gauss's Law", "latex": "\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{in}}}{\\varepsilon_0}", "unit": "N m²/C" },
+          { "name": "Dipole Potential", "latex": "V = \\frac{1}{4\\pi\\varepsilon_0}\\frac{p\\cos\\theta}{r^2}", "unit": "V" },
+          { "name": "Parallel Plate Capacitance", "latex": "C = \\frac{\\varepsilon_0 A}{d - t + t/K}", "unit": "F", "note": "With slab of thickness t" },
+          { "name": "Energy Stored in Capacitor", "latex": "U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C}", "unit": "J" }
+        ],
+        "dimensionalFormulas": [
+          { "quantity": "Permittivity (ε₀)", "dimension": "[M^{-1} L^{-3} T^4 A^2]", "unit": "C²/(N·m²)" },
+          { "quantity": "Electric Field (E)", "dimension": "[M^1 L^1 T^{-3} A^{-1}]", "unit": "N/C or V/m" },
+          { "quantity": "Electric Potential (V)", "dimension": "[M^1 L^2 T^{-3} A^{-1}]", "unit": "V" },
+          { "quantity": "Capacitance (C)", "dimension": "[M^{-1} L^{-2} T^4 A^2]", "unit": "F" }
+        ],
+        "diagrams": [
+          {
+            "id": "diag-dipole",
+            "title": "Electric Dipole Axial & Equatorial Fields",
+            "caption": "Dipole moment p points from -q to +q; axial field is 2x equatorial field at large r.",
+            "svgType": "electric-field-dipole"
+          }
+        ]
+      },
+      "pyqs": [
+        {
+          "id": "phy-elec-pyq-1",
+          "year": 2024,
+          "topic": "Capacitors",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A parallel plate capacitor has plate area $A$ and separation $d$. It is charged to potential $V_0$ and then the battery is disconnected. A dielectric slab of dielectric constant $K$ and thickness $d$ is inserted between the plates. The new potential difference between the plates is:",
+          "options": ["$KV_0$", "$V_0/K$", "$V_0$", "$V_0/K^2$"],
+          "correctIndex": 1,
+          "explanation": "With battery disconnected, charge $Q$ remains constant. Since $C' = KC$, $V' = Q/C' = Q/(KC) = V_0/K$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 76"
+        },
+        {
+          "id": "phy-elec-pyq-2",
+          "year": 2023,
+          "topic": "Electric Dipole",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "An electric dipole is placed at an angle of $30^\\circ$ with an electric field intensity $2 \\times 10^5\\text{ N/C}$. It experiences a torque equal to $4\\text{ N m}$. The charge on the dipole, if the dipole length is $2\\text{ cm}$, is:",
+          "options": ["$8\\text{ mC}$", "$2\\text{ mC}$", "$5\\text{ mC}$", "$7\\mu\\text{C}$"],
+          "correctIndex": 1,
+          "explanation": "$\\tau = pE\\sin\\theta = (q \\cdot 2a)E\\sin 30^\\circ$. Thus $4 = q(0.02)(2\\times 10^5)(0.5) = 2000q \\Rightarrow q = 2\\times 10^{-3}\\text{ C} = 2\\text{ mC}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 27"
+        },
+        {
+          "id": "phy-elec-pyq-3",
+          "year": 2022,
+          "topic": "Equipotential Surfaces",
+          "difficulty": "Easy",
+          "format": "Assertion-Reason",
+          "question": "Assertion (A): No work is done in moving a test charge from one point to another on an equipotential surface.\nReason (R): Electric field lines are always perpendicular to equipotential surfaces.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correctIndex": 0,
+          "explanation": "$W = q\\Delta V = 0$ on an equipotential surface. Because $dW = \\vec{F}\\cdot d\\vec{r} = qE\\,dr\\cos\\theta = 0$, $\\vec{E}$ must be perpendicular to the surface.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 55"
+        },
+        {
+          "id": "phy-elec-pyq-4",
+          "year": 2021,
+          "topic": "Gauss's Law",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A hollow metal sphere of radius $R$ is uniformly charged. The electric field due to the sphere at a distance $r$ from the centre:",
+          "options": [
+            "Increases as $r$ increases for $r < R$ and for $r > R$",
+            "Zero as $r$ increases for $r < R$, decreases as $r$ increases for $r > R$",
+            "Zero as $r$ increases for $r < R$, increases as $r$ increases for $r > R$",
+            "Decreases as $r$ increases for $r < R$ and for $r > R$"
+          ],
+          "correctIndex": 1,
+          "explanation": "Inside a charged spherical shell ($r < R$), $q_{\\text{in}} = 0 \\Rightarrow E = 0$. Outside ($r > R$), $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$, which decreases with $r$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 35"
+        },
+        {
+          "id": "phy-elec-pyq-5",
+          "year": 2020,
+          "topic": "Potential & Field",
+          "difficulty": "Medium",
+          "format": "Statement I & II",
+          "question": "Statement I: In a region where electric field is zero, the electric potential must be zero.\nStatement II: Electric potential is a scalar quantity.",
+          "options": [
+            "Both Statement I and Statement II are correct",
+            "Both Statement I and Statement II are incorrect",
+            "Statement I is correct but Statement II is incorrect",
+            "Statement I is incorrect but Statement II is correct"
+          ],
+          "correctIndex": 3,
+          "explanation": "Where $E = -dV/dr = 0$, $V$ is **constant**, not necessarily zero (e.g., inside a charged hollow sphere $E = 0$ but $V = kQ/R \\ne 0$). Potential is indeed a scalar.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 56"
+        }
+      ],
+      "quizPool": [
+        {
+          "id": "phy-elec-q1",
+          "topic": "Coulomb's Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "Two point charges $+4\\mu\\text{C}$ and $+16\\mu\\text{C}$ are separated by $30\\text{ cm}$. At what distance from $+4\\mu\\text{C}$ is the net electric field zero?",
+          "options": ["$10\\text{ cm}$", "$15\\text{ cm}$", "$20\\text{ cm}$", "$12\\text{ cm}$"],
+          "correctIndex": 0,
+          "explanation": "$\\frac{4}{x^2} = \\frac{16}{(30-x)^2} \\Rightarrow \\frac{2}{x} = \\frac{4}{30-x} \\Rightarrow 60 - 2x = 4x \\Rightarrow x = 10\\text{ cm}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 15"
+        },
+        {
+          "id": "phy-elec-q2",
+          "topic": "Gauss's Law",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A charge $q$ is placed at the centre of one face of a cube of side $a$. The electric flux linked with the cube is:",
+          "options": ["$\\frac{q}{\\varepsilon_0}$", "$\\frac{q}{2\\varepsilon_0}$", "$\\frac{q}{6\\varepsilon_0}$", "$\\frac{q}{8\\varepsilon_0}$"],
+          "correctIndex": 1,
+          "explanation": "Place an identical cube symmetrically on that face. Now $q$ is at the center of the 2-cube system, so total flux is $q/\\varepsilon_0$. By symmetry, flux through one cube is $\\frac{q}{2\\varepsilon_0}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 31"
+        },
+        {
+          "id": "phy-elec-q3",
+          "topic": "Capacitors",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Three capacitors of capacitances $3\\mu\\text{F}, 6\\mu\\text{F}$ and $6\\mu\\text{F}$ are connected in series to a $120\\text{ V}$ source. The potential difference across the $3\\mu\\text{F}$ capacitor is:",
+          "options": ["$24\\text{ V}$", "$30\\text{ V}$", "$40\\text{ V}$", "$60\\text{ V}$"],
+          "correctIndex": 3,
+          "explanation": "$\\frac{1}{C_{\\text{eq}}} = \\frac{1}{3} + \\frac{1}{6} + \\frac{1}{6} = \\frac{2}{3} \\Rightarrow C_{\\text{eq}} = 1.5\\mu\\text{F}$. Charge $Q = 1.5 \\times 120 = 180\\mu\\text{C}$. $V_1 = Q/C_1 = 180/3 = 60\\text{ V}$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 74"
+        },
+        {
+          "id": "phy-elec-q4",
+          "topic": "Potential Energy",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The work done in rotating an electric dipole of dipole moment $p$ in a uniform electric field $E$ from stable equilibrium ($\\theta = 0^\\circ$) to unstable equilibrium ($\\theta = 180^\\circ$) is:",
+          "options": ["$pE$", "$2pE$", "$0$", "$-2pE$"],
+          "correctIndex": 1,
+          "explanation": "$W = pE(\\cos 0^\\circ - \\cos 180^\\circ) = pE(1 - (-1)) = 2pE$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 60"
+        },
+        {
+          "id": "phy-elec-q5",
+          "topic": "Conductors",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Two insulated charged copper spheres $A$ and $B$ have radii $R$ and $2R$ and carry equal charges $Q$. When connected by a conducting wire, charge flows:",
+          "options": [
+            "From $A$ to $B$",
+            "From $B$ to $A$",
+            "No charge flows",
+            "Depends on wire material"
+          ],
+          "correctIndex": 0,
+          "explanation": "$V_A = \\frac{kQ}{R}$ and $V_B = \\frac{kQ}{2R}$. Since $V_A > V_B$, positive charge flows from higher potential ($A$) to lower potential ($B$).",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 62"
+        },
+        {
+          "id": "phy-elec-q6",
+          "topic": "Electric Field",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "If $V = 3x^2 y - y^3$ in a region, what is the $x$-component of electric field at $(1, 2, 0)$?",
+          "options": ["$-12\\text{ V/m}$", "$12\\text{ V/m}$", "$-6\\text{ V/m}$", "$6\\text{ V/m}$"],
+          "correctIndex": 0,
+          "explanation": "$E_x = -\\frac{\\partial V}{\\partial x} = -6xy$. At $(1, 2, 0)$, $E_x = -6(1)(2) = -12\\text{ V/m}$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 56"
+        },
+        {
+          "id": "phy-elec-q7",
+          "topic": "Capacitors",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "Two capacitors $C_1 = 2\\mu\\text{F}$ and $C_2 = 4\\mu\\text{F}$ are charged to $100\\text{ V}$ and $50\\text{ V}$ respectively and connected in parallel (positive to positive). The common potential is:",
+          "options": ["$66.7\\text{ V}$", "$75\\text{ V}$", "$80\\text{ V}$", "$50\\text{ V}$"],
+          "correctIndex": 0,
+          "explanation": "$V_c = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2} = \\frac{2(100) + 4(50)}{2 + 4} = \\frac{400}{6} = 66.7\\text{ V}$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 78"
+        },
+        {
+          "id": "phy-elec-q8",
+          "topic": "Gauss's Law",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The electric field due to an infinitely long straight uniformly charged wire of linear charge density $\\lambda$ at perpendicular distance $r$ is proportional to:",
+          "options": ["$r$", "$1/r$", "$1/r^2$", "$1/r^3$"],
+          "correctIndex": 1,
+          "explanation": "$E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} \\propto \\frac{1}{r}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 33"
+        },
+        {
+          "id": "phy-elec-q9",
+          "topic": "Dielectrics",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "The dielectric constant of a metal is:",
+          "options": ["$0$", "$1$", "$\\infty$", "$-1$"],
+          "correctIndex": 2,
+          "explanation": "Inside a metal, $E_{\\text{net}} = E_0 / K = 0$, which implies $K = \\infty$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 66"
+        },
+        {
+          "id": "phy-elec-q10",
+          "topic": "Energy Density",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "What is the SI unit of $\\frac{1}{2}\\varepsilon_0 E^2$?",
+          "options": ["$\\text{J/m}^2$", "$\\text{J/m}^3$", "$\\text{N/m}$", "$\\text{V/m}$"],
+          "correctIndex": 1,
+          "explanation": "$u = \\frac{1}{2}\\varepsilon_0 E^2$ represents electrostatic energy per unit volume, hence its unit is $\\text{J/m}^3$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 77"
+        }
+      ],
+      "practicePool": [
+        {
+          "id": "phy-elec-p1",
+          "level": 1,
+          "topic": "Quantization of Charge",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "How many electrons must be removed from a neutral metal sphere to give it a positive charge of $1\\text{ C}$?",
+          "options": ["$6.25 \\times 10^{18}$", "$1.6 \\times 10^{19}$", "$6.25 \\times 10^{19}$", "$1.6 \\times 10^{-19}$"],
+          "correctIndex": 0,
+          "explanation": "$n = Q/e = 1 / (1.6 \\times 10^{-19}) = 6.25 \\times 10^{18}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 8"
+        },
+        {
+          "id": "phy-elec-p2",
+          "level": 1,
+          "topic": "Capacitor Geometry",
+          "difficulty": "Easy",
+          "format": "Standard MCQ",
+          "question": "If the distance between the plates of a parallel plate air capacitor is halved and the area of plates is doubled, the capacitance becomes:",
+          "options": ["Unchanged", "2 times", "4 times", "1/4 times"],
+          "correctIndex": 2,
+          "explanation": "$C = \\varepsilon_0 A / d$. New $C' = \\varepsilon_0 (2A)/(d/2) = 4C$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 69"
+        },
+        {
+          "id": "phy-elec-p3",
+          "level": 2,
+          "topic": "Equilibrium of Charges",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "Three charges $Q, +q, +q$ are placed at the vertices of an equilateral triangle of side $l$. If the net electrostatic potential energy of the system is zero, $Q$ equals:",
+          "options": ["$-q$", "$-q/2$", "$+q/2$", "$-2q$"],
+          "correctIndex": 1,
+          "explanation": "$U = \\frac{k}{l}(Qq + Qq + q^2) = 0 \\Rightarrow 2Q + q = 0 \\Rightarrow Q = -q/2$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 58"
+        },
+        {
+          "id": "phy-elec-p4",
+          "level": 2,
+          "topic": "Electric Field of Ring",
+          "difficulty": "Medium",
+          "format": "Standard MCQ",
+          "question": "A uniformly charged ring of radius $R$ has total charge $Q$. At what axial distance $x$ from the center is the electric field maximum?",
+          "options": ["$x = R$", "$x = R/\\sqrt{2}$", "$x = \\sqrt{2}R$", "$x = R/2$"],
+          "correctIndex": 1,
+          "explanation": "$E = \\frac{kQx}{(R^2+x^2)^{3/2}}$. Differentiating $\\frac{dE}{dx} = 0$ gives $R^2 - 2x^2 = 0 \\Rightarrow x = R/\\sqrt{2}$.",
+          "ncertRef": "NCERT Class 12, Ch. 1, p. 25"
+        },
+        {
+          "id": "phy-elec-p5",
+          "level": 3,
+          "topic": "Energy Loss on Sharing Charge",
+          "difficulty": "Hard",
+          "format": "Standard MCQ",
+          "question": "A $4\\mu\\text{F}$ capacitor is charged to $200\\text{ V}$ and then connected across an uncharged $4\\mu\\text{F}$ capacitor. The heat dissipated in the connecting wires is:",
+          "options": ["$0.04\\text{ J}$", "$0.08\\text{ J}$", "$0.02\\text{ J}$", "$0.16\\text{ J}$"],
+          "correctIndex": 0,
+          "explanation": "$\\Delta H = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = \\frac{1}{2}\\frac{4 \\times 4}{8}\\times 10^{-6} \\times (200)^2 = 10^{-6} \\times 40000 = 0.04\\text{ J}$.",
+          "ncertRef": "NCERT Class 12, Ch. 2, p. 79"
+        }
+      ]
+    },
+    {
+      "id": "phy-current-electricity",
+      "slug": "current-electricity",
+      "title": "Current Electricity",
+      "unitNumber": 12,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Drift velocity, Ohm's law, Kirchhoff's rules, Wheatstone bridge, meter bridge, and potentiometer applications.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-magnetism",
+      "slug": "magnetism",
+      "title": "Magnetic Effects of Current & Magnetism",
+      "unitNumber": 13,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Biot-Savart law, Ampere's circuital law, Lorentz force, moving coil galvanometer, and dia/para/ferromagnetic materials.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-emi-ac",
+      "slug": "emi-and-ac",
+      "title": "EMI & Alternating Currents",
+      "unitNumber": 14,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Faraday's laws, Lenz's law, motional EMF, self & mutual inductance, LCR series resonance, power factor, and transformers.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-em-waves",
+      "slug": "em-waves",
+      "title": "Electromagnetic Waves",
+      "unitNumber": 15,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 3,
+      "hasFullContent": false,
+      "summary": "Displacement current, transverse nature of EM waves, E/B relation, Poynting vector, and electromagnetic spectrum.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-optics",
+      "slug": "optics",
+      "title": "Optics (Ray & Wave Optics)",
+      "unitNumber": 16,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 10,
+      "hasFullContent": false,
+      "summary": "Mirrors, lenses, prism, optical instruments, Huygens principle, Young's double slit experiment (YDSE), diffraction, and polarization.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-dual-nature",
+      "slug": "dual-nature",
+      "title": "Dual Nature of Radiation & Matter",
+      "unitNumber": 17,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Photoelectric effect, Einstein's photoelectric equation, stopping potential, and de Broglie wavelength.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-atoms-nuclei",
+      "slug": "atoms-and-nuclei",
+      "title": "Atoms & Nuclei",
+      "unitNumber": 18,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Bohr's atomic model, hydrogen spectrum, binding energy per nucleon, mass defect, nuclear fission & fusion.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-electronic-devices",
+      "slug": "electronic-devices",
+      "title": "Electronic Devices (Semiconductors & Logic Gates)",
+      "unitNumber": 19,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "p-n junction diode, rectifiers, Zener diode, LED, photodiode, solar cell, and Boolean logic gates (AND, OR, NOT, NAND, NOR).",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    },
+    {
+      "id": "phy-experimental-skills",
+      "slug": "experimental-skills",
+      "title": "Experimental Skills",
+      "unitNumber": 20,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Vernier callipers, screw gauge, simple pendulum, meter bridge, Ohm's law, focal length of mirrors/lenses, and diode characteristics.",
+      "notes": [],
+      "quickRef": {},
+      "pyqs": [],
+      "quizPool": [],
+      "practicePool": []
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "id": "bio-photosynthesis",
+  "slug": "photosynthesis-in-higher-plants",
+  "title": "Photosynthesis in Higher Plants",
+  "unitNumber": 11,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": true,
+  "summary": "Early experiments, photosynthetic pigments, light reaction (LHC, Z-scheme, cyclic vs non-cyclic photophosphorylation, chemiosmosis), Calvin cycle (C3), Hatch & Slack pathway (C4, Kranz anatomy), photorespiration, and Blackman's law of limiting factors.",
+  "notes": [
+    {
+      "id": "ch11-1",
+      "title": "1. Early Experiments & Site of Photosynthesis (11.1–11.4 — Fig 11.1–11.3)",
+      "content": "- **Variegated leaf & Moll's half-leaf experiment:** Showed chlorophyll, light, and $\\ce{CO2}$ are essential for photosynthesis.\n- **Joseph Priestley (1770):** Discovered $\\ce{O2}$ (1774); bell jar experiment with mouse, candle, and **mint plant** — plants restore to the air whatever breathing animals and burning candles remove (Fig 11.1).\n- **Jan Ingenhousz (1730–1799):** Showed **sunlight is essential** and only **green parts** of plants release $\\ce{O2}$ bubbles (aquatic plant in bright sunlight).\n- **Julius von Sachs (1854):** Provided evidence for **glucose** production when plants grow, usually stored as **starch** in green parts (chloroplasts).\n- **T.W. Engelmann (1843–1909):** Prism + **Cladophora** (green alga) + **aerobic bacteria** — bacteria accumulated mainly in **blue and red** light regions (first **action spectrum** of photosynthesis).\n- **Cornelius van Niel (1897–1985):** Purple and green bacteria use $\\ce{H2S}$ instead of $\\ce{H2O}$ and evolve **sulphur/sulphate**, NOT $\\ce{O2}$; proved **$\\ce{O2}$ evolved by green plants comes from $\\ce{H2O}$**, not $\\ce{CO2}$ (confirmed by radioisotopic $^{18}\\text{O}$).\n- **Site (Fig 11.2):** **Chloroplast** — **membrane system (grana + stroma lamellae)** traps light & synthesises ATP and NADPH (**light reactions**); **stroma** performs enzymatic $\\ce{CO2}$ reduction to sugar (**dark reactions / carbon reactions**).\n- **4 Pigments (Paper Chromatography, Fig 11.3):** **Chlorophyll *a*** (bright/blue green — **chief pigment**), **Chlorophyll *b*** (yellow green), **Xanthophylls** (yellow), **Carotenoids** (yellow to yellow-orange; accessory pigments + protect Chl *a* from **photo-oxidation**).",
+      "ncertHighlights": [
+        {
+          "title": "Source of O2 & Engelmann's Alga",
+          "text": "1. **Cornelius van Niel** proved $\\ce{O2}$ comes from **$\\ce{H2O}$** (not $\\ce{CO2}$).\n2. **T.W. Engelmann** used ***Cladophora*** and aerobic bacteria to plot the first action spectrum (peaks in **blue and red**).",
+          "pageRef": "NCERT Class 11, Ch. 11, p. 135–137"
+        }
+      ]
+    },
+    {
+      "id": "ch11-2",
+      "title": "2. Light Reaction, Z-Scheme & Chemiosmosis (11.5–11.6 — Fig 11.4–11.7)",
+      "content": "- **Light Harvesting Complexes (LHC, Fig 11.4):** Hundreds of pigment molecules bound to proteins in **PS I** and **PS II**. All pigments except one molecule of Chl *a* form **antennae**; single **Chl *a*** forms the **reaction centre**:\n  - **PS I:** Reaction centre **P700** (absorbs $700\\text{ nm}$).\n  - **PS II:** Reaction centre **P680** (absorbs $680\\text{ nm}$).\n- **Electron Transport (Z-Scheme, Fig 11.5):** PS II (P680) excites $e^-$ → primary acceptor (Pheophytin) → **Plastoquinone (PQ)** → **Cytochrome $b_6 f$** → **Plastocyanin (PC)** → PS I (P700) → primary acceptor → **Ferredoxin (Fd)** → **$\\text{NADP}^+$ reductase** reduces $\\ce{NADP^+ + H^+ -> NADPH + H^+}$.\n- **Splitting of Water:** Associated with **PS II** on the **inner side (lumen)** of thylakoid membrane: $\\ce{2H2O -> 4H^+ + O2 + 4e^-}$.\n- **Cyclic vs Non-Cyclic Photophosphorylation (Fig 11.6):**\n  - **Non-cyclic:** Both PS II & PS I work in series; produces **ATP + NADPH + $\\ce{O2}$**.\n  - **Cyclic:** Only **PS I** functional (e.g., **stroma lamellae**, which **lack PS II and $\\text{NADP}^+$ reductase**); produces **ATP only** (no NADPH, no $\\ce{O2}$).\n- **Chemiosmotic Hypothesis (Fig 11.7):** Proton gradient across **thylakoid membrane** with **proton accumulation in the lumen** (via: 1. water splitting in lumen, 2. PQ moving $\\text{H}^+$ from stroma to lumen, 3. $\\text{NADP}^+$ reductase removing $\\text{H}^+$ from stroma). Protons flow back to stroma through **$CF_0–CF_1$ ATP synthase** driving ATP synthesis.",
+      "tables": [
+        {
+          "title": "Non-Cyclic vs Cyclic Photophosphorylation",
+          "markdownTable": "| Feature | Non-Cyclic | Cyclic |\n| :--- | :--- | :--- |\n| **Photosystems involved** | Both PS II & PS I | **PS I only** |\n| **Location** | Grana thylakoids | **Stroma lamellae** (lack PS II & NADP reductase) |\n| **Products** | ATP + NADPH + $\\ce{O2}$ | **ATP only** |\n| **Water splitting** | Yes (at PS II) | No |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Proton Gradient Direction Trap",
+          "text": "In chloroplasts, protons accumulate **inside the thylakoid LUMEN** (unlike mitochondria where protons accumulate in the intermembrane space). Also, **stroma lamellae** lack both **PS II** and **$\\text{NADP}^+$ reductase**.",
+          "pageRef": "NCERT Class 11, Ch. 11, p. 140–142"
+        }
+      ]
+    },
+    {
+      "id": "ch11-3",
+      "title": "3. Calvin Cycle (C3), Hatch & Slack Pathway (C4) & Photorespiration (11.7–11.9 — Fig 11.8–11.9)",
+      "content": "- **Calvin Cycle ($C_3$, Melvin Calvin, Fig 11.8):** Occurs in **all photosynthetic plants** ($C_3$ and $C_4$). First stable product = **3-PGA** (3-phosphoglyceric acid, 3C). Primary $\\ce{CO2}$ acceptor = **RuBP** (5C ketose sugar).\n  - **3 Stages:** (1) **Carboxylation** (RuBP + $\\ce{CO2}$ $\\xrightarrow{\\text{RuBisCO}}$ 2 × 3-PGA), (2) **Reduction** (uses **2 ATP + 2 NADPH** per $\\ce{CO2}$), (3) **Regeneration** (uses **1 ATP** per $\\ce{CO2}$).\n  - **Net cost for 1 Glucose ($6\\ \\ce{CO2}$):** **$18\\text{ ATP} + 12\\text{ NADPH}$**.\n- **Hatch & Slack Pathway ($C_4$, Fig 11.9):** Adapted to dry tropical regions (maize, sorghum). **Kranz anatomy** (large **bundle sheath cells** around vascular bundles: thick walls impervious to gas, no intercellular spaces, large number of chloroplasts).\n  - **Mesophyll cell:** Primary $\\ce{CO2}$ acceptor = **PEP** (3C) $\\xrightarrow{\\text{PEPcase}}$ **OAA** (4C, first stable product) → malic/aspartic acid → transported to bundle sheath.\n  - **Bundle sheath cell:** Decarboxylation releases $\\ce{CO2}$ for **RuBisCO / Calvin cycle** (**RuBisCO is in bundle sheath**, **PEPcase is in mesophyll**; mesophyll lacks RuBisCO!).\n- **Photorespiration ($C_2$ cycle):** RuBisCO binds $\\ce{O2}$ (high $\\ce{O2}$ / low $\\ce{CO2}$) forming 1 × 3-PGA + 1 × **phosphoglycolate** (2C). Uses ATP, produces **NO sugar, NO ATP, NO NADPH**, releases $\\ce{CO2}$ (wasteful!). **Negligible in $C_4$ plants** because bundle sheath concentrates $\\ce{CO2}$ at RuBisCO site.",
+      "tables": [
+        {
+          "title": "Comparison of C3 vs C4 Plants (Table 11.1)",
+          "markdownTable": "| Characteristic | C3 Plants | C4 Plants (Maize, Sorghum) |\n| :--- | :--- | :--- |\n| **Primary $\\ce{CO2}$ acceptor** | RuBP (5C) | **PEP (3C)** |\n| **First stable product** | 3-PGA (3C) | **OAA (4C)** |\n| **Kranz anatomy** | Absent | **Present** (Bundle sheath + Mesophyll) |\n| **RuBisCO location** | Mesophyll cells | **Bundle sheath cells** (absent in mesophyll) |\n| **PEPcase location** | Absent | **Mesophyll cells** |\n| **Photorespiration** | Present (high at high temp/light) | **Negligible / Absent** |\n| **Optimum Temperature** | $20–25^\\circ\\text{C}$ | **$30–40^\\circ\\text{C}$** |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "C4 Enzyme Spatial Separation",
+          "text": "In $C_4$ plants: **Mesophyll cells** have **PEPcase** (and **lack RuBisCO**), while **Bundle sheath cells** are rich in **RuBisCO** (and **lack PEPcase**).",
+          "pageRef": "NCERT Class 11, Ch. 11, p. 145–146"
+        }
+      ]
+    },
+    {
+      "id": "ch11-4",
+      "title": "4. Factors Affecting Photosynthesis (11.10 — Fig 11.10)",
+      "content": "- **Blackman's Law of Limiting Factors (1905):** If a chemical process is affected by more than one factor, its rate is determined by the factor which is **nearest to its minimal value**.\n- **Light (Fig 11.10):** Linear relationship at low intensities; saturation occurs at **10% of full sunlight** (except in shade/dense forest plants, light is rarely limiting).\n- **$\\ce{CO2}$ Concentration:** **Major limiting factor** (atmospheric $\\ce{CO2}$ = $0.03–0.04\\%$). $C_4$ plants saturate at ~$360\\ \\mu\\text{L L}^{-1}$; $C_3$ plants respond to higher $\\ce{CO2}$ and saturate only beyond **$450\\ \\mu\\text{L L}^{-1}$** (**greenhouse crops** like tomatoes and bell pepper grow faster in $\\ce{CO2}$-enriched atmosphere).\n- **Temperature:** Dark reactions (enzymatic) are temperature-controlled; $C_4$ plants have higher optimum ($30–40^\\circ\\text{C}$) than $C_3$ ($20–25^\\circ\\text{C}$).\n- **Water:** Water stress closes stomata (reduces $\\ce{CO2}$ availability) and wilts leaves (reduces surface area).",
+      "ncertHighlights": [
+        {
+          "title": "CO2 Saturation Points (C3 vs C4)",
+          "text": "$C_4$ plants show $\\ce{CO2}$ saturation at **$360\\ \\mu\\text{L L}^{-1}$**, whereas $C_3$ plants saturate only beyond **$450\\ \\mu\\text{L L}^{-1}$** (hence current atmospheric $\\ce{CO2}$ is limiting for $C_3$ plants).",
+          "pageRef": "NCERT Class 11, Ch. 11, p. 150"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Calvin Cycle Cost (1 Glucose)",
+        "mnemonic": "18 ATP + 12 NADPH",
+        "breakdown": "3 ATP + 2 NADPH per CO2 × 6 turns = 18 ATP + 12 NADPH"
+      },
+      {
+        "topic": "C4 Pathway Steps",
+        "mnemonic": "PEP → OAA → Malate → Bundle Sheath → CO2 → Calvin",
+        "breakdown": "Mesophyll fixes CO2 via PEPcase; Bundle sheath runs Calvin cycle via RuBisCO"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Joseph Priestley",
+        "year": "1770 / 1774",
+        "contribution": "Mint plant restores air; discovered oxygen"
+      },
+      {
+        "scientist": "Jan Ingenhousz",
+        "year": "1730–1799",
+        "contribution": "Sunlight & green parts essential for O2 release"
+      },
+      {
+        "scientist": "Julius von Sachs",
+        "year": "1854",
+        "contribution": "Glucose made & stored as starch in chloroplasts"
+      },
+      {
+        "scientist": "T.W. Engelmann",
+        "year": "1843–1909",
+        "contribution": "First action spectrum using Cladophora + aerobic bacteria (blue & red)"
+      },
+      {
+        "scientist": "Cornelius van Niel",
+        "year": "1897–1985",
+        "contribution": "O2 comes from H2O, not CO2 (purple & green bacteria)"
+      },
+      {
+        "scientist": "Blackman",
+        "year": "1905",
+        "contribution": "Law of Limiting Factors"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Chlorophyll *a*** is the chief pigment; **carotenoids** protect Chl *a* from photo-oxidation.",
+      "**PS I** = P700; **PS II** = P680; **water splitting** occurs on the **lumen side of PS II**.",
+      "**Stroma lamellae** lack **PS II** and **$\\text{NADP}^+$ reductase** → perform **cyclic photophosphorylation** (ATP only).",
+      "During chemiosmosis, protons accumulate in the **thylakoid lumen** and exit via **$CF_0–CF_1$**.",
+      "**Calvin cycle** ($C_3$) needs **18 ATP + 12 NADPH** per glucose; first product = **3-PGA**.",
+      "**$C_4$ plants** (maize, sorghum) have **Kranz anatomy**; first product = **OAA**; primary acceptor = **PEP**.",
+      "In $C_4$ plants, **PEPcase** is in **mesophyll** and **RuBisCO** is in **bundle sheath**.",
+      "**Photorespiration** produces 3-PGA + **phosphoglycolate** (2C); wastes ATP, makes no sugar, **absent in $C_4$**.",
+      "Light saturation occurs at **10% of full sunlight**.",
+      "**$\\ce{CO2}$** is the major limiting factor; $C_4$ saturates at **$360\\ \\mu\\text{L L}^{-1}$**, $C_3$ beyond **$450\\ \\mu\\text{L L}^{-1}$**."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 11.1",
+        "title": "Priestley's experiment",
+        "labels": [
+          "Candle & Mouse (suffocate)",
+          "Mint plant restores air"
+        ],
+        "explanation": "Demonstrated plants restore air depleted by burning candle and breathing mouse.",
+        "imagePath": "/figures/fig-11-1.png"
+      },
+      {
+        "figNumber": "Figure 11.2",
+        "title": "Diagrammatic representation of an electron micrograph of a section of chloroplast",
+        "labels": [
+          "Outer/Inner membrane",
+          "Grana",
+          "Stroma lamella",
+          "Stroma",
+          "Ribosomes",
+          "Starch granule",
+          "Lipid droplet"
+        ],
+        "explanation": "Division of labour: grana/lamellae do light reactions; stroma does dark reactions.",
+        "imagePath": "/figures/fig-11-2.png"
+      },
+      {
+        "figNumber": "Figure 11.3",
+        "title": "Absorption spectrum (a), Action spectrum (b), and Overlay (c)",
+        "labels": [
+          "Chl a, Chl b, Carotenoids",
+          "Blue & Red peaks"
+        ],
+        "explanation": "Action spectrum closely matches absorption spectrum of Chl a (and b).",
+        "imagePath": "/figures/fig-11-3.png"
+      },
+      {
+        "figNumber": "Figure 11.4",
+        "title": "The light harvesting complex",
+        "labels": [
+          "Reaction centre (Chl a)",
+          "Pigment molecules (antennae)",
+          "Primary acceptor",
+          "Photon"
+        ],
+        "explanation": "Antennae funnel light energy to the single Chl a reaction centre.",
+        "imagePath": "/figures/fig-11-4.png"
+      },
+      {
+        "figNumber": "Figure 11.5",
+        "title": "Z scheme of light reaction",
+        "labels": [
+          "PS II (P680)",
+          "Electron transport system",
+          "PS I (P700)",
+          "NADP+ -> NADPH + H+"
+        ],
+        "explanation": "Non-cyclic electron flow from H2O to NADP+ producing ATP and NADPH.",
+        "imagePath": "/figures/fig-11-5.png"
+      },
+      {
+        "figNumber": "Figure 11.6",
+        "title": "Cyclic photophosphorylation",
+        "labels": [
+          "PS I (P700)",
+          "Electron transport system",
+          "ATP"
+        ],
+        "explanation": "Occurs in stroma lamellae; produces ATP only.",
+        "imagePath": "/figures/fig-11-6.png"
+      },
+      {
+        "figNumber": "Figure 11.7",
+        "title": "ATP synthesis through chemiosmosis",
+        "labels": [
+          "Thylakoid lumen (high H+)",
+          "PQ, Cyt b6f, PC",
+          "CF0-CF1 ATP synthase",
+          "Stroma"
+        ],
+        "explanation": "Proton motive force across thylakoid membrane drives ATP synthesis in stroma.",
+        "imagePath": "/figures/fig-11-7.png"
+      },
+      {
+        "figNumber": "Figure 11.8",
+        "title": "The Calvin cycle",
+        "labels": [
+          "Carboxylation (RuBP + CO2 -> 3-PGA)",
+          "Reduction (ATP, NADPH)",
+          "Regeneration (ATP)"
+        ],
+        "explanation": "3-stage cycle operating in stroma of all photosynthetic plants.",
+        "imagePath": "/figures/fig-11-8.png"
+      },
+      {
+        "figNumber": "Figure 11.9",
+        "title": "Hatch and Slack Pathway",
+        "labels": [
+          "Mesophyll cell (PEPcase)",
+          "Bundle sheath cell (RuBisCO / Calvin cycle)"
+        ],
+        "explanation": "Shows spatial separation of initial C4 fixation and final C3 Calvin cycle.",
+        "imagePath": "/figures/fig-11-9.png"
+      },
+      {
+        "figNumber": "Figure 11.10",
+        "title": "Graph of light intensity on the rate of photosynthesis",
+        "labels": [
+          "Region A (light limiting)",
+          "Region B/C (saturation at 10% sunlight)"
+        ],
+        "explanation": "Illustrates Blackman's law of limiting factors.",
+        "imagePath": "/figures/fig-11-10.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch11-pyq-1",
+      "year": 2024,
+      "topic": "Calvin Cycle Cost",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "How many ATP and NADPH molecules are respectively required to make **one molecule of glucose** through the Calvin cycle?",
+      "options": [
+        "12 ATP and 18 NADPH",
+        "18 ATP and 12 NADPH",
+        "6 ATP and 6 NADPH",
+        "18 ATP and 18 NADPH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each CO2 requires 3 ATP and 2 NADPH; for 6 CO2 (1 glucose), 18 ATP and 12 NADPH are required.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145"
+    },
+    {
+      "id": "bio-ch11-pyq-2",
+      "year": 2023,
+      "topic": "C4 Pathway",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: In $C_4$ plants, RuBisCO is present in bundle sheath cells and absent in mesophyll cells.\nStatement II: Photorespiration does not occur in $C_4$ plants because they have a mechanism that increases $\\ce{CO2}$ concentration at the enzyme site.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are exact NCERT points from Sections 11.8 and 11.9.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 146–147"
+    },
+    {
+      "id": "bio-ch11-pyq-3",
+      "year": 2022,
+      "topic": "Chemiosmosis",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "During chemiosmotic ATP synthesis in chloroplasts, protons accumulate in the:",
+      "options": [
+        "Stroma",
+        "Intermembrane space",
+        "Lumen of thylakoids",
+        "Cytoplasm"
+      ],
+      "correctIndex": 2,
+      "explanation": "In chloroplasts, proton accumulation occurs towards the inside of the membrane, i.e., in the lumen.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 141"
+    },
+    {
+      "id": "bio-ch11-pyq-4",
+      "year": 2021,
+      "topic": "Stroma Lamellae",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The membrane of **stroma lamellae** lacks:",
+      "options": [
+        "PS I",
+        "PS II and $\\text{NADP}^+$ reductase enzyme",
+        "ATP synthase",
+        "Chlorophyll *a*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stroma lamellae membranes lack PS II as well as NADP reductase enzyme, so only cyclic photophosphorylation occurs there.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 140"
+    },
+    {
+      "id": "bio-ch11-pyq-5",
+      "year": 2020,
+      "topic": "Limiting Factors",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Light saturation occurs at what percentage of full sunlight?",
+      "options": [
+        "1%",
+        "10%",
+        "50%",
+        "90%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Light saturation occurs at 10 per cent of the full sunlight.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 149"
+    },
+    {
+      "id": "bio-ch11-pyq-6",
+      "year": 2019,
+      "topic": "Photorespiration",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In photorespiration, RuBP binds with $\\ce{O2}$ to form one molecule of 3-PGA and one molecule of:",
+      "options": [
+        "Oxaloacetic acid",
+        "Phosphoglycolate (2C)",
+        "PEP",
+        "Malate"
+      ],
+      "correctIndex": 1,
+      "explanation": "RuBP + O2 -> 1 molecule of phosphoglycerate (3C) + 1 molecule of phosphoglycolate (2C).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 147"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch11-q1",
+      "topic": "Engelmann",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "T.W. Engelmann used which green alga and aerobic bacteria to describe the first action spectrum of photosynthesis?",
+      "options": [
+        "*Chlorella*",
+        "*Cladophora*",
+        "*Spirogyra*",
+        "*Volvox*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Engelmann used a prism to illuminate *Cladophora* placed in a suspension of aerobic bacteria.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 135"
+    },
+    {
+      "id": "bio-ch11-q2",
+      "topic": "van Niel",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Who inferred that $\\ce{O2}$ evolved by green plants comes from $\\ce{H2O}$ and not from $\\ce{CO2}$?",
+      "options": [
+        "Joseph Priestley",
+        "Cornelius van Niel",
+        "Jan Ingenhousz",
+        "Julius von Sachs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cornelius van Niel demonstrated this using purple and green sulphur bacteria.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 135"
+    },
+    {
+      "id": "bio-ch11-q3",
+      "topic": "Pigments",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In paper chromatography, **Chlorophyll *a*** appears as which colour?",
+      "options": [
+        "Yellow-green",
+        "Bright or blue green",
+        "Yellow",
+        "Yellow-orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chl a = bright/blue green; Chl b = yellow green; Xanthophylls = yellow; Carotenoids = yellow to yellow-orange.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 137"
+    },
+    {
+      "id": "bio-ch11-q4",
+      "topic": "Reaction Centres",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The reaction centre chlorophyll *a* molecules in PS I and PS II have absorption peaks respectively at:",
+      "options": [
+        "680 nm and 700 nm",
+        "700 nm and 680 nm",
+        "450 nm and 650 nm",
+        "500 nm and 600 nm"
+      ],
+      "correctIndex": 1,
+      "explanation": "PS I = P700; PS II = P680.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 138"
+    },
+    {
+      "id": "bio-ch11-q5",
+      "topic": "Water Splitting",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The water-splitting complex is associated with:",
+      "options": [
+        "PS I on stromal side",
+        "PS II on the inner (lumen) side of thylakoid membrane",
+        "Cytochrome b6f",
+        "Stroma lamellae"
+      ],
+      "correctIndex": 1,
+      "explanation": "Water splitting complex is associated with PS II, physically located on the inner side of the thylakoid membrane.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 139"
+    },
+    {
+      "id": "bio-ch11-q6",
+      "topic": "C4 First Product",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The first stable product of $\\ce{CO2}$ fixation in $C_4$ plants is:",
+      "options": [
+        "3-PGA",
+        "Oxaloacetic acid (OAA)",
+        "RuBP",
+        "Malic acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "OAA (4-carbon) is the first stable product in C4 plants.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145"
+    },
+    {
+      "id": "bio-ch11-q7",
+      "topic": "Primary Acceptor C4",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The primary $\\ce{CO2}$ acceptor in $C_4$ plants is:",
+      "options": [
+        "5-carbon RuBP",
+        "3-carbon PEP",
+        "4-carbon OAA",
+        "3-carbon PGA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Primary CO2 acceptor in C4 is 3-carbon molecule phosphoenol pyruvate (PEP).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 146"
+    },
+    {
+      "id": "bio-ch11-q8",
+      "topic": "Kranz Anatomy",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "'Kranz' anatomy (wreath-like bundle sheath cells around vascular bundles) is characteristic of:",
+      "options": [
+        "$C_3$ plants",
+        "$C_4$ plants (e.g., maize, sorghum)",
+        "Bryophytes",
+        "Algae"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kranz anatomy is characteristic of C4 plants.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145"
+    },
+    {
+      "id": "bio-ch11-q9",
+      "topic": "CO2 Saturation",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "$C_4$ plants show $\\ce{CO2}$ saturation at about ______ whereas $C_3$ plants respond to increased $\\ce{CO2}$ and saturate only beyond ______:",
+      "options": [
+        "$450\\ \\mu\\text{L L}^{-1}$ and $360\\ \\mu\\text{L L}^{-1}$",
+        "$360\\ \\mu\\text{L L}^{-1}$ and $450\\ \\mu\\text{L L}^{-1}$",
+        "$100\\ \\mu\\text{L L}^{-1}$ and $200\\ \\mu\\text{L L}^{-1}$",
+        "$1000\\ \\mu\\text{L L}^{-1}$ and $500\\ \\mu\\text{L L}^{-1}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "C4 saturates at ~360 μL/L; C3 saturates beyond 450 μL/L.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 150"
+    },
+    {
+      "id": "bio-ch11-q10",
+      "topic": "Greenhouse Crops",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Tomatoes and bell pepper are grown in $\\ce{CO2}$-enriched greenhouses for higher yield because they are:",
+      "options": [
+        "$C_4$ plants",
+        "$C_3$ plants",
+        "CAM plants",
+        "Saprophytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "C3 plants like tomatoes and bell pepper respond to higher CO2 concentration with increased photosynthesis.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 150"
+    },
+    {
+      "id": "bio-ch11-q11",
+      "topic": "Blackman's Law",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Law of Limiting Factors (1905) was proposed by:",
+      "options": [
+        "Melvin Calvin",
+        "Blackman",
+        "Hatch & Slack",
+        "Priestley"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blackman (1905) proposed the Law of Limiting Factors.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 149"
+    },
+    {
+      "id": "bio-ch11-q12",
+      "topic": "Accessory Pigments",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Besides absorbing light at other wavelengths, accessory pigments (Chl *b*, xanthophylls, carotenoids) also:",
+      "options": [
+        "Split water directly",
+        "Protect chlorophyll *a* from photo-oxidation",
+        "Fix CO2 in stroma",
+        "Pump protons into stroma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Accessory pigments protect chlorophyll a from photo-oxidation.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 138"
+    },
+    {
+      "id": "bio-ch11-q13",
+      "topic": "Calvin Regeneration",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In the Calvin cycle, how many ATP molecules are used in the **regeneration** step per $\\ce{CO2}$ molecule fixed?",
+      "options": [
+        "1 ATP",
+        "2 ATP",
+        "3 ATP",
+        "6 ATP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reduction uses 2 ATP + 2 NADPH; Regeneration uses 1 ATP per CO2 fixed.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 144"
+    },
+    {
+      "id": "bio-ch11-q14",
+      "topic": "CF0-CF1",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In the chloroplast ATP synthase, which part forms a transmembrane channel for facilitated diffusion of protons across the thylakoid membrane?",
+      "options": [
+        "$CF_1$",
+        "$CF_0$",
+        "Ferredoxin",
+        "Plastocyanin"
+      ],
+      "correctIndex": 1,
+      "explanation": "CF0 is embedded in the thylakoid membrane and forms a transmembrane channel for proton diffusion.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 142"
+    },
+    {
+      "id": "bio-ch11-q15",
+      "topic": "Major Limiting Factor",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which is the **major limiting factor** for photosynthesis under natural field conditions?",
+      "options": [
+        "Water",
+        "Carbon dioxide ($\\ce{CO2}$)",
+        "Light",
+        "Chlorophyll"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carbon dioxide is the major limiting factor for photosynthesis (0.03–0.04% in atmosphere).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 150"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch11-p1",
+      "level": 1,
+      "topic": "RuBisCO",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "RuBisCO is the most abundant enzyme in the world; its active site can bind to:",
+      "options": [
+        "Only $\\ce{CO2}$",
+        "Both $\\ce{CO2}$ and $\\ce{O2}$",
+        "Only $\\ce{O2}$",
+        "Only PEP"
+      ],
+      "correctIndex": 1,
+      "explanation": "RuBisCO active site can bind to both CO2 and O2 (competitive binding).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 147"
+    },
+    {
+      "id": "bio-ch11-p2",
+      "level": 1,
+      "topic": "Bundle Sheath",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Bundle sheath cells in $C_4$ leaves have:",
+      "options": [
+        "Thin walls and large intercellular spaces",
+        "Thick walls impervious to gaseous exchange and no intercellular spaces",
+        "No chloroplasts",
+        "Only PEPcase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bundle sheath cells have large number of chloroplasts, thick walls impervious to gaseous exchange, and no intercellular spaces.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 145"
+    },
+    {
+      "id": "bio-ch11-p3",
+      "level": 2,
+      "topic": "Cyclic Products",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Cyclic photophosphorylation results in the synthesis of:",
+      "options": [
+        "ATP and NADPH",
+        "ATP only",
+        "NADPH only",
+        "ATP, NADPH, and $\\ce{O2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cyclic flow synthesises only ATP (no NADPH, no O2).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 140"
+    },
+    {
+      "id": "bio-ch11-p4",
+      "level": 2,
+      "topic": "C4 ATP Cost",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which statement is true about the **Calvin cycle** in $C_4$ plants?",
+      "options": [
+        "It does not occur in $C_4$ plants",
+        "It occurs in the bundle sheath cells",
+        "It occurs in the mesophyll cells",
+        "It uses PEPcase instead of RuBisCO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Calvin pathway is common to C3 and C4 plants; in C4 plants it operates in bundle sheath cells.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 146"
+    },
+    {
+      "id": "bio-ch11-p5",
+      "level": 3,
+      "topic": "Proton Gradient",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which THREE processes in chloroplasts together create the **proton gradient** across the thylakoid membrane?",
+      "options": [
+        "Water splitting in stroma, PQ pumping H+ out, NADP+ reduction in lumen",
+        "Water splitting in lumen, H+ transport from stroma to lumen by PQ/plastoquinone, and H+ removal from stroma by NADP+ reductase",
+        "Calvin cycle in lumen, cyclic flow in stroma, water splitting in cytoplasm",
+        "ATP hydrolysis in lumen only"
+      ],
+      "correctIndex": 1,
+      "explanation": "All 3 mechanisms decrease H+ in stroma and/or increase H+ in thylakoid lumen.",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 141"
+    },
+    {
+      "id": "bio-ch11-p6",
+      "level": 3,
+      "topic": "Water Stress Effect",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Water stress affects photosynthesis indirectly by:",
+      "options": [
+        "Denaturing RuBisCO directly",
+        "Causing stomata to close (reducing $\\ce{CO2}$ availability) and wilting leaves (reducing surface area)",
+        "Destroying chlorophyll b only",
+        "Stopping cyclic photophosphorylation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Water stress causes stomata to close (reducing CO2) and leaves to wilt (reducing surface area & metabolic activity).",
+      "ncertRef": "NCERT Class 11, Ch. 11, p. 150"
+    }
+  ]
+}

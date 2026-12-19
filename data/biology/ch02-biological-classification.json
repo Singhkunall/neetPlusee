@@ -1,0 +1,674 @@
+{
+  "id": "bio-biological-classification",
+  "slug": "biological-classification",
+  "title": "Biological Classification",
+  "unitNumber": 2,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 7,
+  "hasFullContent": true,
+  "summary": "Five Kingdom Classification (Whittaker, 1969), Monera (Archaebacteria, Eubacteria, Mycoplasma), Protista, Fungi (4 classes), Plantae, Animalia, and Viruses, Viroids, Prions & Lichens.",
+  "notes": [
+    {
+      "id": "bc-1",
+      "title": "1. Evolution of Classification Systems & Five Kingdoms (Table 2.1)",
+      "content": "- **Aristotle:** Earliest scientific basis; plants into **trees, shrubs, herbs**; animals into **with red blood** vs **without red blood**.\n- **Linnaeus:** Two Kingdom system (**Plantae** & **Animalia**) — failed to distinguish prokaryotes vs eukaryotes, unicellular vs multicellular, and photosynthetic (algae) vs non-photosynthetic (fungi).\n- **R.H. Whittaker (1969):** **Five Kingdom Classification** (*Monera, Protista, Fungi, Plantae, Animalia*) based on 5 criteria: **cell structure, body organisation, mode of nutrition, reproduction, and phylogenetic relationships**.\n- **Three-Domain System:** Divides Kingdom Monera into two domains, leaving all eukaryotic kingdoms in the third domain (**six-kingdom classification**).",
+      "ncertHighlights": [
+        {
+          "title": "How Protista Unified Earlier Kingdoms",
+          "text": "Kingdom Protista brought together **Chlamydomonas** and **Chlorella** (earlier placed in Algae within Plants, having cell walls) with **Paramoecium** and **Amoeba** (earlier placed in Animalia, lacking cell walls).",
+          "pageRef": "NCERT Class 11, Ch. 2, p. 12"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Table 2.1: Characteristics of the Five Kingdoms",
+          "markdownTable": "| Characters | Monera | Protista | Fungi | Plantae | Animalia |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Cell type** | Prokaryotic | Eukaryotic | Eukaryotic | Eukaryotic | Eukaryotic |\n| **Cell wall** | Noncellulosic (Polysaccharide + amino acid) | Present in some | Present with chitin | Present (cellulose) | Absent |\n| **Nuclear membrane** | Absent | Present | Present | Present | Present |\n| **Body organisation** | Cellular | Cellular | Multicellular / loose tissue | Tissue / organ | Tissue / organ / organ system |\n| **Mode of nutrition** | Autotrophic (chemosynthetic & photosynthetic) and Heterotrophic (saprophytic/parasitic) | Autotrophic (Photosynthetic) and Heterotrophic | Heterotrophic (Saprophytic/Parasitic) | Autotrophic (Photosynthetic) | Heterotrophic (Holozoic/Saprophytic etc.) |"
+        }
+      ]
+    },
+    {
+      "id": "bc-2",
+      "title": "2. Kingdom Monera: Archaebacteria, Eubacteria & Mycoplasma (2.1)",
+      "content": "Bacteria are the sole members of Monera and show the **most extensive metabolic diversity**. Four shapes (Fig 2.1): **Coccus** (spherical), **Bacillus** (rod), **Vibrium** (comma), **Spirillum** (spiral). Bacteria reproduce mainly by fission (Fig 2.3).\n\n- **Archaebacteria:** Live in harsh habitats — **Halophiles** (extreme salty), **Thermoacidophiles** (hot springs), **Methanogens** (marshy areas & gut of ruminants like cows/buffaloes -> **biogas/methane**). Survive due to a **different cell wall structure**.\n- **Eubacteria ('true bacteria'):** Rigid cell wall + flagellum (if motile).\n  - **Cyanobacteria (BGA):** Chlorophyll *a*, gelatinous sheath, water blooms; **heterocysts** fix atmospheric $\\text{N}_2$ (*Nostoc*, *Anabaena*) (Fig 2.2).\n  - **Chemosynthetic autotrophs:** Oxidise nitrates, nitrites, ammonia for ATP; recycle **N, P, Fe, S**.\n  - **Heterotrophic bacteria:** Most abundant; decomposers, curd, antibiotics, legume $\\text{N}_2$-fixation; diseases: **cholera, typhoid, tetanus, citrus canker**.\n- **Mycoplasma:** Completely **lack a cell wall**, **smallest living cells known**, can **survive without oxygen**, pathogenic in plants & animals.",
+      "ncertHighlights": [
+        {
+          "title": "Mycoplasma & Archaebacteria Traps",
+          "text": "1. **Mycoplasma** has NO cell wall and survives **anaerobically** (without oxygen).\n2. **Archaebacteria** survive extreme heat/salt/acid specifically because of their **different cell wall structure**.",
+          "pageRef": "NCERT Class 11, Ch. 2, p. 13–14"
+        }
+      ]
+    },
+    {
+      "id": "bc-3",
+      "title": "3. Kingdom Protista: 5 Major Groups (2.2)",
+      "content": "All **single-celled eukaryotes** (primarily aquatic; link to plants, animals, fungi):\n1. **Chrysophytes (Diatoms & Desmids):** Plankton; silica-embedded soap-box overlapping cell walls (indestructible) -> **diatomaceous earth** (gritty; polishing, filtration of oils & syrups). Diatoms are **chief producers in the oceans**.\n2. **Dinoflagellates (Fig 2.4):** Mostly marine, stiff cellulose plates, **2 flagella** (1 longitudinal, 1 transverse in furrow). Red dinoflagellate *Gonyaulax* causes **red tides** & releases toxins killing fishes.\n3. **Euglenoids (*Euglena*) (Fig 2.4):** Freshwater stagnant water; **pellicle** (protein-rich flexible layer) instead of cell wall; 2 flagella (short + long); photosynthetic in sunlight, heterotrophic predator in dark; **pigments identical to higher plants**.\n4. **Slime Moulds:** Saprophytic; aggregation = **plasmodium**; in unfavourable conditions form fruiting bodies with **true-walled spores** dispersed by air currents.\n5. **Protozoans:** Amoeboid (*Amoeba*, *Entamoeba* parasite; marine forms have silica shells), Flagellated (*Trypanosoma* -> **sleeping sickness**), Ciliated (*Paramoecium* with **gullet**), Sporozoans (*Plasmodium* -> **malaria**).",
+      "ncertHighlights": [
+        {
+          "title": "Diatoms vs Dinoflagellates vs Euglenoids",
+          "text": "- **Diatoms:** Indestructible **silica** cell wall -> Diatomaceous earth.\n- **Dinoflagellates:** Stiff **cellulose** plates + 2 perpendicular flagella.\n- **Euglenoids:** NO cell wall -> protein-rich **pellicle**.",
+          "pageRef": "NCERT Class 11, Ch. 2, p. 14–15"
+        }
+      ]
+    },
+    {
+      "id": "bc-4",
+      "title": "4. Kingdom Fungi: Structure, Sexual Cycle & 4 Classes (2.3)",
+      "content": "Heterotrophic, cosmopolitan, chitin + polysaccharide cell wall. Hyphae network = **mycelium** (aseptate/multinucleate = **coenocytic**). Symbionts: **lichens** (with algae) & **mycorrhiza** (with higher plant roots). Sexual cycle: **Plasmogamy → Karyogamy → Meiosis**. **Dikaryophase ($n+n$)** occurs in **Ascomycetes & Basidiomycetes**.\n\n1. **Phycomycetes:** Aseptate, coenocytic; zoospores (motile) or aplanospores (non-motile) **endogenously** in sporangium; zygospore. Examples: ***Mucor, Rhizopus* (bread mould), *Albugo* (parasitic on mustard)**.\n2. **Ascomycetes (Sac-fungi):** Branched, septate; **conidia** (**exogenous** on conidiophores); **ascospores** (**endogenous** in asci -> ascocarps). Examples: ***Penicillium*, *Saccharomyces* (yeast, unicellular), *Aspergillus, Claviceps, Neurospora* (biochemical/genetic work), morels & truffles (edible)**.\n3. **Basidiomycetes:** Branched, septate; asexual spores & sex organs absent (**somatogamy**); **basidiospores** (**exogenous** on basidium -> basidiocarps). Examples: ***Agaricus* (mushroom), *Ustilago* (smut), *Puccinia* (rust)**.\n4. **Deuteromycetes (Imperfect fungi):** Only asexual/vegetative phases known; **conidia**; septate, branched; mineral cycling. Examples: *Alternaria, Colletotrichum, Trichoderma*.",
+      "ncertHighlights": [
+        {
+          "title": "Endogenous vs Exogenous Spores (High-Yield NEET Table)",
+          "text": "- **Phycomycetes:** Zoospores/aplanospores = **Endogenous**.\n- **Ascomycetes:** Conidia = **Exogenous**; Ascospores = **Endogenous**.\n- **Basidiomycetes:** Basidiospores = **Exogenous** (4 per basidium).",
+          "pageRef": "NCERT Class 11, Ch. 2, p. 17–18"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Comparison of the 4 Classes of Kingdom Fungi",
+          "markdownTable": "| Class | Mycelium | Asexual Spores | Sexual Spores | Examples |\n| :--- | :--- | :--- | :--- | :--- |\n| **Phycomycetes** | Aseptate, coenocytic | Zoospores / Aplanospores (endogenous) | Zygospore | *Mucor* (Fig 2.5), *Rhizopus*, *Albugo* |\n| **Ascomycetes** | Branched, septate | Conidia (exogenous) | Ascospores (endogenous in asci) | *Penicillium*, *Saccharomyces*, *Aspergillus*, *Claviceps*, *Neurospora*, Morels, Truffles |\n| **Basidiomycetes** | Branched, septate | Generally absent (fragmentation) | Basidiospores (exogenous on basidium) | *Agaricus*, *Ustilago*, *Puccinia* |\n| **Deuteromycetes** | Branched, septate | Conidia | Absent (moved to Asco/Basidio when found) | *Alternaria*, *Colletotrichum*, *Trichoderma* |"
+        }
+      ]
+    },
+    {
+      "id": "bc-5",
+      "title": "5. Plantae, Animalia & Acellular Agents: Viruses, Viroids, Prions, Lichens (2.4–2.6)",
+      "content": "- **Plantae:** Eukaryotic chlorophyll-containing; partially heterotrophic exceptions: **Bladderwort & Venus fly trap** (insectivorous), *Cuscuta* (parasite); alternation of generations.\n- **Animalia:** Heterotrophic, no cell wall, **holozoic** nutrition, store **glycogen or fat**.\n- **Viruses (Fig 2.6):** Non-cellular, inert crystalline structure outside host, **obligate parasites**. Genetic material: **either RNA or DNA, NEVER both**.\n  - Plant viruses: generally **ssRNA** (e.g., TMV).\n  - Animal viruses: ssRNA, dsRNA, or dsDNA.\n  - **Bacteriophages:** usually **dsDNA**.\n  - Protein coat (**capsid**) made of **capsomeres** (helical or polyhedral).\n- **Viroids (T.O. Diener, 1971):** Free **low molecular weight RNA**, **no protein coat**; causes **potato spindle tuber disease**.\n- **Prions:** Abnormally folded **protein** (no nucleic acid); causes **BSE (mad cow disease)** in cattle & **CJD** in humans.\n- **Lichens:** Symbiotic **phycobiont** (algae, autotrophic) + **mycobiont** (fungi, heterotrophic); **very good pollution indicators** (do not grow in polluted areas).",
+      "ncertHighlights": [
+        {
+          "title": "Virus Scientists & Milestones (Must Memorize)",
+          "text": "- **Dmitri Ivanowsky (1892):** Discovered microbes smaller than bacteria (passed bacteria-proof filters) causing tobacco mosaic.\n- **M.W. Beijerinck (1898):** Called extract *Contagium vivum fluidum* (infectious living fluid) and named pathogen 'virus'.\n- **W.M. Stanley (1935):** Crystallised viruses (crystals consist largely of **proteins**).",
+          "pageRef": "NCERT Class 11, Ch. 2, p. 20"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "Phycomycetes Examples",
+        "mnemonic": "RAM",
+        "explanation": "Rhizopus, Albugo (mustard parasite), Mucor"
+      },
+      {
+        "title": "Ascomycetes Examples",
+        "mnemonic": "CAN Y-P",
+        "explanation": "Claviceps, Aspergillus, Neurospora, Yeast (Saccharomyces), Penicillium (+ Morels & Truffles)"
+      },
+      {
+        "title": "Basidiomycetes Examples",
+        "mnemonic": "UAP (or A-U-P)",
+        "explanation": "Agaricus (mushroom), Ustilago (smut), Puccinia (rust)"
+      },
+      {
+        "title": "Deuteromycetes Examples",
+        "mnemonic": "CAT",
+        "explanation": "Colletotrichum, Alternaria, Trichoderma"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Aristotle",
+        "year": "Ancient",
+        "contribution": "Earliest scientific classification (trees/shrubs/herbs; red blood vs non-red blood)"
+      },
+      {
+        "scientist": "R.H. Whittaker",
+        "year": "1969",
+        "contribution": "Five Kingdom Classification (Monera, Protista, Fungi, Plantae, Animalia)"
+      },
+      {
+        "scientist": "Dmitri Ivanowsky",
+        "year": "1892",
+        "contribution": "TMV causal organism passed through bacteria-proof filters"
+      },
+      {
+        "scientist": "M.W. Beijerinck",
+        "year": "1898",
+        "contribution": "Coined 'Contagium vivum fluidum' for infectious viral fluid"
+      },
+      {
+        "scientist": "W.M. Stanley",
+        "year": "1935",
+        "contribution": "Crystallised viruses; showed crystals consist largely of proteins"
+      },
+      {
+        "scientist": "T.O. Diener",
+        "year": "1971",
+        "contribution": "Discovered Viroids (free low-MW RNA, potato spindle tuber disease)"
+      }
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 2.1",
+        "title": "Bacteria of different shapes",
+        "labels": [
+          "Cocci (spherical)",
+          "Bacilli (rod-shaped, with Spore)",
+          "Spirilla (spiral, with Flagellum)",
+          "Vibrio (comma-shaped)"
+        ],
+        "explanation": "Illustrates the four morphological categories of bacteria. Note the **endospore** inside Bacilli (survival under unfavourable conditions) and **flagella** on Spirilla (motility).",
+        "imagePath": "/figures/fig-2-1.png"
+      },
+      {
+        "figNumber": "Figure 2.2",
+        "title": "A filamentous blue-green algae – Nostoc",
+        "labels": [
+          "Heterocyst",
+          "Mucilaginous sheath"
+        ],
+        "explanation": "*Nostoc* is a filamentous cyanobacterium surrounded by a **mucilaginous/gelatinous sheath**; the enlarged thick-walled cell is the **heterocyst**, which fixes atmospheric nitrogen ($\\text{N}_2$).",
+        "imagePath": "/figures/fig-2-2.png"
+      },
+      {
+        "figNumber": "Figure 2.3",
+        "title": "A dividing bacterium",
+        "labels": [
+          "Cell wall",
+          "Cell membrane",
+          "DNA"
+        ],
+        "explanation": "Depicts asexual reproduction by **binary fission** in bacteria, showing constriction of the cell wall and cell membrane along with replication and segregation of circular DNA.",
+        "imagePath": "/figures/fig-2-3.png"
+      },
+      {
+        "figNumber": "Figure 2.4",
+        "title": "Protists: (a) Dinoflagellates (b) Euglena (c) Slime mould (d) Paramoecium",
+        "labels": [
+          "(a) Dinoflagellate (cellulose plates & furrow)",
+          "(b) Euglena (two flagella, pellicle)",
+          "(c) Slime mould (plasmodium)",
+          "(d) Paramoecium (cilia & gullet)"
+        ],
+        "explanation": "Key NEET diagram-ID questions: (a) shows armoured stiff cellulose plates with transverse & longitudinal grooves; (b) shows spindle-shaped *Euglena* with unequal flagella; (c) shows multinucleate *plasmodium* aggregation; (d) shows slipper-shaped *Paramoecium* with thousands of cilia and oral gullet.",
+        "imagePath": "/figures/fig-2-4.png"
+      },
+      {
+        "figNumber": "Figure 2.5",
+        "title": "Fungi: (a) Mucor (b) Aspergillus (c) Agaricus",
+        "labels": [
+          "(a) Mucor (Phycomycetes)",
+          "(b) Aspergillus (Ascomycetes)",
+          "(c) Agaricus (Basidiomycetes)"
+        ],
+        "explanation": "(a) *Mucor* shows aseptate coenocytic hyphae with sporangia; (b) *Aspergillus* shows conidiophore bearing exogenous chains of conidia; (c) *Agaricus* (mushroom) shows fleshy basidiocarp with stipe and pileus/gills.",
+        "imagePath": "/figures/fig-2-5.png"
+      },
+      {
+        "figNumber": "Figure 2.6",
+        "title": "(a) Tobacco Mosaic Virus (TMV) (b) Bacteriophage",
+        "labels": [
+          "TMV: RNA + Capsid",
+          "Bacteriophage: Head, Collar, Sheath, Tail fibres"
+        ],
+        "explanation": "(a) TMV is a rod-shaped helical virus with **ssRNA** coiled inside a protein **capsid** made of capsomeres. (b) Bacteriophage (T4-like) has a polyhedral **head** (enclosing **dsDNA**), **collar**, contractile **sheath**, and **tail fibres** for host attachment.",
+        "imagePath": "/figures/fig-2-6.png"
+      }
+    ],
+    "oneLinerRevision": [
+      "**R.H. Whittaker (1969)** proposed Five Kingdom Classification; **Three-domain system** splits Monera into 2 domains (6 kingdoms).",
+      "**Bacteria** show the most extensive **metabolic diversity**; **Archaebacteria** survive extremes via a **different cell wall structure**.",
+      "**Heterocysts** in *Nostoc* and *Anabaena* fix atmospheric $\\text{N}_2$; **Mycoplasma** lacks a cell wall and survives **without oxygen**.",
+      "**Diatoms** (Chrysophytes) have indestructible **silica** walls forming **diatomaceous earth** and are chief ocean producers.",
+      "**Dinoflagellates** (*Gonyaulax*) have stiff cellulose plates and cause **red tides**; **Euglenoids** have a flexible protein **pellicle**.",
+      "**Slime moulds** form **plasmodium** and air-dispersed **true-walled spores**; **Trypanosoma** causes sleeping sickness.",
+      "Fungal cell wall = **chitin + polysaccharides**; **Dikaryophase ($n+n$)** occurs in **Ascomycetes & Basidiomycetes**.",
+      "**Neurospora** (Ascomycete) is used in biochemical/genetic work; **Morels & Truffles** are edible delicacies.",
+      "**Plant viruses** mostly have **ssRNA**; **Bacteriophages** usually have **dsDNA**.",
+      "**Viroids** (T.O. Diener, 1971) = free low-MW RNA without capsid; **Prions** = abnormally folded protein (BSE/CJD).",
+      "**Lichens** (phycobiont + mycobiont) are **good pollution indicators**."
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-bc-pyq-1",
+      "year": 2024,
+      "topic": "Fungi Classes",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) *Rhizopus* — (i) Ascomycetes\n(B) *Ustilago* — (ii) Deuteromycetes\n(C) *Trichoderma* — (iii) Phycomycetes\n(D) *Neurospora* — (iv) Basidiomycetes",
+      "options": [
+        "A-(iii), B-(iv), C-(ii), D-(i)",
+        "A-(iii), B-(i), C-(ii), D-(iv)",
+        "A-(iv), B-(iii), C-(ii), D-(i)",
+        "A-(i), B-(iv), C-(ii), D-(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "*Rhizopus* = Phycomycetes; *Ustilago* (smut) = Basidiomycetes; *Trichoderma* = Deuteromycetes; *Neurospora* = Ascomycetes.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 17–18"
+    },
+    {
+      "id": "bio-bc-pyq-2",
+      "year": 2023,
+      "topic": "Viroids vs Prions",
+      "difficulty": "Easy",
+      "format": "Statement I & II",
+      "question": "Statement I: Viroids are free RNA molecules without a protein coat.\nStatement II: Prions are abnormally folded proteins that cause BSE in cattle and CJD in humans.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are exact NCERT definitions: Viroids (T.O. Diener, 1971) are free low-MW RNA without capsid; Prions are abnormally folded proteins causing BSE/CJD.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 21"
+    },
+    {
+      "id": "bio-bc-pyq-3",
+      "year": 2022,
+      "topic": "Mycoplasma",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following statements is **incorrect** regarding *Mycoplasma*?",
+      "options": [
+        "They completely lack a cell wall",
+        "They are the smallest living cells known",
+        "They cannot survive without oxygen",
+        "Many of them are pathogenic in animals and plants"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Mycoplasma* CAN survive without oxygen (anaerobically).",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 14"
+    },
+    {
+      "id": "bio-bc-pyq-4",
+      "year": 2021,
+      "topic": "Protista (Chrysophytes)",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which group of organisms forms 'diatomaceous earth' and serves as the chief 'producers' in the oceans?",
+      "options": [
+        "Dinoflagellates",
+        "Diatoms",
+        "Euglenoids",
+        "Slime moulds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diatoms have indestructible silica-embedded overlapping cell walls that accumulate as diatomaceous earth; they are chief producers in oceans.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 14"
+    },
+    {
+      "id": "bio-bc-pyq-5",
+      "year": 2020,
+      "topic": "Virus Milestones",
+      "difficulty": "Medium",
+      "format": "Match the Following",
+      "question": "Match the scientist with their discovery:\n(A) Dmitri Ivanowsky (1892) — (i) Crystallised viruses\n(B) M.W. Beijerinck (1898) — (ii) Potato spindle tuber viroid\n(C) W.M. Stanley (1935) — (iii) *Contagium vivum fluidum*\n(D) T.O. Diener (1971) — (iv) Microbes smaller than bacteria in TMV",
+      "options": [
+        "A-(iv), B-(iii), C-(i), D-(ii)",
+        "A-(iii), B-(iv), C-(i), D-(ii)",
+        "A-(iv), B-(i), C-(iii), D-(ii)",
+        "A-(ii), B-(iii), C-(i), D-(iv)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ivanowsky (1892) = passed bacteria-proof filters; Beijerinck (1898) = *Contagium vivum fluidum*; Stanley (1935) = crystallised viruses; Diener (1971) = viroids.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 20–21"
+    },
+    {
+      "id": "bio-bc-pyq-6",
+      "year": 2019,
+      "topic": "Dikaryophase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "An intervening dikaryotic stage ($n + n$, two nuclei per cell) occurs in the sexual cycle of:",
+      "options": [
+        "Phycomycetes and Deuteromycetes",
+        "Ascomycetes and Basidiomycetes",
+        "Phycomycetes and Ascomycetes",
+        "Deuteromycetes only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dikaryophase ($n+n$) is characteristic of Ascomycetes and Basidiomycetes.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 17"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-bc-q1",
+      "topic": "Whittaker's Criteria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In R.H. Whittaker's Five Kingdom Classification (1969), which of the following was NOT a main criterion?",
+      "options": [
+        "Cell structure & body organisation",
+        "Mode of nutrition",
+        "Phylogenetic relationships",
+        "Presence or absence of red blood"
+      ],
+      "correctIndex": 3,
+      "explanation": "Red blood presence was used by Aristotle; Whittaker used cell structure, body organisation, mode of nutrition, reproduction, and phylogenetic relationships.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 10–11"
+    },
+    {
+      "id": "bio-bc-q2",
+      "topic": "Archaebacteria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Methanogens present in the gut of ruminant animals (cows, buffaloes) produce:",
+      "options": [
+        "Hydrogen sulphide",
+        "Methane (biogas)",
+        "Ammonia",
+        "Nitrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Methanogens produce methane (biogas) from the dung of ruminant animals.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 13"
+    },
+    {
+      "id": "bio-bc-q3",
+      "topic": "Cyanobacteria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Specialised cells in *Nostoc* and *Anabaena* that fix atmospheric nitrogen are called:",
+      "options": [
+        "Hormogonia",
+        "Akinetes",
+        "Heterocysts",
+        "Mesosomes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heterocysts are specialised thick-walled cells for atmospheric $\\text{N}_2$ fixation in *Nostoc* and *Anabaena*.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 13"
+    },
+    {
+      "id": "bio-bc-q4",
+      "topic": "Dinoflagellates",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Red tides in the sea are caused by rapid multiplication of:",
+      "options": [
+        "*Euglena*",
+        "*Gonyaulax*",
+        "*Desmids*",
+        "*Trypanosoma*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Red dinoflagellates like *Gonyaulax* undergo rapid multiplication causing red tides and releasing lethal toxins.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 15"
+    },
+    {
+      "id": "bio-bc-q5",
+      "topic": "Euglenoids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Instead of a cell wall, Euglenoids possess a flexible protein-rich layer called:",
+      "options": [
+        "Chitin",
+        "Pellicle",
+        "Silica shell",
+        "Mucilaginous sheath"
+      ],
+      "correctIndex": 1,
+      "explanation": "Euglenoids have a protein-rich pellicle that makes their body flexible.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 15"
+    },
+    {
+      "id": "bio-bc-q6",
+      "topic": "Protozoans",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Sleeping sickness is caused by which flagellated protozoan?",
+      "options": [
+        "*Entamoeba*",
+        "*Trypanosoma*",
+        "*Paramoecium*",
+        "*Plasmodium*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Trypanosoma* is a parasitic flagellated protozoan causing sleeping sickness.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 16"
+    },
+    {
+      "id": "bio-bc-q7",
+      "topic": "Fungi (Ascomycetes)",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which fungus is used extensively in biochemical and genetic work?",
+      "options": [
+        "*Albugo*",
+        "*Neurospora*",
+        "*Ustilago*",
+        "*Alternaria*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Neurospora* (an Ascomycete) is extensively used in biochemical and genetic work.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 18"
+    },
+    {
+      "id": "bio-bc-q8",
+      "topic": "Bacteriophages",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Bacterial viruses (bacteriophages) usually contain which type of genetic material?",
+      "options": [
+        "Single-stranded RNA",
+        "Double-stranded RNA",
+        "Double-stranded DNA",
+        "Both DNA and RNA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bacteriophages are usually double-stranded DNA (dsDNA) viruses; plant viruses are generally ssRNA.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 20"
+    },
+    {
+      "id": "bio-bc-q9",
+      "topic": "Lichens",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In lichens, the algal component (phycobiont) and fungal component (mycobiont) are respectively:",
+      "options": [
+        "Heterotrophic and autotrophic",
+        "Autotrophic and heterotrophic",
+        "Both heterotrophic",
+        "Both autotrophic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phycobiont (algae) is autotrophic (prepares food); mycobiont (fungi) is heterotrophic (provides shelter, absorbs minerals & water).",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 21"
+    },
+    {
+      "id": "bio-bc-q10",
+      "topic": "Insectivorous Plants",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following are examples of insectivorous (partially heterotrophic) plants?",
+      "options": [
+        "Bladderwort and Venus fly trap",
+        "*Cuscuta* and *Albugo*",
+        "*Nostoc* and *Anabaena*",
+        "*Agaricus* and *Rhizopus*"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bladderwort and Venus fly trap are insectivorous plants; *Cuscuta* is a parasitic plant.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 19"
+    },
+    {
+      "id": "bio-bc-q11",
+      "topic": "Three-Domain System",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The three-domain system divides which kingdom into two domains, creating a six-kingdom classification?",
+      "options": [
+        "Protista",
+        "Monera",
+        "Fungi",
+        "Plantae"
+      ],
+      "correctIndex": 1,
+      "explanation": "The three-domain system divides Kingdom Monera into two domains, leaving eukaryotic kingdoms in the third domain.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 11"
+    },
+    {
+      "id": "bio-bc-q12",
+      "topic": "Bacterial Diseases",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which set of diseases is caused by **bacteria**?",
+      "options": [
+        "Mumps, smallpox, herpes, influenza",
+        "Cholera, typhoid, tetanus, citrus canker",
+        "Potato spindle tuber, BSE, CJD",
+        "Malaria, sleeping sickness, wheat rust"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cholera, typhoid, tetanus, and citrus canker are well-known bacterial diseases.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 14"
+    },
+    {
+      "id": "bio-bc-q13",
+      "topic": "Ciliated Protozoans",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In *Paramoecium*, water laden with food is steered by coordinated movement of cilia into a cavity called:",
+      "options": [
+        "Hypostome",
+        "Gullet",
+        "Pellicle",
+        "Osculum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ciliated protozoans (*Paramoecium*) have a cavity (gullet) opening to the outside of the cell surface.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 16"
+    },
+    {
+      "id": "bio-bc-q14",
+      "topic": "Fungi Symbiosis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Symbiotic association of fungi with roots of higher plants is called:",
+      "options": [
+        "Lichen",
+        "Mycorrhiza",
+        "Plasmodium",
+        "Coenocyte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fungi live as symbionts with algae as lichens and with roots of higher plants as mycorrhiza.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 16"
+    },
+    {
+      "id": "bio-bc-q15",
+      "topic": "Prions",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Bovine spongiform encephalopathy (BSE / mad cow disease) and Creutzfeldt-Jacob disease (CJD) are caused by:",
+      "options": [
+        "Viroids",
+        "Prions",
+        "Bacteriophages",
+        "Mycoplasma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prions (abnormally folded proteins) cause BSE in cattle and CJD in humans.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 21"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-bc-p1",
+      "level": 1,
+      "topic": "Chemosynthetic Bacteria",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Chemosynthetic autotrophic bacteria play a great role in recycling which set of nutrients?",
+      "options": [
+        "Carbon, Hydrogen, Oxygen, Calcium",
+        "Nitrogen, Phosphorous, Iron, Sulphur",
+        "Sodium, Potassium, Chlorine, Magnesium",
+        "Silicon, Boron, Zinc, Copper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chemosynthetic bacteria oxidise nitrates, nitrites, and ammonia for ATP and recycle N, P, Fe, and S.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 13"
+    },
+    {
+      "id": "bio-bc-p2",
+      "level": 1,
+      "topic": "Fungi Cell Wall",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The cell walls of Fungi are composed of:",
+      "options": [
+        "Cellulose and pectin",
+        "Peptidoglycan",
+        "Chitin and polysaccharides",
+        "Silica and protein"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fungal cell walls are composed of chitin and polysaccharides.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 16"
+    },
+    {
+      "id": "bio-bc-p3",
+      "level": 2,
+      "topic": "Slime Moulds",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "During unfavourable conditions, the plasmodium of slime moulds differentiates to form fruiting bodies bearing spores that:",
+      "options": [
+        "Lack cell walls and die quickly",
+        "Possess true walls and are dispersed by air currents",
+        "Swim using two unequal flagella",
+        "Are formed inside a silica soap-box"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slime mould spores possess true walls, are extremely resistant, and are dispersed by air currents.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 15"
+    },
+    {
+      "id": "bio-bc-p4",
+      "level": 2,
+      "topic": "Basidiomycetes Reproduction",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In Basidiomycetes, sex organs are absent, yet plasmogamy occurs by:",
+      "options": [
+        "Motile zoospores",
+        "Fusion of two vegetative or somatic cells of different strains/genotypes",
+        "Endogenous ascospore fusion",
+        "Conidial germination"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plasmogamy in Basidiomycetes occurs via somatogamy (fusion of two vegetative/somatic cells of different strains).",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 18"
+    },
+    {
+      "id": "bio-bc-p5",
+      "level": 3,
+      "topic": "Deuteromycetes Reclassification",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "When the perfect (sexual) stages of members of Deuteromycetes were discovered, they were most often moved into:",
+      "options": [
+        "Phycomycetes and Protista",
+        "Ascomycetes and Basidiomycetes",
+        "Monera and Plantae",
+        "Phycomycetes only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Once sexual (perfect) stages of Deuteromycetes were discovered, they were moved to Ascomycetes and Basidiomycetes.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 18"
+    },
+    {
+      "id": "bio-bc-p6",
+      "level": 3,
+      "topic": "Table 2.1 Protista Boundary",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which pair of organisms was shifted from **Plantae** and **Animalia** respectively into **Kingdom Protista** under Whittaker's system?",
+      "options": [
+        "*Spirogyra* and *Hydra*",
+        "*Chlamydomonas*/*Chlorella* and *Paramoecium*/*Amoeba*",
+        "*Mucor* and *Plasmodium*",
+        "*Nostoc* and *Trypanosoma*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Chlamydomonas* & *Chlorella* (earlier in Algae/Plantae) and *Paramoecium* & *Amoeba* (earlier in Animalia) were unified under Protista.",
+      "ncertRef": "NCERT Class 11, Ch. 2, p. 12"
+    }
+  ]
+}

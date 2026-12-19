@@ -1,0 +1,605 @@
+{
+  "id": "ch15-body-fluids-and-circulation",
+  "slug": "body-fluids-and-circulation",
+  "title": "Body Fluids and Circulation",
+  "unitNumber": 15,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "High Yield • 2–3 Qs/year",
+  "estimatedHours": 4,
+  "hasFullContent": true,
+  "summary": "Blood plasma & formed elements, ABO/Rh blood grouping, coagulation cascade, lymph, cardiac cycle, ECG, double circulation, and cardiac disorders.",
+  "notes": [
+    {
+      "id": "ch15-sec-1",
+      "title": "15.1 Blood: Plasma, Formed Elements, Blood Groups & Coagulation (Fig 15.1, Table 15.1)",
+      "content": "- **Blood:** Special connective tissue consisting of fluid matrix (**plasma, ~55%**) and **formed elements (~45%)**.\n- **Plasma:** Straw-coloured viscous fluid; **90–92% water**, **6–8% proteins**:\n  - **Fibrinogen:** Clotting/coagulation of blood.\n  - **Globulins:** Primarily involved in defense mechanisms.\n  - **Albumins:** Help in osmotic balance.\n  - Contains minerals ($\\ce{Na+}$, $\\ce{Ca^{2+}}$, $\\ce{Mg^{2+}}$, $\\ce{HCO3-}$, $\\ce{Cl-}$), glucose, amino acids, lipids, and inactive clotting factors. **Serum = Plasma without clotting factors**.\n- **Formed Elements (Fig 15.1):**\n  - **Erythrocytes (RBCs):** Most abundant (**5–5.5 million $\\text{mm}^{-3}$**); formed in red bone marrow in adults; **enucleated** in most mammals and biconcave; contain **haemoglobin (12–16 g/100 mL blood)**; average lifespan **120 days**, destroyed in **spleen (graveyard of RBCs)**.\n  - **Leucocytes (WBCs):** Colourless (lack Hb), nucleated, short-lived, **6000–8000 $\\text{mm}^{-3}$**:\n    - **Granulocytes:** **Neutrophils** (60–65%, phagocytic), **Eosinophils** (2–3%, resist infections & allergic reactions), **Basophils** (0.5–1%, least abundant; secrete histamine, serotonin, heparin; inflammatory reactions).\n    - **Agranulocytes:** **Lymphocytes** (20–25%, B and T forms for immune responses), **Monocytes** (6–8%, phagocytic).\n  - **Platelets (Thrombocytes):** Cell fragments from **megakaryocytes** in bone marrow; **1,50,000–3,50,000 $\\text{mm}^{-3}$**; release clotting factors.\n- **Rh Grouping:** Rh antigen (similar to Rhesus monkey) present on RBCs of **~80% humans** ($\\text{Rh}^{+\\text{ve}}$).\n  - **Erythroblastosis foetalis:** $\\text{Rh}^{-\\text{ve}}$ mother carrying $\\text{Rh}^{+\\text{ve}}$ foetus. During first delivery, maternal blood may be exposed to foetal $\\text{Rh}^{+\\text{ve}}$ blood $\\rightarrow$ mother forms anti-Rh antibodies $\\rightarrow$ in subsequent pregnancies, antibodies leak across placenta and destroy foetal RBCs (severe anaemia & jaundice). Prevented by administering **anti-Rh antibodies** to mother immediately after first delivery.\n- **Coagulation of Blood:** Clot = network of **fibrin** threads trapping dead/damaged formed elements.\n  - **Cascade:** Injury stimulates platelets/tissues $\\rightarrow$ **thrombokinase** enzyme complex $\\rightarrow$ converts inactive **prothrombin** to **thrombin** $\\rightarrow$ thrombin converts inactive **fibrinogen** to **fibrin**. **$\\ce{Ca^{2+}}$ ions** play a very important role.\n\n**Table 15.1: Blood Groups and Donor Compatibility**\n\n| Blood Group | Antigens on RBCs | Antibodies in Plasma | Donor's Group |\n| :---: | :---: | :---: | :---: |\n| **A** | A | anti-B | A, O |\n| **B** | B | anti-A | B, O |\n| **AB** | A, B | nil | AB, A, B, O (Universal Recipient) |\n| **O** | nil | anti-A, B | O (Universal Donor) |",
+      "ncertHighlights": [
+        {
+          "title": "Serum vs Plasma & WBC Abundance",
+          "text": "**Serum = Plasma minus clotting factors**. WBC abundance order: **Neutrophils (60–65%) > Lymphocytes (20–25%) > Monocytes (6–8%) > Eosinophils (2–3%) > Basophils (0.5–1%)**.",
+          "pageRef": "NCERT Class 11, Ch. 15, p. 194–195"
+        }
+      ]
+    },
+    {
+      "id": "ch15-sec-2",
+      "title": "15.2 Lymph & 15.3 Circulatory Pathways (Fig 15.2)",
+      "content": "- **Lymph (Tissue Fluid):** Water and small water-soluble substances move out of capillaries into interstitial spaces, leaving larger proteins and most formed elements behind. Same mineral distribution as plasma. Drained back to major veins by **lymphatic system**. Colourless fluid with specialised lymphocytes; **fats are absorbed through lymph in lacteals** in intestinal villi.\n- **Circulatory Patterns:**\n  - **Open:** Blood pumped into open spaces (**sinuses**). **Examples:** Arthropods, molluscs.\n  - **Closed:** Blood flows through closed network of vessels (more precisely regulated). **Examples:** Annelids, chordates.\n- **Vertebrate Hearts:**\n  - **Fishes:** 2-chambered (1 atrium + 1 ventricle) $\\rightarrow$ **single circulation** (pumps deoxygenated blood to gills).\n  - **Amphibians & Reptiles (except crocodiles):** 3-chambered (2 atria + 1 ventricle) $\\rightarrow$ **incomplete double circulation** (blood mixes in single ventricle).\n  - **Crocodiles, Birds, Mammals:** 4-chambered (2 atria + 2 ventricles) $\\rightarrow$ **complete double circulation**.\n- **Human Heart (Fig 15.2):** Mesodermally derived, thoracic cavity between lungs, tilted slightly left, size of clenched fist; enclosed by double-walled **pericardium** with pericardial fluid.\n  - **Valves (unidirectional flow):** **Tricuspid valve** (right atrium–right ventricle), **Bicuspid / Mitral valve** (left atrium–left ventricle), **Semilunar valves** (ventricles into pulmonary artery and aorta).\n  - **Nodal Tissue (autoexcitable):** **SAN** (right upper corner of right atrium; generates **70–75 action potentials/min** $\\rightarrow$ **pacemaker**) $\\rightarrow$ **AVN** (lower left corner of right atrium) $\\rightarrow$ **AV bundle (Bundle of His)** $\\rightarrow$ right & left bundles $\\rightarrow$ **Purkinje fibres**.",
+      "ncertHighlights": [
+        {
+          "title": "Crocodile Exception",
+          "text": "All reptiles have a 3-chambered heart **except crocodiles**, which possess a **4-chambered heart** like birds and mammals.",
+          "pageRef": "NCERT Class 11, Ch. 15, p. 197"
+        }
+      ]
+    },
+    {
+      "id": "ch15-sec-3",
+      "title": "15.3.2 Cardiac Cycle & 15.3.3 ECG (Fig 15.3)",
+      "content": "- **Cardiac Cycle (~0.8 s at 72 beats/min):**\n  1. **Joint Diastole:** All 4 chambers relaxed; tricuspid & bicuspid open; semilunar closed; blood flows passively into ventricles.\n  2. **Atrial Systole:** SAN fires $\\rightarrow$ both atria contract simultaneously $\\rightarrow$ increases ventricular blood flow by **~30%**.\n  3. **Ventricular Systole:** Action potential via AVN & Bundle of His $\\rightarrow$ ventricles contract (atria relax) $\\rightarrow$ **closure of tricuspid & bicuspid valves** (**1st heart sound: 'lub'**) $\\rightarrow$ semilunar valves forced open.\n  4. **Ventricular Diastole:** Ventricular pressure falls $\\rightarrow$ **closure of semilunar valves** (**2nd heart sound: 'dub'**) $\\rightarrow$ AV valves pushed open again.\n- **Stroke Volume & Cardiac Output:**\n  - **Stroke Volume:** ~**70 mL** pumped by each ventricle per cycle.\n  - **Cardiac Output** $= \\text{Stroke Volume} \\times \\text{Heart Rate} = 70\\text{ mL} \\times 72\\text{ min}^{-1} \\approx \\mathbf{5000\\text{ mL (5 L)/min}}$ (higher in athletes).\n- **Electrocardiogram (ECG, Fig 15.3):** Standard ECG uses **3 electrical leads** (one to each wrist, one to left ankle).\n  - **P-wave:** Electrical excitation (**depolarisation**) of atria $\\rightarrow$ atrial contraction.\n  - **QRS complex:** **Depolarisation of ventricles** $\\rightarrow$ initiates ventricular contraction (starts shortly after Q). Counting QRS complexes gives heart rate.\n  - **T-wave:** Return of ventricles from excited to normal state (**repolarisation**); end of T-wave marks end of systole.",
+      "ncertHighlights": [
+        {
+          "title": "Heart Sounds & Atrial Contribution",
+          "text": "**'Lub'** = closure of AV (tricuspid/bicuspid) valves; **'Dub'** = closure of semilunar valves. Atrial systole increases ventricular filling by **only ~30%** (70% is passive during joint diastole).",
+          "pageRef": "NCERT Class 11, Ch. 15, p. 199–200"
+        }
+      ]
+    },
+    {
+      "id": "ch15-sec-4",
+      "title": "15.4 Double Circulation, 15.5 Regulation & 15.6 Disorders (Fig 15.4)",
+      "content": "- **Blood Vessel Layers (Fig 15.4):**\n  - **Tunica intima:** Inner squamous endothelium.\n  - **Tunica media:** Middle smooth muscle & elastic fibres (**comparatively thin in veins**).\n  - **Tunica externa:** External fibrous connective tissue with collagen fibres.\n- **Double Circulation:** **Pulmonary circulation** (Right ventricle $\\rightarrow$ pulmonary artery $\\rightarrow$ lungs $\\rightarrow$ pulmonary veins $\\rightarrow$ left atrium) + **Systemic circulation** (Left ventricle $\\rightarrow$ aorta $\\rightarrow$ tissues $\\rightarrow$ vena cava $\\rightarrow$ right atrium).\n- **Special Vascular Connections:**\n  - **Hepatic portal system:** Hepatic portal vein carries blood from **intestine to liver** before systemic circulation.\n  - **Coronary system:** Exclusively supplies blood to and from cardiac musculature.\n- **Regulation of Cardiac Activity:**\n  - Heart is **myogenic** (intrinsically regulated by nodal tissue).\n  - **Medulla oblongata** moderates via ANS: **Sympathetic nerves** increase heart rate, ventricular contraction strength, and cardiac output; **Parasympathetic nerves** decrease heart rate, conduction speed, and cardiac output.\n  - **Adrenal medullary hormones** also increase cardiac output.\n- **Disorders:**\n  - **Hypertension:** Repeated BP $\\ge$ **140/90 mm Hg** (normal = **120/80 mm Hg**; 120 systolic, 80 diastolic).\n  - **Coronary Artery Disease (CAD / Atherosclerosis):** Deposits of **calcium, fat, cholesterol, and fibrous tissues** narrow arterial lumen.\n  - **Angina (Angina pectoris):** Acute chest pain when insufficient $\\ce{O2}$ reaches heart muscle.\n  - **Heart Failure:** Heart fails to pump blood effectively enough (**congestive heart failure** due to lung congestion). Distinct from **cardiac arrest** (heart stops beating) and **heart attack** (sudden damage to heart muscle from inadequate blood supply).",
+      "ncertHighlights": [
+        {
+          "title": "Heart Failure vs Cardiac Arrest vs Heart Attack",
+          "text": "**Heart failure** = ineffective pumping; **Cardiac arrest** = heart stops beating; **Heart attack** = sudden myocardial damage from inadequate blood supply.",
+          "pageRef": "NCERT Class 11, Ch. 15, p. 203"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "WBC Abundance (Descending Order)",
+        "mnemonic": "Never Let Monkeys Eat Bananas",
+        "breakdown": "Neutrophils (60-65%) > Lymphocytes (20-25%) > Monocytes (6-8%) > Eosinophils (2-3%) > Basophils (0.5-1%)"
+      },
+      {
+        "topic": "Coagulation Cascade",
+        "mnemonic": "Platelets -> Thrombokinase -> Prothrombin -> Thrombin -> Fibrinogen -> Fibrin",
+        "breakdown": "Ca2+ ions are essential; fibrin forms the meshwork of the clot"
+      }
+    ],
+    "formulaOrReactionSheet": [
+      {
+        "name": "Cardiac Output",
+        "expression": "$$\\text{Cardiac Output} = \\text{Stroke Volume} \\times \\text{Heart Rate} \\approx 70\\text{ mL} \\times 72\\text{ min}^{-1} \\approx 5\\text{ L/min}$$",
+        "conditionOrNote": "Duration of 1 cardiac cycle = 0.8 seconds"
+      }
+    ],
+    "scientistTable": [],
+    "oneLinerRevision": [
+      "Plasma is 55% of blood (90-92% water, 6-8% proteins: fibrinogen, globulins, albumins); Serum = Plasma - clotting factors.",
+      "RBC count: 5-5.5 million/mm3; Hb: 12-16 g/100 mL; lifespan 120 days; graveyard = spleen.",
+      "Platelets (1.5-3.5 lakh/mm3) are cell fragments from bone marrow megakaryocytes.",
+      "O group = universal donor (no RBC antigens, anti-A & B antibodies); AB group = universal recipient.",
+      "Erythroblastosis foetalis occurs in Rh-ve mother with Rh+ve second foetus; prevented by anti-Rh antibodies after 1st delivery.",
+      "Fats are absorbed through lymph in lacteals of intestinal villi.",
+      "Crocodiles, birds, and mammals have 4-chambered hearts with complete double circulation.",
+      "SAN (70-75/min) is the pacemaker; atrial systole adds ~30% to ventricular filling.",
+      "First heart sound (lub) = AV valve closure; Second heart sound (dub) = semilunar valve closure.",
+      "In ECG: P = atrial depolarisation; QRS = ventricular depolarisation; T = ventricular repolarisation.",
+      "Veins have a comparatively thinner tunica media than arteries."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 15.1",
+        "title": "Formed elements in blood",
+        "imagePath": "/figures/fig-15-1.png",
+        "labels": [
+          "RBC",
+          "Platelets",
+          "Eosinophil",
+          "Basophil",
+          "Neutrophil",
+          "Monocyte",
+          "T lymphocyte",
+          "B lymphocyte"
+        ],
+        "explanation": "Identify granulocytes (bilobed/multilobed nuclei) vs agranulocytes (kidney/round nuclei)."
+      },
+      {
+        "figNumber": "Figure 15.2",
+        "title": "Section of a human heart",
+        "imagePath": "/figures/fig-15-2.png",
+        "labels": [
+          "SAN",
+          "AVN",
+          "Bundle of His",
+          "Chordae tendineae",
+          "Interventricular septum"
+        ],
+        "explanation": "SAN is in upper right corner of right atrium; AVN is in lower left corner of right atrium."
+      },
+      {
+        "figNumber": "Figure 15.3",
+        "title": "Standard ECG",
+        "imagePath": "/figures/fig-15-3.png",
+        "labels": [
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "explanation": "QRS marks ventricular depolarisation; end of T-wave marks end of ventricular systole."
+      },
+      {
+        "figNumber": "Figure 15.4",
+        "title": "Schematic plan of blood circulation in human",
+        "imagePath": "/figures/fig-15-4.png",
+        "labels": [
+          "Lungs",
+          "Pulmonary artery/vein",
+          "Dorsal aorta",
+          "Vena cava",
+          "Tunica intima/media/externa"
+        ],
+        "explanation": "Tunica media is thin in veins and thick in arteries."
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "ch15-pyq-1",
+      "topic": "15.3.3 ECG",
+      "difficulty": "Easy",
+      "question": "In a standard ECG, what does the QRS complex represent?",
+      "options": [
+        "Depolarisation of atria",
+        "Repolarisation of atria",
+        "Depolarisation of ventricles",
+        "Repolarisation of ventricles"
+      ],
+      "correctIndex": 2,
+      "explanation": "The QRS complex represents ventricular depolarisation, which initiates ventricular contraction.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 201",
+      "year": 2023,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-pyq-2",
+      "topic": "15.1.2 Formed Elements",
+      "difficulty": "Easy",
+      "question": "Which of the following leucocytes are the most abundant and the least abundant respectively?",
+      "options": [
+        "Neutrophils and Basophils",
+        "Lymphocytes and Eosinophils",
+        "Monocytes and Basophils",
+        "Neutrophils and Eosinophils"
+      ],
+      "correctIndex": 0,
+      "explanation": "Neutrophils are 60–65% (most abundant) and basophils are 0.5–1% (least abundant).",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194",
+      "year": 2022,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-pyq-3",
+      "topic": "15.1.4 Coagulation",
+      "difficulty": "Medium",
+      "question": "Which enzyme converts inactive fibrinogen into fibrin during blood clotting?",
+      "options": [
+        "Thrombokinase",
+        "Thrombin",
+        "Prothrombin",
+        "Heparin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thrombin converts inactive fibrinogen into fibrin threads; thrombokinase converts prothrombin into thrombin.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 196",
+      "year": 2021,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-pyq-4",
+      "topic": "15.3.2 Cardiac Cycle",
+      "difficulty": "Medium",
+      "question": "The second heart sound ('dub') is associated with the closure of:",
+      "options": [
+        "Tricuspid valve only",
+        "Bicuspid valve only",
+        "Tricuspid and bicuspid valves",
+        "Semilunar valves"
+      ],
+      "correctIndex": 3,
+      "explanation": "First heart sound (lub) = closure of tricuspid & bicuspid valves; second heart sound (dub) = closure of semilunar valves.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 200",
+      "year": 2020,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-pyq-5",
+      "topic": "15.1.3 Rh Grouping",
+      "difficulty": "Medium",
+      "question": "Erythroblastosis foetalis can be avoided by administering:",
+      "options": [
+        "Anti-Rh antibodies to the mother immediately after first delivery",
+        "Rh antigen to the mother before conception",
+        "Anti-A and anti-B antibodies to the foetus",
+        "Heparin to the newborn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Administering anti-Rh antibodies to the Rh-ve mother immediately after delivery of the first Rh+ve child prevents sensitisation.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 196",
+      "year": 2024,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-pyq-6",
+      "topic": "15.1.1 Plasma",
+      "difficulty": "Easy",
+      "question": "Which plasma protein is primarily involved in osmotic balance?",
+      "options": [
+        "Fibrinogen",
+        "Globulin",
+        "Albumin",
+        "Prothrombin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Albumins help in osmotic balance; globulins in defense; fibrinogens in clotting.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194",
+      "year": 2019,
+      "format": "Standard MCQ"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "ch15-q-1",
+      "topic": "15.1.1 Plasma",
+      "difficulty": "Easy",
+      "question": "Plasma without clotting factors is called:",
+      "options": [
+        "Lymph",
+        "Serum",
+        "Interstitial fluid",
+        "Haemolymph"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plasma without the clotting factors is called serum.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-2",
+      "topic": "15.1.2 Formed Elements",
+      "difficulty": "Easy",
+      "question": "Platelets are cell fragments produced from special bone marrow cells called:",
+      "options": [
+        "Myeloblasts",
+        "Megakaryocytes",
+        "Reticulocytes",
+        "Osteoclasts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Platelets (thrombocytes) are cell fragments produced from megakaryocytes in bone marrow.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 195",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-3",
+      "topic": "15.1.2 Formed Elements",
+      "difficulty": "Medium",
+      "question": "Which WBC secretes histamine, serotonin, and heparin and participates in inflammatory reactions?",
+      "options": [
+        "Eosinophil",
+        "Basophil",
+        "Monocyte",
+        "Neutrophil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Basophils secrete histamine, serotonin, heparin, etc., and are involved in inflammatory reactions.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-4",
+      "topic": "15.1.3 Blood Groups",
+      "difficulty": "Easy",
+      "question": "A person with blood group AB has:",
+      "options": [
+        "Antigen A and antibody anti-B",
+        "No antigens and both anti-A, anti-B antibodies",
+        "Both A and B antigens and nil antibodies in plasma",
+        "Antigen B and antibody anti-A"
+      ],
+      "correctIndex": 2,
+      "explanation": "AB blood group has both A and B antigens on RBCs and nil antibodies in plasma.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 195",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-5",
+      "topic": "15.2 Lymph",
+      "difficulty": "Medium",
+      "question": "Fats are absorbed through lymph in the:",
+      "options": [
+        "Lacteals present in intestinal villi",
+        "Glomerular capillaries",
+        "Coronary sinus",
+        "Hepatic portal vein"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fats are absorbed through lymph in the lacteals present in intestinal villi.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 197",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-6",
+      "topic": "15.3 Circulatory Pathways",
+      "difficulty": "Easy",
+      "question": "Which reptile possesses a 4-chambered heart?",
+      "options": [
+        "Lizard",
+        "Snake",
+        "Crocodile",
+        "Turtle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amphibians and reptiles (except crocodiles) have a 3-chambered heart; crocodiles have a 4-chambered heart.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 197",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-7",
+      "topic": "15.3.1 Human Heart",
+      "difficulty": "Medium",
+      "question": "Where is the sino-atrial node (SAN) located?",
+      "options": [
+        "Lower left corner of right atrium",
+        "Right upper corner of right atrium",
+        "Top of inter-ventricular septum",
+        "Left atrium near pulmonary veins"
+      ],
+      "correctIndex": 1,
+      "explanation": "SAN is in the right upper corner of the right atrium; AVN is in the lower left corner of the right atrium.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 199",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-8",
+      "topic": "15.3.2 Cardiac Cycle",
+      "difficulty": "Medium",
+      "question": "By approximately what percentage does atrial systole increase the flow of blood into the ventricles?",
+      "options": [
+        "10%",
+        "30%",
+        "50%",
+        "70%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Atrial systole increases the flow of blood into the ventricles by about 30%.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 199",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-9",
+      "topic": "15.3.2 Cardiac Cycle",
+      "difficulty": "Easy",
+      "question": "If heart rate is 72 beats/min and stroke volume is 70 mL, what is the cardiac output?",
+      "options": [
+        "~3.5 L/min",
+        "~5.0 L/min",
+        "~7.2 L/min",
+        "~10.0 L/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cardiac output = 70 mL * 72 = 5040 mL (~5000 mL or 5 litres).",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 200",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-10",
+      "topic": "15.3.3 ECG",
+      "difficulty": "Medium",
+      "question": "In a standard ECG, the end of which wave marks the end of ventricular systole?",
+      "options": [
+        "P-wave",
+        "Q-wave",
+        "R-wave",
+        "T-wave"
+      ],
+      "correctIndex": 3,
+      "explanation": "The T-wave represents ventricular repolarisation; the end of the T-wave marks the end of systole.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 201",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-11",
+      "topic": "15.4 Double Circulation",
+      "difficulty": "Medium",
+      "question": "Which layer of blood vessels is comparatively thin in veins compared to arteries?",
+      "options": [
+        "Tunica intima",
+        "Tunica media",
+        "Tunica externa",
+        "Endothelium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tunica media (smooth muscle and elastic fibres) is comparatively thin in veins.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 201",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-12",
+      "topic": "15.4 Double Circulation",
+      "difficulty": "Easy",
+      "question": "The hepatic portal vein carries blood from:",
+      "options": [
+        "Liver to kidney",
+        "Intestine to liver",
+        "Heart to liver",
+        "Stomach to spleen"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hepatic portal vein carries blood from intestine to liver before delivering it to systemic circulation.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 202",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-13",
+      "topic": "15.5 Regulation",
+      "difficulty": "Medium",
+      "question": "Parasympathetic neural signals from the medulla oblongata:",
+      "options": [
+        "Increase heart rate and cardiac output",
+        "Decrease heart rate and speed of conduction of action potential",
+        "Increase ventricular contraction strength",
+        "Have no effect on cardiac activity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parasympathetic signals decrease heart rate, speed of conduction of action potential, and cardiac output.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 202",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-14",
+      "topic": "15.6 Disorders",
+      "difficulty": "Easy",
+      "question": "Repeated blood pressure checks of which value or higher indicate hypertension?",
+      "options": [
+        "120/80 mm Hg",
+        "130/85 mm Hg",
+        "140/90 mm Hg",
+        "110/70 mm Hg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal BP is 120/80 mm Hg; repeated checks of 140/90 mm Hg or higher indicate hypertension.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 202–203",
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-q-15",
+      "topic": "15.6 Disorders",
+      "difficulty": "Medium",
+      "question": "Atherosclerosis (CAD) is caused by deposits of all of the following in coronary arteries EXCEPT:",
+      "options": [
+        "Calcium",
+        "Fat and cholesterol",
+        "Fibrous tissues",
+        "Bilirubin"
+      ],
+      "correctIndex": 3,
+      "explanation": "CAD is caused by deposits of calcium, fat, cholesterol, and fibrous tissues narrowing the arterial lumen.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 203",
+      "format": "Standard MCQ"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "ch15-p-1",
+      "topic": "15.1.2 Formed Elements",
+      "difficulty": "Easy",
+      "question": "What is the average lifespan of human RBCs and where are they destroyed?",
+      "options": [
+        "60 days, liver",
+        "120 days, spleen",
+        "180 days, bone marrow",
+        "30 days, lymph nodes"
+      ],
+      "correctIndex": 1,
+      "explanation": "RBCs live ~120 days and are destroyed in the spleen (graveyard of RBCs).",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-p-2",
+      "topic": "15.3.1 Human Heart",
+      "difficulty": "Easy",
+      "question": "Which valve guards the opening between the left atrium and left ventricle?",
+      "options": [
+        "Tricuspid valve",
+        "Bicuspid (mitral) valve",
+        "Semilunar valve",
+        "Eustachian valve"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bicuspid or mitral valve guards the left AV opening; tricuspid guards the right AV opening.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 198",
+      "level": 1,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-p-3",
+      "topic": "15.3.2 Cardiac Cycle",
+      "difficulty": "Medium",
+      "question": "An athlete has a resting heart rate of 50 beats/min and a cardiac output of 5 L/min. What is their stroke volume?",
+      "options": [
+        "70 mL",
+        "85 mL",
+        "100 mL",
+        "120 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stroke volume = Cardiac Output / Heart Rate = 5000 mL / 50 = 100 mL.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 200",
+      "level": 2,
+      "format": "Standard MCQ"
+    },
+    {
+      "id": "ch15-p-4",
+      "topic": "15.1.4 Coagulation",
+      "difficulty": "Medium",
+      "question": "Assertion (A): Calcium ions are essential for blood coagulation.\nReason (R): Clotting factors circulate in plasma in an active form.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "Both A and R are true but R does not explain A",
+        "A is true but R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Calcium ions are essential for clotting, but clotting factors are present in plasma in an INACTIVE form.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 194, 196",
+      "level": 2,
+      "format": "Assertion-Reason"
+    },
+    {
+      "id": "ch15-p-5",
+      "topic": "15.3.2 Cardiac Cycle",
+      "difficulty": "Hard",
+      "question": "Statement I: During ventricular systole, tricuspid and bicuspid valves close and semilunar valves open.\nStatement II: During joint diastole, semilunar valves are open while AV valves are closed.",
+      "options": [
+        "Both statements are correct",
+        "Both statements are incorrect",
+        "Statement I is correct only",
+        "Statement II is correct only"
+      ],
+      "correctIndex": 2,
+      "explanation": "During joint diastole, AV valves are open and semilunar valves are closed.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 199–200",
+      "level": 3,
+      "format": "Statement I & II"
+    },
+    {
+      "id": "ch15-p-6",
+      "topic": "15.6 Disorders",
+      "difficulty": "Hard",
+      "question": "Which condition is characterised by lung congestion due to ineffective pumping of blood by the heart?",
+      "options": [
+        "Cardiac arrest",
+        "Heart attack",
+        "Congestive heart failure",
+        "Angina pectoris"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heart failure is sometimes called congestive heart failure because congestion of lungs is one of its main symptoms.",
+      "ncertRef": "NCERT Class 11, Ch. 15, p. 203",
+      "level": 3,
+      "format": "Standard MCQ"
+    }
+  ]
+}

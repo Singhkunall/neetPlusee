@@ -1,0 +1,372 @@
+{
+  "id": "bio-human-reproduction",
+  "slug": "human-reproduction-and-reproductive-health",
+  "title": "Human Reproduction & Reproductive Health",
+  "unitNumber": 12,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "5-6 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": true,
+  "summary": "Male & female reproductive systems, spermatogenesis & oogenesis, menstrual cycle, fertilization, implantation, placenta, and ART.",
+  "notes": [
+    {
+      "id": "hr-1",
+      "title": "1. Gametogenesis & Menstrual Cycle Hormones",
+      "content": "- **Spermatogenesis:** Spermatogonia ($2n$) $\\to$ Primary spermatocyte ($2n$) $\\xrightarrow{\\text{Meiosis I}}$ Secondary spermatocyte ($n$) $\\xrightarrow{\\text{Meiosis II}}$ Spermatids ($n$) $\\xrightarrow{\\text{Spermiogenesis}}$ Spermatozoa ($n$).\n- **Oogenesis:** Initiated during **embryonic development**; primary oocytes arrest at **Diplotene of Prophase I** until puberty. Secondary oocyte arrests at **Metaphase II** until sperm entry.",
+      "ncertHighlights": [
+        {
+          "title": "LH Surge & Ovulation",
+          "text": "Rapid secretion of **LH (LH surge)** at its maximum level during the mid-cycle (around **day 14**) induces rupture of Graafian follicle and release of **secondary oocyte** (ovulation). **Corpus luteum** then secretes large amounts of **progesterone** to maintain endometrium.",
+          "pageRef": "NCERT Class 12, Ch. 2, p. 34"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "Pathway of Sperm Transport",
+        "mnemonic": "SEVEN UP",
+        "explanation": "Seminiferous tubules -> Epididymis -> Vas deferens -> Ejaculatory duct -> (Nothing) -> Urethra -> Penis"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-hr-pyq-1",
+      "year": 2024,
+      "topic": "Oogenesis",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "At which stage of cell division is the secondary oocyte arrested before fertilization?",
+      "options": [
+        "Prophase I",
+        "Metaphase I",
+        "Metaphase II",
+        "Anaphase II"
+      ],
+      "correctIndex": 2,
+      "explanation": "Secondary oocyte arrests at Metaphase II; entry of sperm completes Meiosis II.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 32"
+    },
+    {
+      "id": "bio-hr-pyq-2",
+      "year": 2023,
+      "topic": "Menstrual Cycle",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which hormone is secreted in large amounts by the **corpus luteum**?",
+      "options": [
+        "FSH",
+        "LH",
+        "Progesterone",
+        "hCG"
+      ],
+      "correctIndex": 2,
+      "explanation": "Corpus luteum secretes progesterone, essential for maintenance of the endometrium.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 35"
+    },
+    {
+      "id": "bio-hr-pyq-3",
+      "year": 2022,
+      "topic": "Placenta Hormones",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which set of hormones is produced **only** during pregnancy?",
+      "options": [
+        "Estrogen, Progesterone, Cortisol",
+        "hCG, hPL, Relaxin",
+        "LH, FSH, Oxytocin",
+        "Prolactin, Thyroxine, Estrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "hCG, hPL (human placental lactogen), and relaxin are produced in women only during pregnancy.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 37"
+    },
+    {
+      "id": "bio-hr-pyq-4",
+      "year": 2021,
+      "topic": "Contraception",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following is a hormone-releasing IUD?",
+      "options": [
+        "CuT",
+        "Cu7",
+        "Multiload 375",
+        "LNG-20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Progestasert and LNG-20 are hormone-releasing IUDs; CuT, Cu7, Multiload 375 are copper-releasing IUDs.",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 44"
+    },
+    {
+      "id": "bio-hr-pyq-5",
+      "year": 2020,
+      "topic": "ART",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In IVF, transfer of an embryo with **more than 8 blastomeres** into the uterus is called:",
+      "options": [
+        "ZIFT",
+        "GIFT",
+        "IUT",
+        "ICSI"
+      ],
+      "correctIndex": 2,
+      "explanation": "Up to 8 blastomeres -> ZIFT (fallopian tube); >8 blastomeres -> IUT (Intra Uterine Transfer).",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 48"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-hr-q1",
+      "topic": "Spermatogenesis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which cells in seminiferous tubules secrete testosterone (androgens)?",
+      "options": [
+        "Sertoli cells",
+        "Leydig (interstitial) cells",
+        "Spermatogonia",
+        "Primary spermatocytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leydig cells outside seminiferous tubules synthesize and secrete androgens; Sertoli cells provide nutrition.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 27"
+    },
+    {
+      "id": "bio-hr-q2",
+      "topic": "Sperm Structure",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The middle piece of human sperm contains numerous:",
+      "options": [
+        "Golgi bodies",
+        "Mitochondria",
+        "Centrioles",
+        "Lysosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle piece contains spirally arranged mitochondria producing energy for tail motility.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 32"
+    },
+    {
+      "id": "bio-hr-q3",
+      "topic": "Implantation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The human embryo implants into the uterine endometrium at which stage?",
+      "options": [
+        "Zygote",
+        "Morula",
+        "Blastocyst",
+        "Gastrula"
+      ],
+      "correctIndex": 2,
+      "explanation": "Blastocyst (with outer trophoblast and inner cell mass) embeds in the endometrium.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 37"
+    },
+    {
+      "id": "bio-hr-q4",
+      "topic": "Parturition",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The foetal ejection reflex triggers the release of which hormone from maternal pituitary?",
+      "options": [
+        "Prolactin",
+        "Oxytocin",
+        "Progesterone",
+        "Relaxin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oxytocin acts on uterine myometrium causing stronger contractions for parturition.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 38"
+    },
+    {
+      "id": "bio-hr-q5",
+      "topic": "Saheli",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The oral contraceptive pill 'Saheli' developed by CDRI Lucknow is:",
+      "options": [
+        "A daily steroidal pill",
+        "A once-a-week non-steroidal pill",
+        "An emergency contraceptive",
+        "A copper-releasing IUD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saheli (centchroman) is a non-steroidal, once-a-week pill with very few side effects.",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 45"
+    },
+    {
+      "id": "bio-hr-q6",
+      "topic": "Scrotum",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Scrotum maintains testicular temperature lower than normal body temperature by:",
+      "options": [
+        "$2–2.5^\\circ\\text{C}$",
+        "$5–6^\\circ\\text{C}$",
+        "$0.5^\\circ\\text{C}$",
+        "$10^\\circ\\text{C}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spermatogenesis requires $2–2.5^\\circ\\text{C}$ lower temperature than internal body temperature.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 27"
+    },
+    {
+      "id": "bio-hr-q7",
+      "topic": "Seminal Plasma",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Seminal plasma is rich in:",
+      "options": [
+        "Glucose, calcium, and amylase",
+        "Fructose, calcium, and certain enzymes",
+        "Sucrose and iron",
+        "Lactose and vitamin C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seminal plasma (secreted by seminal vesicles, prostate, bulbourethral glands) is rich in fructose, calcium, and enzymes.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 28"
+    },
+    {
+      "id": "bio-hr-q8",
+      "topic": "Colostrum",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Colostrum (first milk) provides passive immunity to the newborn because it is rich in:",
+      "options": [
+        "IgG",
+        "IgA",
+        "IgM",
+        "IgE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Colostrum contains abundant IgA antibodies.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 38"
+    },
+    {
+      "id": "bio-hr-q9",
+      "topic": "Amniocentesis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Amniocentesis is legally used to detect:",
+      "options": [
+        "Sex of the foetus",
+        "Chromosomal abnormalities (like Down's syndrome)",
+        "Blood group of mother",
+        "Gestation age"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amniocentesis tests foetal chromosomes from amniotic fluid for genetic disorders (banned for sex determination).",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 42"
+    },
+    {
+      "id": "bio-hr-q10",
+      "topic": "GIFT",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Transfer of an ovum collected from a donor into the fallopian tube of another female is called:",
+      "options": [
+        "ZIFT",
+        "GIFT",
+        "ICSI",
+        "AI"
+      ],
+      "correctIndex": 1,
+      "explanation": "GIFT = Gamete Intra Fallopian Transfer.",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 48"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-hr-p1",
+      "level": 1,
+      "topic": "Acrosome",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The cap-like acrosome of sperm is derived from:",
+      "options": [
+        "Mitochondria",
+        "Golgi apparatus",
+        "Endoplasmic reticulum",
+        "Centriole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acrosome is formed from Golgi apparatus and contains hydrolytic enzymes (hyaluronidase, acrosin).",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 32"
+    },
+    {
+      "id": "bio-hr-p2",
+      "level": 1,
+      "topic": "Capacitation",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Fertilization in humans normally takes place in the:",
+      "options": [
+        "Uterus",
+        "Ampullary region of fallopian tube",
+        "Infundibulum",
+        "Cervix"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fertilization occurs at the ampullary region of the oviduct.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 35"
+    },
+    {
+      "id": "bio-hr-p3",
+      "level": 2,
+      "topic": "Spermatogenesis Count",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How many spermatozoa are formed from 25 primary spermatocytes and 25 secondary spermatocytes respectively?",
+      "options": [
+        "100 and 50",
+        "50 and 25",
+        "100 and 100",
+        "25 and 25"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 primary spermatocyte $\\to$ 4 sperms ($25 \\times 4 = 100$). 1 secondary spermatocyte $\\to$ 2 sperms ($25 \\times 2 = 50$).",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 31"
+    },
+    {
+      "id": "bio-hr-p4",
+      "level": 2,
+      "topic": "Lactational Amenorrhea",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Lactational amenorrhea is effective as a natural contraceptive method up to a maximum period of:",
+      "options": [
+        "2 months",
+        "6 months",
+        "12 months",
+        "24 months"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective up to 6 months following parturition during intense lactation.",
+      "ncertRef": "NCERT Class 12, Ch. 3, p. 44"
+    },
+    {
+      "id": "bio-hr-p5",
+      "level": 3,
+      "topic": "Hormonal Regulation",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which hormone acts on **Sertoli cells** to stimulate secretion of factors that help in spermiogenesis?",
+      "options": [
+        "LH",
+        "FSH",
+        "GnRH",
+        "Inhibin"
+      ],
+      "correctIndex": 1,
+      "explanation": "LH acts on Leydig cells; FSH acts on Sertoli cells to stimulate spermiogenesis.",
+      "ncertRef": "NCERT Class 12, Ch. 2, p. 31"
+    }
+  ]
+}

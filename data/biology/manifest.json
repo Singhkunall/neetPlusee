@@ -1,0 +1,569 @@
+{
+  "subject": "biology",
+  "title": "Biology",
+  "weightage": "50% Exam Weightage",
+  "totalQuestions": 90,
+  "totalMarks": 360,
+  "parts": [
+    {
+      "id": "botany",
+      "title": "Botany",
+      "description": "Plant Diversity, Morphology, Cell Biology, Plant Physiology, Genetics & Ecology",
+      "unitsCount": 15
+    },
+    {
+      "id": "zoology",
+      "title": "Zoology",
+      "description": "Animal Kingdom, Structural Organisation, Human Physiology, Reproduction, Evolution & Biotech",
+      "unitsCount": 11
+    }
+  ],
+  "chapters": [
+    {
+      "id": "bio-living-world",
+      "slug": "the-living-world",
+      "title": "The Living World",
+      "unitNumber": 1,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 3,
+      "hasFullContent": true,
+      "summary": "Biodiversity (1.7–1.8 million species), Binomial Nomenclature (ICBN/ICZN), Taxonomy vs Systematics, and the 7-rank Taxonomic Hierarchy (Species to Kingdom).",
+      "file": "ch01-the-living-world.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 1
+      }
+    },
+    {
+      "id": "bio-biological-classification",
+      "slug": "biological-classification",
+      "title": "Biological Classification",
+      "unitNumber": 2,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Five Kingdom Classification (Whittaker, 1969), Monera (Archaebacteria, Eubacteria, Mycoplasma), Protista, Fungi (4 classes), Plantae, Animalia, and Viruses, Viroids, Prions & Lichens.",
+      "file": "ch02-biological-classification.json",
+      "counts": {
+        "notes": 5,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 6
+      }
+    },
+    {
+      "id": "bio-plant-kingdom",
+      "slug": "plant-kingdom",
+      "title": "Plant Kingdom",
+      "unitNumber": 3,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Classification systems (Artificial, Natural, Phylogenetic), Algae (Chlorophyceae, Phaeophyceae, Rhodophyceae), Bryophytes, Pteridophytes, Gymnosperms & Angiosperms.",
+      "file": "ch03-plant-kingdom.json",
+      "counts": {
+        "notes": 5,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 5
+      }
+    },
+    {
+      "id": "bio-morphology-of-flowering-plants",
+      "slug": "morphology-of-flowering-plants",
+      "title": "Morphology of Flowering Plants",
+      "unitNumber": 5,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Root, stem, leaf (venation, compound leaves, phyllotaxy), inflorescence (racemose vs cymose), flower (symmetry, ovary position, aestivation, placentation), fruit, seed, floral formula, and Family Solanaceae.",
+      "file": "ch04-morphology-of-flowering-plants.json",
+      "counts": {
+        "notes": 7,
+        "pyqs": 6,
+        "quizPool": 16,
+        "practicePool": 6,
+        "figures": 17
+      }
+    },
+    {
+      "id": "bio-anatomy-of-flowering-plants",
+      "slug": "anatomy-of-flowering-plants",
+      "title": "Anatomy of Flowering Plants",
+      "unitNumber": 6,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Epidermal, ground, and vascular tissue systems (stomatal apparatus, radial/conjoint open/closed bundles), and comparative anatomy of Dicot vs Monocot roots, stems, and leaves.",
+      "file": "ch06-anatomy-of-flowering-plants.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 16,
+        "practicePool": 6,
+        "figures": 5
+      }
+    },
+    {
+      "id": "bio-cell-unit-of-life",
+      "slug": "cell-the-unit-of-life",
+      "title": "Cell: The Unit of Life",
+      "unitNumber": 8,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Cell theory, prokaryotic vs eukaryotic cells, plasma membrane (fluid mosaic model), endomembrane system (ER, Golgi, lysosomes, vacuoles), mitochondria, plastids, ribosomes, cytoskeleton, cilia/flagella, centrosome, nucleus & chromosomes.",
+      "file": "ch08-cell-the-unit-of-life.json",
+      "counts": {
+        "notes": 5,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 13
+      }
+    },
+    {
+      "id": "bio-biomolecules",
+      "slug": "biomolecules",
+      "title": "Biomolecules",
+      "unitNumber": 9,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Acid-soluble vs acid-insoluble pools, primary & secondary metabolites, amino acids, lipids, proteins (4 structural levels), polysaccharides, nucleic acids, and enzymes (mechanism, Km, inhibition & 6 classes).",
+      "file": "ch09-biomolecules.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 5
+      }
+    },
+    {
+      "id": "bio-cell-cycle",
+      "slug": "cell-cycle-and-cell-division",
+      "title": "Cell Cycle and Cell Division",
+      "unitNumber": 10,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Cell cycle phases (G1, S, G2, G0, M-phase), Mitosis (Prophase, Metaphase, Anaphase, Telophase, Cytokinesis), and Meiosis I & II (5 substages of Prophase I, crossing over, chiasmata).",
+      "file": "ch10-cell-cycle-and-cell-division.json",
+      "counts": {
+        "notes": 3,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 5
+      }
+    },
+    {
+      "id": "bio-photosynthesis",
+      "slug": "photosynthesis-in-higher-plants",
+      "title": "Photosynthesis in Higher Plants",
+      "unitNumber": 11,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Early experiments, photosynthetic pigments, light reaction (LHC, Z-scheme, cyclic vs non-cyclic photophosphorylation, chemiosmosis), Calvin cycle (C3), Hatch & Slack pathway (C4, Kranz anatomy), photorespiration, and Blackman's law of limiting factors.",
+      "file": "ch11-photosynthesis-in-higher-plants.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 10
+      }
+    },
+    {
+      "id": "bio-respiration",
+      "slug": "respiration-in-plants",
+      "title": "Respiration in Plants",
+      "unitNumber": 12,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Cellular respiration, Glycolysis (EMP pathway), Fermentation (alcoholic & lactic acid), Pyruvate dehydrogenase, Krebs/TCA cycle, ETS (Complexes I–V), Respiratory Balance Sheet (38 ATP), Amphibolic pathway, and Respiratory Quotient (RQ).",
+      "file": "ch12-respiration-in-plants.json",
+      "counts": {
+        "notes": 3,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 6
+      }
+    },
+    {
+      "id": "bio-plant-growth",
+      "slug": "plant-growth-and-development",
+      "title": "Plant Growth and Development",
+      "unitNumber": 13,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Indeterminate growth, arithmetic vs geometric growth rates (sigmoid curve), differentiation/dedifferentiation/redifferentiation, plasticity (heterophylly), and the 5 Plant Growth Regulators (Auxin, Gibberellins, Cytokinins, Ethylene, ABA).",
+      "file": "ch13-plant-growth-and-development.json",
+      "counts": {
+        "notes": 2,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 9
+      }
+    },
+    {
+      "id": "bio-sexual-repro-plants",
+      "slug": "sexual-reproduction-in-flowering-plants",
+      "title": "Sexual Reproduction in Flowering Plants",
+      "unitNumber": 5,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Microsporogenesis, megasporogenesis, 7-celled 8-nucleate embryo sac, pollination, double fertilization, endosperm, and apomixis.",
+      "file": "ch07-sexual-reproduction-in-flowering-plants.json",
+      "counts": {
+        "notes": 1,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-genetics",
+      "slug": "genetics",
+      "title": "Genetics (Mendelian & Molecular)",
+      "unitNumber": 6,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "8-10 Qs / yr",
+      "estimatedHours": 12,
+      "hasFullContent": false,
+      "summary": "Mendel's laws, linkage & recombination, pedigree analysis, DNA structure, replication, transcription, genetic code, lac operon & HGP.",
+      "file": "ch08-genetics.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-microbes",
+      "slug": "microbes-in-human-welfare",
+      "title": "Microbes in Human Welfare",
+      "unitNumber": 7,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Industrial fermentation, antibiotics, bioactive molecules (cyclosporin A, statins), sewage treatment (BOD), biogas, and biofertilizers.",
+      "file": "ch09-microbes-in-human-welfare.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-ecology",
+      "slug": "ecology",
+      "title": "Ecology & Environment",
+      "unitNumber": 8,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "botany",
+      "weightageHint": "6-7 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Organisms & populations (growth curves, interactions), ecosystem (productivity, energy flow, pyramids), and biodiversity conservation.",
+      "file": "ch10-ecology.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-animal-kingdom",
+      "slug": "animal-kingdom",
+      "title": "Animal Kingdom",
+      "unitNumber": 4,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": true,
+      "summary": "Basis of classification (levels, symmetry, germ layers, coelom, segmentation, notochord), all 11 phyla from Porifera to Chordata, and Vertebrata classes (Cyclostomata to Mammalia).",
+      "file": "ch11-animal-kingdom.json",
+      "counts": {
+        "notes": 7,
+        "pyqs": 6,
+        "quizPool": 16,
+        "practicePool": 6,
+        "figures": 24
+      }
+    },
+    {
+      "id": "bio-structural-organisation",
+      "slug": "structural-organisation-in-animals",
+      "title": "Structural Organisation in Animals (Frog)",
+      "unitNumber": 7,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": true,
+      "summary": "Morphology and complete anatomy of Frog (Rana tigrina): digestive, respiratory (cutaneous, buccal, pulmonary), vascular (3-chambered heart, hepatic & renal portal systems), excretory, neural, and reproductive systems.",
+      "file": "ch12-structural-organisation-in-animals.json",
+      "counts": {
+        "notes": 3,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 4
+      }
+    },
+    {
+      "id": "ch14-breathing-and-exchange-of-gases",
+      "slug": "breathing-and-exchange-of-gases",
+      "title": "Breathing and Exchange of Gases",
+      "unitNumber": 14,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "High Yield • 2–3 Qs/year",
+      "estimatedHours": 4,
+      "hasFullContent": true,
+      "summary": "Mechanism of breathing, respiratory volumes & capacities, partial pressure gradients, O2/CO2 transport, neural regulation, and respiratory disorders.",
+      "file": "ch14-breathing-and-exchange-of-gases.json",
+      "counts": {
+        "notes": 5,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 5
+      }
+    },
+    {
+      "id": "ch15-body-fluids-and-circulation",
+      "slug": "body-fluids-and-circulation",
+      "title": "Body Fluids and Circulation",
+      "unitNumber": 15,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "High Yield • 2–3 Qs/year",
+      "estimatedHours": 4,
+      "hasFullContent": true,
+      "summary": "Blood plasma & formed elements, ABO/Rh blood grouping, coagulation cascade, lymph, cardiac cycle, ECG, double circulation, and cardiac disorders.",
+      "file": "ch15-body-fluids-and-circulation.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 4
+      }
+    },
+    {
+      "id": "ch16-excretory-products-and-their-elimination",
+      "slug": "excretory-products-and-their-elimination",
+      "title": "Excretory Products and their Elimination",
+      "unitNumber": 16,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "High Yield • 2–3 Qs/year",
+      "estimatedHours": 4,
+      "hasFullContent": true,
+      "summary": "Modes of nitrogenous excretion, human excretory system & nephron structure, urine formation, counter current mechanism, RAAS/ADH/ANF regulation, and disorders.",
+      "file": "ch16-excretory-products-and-their-elimination.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 6
+      }
+    },
+    {
+      "id": "ch17-locomotion-and-movement",
+      "slug": "locomotion-and-movement",
+      "title": "Locomotion and Movement",
+      "unitNumber": 17,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "High Yield • 2–3 Qs/year",
+      "estimatedHours": 4,
+      "hasFullContent": true,
+      "summary": "Types of movement, skeletal/visceral/cardiac muscles, sarcomere & contractile proteins, sliding filament theory, red vs white fibres, 206 bones, joints, and disorders.",
+      "file": "ch17-locomotion-and-movement.json",
+      "counts": {
+        "notes": 4,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 10
+      }
+    },
+    {
+      "id": "ch18-neural-control-and-coordination",
+      "slug": "neural-control-and-coordination",
+      "title": "Neural Control and Coordination",
+      "unitNumber": 18,
+      "classLevel": "11",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "High Yield • 2–3 Qs/year",
+      "estimatedHours": 4,
+      "hasFullContent": true,
+      "summary": "Human neural system (CNS/PNS), neuron types, resting & action potential, electrical vs chemical synapses, meninges, and forebrain, midbrain & hindbrain functions.",
+      "file": "ch18-neural-control-and-coordination.json",
+      "counts": {
+        "notes": 3,
+        "pyqs": 6,
+        "quizPool": 15,
+        "practicePool": 6,
+        "figures": 4
+      }
+    },
+    {
+      "id": "bio-human-reproduction",
+      "slug": "human-reproduction-and-reproductive-health",
+      "title": "Human Reproduction & Reproductive Health",
+      "unitNumber": 12,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "5-6 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Male & female reproductive systems, spermatogenesis & oogenesis, menstrual cycle, fertilization, implantation, placenta, and ART.",
+      "file": "ch14-human-reproduction-and-reproductive-health.json",
+      "counts": {
+        "notes": 1,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-evolution",
+      "slug": "evolution",
+      "title": "Evolution",
+      "unitNumber": 13,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Origin of life, Miller-Urey experiment, homologous vs analogous organs, adaptive radiation, Hardy-Weinberg equilibrium, and human evolution.",
+      "file": "ch15-evolution.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-human-health-disease",
+      "slug": "human-health-and-disease",
+      "title": "Human Health & Disease",
+      "unitNumber": 14,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Common infectious diseases (Plasmodium, Typhoid, Pneumonia), innate & acquired immunity, antibodies, HIV/AIDS, cancer, and drugs.",
+      "file": "ch16-human-health-and-disease.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "bio-biotechnology",
+      "slug": "biotechnology",
+      "title": "Biotechnology (Principles & Applications)",
+      "unitNumber": 15,
+      "classLevel": "12",
+      "subject": "biology",
+      "subPart": "zoology",
+      "weightageHint": "5-6 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Restriction enzymes, pBR322 vector, PCR, gel electrophoresis, Bt cotton, RNAi, gene therapy (ADA deficiency), and transgenic animals.",
+      "file": "ch17-biotechnology.json",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    }
+  ]
+}

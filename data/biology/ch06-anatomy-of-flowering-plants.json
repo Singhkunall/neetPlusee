@@ -1,0 +1,641 @@
+{
+  "id": "bio-anatomy-of-flowering-plants",
+  "slug": "anatomy-of-flowering-plants",
+  "title": "Anatomy of Flowering Plants",
+  "unitNumber": 6,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "2-3 Qs / yr",
+  "estimatedHours": 6,
+  "hasFullContent": true,
+  "summary": "Epidermal, ground, and vascular tissue systems (stomatal apparatus, radial/conjoint open/closed bundles), and comparative anatomy of Dicot vs Monocot roots, stems, and leaves.",
+  "notes": [
+    {
+      "id": "anat-1",
+      "title": "1. The Tissue System: Epidermal, Ground & Vascular (6.1 — Fig 6.1–6.2)",
+      "content": "Study of internal structure of plants is **anatomy**. Based on structure and location, there are three tissue systems:\n\n**1. Epidermal Tissue System (6.1.1):**\n- **Epidermis:** Outermost layer of primary plant body; elongated, compactly arranged parenchymatous cells with small cytoplasm lining cell wall and a large vacuole; usually single-layered.\n- **Cuticle:** Waxy thick layer outside epidermis preventing water loss (**cuticle is absent in roots**).\n- **Stomata (Fig 6.1):** Regulate transpiration and gaseous exchange. **Guard cells** are **bean-shaped** in dicots and **dumb-bell shaped** in grasses; outer walls (away from pore) are **thin**, inner walls (towards pore) are **highly thickened**; possess **chloroplasts**. Surrounding specialised epidermal cells = **subsidiary cells**. **Stomatal aperture + guard cells + subsidiary cells = stomatal apparatus**.\n- **Epidermal appendages:** **Root hairs** (**unicellular** elongations of epidermal cells; absorb water & minerals); **Trichomes** on stem (usually **multicellular**, branched/unbranched, soft/stiff, may be secretory; prevent water loss).\n\n**2. Ground (Fundamental) Tissue System (6.1.2):**\n- All tissues except epidermis and vascular bundles; consists of simple tissues (parenchyma, collenchyma, sclerenchyma). Parenchyma in cortex, pericycle, pith, medullary rays. In leaves, ground tissue = thin-walled chloroplast-containing **mesophyll**.\n\n**3. Vascular Tissue System (6.1.3 — Fig 6.2):**\n- Consists of **xylem** and **phloem** forming vascular bundles:\n  - **Open:** Cambium present between phloem & xylem (dicot stems; forms secondary tissues).\n  - **Closed:** No cambium (monocots; no secondary tissues).\n  - **Radial:** Xylem & phloem on alternate radii (**roots**).\n  - **Conjoint:** Xylem & phloem on same radius (**stems & leaves**; phloem usually on outer side of xylem).",
+      "tables": [
+        {
+          "title": "Comparison of Tissue Systems & Vascular Bundles (Fig 6.1–6.2)",
+          "markdownTable": "| Feature | Dicots / Roots | Monocots / Grasses / Stems |\n| :--- | :--- | :--- |\n| **Guard cells shape** | Bean-shaped | Dumb-bell shaped (grasses) |\n| **Root hairs vs Trichomes** | Root hairs = **unicellular** | Stem trichomes = usually **multicellular** |\n| **Cuticle** | Present on stem/leaf; **absent in roots** | Present on stem/leaf |\n| **Vascular bundle (Root vs Stem)** | **Radial** in roots | **Conjoint** in stems & leaves |\n| **Cambium** | **Open** in dicot stems | **Closed** in monocots |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Guard Cell Wall & Grasses Trap",
+          "text": "1. Guard cell **outer walls** are **thin** and **inner walls** (towards stomatal pore) are **highly thickened**.\n2. Guard cells in **grasses** are **dumb-bell shaped**.\n3. Cuticle is **absent in roots**.",
+          "pageRef": "NCERT Class 11, Ch. 6, p. 72"
+        }
+      ]
+    },
+    {
+      "id": "anat-2",
+      "title": "2. Dicotyledonous vs Monocotyledonous Root (6.2.1–6.2.2 — Fig 6.3)",
+      "content": "- **Dicot Root (e.g., Sunflower) (Fig 6.3a):**\n  - Outermost layer = **epiblema** (with unicellular root hairs).\n  - **Cortex:** Several layers of thin-walled parenchyma with intercellular spaces.\n  - **Endodermis:** Innermost cortical layer; single layer of barrel-shaped cells without intercellular spaces; tangential & radial walls have water-impermeable waxy **suberin** as **casparian strips**.\n  - **Pericycle:** Few layers of thick-walled parenchyma; **initiation of lateral roots and vascular cambium during secondary growth**.\n  - **Pith:** Small or inconspicuous.\n  - **Conjunctive tissue:** Parenchyma between xylem and phloem.\n  - **Vascular bundles:** Usually **2 to 4** xylem and phloem patches; cambium ring develops later.\n  - **Stele:** All tissues on the inner side of endodermis (**pericycle + vascular bundles + pith**).\n\n- **Monocot Root (Fig 6.3b):**\n  - Similar layers (epidermis, cortex, endodermis, pericycle, vascular bundles, pith).\n  - **Polyarch xylem:** Usually **more than six (>6)** xylem bundles.\n  - **Pith:** **Large and well developed**.\n  - **Secondary growth:** **Absent** (monocot roots do not undergo secondary growth).",
+      "tables": [
+        {
+          "title": "T.S. of Dicot Root vs Monocot Root (Fig 6.3)",
+          "markdownTable": "| Feature | Dicot Root | Monocot Root |\n| :--- | :--- | :--- |\n| **Xylem bundles** | 2 to 4 patches | **Polyarch** (usually > 6) |\n| **Pith** | Small or inconspicuous | **Large and well developed** |\n| **Secondary growth** | Present (cambium from pericycle & conjunctive tissue) | **Absent** |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Stele & Pericycle Functions",
+          "text": "- **Stele** = Pericycle + Vascular bundles + Pith (all tissues inner to endodermis).\n- **Pericycle** of dicot root initiates **lateral roots** and **vascular cambium** during secondary growth.",
+          "pageRef": "NCERT Class 11, Ch. 6, p. 74"
+        }
+      ]
+    },
+    {
+      "id": "anat-3",
+      "title": "3. Dicotyledonous vs Monocotyledonous Stem (6.2.3–6.2.4 — Fig 6.4)",
+      "content": "- **Dicot Stem (Fig 6.4a):**\n  - **Epidermis:** Thin cuticle, may bear trichomes and a few stomata.\n  - **Cortex (3 sub-zones):**\n    1. **Hypodermis:** Few layers of **collenchymatous** cells below epidermis (mechanical strength to young stem).\n    2. **Cortical layers:** Rounded thin-walled parenchyma with conspicuous intercellular spaces.\n    3. **Endodermis:** Innermost layer rich in starch grains (**starch sheath**).\n  - **Pericycle:** Inner side of endodermis & above phloem as **semi-lunar patches of sclerenchyma**.\n  - **Medullary rays:** Radially placed parenchymatous cells between vascular bundles.\n  - **Vascular bundles:** Arranged in a **ring** (characteristic of dicot stem); **conjoint, open, endarch protoxylem**.\n  - **Pith:** Large number of rounded parenchyma with large intercellular spaces in centre.\n\n- **Monocot Stem (Fig 6.4b):**\n  - **Hypodermis:** **Sclerenchymatous**.\n  - **Vascular bundles:** Large number, **scattered**, each surrounded by a **sclerenchymatous bundle sheath**; **conjoint and closed**. Peripheral bundles are generally **smaller** than centrally located ones.\n  - **Ground tissue:** Large, conspicuous parenchymatous ground tissue (not differentiated into cortex/pericycle/pith).\n  - **Special monocot features:** **Phloem parenchyma is absent**, and **water-containing cavities** are present within the vascular bundles.",
+      "tables": [
+        {
+          "title": "T.S. of Dicot Stem vs Monocot Stem (Fig 6.4)",
+          "markdownTable": "| Feature | Dicot Stem | Monocot Stem |\n| :--- | :--- | :--- |\n| **Hypodermis** | **Collenchymatous** | **Sclerenchymatous** |\n| **Endodermis** | **Starch sheath** | Absent |\n| **Pericycle** | Semi-lunar patches of sclerenchyma | Absent |\n| **Vascular bundles** | Arranged in a **ring**; **conjoint, open**, endarch | **Scattered**; **conjoint, closed**; peripheral smaller than central |\n| **Bundle sheath** | Absent | **Sclerenchymatous** bundle sheath around each bundle |\n| **Phloem parenchyma** | Present | **Absent** |\n| **Water-containing cavities** | Absent | **Present** within vascular bundles |\n| **Pith & Medullary rays** | Well-defined | Undifferentiated parenchymatous ground tissue |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Monocot Stem NEET Traps",
+          "text": "1. **Phloem parenchyma is ABSENT** in monocot stems.\n2. **Water-containing cavities** are present inside monocot stem vascular bundles.\n3. Peripheral vascular bundles are **smaller** than central ones.",
+          "pageRef": "NCERT Class 11, Ch. 6, p. 76"
+        }
+      ]
+    },
+    {
+      "id": "anat-4",
+      "title": "4. Dorsiventral (Dicot) vs Isobilateral (Monocot) Leaf (6.2.5–6.2.6 — Fig 6.5)",
+      "content": "- **Dorsiventral (Dicot) Leaf (Fig 6.5a):**\n  - **Epidermis:** Upper (**adaxial**) & lower (**abaxial**) with conspicuous cuticle. **Abaxial epidermis generally bears MORE stomata** than adaxial (adaxial may even lack stomata).\n  - **Mesophyll:** Parenchyma with chloroplasts; differentiated into two types:\n    1. **Palisade parenchyma:** Adaxially placed, elongated cells arranged vertically and parallel to each other.\n    2. **Spongy parenchyma:** Oval/round, loosely arranged below palisade up to lower epidermis, with large air spaces/cavities.\n  - **Vascular system:** Bundles in veins and midrib; **size of vascular bundles depends on size of veins** (reticulate venation -> varying vein thickness). Surrounded by thick-walled **bundle sheath cells**.\n\n- **Isobilateral (Monocot) Leaf (Fig 6.5b):**\n  - Stomata present on **both** surfaces of epidermis.\n  - **Mesophyll is NOT differentiated** into palisade and spongy parenchyma.\n  - **Bulliform cells (in grasses):** Certain **adaxial** epidermal cells along veins modify into **large, empty, colourless cells**. When **turgid** (water absorbed) → leaf surface exposed; when **flaccid** (water stress) → leaves **curl inwards** to minimise water loss.\n  - Parallel venation is reflected in **near similar sizes of vascular bundles** (except in main veins).",
+      "tables": [
+        {
+          "title": "Dorsiventral (Dicot) Leaf vs Isobilateral (Monocot) Leaf (Fig 6.5)",
+          "markdownTable": "| Feature | Dorsiventral (Dicot) Leaf | Isobilateral (Monocot) Leaf |\n| :--- | :--- | :--- |\n| **Stomata distribution** | More on **abaxial** (lower) surface | Equal on **both** surfaces |\n| **Mesophyll** | Differentiated into **palisade** & **spongy** parenchyma | **Undifferentiated** |\n| **Vascular bundle sizes** | Vary with vein thickness (reticulate) | **Near similar size** (parallel venation) |\n| **Bulliform cells** | Absent | Present on **adaxial** epidermis in **grasses** |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Bulliform Cells Mechanism",
+          "text": "In grasses, **bulliform cells** are large, empty, colourless **adaxial** epidermal cells: **turgid** = leaf exposed; **flaccid** (water stress) = leaves **curl inwards** to minimise water loss.",
+          "pageRef": "NCERT Class 11, Ch. 6, p. 77"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Stele Components",
+        "mnemonic": "P-V-P",
+        "breakdown": "Pericycle + Vascular bundles + Pith (all tissues inner to endodermis)"
+      },
+      {
+        "topic": "Hypodermis (Dicot vs Monocot Stem)",
+        "mnemonic": "Di-Col | Mono-Sclero",
+        "breakdown": "Dicot stem = Collenchymatous hypodermis; Monocot stem = Sclerenchymatous hypodermis"
+      },
+      {
+        "topic": "Vascular Bundle Symmetry",
+        "mnemonic": "Radial = Roots | Conjoint = Stems & Leaves",
+        "breakdown": "Alternate radii in roots; same radius in stems & leaves"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Cuticle** is present on aerial epidermis but **absent in roots**.",
+      "**Guard cells:** Bean-shaped in dicots, **dumb-bell shaped** in grasses; outer wall thin, inner wall thick.",
+      "**Stomatal apparatus** = stomatal aperture + guard cells + subsidiary cells.",
+      "**Root hairs** are **unicellular**; stem **trichomes** are usually **multicellular**.",
+      "**Radial** vascular bundles occur in **roots**; **conjoint** occur in **stems & leaves** (open in dicot stem, closed in monocot).",
+      "**Casparian strips** in root endodermis contain water-impermeable waxy **suberin**.",
+      "**Dicot root:** 2–4 xylem patches, small pith; **Monocot root:** **polyarch (>6)** xylem bundles, large pith, no secondary growth.",
+      "**Dicot stem:** Collenchymatous hypodermis, **starch sheath** (endodermis), semi-lunar sclerenchyma pericycle, **ring** of open bundles.",
+      "**Monocot stem:** Sclerenchymatous hypodermis, **scattered** closed bundles with sclerenchymatous sheath, **no phloem parenchyma**, **water-containing cavities**.",
+      "**Dicot leaf:** Palisade (adaxial) + spongy (abaxial) mesophyll, more stomata on abaxial surface.",
+      "**Monocot leaf:** Undifferentiated mesophyll, stomata on both surfaces, **bulliform cells** in grasses curl leaves inwards under water stress."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 6.1",
+        "title": "Stomatal apparatus: (a) bean-shaped guard cells (b) dumb-bell shaped guard cells",
+        "labels": [
+          "Epidermal cells",
+          "Subsidiary cells",
+          "Chloroplast",
+          "Guard cells",
+          "Stomatal pore"
+        ],
+        "explanation": "Contrasts dicot bean-shaped guard cells with grass dumb-bell shaped guard cells; note chloroplasts inside guard cells.",
+        "imagePath": "/figures/fig-6-1.png"
+      },
+      {
+        "figNumber": "Figure 6.2",
+        "title": "Various types of vascular bundles: (a) radial (b) conjoint closed (c) conjoint open",
+        "labels": [
+          "(a) Radial (Xylem & Phloem on alternate radii)",
+          "(b) Conjoint closed (no cambium)",
+          "(c) Conjoint open (cambium between phloem & xylem)"
+        ],
+        "explanation": "Radial = roots; Conjoint closed = monocot stems/leaves; Conjoint open = dicot stems.",
+        "imagePath": "/figures/fig-6-2.png"
+      },
+      {
+        "figNumber": "Figure 6.3",
+        "title": "T.S. : (a) Dicot root (Primary) (b) Monocot root",
+        "labels": [
+          "Root hair, Epidermis, Cortex, Endodermis, Pericycle",
+          "Protoxylem, Metaxylem, Phloem, Pith"
+        ],
+        "explanation": "Note exarch protoxylem (towards periphery) in both roots, 2–4 xylem patches + small pith in dicot root vs >6 (polyarch) + large pith in monocot root.",
+        "imagePath": "/figures/fig-6-3.png"
+      },
+      {
+        "figNumber": "Figure 6.4",
+        "title": "T.S. of stem: (a) Dicot (b) Monocot",
+        "labels": [
+          "(a) Dicot: Ring of open bundles, collenchymatous hypodermis, pith",
+          "(b) Monocot: Scattered closed bundles, sclerenchymatous hypodermis"
+        ],
+        "explanation": "Key visual difference: ring arrangement vs scattered vascular bundles.",
+        "imagePath": "/figures/fig-6-4.png"
+      },
+      {
+        "figNumber": "Figure 6.5",
+        "title": "T.S. of leaf: (a) Dicot (b) Monocot",
+        "labels": [
+          "(a) Dicot: Palisade & spongy mesophyll, bundle sheath",
+          "(b) Monocot: Undifferentiated mesophyll, bulliform cells"
+        ],
+        "explanation": "In both leaves, xylem is towards the adaxial (upper) side and phloem is towards the abaxial (lower) side.",
+        "imagePath": "/figures/fig-6-5.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-anat-pyq-1",
+      "year": 2024,
+      "topic": "Monocot vs Dicot Stem",
+      "difficulty": "Easy",
+      "format": "Statement I & II",
+      "question": "Statement I: In monocot stems, phloem parenchyma is absent and water-containing cavities are present within the vascular bundles.\nStatement II: In dicot stems, the cells of the endodermis are rich in starch grains and form the starch sheath.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both statements are exact NCERT lines from Sections 6.2.3 and 6.2.4.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 75–76"
+    },
+    {
+      "id": "bio-anat-pyq-2",
+      "year": 2023,
+      "topic": "Bulliform Cells",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In grass leaves, **bulliform cells** help in:",
+      "options": [
+        "Photosynthesis in mesophyll",
+        "Minimising water loss by curling leaves inwards when flaccid",
+        "Transporting water in xylem vessels",
+        "Secretion of waxy cuticle"
+      ],
+      "correctIndex": 1,
+      "explanation": "When bulliform cells become flaccid due to water stress, they make grass leaves curl inwards to minimise water loss.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 77"
+    },
+    {
+      "id": "bio-anat-pyq-3",
+      "year": 2022,
+      "topic": "Endodermis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Casparian strips in the endodermis of dicot roots are formed by the deposition of water-impermeable waxy material called:",
+      "options": [
+        "Lignin",
+        "Suberin",
+        "Cutin",
+        "Pectin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tangential and radial walls of root endodermal cells have suberin deposition in the form of casparian strips.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 74"
+    },
+    {
+      "id": "bio-anat-pyq-4",
+      "year": 2021,
+      "topic": "Stomata",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following is **correct** about guard cells in grasses?",
+      "options": [
+        "They are bean-shaped without chloroplasts",
+        "They are dumb-bell shaped",
+        "Their inner walls are thin and outer walls are thick",
+        "They are absent on the adaxial epidermis"
+      ],
+      "correctIndex": 1,
+      "explanation": "In grasses, guard cells are dumb-bell shaped; inner walls (towards pore) are thick and outer walls are thin.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-pyq-5",
+      "year": 2020,
+      "topic": "Vascular Bundles",
+      "difficulty": "Medium",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Radial vascular bundle — (i) Dicot stem\n(B) Conjoint open bundle — (ii) Monocot stem\n(C) Conjoint closed bundle — (iii) Roots\n(D) Polyarch xylem (>6) — (iv) Monocot root",
+      "options": [
+        "A-(iii), B-(i), C-(ii), D-(iv)",
+        "A-(i), B-(iii), C-(ii), D-(iv)",
+        "A-(iii), B-(ii), C-(i), D-(iv)",
+        "A-(iv), B-(i), C-(ii), D-(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Radial = roots; Conjoint open = dicot stem; Conjoint closed = monocot stem; Polyarch (>6) = monocot root.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 73–74"
+    },
+    {
+      "id": "bio-anat-pyq-6",
+      "year": 2019,
+      "topic": "Stele",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "All tissues on the inner side of the endodermis (pericycle, vascular bundles, and pith) constitute the:",
+      "options": [
+        "Cortex",
+        "Stele",
+        "Hypodermis",
+        "Mesophyll"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pericycle, vascular bundles, and pith together constitute the stele.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 74"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-anat-q1",
+      "topic": "Epidermis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The waxy thick layer cuticle is **absent** in:",
+      "options": [
+        "Dicot stem",
+        "Monocot leaf",
+        "Roots",
+        "Dicot leaf"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cuticle is absent in roots.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-q2",
+      "topic": "Epidermal Appendages",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Root hairs and stem trichomes are generally respectively:",
+      "options": [
+        "Multicellular and unicellular",
+        "Unicellular and multicellular",
+        "Both unicellular",
+        "Both multicellular"
+      ],
+      "correctIndex": 1,
+      "explanation": "Root hairs are unicellular elongations of epidermal cells; stem trichomes are usually multicellular.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-q3",
+      "topic": "Stomatal Apparatus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The stomatal apparatus consists of:",
+      "options": [
+        "Stomatal aperture and guard cells only",
+        "Stomatal aperture, guard cells, and surrounding subsidiary cells",
+        "Epidermal cells and trichomes",
+        "Guard cells and mesophyll"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stomatal aperture + guard cells + subsidiary cells = stomatal apparatus.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-q4",
+      "topic": "Ground Tissue",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In leaves, the ground tissue consists of thin-walled chloroplast-containing cells called:",
+      "options": [
+        "Pericycle",
+        "Mesophyll",
+        "Endodermis",
+        "Medullary rays"
+      ],
+      "correctIndex": 1,
+      "explanation": "In leaves, the ground tissue is called mesophyll.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-q5",
+      "topic": "Pericycle in Root",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Initiation of lateral roots and vascular cambium during secondary growth in dicot roots takes place in:",
+      "options": [
+        "Epiblema",
+        "Endodermis",
+        "Pericycle",
+        "Cortex"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pericycle in dicot roots initiates lateral roots and vascular cambium during secondary growth.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 74"
+    },
+    {
+      "id": "bio-anat-q6",
+      "topic": "Conjunctive Tissue",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The parenchymatous cells which lie between the xylem and the phloem in a dicot root are called:",
+      "options": [
+        "Medullary rays",
+        "Conjunctive tissue",
+        "Starch sheath",
+        "Bundle sheath"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parenchymatous cells between xylem and phloem in dicot root are conjunctive tissue.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 74"
+    },
+    {
+      "id": "bio-anat-q7",
+      "topic": "Dicot Stem Hypodermis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The outer hypodermis of a young dicotyledonous stem is made of:",
+      "options": [
+        "Parenchyma",
+        "Collenchyma",
+        "Sclerenchyma",
+        "Aerenchyma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dicot stem hypodermis consists of a few layers of collenchymatous cells; monocot stem has sclerenchymatous hypodermis.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 75"
+    },
+    {
+      "id": "bio-anat-q8",
+      "topic": "Dicot Stem Pericycle",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In a dicot stem, the pericycle is present on the inner side of the endodermis and above the phloem in the form of:",
+      "options": [
+        "Continuous parenchymatous ring",
+        "Semi-lunar patches of sclerenchyma",
+        "Casparian strips",
+        "Collenchymatous strands"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pericycle in dicot stem occurs as semi-lunar patches of sclerenchyma above phloem.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 75–76"
+    },
+    {
+      "id": "bio-anat-q9",
+      "topic": "Monocot Stem Bundles",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In a monocot stem, each scattered vascular bundle is surrounded by a:",
+      "options": [
+        "Parenchymatous starch sheath",
+        "Sclerenchymatous bundle sheath",
+        "Collenchymatous hypodermis",
+        "Suberised endodermis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each vascular bundle in monocot stem is surrounded by a sclerenchymatous bundle sheath.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-q10",
+      "topic": "Dorsiventral Leaf",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In a dorsiventral (dicot) leaf, which surface generally bears **more** stomata?",
+      "options": [
+        "Adaxial (upper) epidermis",
+        "Abaxial (lower) epidermis",
+        "Both bear equal stomata",
+        "Stomata are absent on both"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abaxial (lower) epidermis generally bears more stomata than adaxial epidermis.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-q11",
+      "topic": "Palisade Parenchyma",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In a dicot leaf, the elongated cells arranged vertically and parallel to each other on the adaxial side form:",
+      "options": [
+        "Spongy parenchyma",
+        "Palisade parenchyma",
+        "Bundle sheath",
+        "Bulliform cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adaxially placed palisade parenchyma consists of elongated vertically parallel cells.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-q12",
+      "topic": "Isobilateral Leaf",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In an isobilateral (monocot) leaf, the mesophyll is:",
+      "options": [
+        "Differentiated into palisade and spongy layers",
+        "Not differentiated into palisade and spongy parenchyma",
+        "Made of sclerenchyma",
+        "Absent"
+      ],
+      "correctIndex": 1,
+      "explanation": "In isobilateral leaf, mesophyll is not differentiated into palisade and spongy parenchyma.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 77"
+    },
+    {
+      "id": "bio-anat-q13",
+      "topic": "Conjoint Bundles",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In conjoint vascular bundles (common in stems and leaves), the **phloem** is usually located:",
+      "options": [
+        "Only on the inner side of xylem",
+        "Only on the outer side of xylem",
+        "Alternating on different radii",
+        "Inside the pith"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conjoint vascular bundles usually have phloem located only on the outer side of xylem.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 73"
+    },
+    {
+      "id": "bio-anat-q14",
+      "topic": "Monocot Root",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which statement is **true** for a monocotyledonous root?",
+      "options": [
+        "It has 2–4 xylem bundles",
+        "Its pith is small and inconspicuous",
+        "It has more than six (polyarch) xylem bundles and a large pith",
+        "It undergoes secondary growth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Monocot root has polyarch (>6) xylem bundles, large well-developed pith, and no secondary growth.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 74"
+    },
+    {
+      "id": "bio-anat-q15",
+      "topic": "Dicot Stem Ring",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Arrangement of vascular bundles in a **ring** is a characteristic feature of:",
+      "options": [
+        "Monocot stem",
+        "Dicot stem",
+        "Monocot root",
+        "Dicot root"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ring arrangement of vascular bundles is characteristic of dicot stem.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-q16",
+      "topic": "Monocot Leaf Veins",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In vertical sections of monocot leaves, the near similar sizes of vascular bundles (except main veins) reflect:",
+      "options": [
+        "Reticulate venation",
+        "Parallel venation",
+        "Open cambium",
+        "Endarch xylem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel venation in monocot leaves results in near similar sizes of vascular bundles.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 77"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-anat-p1",
+      "level": 1,
+      "topic": "Guard Cell Walls",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In guard cells, which walls are **thin** and which are **highly thickened**?",
+      "options": [
+        "Outer walls thick, inner walls thin",
+        "Outer walls thin, inner walls (towards stomatal pore) highly thickened",
+        "Both walls equally thick",
+        "Both walls thin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Outer walls (away from pore) are thin and inner walls (towards pore) are highly thickened.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 72"
+    },
+    {
+      "id": "bio-anat-p2",
+      "level": 1,
+      "topic": "Starch Sheath",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In a dicot stem, the innermost layer of the cortex is rich in starch grains and is called:",
+      "options": [
+        "Casparian strip",
+        "Starch sheath",
+        "Conjunctive tissue",
+        "Bundle sheath"
+      ],
+      "correctIndex": 1,
+      "explanation": "Endodermis of dicot stem is rich in starch grains and is referred to as the starch sheath.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 75"
+    },
+    {
+      "id": "bio-anat-p3",
+      "level": 2,
+      "topic": "Monocot Stem Bundles Size",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In a monocot stem, how do the peripheral vascular bundles compare in size to the centrally located ones?",
+      "options": [
+        "Peripheral are larger",
+        "Peripheral are generally smaller than central ones",
+        "Both are identical",
+        "Central bundles lack xylem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peripheral vascular bundles are generally smaller than the centrally located ones.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-p4",
+      "level": 2,
+      "topic": "Dicot Leaf Xylem",
+      "difficulty": "Medium",
+      "format": "Diagram-Based",
+      "question": "In Figure 6.5(a) (T.S. of a dorsiventral dicot leaf), where is the **xylem** positioned in the vascular bundle?",
+      "options": [
+        "Towards the abaxial (lower) epidermis",
+        "Towards the adaxial (upper) epidermis",
+        "Surrounding the phloem completely",
+        "Only in the spongy parenchyma"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a leaf vascular bundle, xylem faces the adaxial (upper) surface and phloem faces the abaxial (lower) surface.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 77 (Fig 6.5a)"
+    },
+    {
+      "id": "bio-anat-p5",
+      "level": 3,
+      "topic": "Diagnostic Identification",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "A transverse section of a plant organ shows: sclerenchymatous hypodermis, scattered conjoint closed vascular bundles with sclerenchymatous bundle sheath, absence of phloem parenchyma, and water-containing cavities. The organ is:",
+      "options": [
+        "Dicot stem",
+        "Monocot stem",
+        "Dicot root",
+        "Monocot root"
+      ],
+      "correctIndex": 1,
+      "explanation": "All four features are diagnostic of a Monocotyledonous stem.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 76"
+    },
+    {
+      "id": "bio-anat-p6",
+      "level": 3,
+      "topic": "Root Identification",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "A transverse section shows: radial vascular bundles, 3 xylem patches, casparian strips in endodermis, and small inconspicuous pith. Identify the organ:",
+      "options": [
+        "Monocot root",
+        "Dicot root",
+        "Dicot stem",
+        "Monocot stem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Radial bundles + 2–4 xylem patches + small pith = Primary Dicot root.",
+      "ncertRef": "NCERT Class 11, Ch. 6, p. 73–74"
+    }
+  ]
+}

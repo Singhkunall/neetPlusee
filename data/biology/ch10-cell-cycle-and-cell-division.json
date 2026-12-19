@@ -1,0 +1,594 @@
+{
+  "id": "bio-cell-cycle",
+  "slug": "cell-cycle-and-cell-division",
+  "title": "Cell Cycle and Cell Division",
+  "unitNumber": 10,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 6,
+  "hasFullContent": true,
+  "summary": "Cell cycle phases (G1, S, G2, G0, M-phase), Mitosis (Prophase, Metaphase, Anaphase, Telophase, Cytokinesis), and Meiosis I & II (5 substages of Prophase I, crossing over, chiasmata).",
+  "notes": [
+    {
+      "id": "ch10-1",
+      "title": "1. Cell Cycle: Interphase (G1, S, G2, G0) & M-Phase (10.1 — Fig 10.1)",
+      "content": "Human cells in culture divide once in ~**24 hours** (yeast ~90 minutes). **Interphase** lasts **more than 95%** of cell cycle duration; M-phase lasts ~1 hour (Fig 10.1).\n- **$G_1$ (Gap 1) phase:** Cell is metabolically active and continuously grows, **does NOT replicate DNA**.\n- **$S$ (Synthesis) phase:** **DNA synthesis/replication** occurs ($2C \\to 4C$). **There is NO increase in chromosome number** (if $2n$ at $G_1$, it stays $2n$ after $S$). In animal cells, **centriole duplicates** in the cytoplasm during $S$-phase.\n- **$G_2$ (Gap 2) phase:** Proteins synthesised in preparation for mitosis while cell growth continues.\n- **$G_0$ (Quiescent stage):** Cells that do not divide further (e.g., **heart cells**) exit $G_1$ to enter inactive $G_0$ stage; remain metabolically active but do not proliferate unless called on to do so.",
+      "ncertHighlights": [
+        {
+          "title": "DNA Doubles ($2C \\to 4C$), Chromosome Count ($2n$) Stays Constant!",
+          "text": "If a diploid cell has $2n$ chromosomes and $2C$ DNA at $G_1$, after **$S$-phase** it has **$2n$ chromosomes** and **$4C$ DNA**.",
+          "pageRef": "NCERT Class 11, Ch. 10, p. 121"
+        }
+      ]
+    },
+    {
+      "id": "ch10-2",
+      "title": "2. M-Phase: Mitosis (Equational Division) & Cytokinesis (10.2 — Fig 10.2)",
+      "content": "Number of chromosomes in parent and progeny cells is the same (**equational division**). In animals, mitotic cell division is only seen in **diploid somatic cells** (few exceptions like **male honey bees** show mitosis in haploid cells); plants show mitosis in **both haploid and diploid** cells.\n- **Prophase:** Condensation of chromosomal material; centrosomes move to opposite poles radiating **asters** (two asters + spindle fibres = **mitotic apparatus**). End of prophase: Golgi, ER, nucleolus, nuclear envelope disappear.\n- **Metaphase:** Nuclear envelope completely disintegrates; **morphology of chromosomes is most easily studied**. Spindle fibres attach to **kinetochores**; chromosomes align at **metaphase plate**.\n- **Anaphase:** **Centromeres split and chromatids separate**; daughter chromatids move to opposite poles.\n- **Telophase:** Chromosomes cluster at poles, **decondense** and lose individuality; nuclear envelope, nucleolus, Golgi, ER reform.\n- **Cytokinesis:**\n  - **Animal cells:** **Furrow** in plasma membrane deepens centripetally.\n  - **Plant cells:** **Cell-plate** formation starting in centre and growing outwards to meet existing lateral walls (represents **middle lamella**).\n  - **Syncytium:** Karyokinesis NOT followed by cytokinesis → multinucleate condition (e.g., **liquid endosperm in coconut**).",
+      "ncertHighlights": [
+        {
+          "title": "Metaphase vs Anaphase & Syncytium",
+          "text": "1. Best stage to study chromosome **morphology** = **Metaphase**.\n2. **Centromere splitting** = **Anaphase**.\n3. **Syncytium** = karyokinesis without cytokinesis (e.g., liquid endosperm of coconut).",
+          "pageRef": "NCERT Class 11, Ch. 10, p. 123–124"
+        }
+      ]
+    },
+    {
+      "id": "ch10-3",
+      "title": "3. Meiosis I & Meiosis II (Reductional Division) (10.4 — Fig 10.3–10.4)",
+      "content": "Reduces chromosome number by **half** to produce **4 haploid daughter cells** (2 sequential nuclear divisions, **only 1 cycle of DNA replication**).\n\n**Meiosis I — 5 Substages of Prophase I (Fig 10.3):**\n1. **Leptotene:** Compaction of chromosomes.\n2. **Zygotene:** Pairing of homologous chromosomes (**synapsis**) forming **synaptonemal complex** → **bivalent / tetrad**.\n3. **Pachytene:** Four chromatids of each bivalent clearly visible as tetrads; appearance of **recombination nodules** where **crossing over** occurs between **non-sister chromatids** of homologous chromosomes, mediated by enzyme **recombinase**.\n4. **Diplotene:** **Dissolution of synaptonemal complex**; homologous chromosomes separate except at X-shaped **chiasmata** (can last **months or years in oocytes of some vertebrates**).\n5. **Diakinesis:** **Terminalisation of chiasmata**; chromosomes fully condensed, meiotic spindle assembled, nucleolus & nuclear envelope break down.\n\n- **Metaphase I:** Bivalent chromosomes align on equatorial plate.\n- **Anaphase I:** **Homologous chromosomes separate**, while **sister chromatids remain associated at their centromeres**!\n- **Telophase I & Interkinesis:** Short-lived stage between Meiosis I and II; **NO replication of DNA** during interkinesis.\n\n**Meiosis II (Fig 10.4):** Resembles normal mitosis; **centromeres split** in **Anaphase II**, separating sister chromatids to produce 4 haploid cells.",
+      "tables": [
+        {
+          "title": "5 Substages of Prophase I (Key Events & Enzymes)",
+          "markdownTable": "| Substage | Key Event | Diagnostic Structure / Enzyme |\n| :--- | :--- | :--- |\n| **1. Leptotene** | Compaction of chromosomes | Thin thread-like chromosomes |\n| **2. Zygotene** | **Synapsis** of homologous chromosomes | **Synaptonemal complex**; Bivalent / Tetrad |\n| **3. Pachytene** | **Crossing over** (non-sister chromatids) | **Recombination nodules**; **Recombinase** enzyme |\n| **4. Diplotene** | Dissolution of synaptonemal complex | X-shaped **Chiasmata** visible |\n| **5. Diakinesis** | **Terminalisation of chiasmata** | Nucleolus & nuclear envelope disappear |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Anaphase I vs Anaphase II Trap",
+          "text": "- **Anaphase I:** **Homologous chromosomes** separate; centromeres do **NOT** split.\n- **Anaphase II:** **Centromeres split** and **sister chromatids** separate.",
+          "pageRef": "NCERT Class 11, Ch. 10, p. 127–128"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "5 Substages of Prophase I",
+        "mnemonic": "Lazy Zebra Pushed Donkey Down",
+        "breakdown": "Leptotene → Zygotene → Pachytene → Diplotene → Diakinesis"
+      },
+      {
+        "topic": "Mitosis Phases",
+        "mnemonic": "P-M-A-T",
+        "breakdown": "Prophase → Metaphase → Anaphase → Telophase"
+      }
+    ],
+    "oneLinerRevision": [
+      "Human cell cycle = ~**24 hours** (Interphase > **95%**); Yeast = ~**90 minutes**.",
+      "In **$S$-phase**, DNA doubles ($2C \\to 4C$), **chromosome number remains unchanged**, and **centriole duplicates** in animal cytoplasm.",
+      "**$G_0$ (quiescent)** cells (e.g., heart cells) are metabolically active but do not divide unless signalled.",
+      "Mitosis occurs in **diploid** animal somatic cells (exception: **male honey bees** = haploid) and **both haploid & diploid** plant cells.",
+      "**Metaphase** = best stage to study chromosome morphology; **Anaphase** = centromere splitting.",
+      "Animal cytokinesis = **cell furrow**; Plant cytokinesis = **cell plate** (middle lamella).",
+      "**Syncytium** = karyokinesis without cytokinesis (e.g., **liquid endosperm of coconut**).",
+      "Meiosis involves **2 nuclear divisions** but **only 1 DNA replication** (no DNA replication in **interkinesis**).",
+      "**Zygotene** = synapsis & synaptonemal complex; **Pachytene** = crossing over via **recombinase**.",
+      "**Diplotene** = dissolution of synaptonemal complex & **chiasmata**; **Diakinesis** = **terminalisation of chiasmata**.",
+      "**Anaphase I** = homologous chromosomes separate (centromeres intact); **Anaphase II** = centromeres split."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 10.1",
+        "title": "A diagrammatic view of cell cycle indicating formation of two cells from one cell",
+        "labels": [
+          "G₁, S, G₂ (Interphase)",
+          "M Phase (Prophase, Metaphase, Anaphase, Telophase, Cytokinesis)",
+          "G₀"
+        ],
+        "explanation": "Interphase occupies >95% of cell cycle; DNA replicates only in S-phase.",
+        "imagePath": "/figures/fig-10-1.png"
+      },
+      {
+        "figNumber": "Figure 10.2a",
+        "title": "A diagrammatic view of stages in mitosis: (a) Early & Late Prophase, Transition to Metaphase, Metaphase",
+        "labels": [
+          "Early Prophase",
+          "Late Prophase",
+          "Transition to Metaphase",
+          "Metaphase"
+        ],
+        "explanation": "Shows chromosome condensation, nuclear envelope breakdown, and alignment on metaphase plate.",
+        "imagePath": "/figures/fig-10-2a.png"
+      },
+      {
+        "figNumber": "Figure 10.2b",
+        "title": "A diagrammatic view of stages in mitosis: Anaphase, Telophase, Interphase",
+        "labels": [
+          "Anaphase",
+          "Telophase",
+          "Interphase"
+        ],
+        "explanation": "Shows separation of sister chromatids and reformation of two daughter nuclei.",
+        "imagePath": "/figures/fig-10-2b.png"
+      },
+      {
+        "figNumber": "Figure 10.3",
+        "title": "Stages of Meiosis I",
+        "labels": [
+          "Prophase I",
+          "Metaphase I",
+          "Anaphase I",
+          "Telophase I"
+        ],
+        "explanation": "Homologous chromosomes pair as bivalents in Metaphase I and separate in Anaphase I.",
+        "imagePath": "/figures/fig-10-3.png"
+      },
+      {
+        "figNumber": "Figure 10.4",
+        "title": "Stages of Meiosis II",
+        "labels": [
+          "Prophase II",
+          "Metaphase II",
+          "Anaphase II",
+          "Telophase II"
+        ],
+        "explanation": "Centromeres split in Anaphase II, yielding 4 haploid daughter cells.",
+        "imagePath": "/figures/fig-10-4.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-ch10-pyq-1",
+      "year": 2024,
+      "topic": "Meiosis I",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) Zygotene — (i) Terminalisation of chiasmata\n(B) Pachytene — (ii) Dissolution of synaptonemal complex\n(C) Diplotene — (iii) Crossing over (recombinase)\n(D) Diakinesis — (iv) Synapsis",
+      "options": [
+        "A-(iv), B-(iii), C-(ii), D-(i)",
+        "A-(iii), B-(iv), C-(ii), D-(i)",
+        "A-(iv), B-(ii), C-(iii), D-(i)",
+        "A-(i), B-(iii), C-(ii), D-(iv)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zygotene = synapsis; Pachytene = crossing over; Diplotene = dissolution of synaptonemal complex; Diakinesis = terminalisation.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-pyq-2",
+      "year": 2023,
+      "topic": "S-Phase",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "If a diploid cell has $2n = 16$ chromosomes and $2C$ DNA content at $G_1$ phase, what will be the chromosome number and DNA content after $S$-phase?",
+      "options": [
+        "$2n = 32, 4C$",
+        "$2n = 16, 4C$",
+        "$2n = 16, 2C$",
+        "$2n = 32, 2C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "DNA doubles ($2C \\to 4C$) in S-phase, but chromosome number stays $2n = 16$.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-pyq-3",
+      "year": 2022,
+      "topic": "Anaphase I vs II",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which stage of meiosis is marked by the separation of homologous chromosomes while sister chromatids remain associated at their centromeres?",
+      "options": [
+        "Anaphase I",
+        "Anaphase II",
+        "Metaphase I",
+        "Telophase I"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Anaphase I, homologous chromosomes separate while sister chromatids remain associated at their centromeres.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 127"
+    },
+    {
+      "id": "bio-ch10-pyq-4",
+      "year": 2021,
+      "topic": "Diplotene",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Dissolution of the synaptonemal complex and visibility of X-shaped chiasmata occur during:",
+      "options": [
+        "Zygotene",
+        "Pachytene",
+        "Diplotene",
+        "Diakinesis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Diplotene is recognised by dissolution of synaptonemal complex and X-shaped chiasmata.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-pyq-5",
+      "year": 2020,
+      "topic": "Metaphase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which stage of mitosis is best suited to study the **morphology of chromosomes**?",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condensation of chromosomes is completed in Metaphase, making morphology most easily studied.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 123"
+    },
+    {
+      "id": "bio-ch10-pyq-6",
+      "year": 2019,
+      "topic": "G0 Phase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Cells in the **$G_0$ (quiescent) stage** of the cell cycle:",
+      "options": [
+        "Are dead",
+        "Exit the cell cycle permanently and are metabolically inactive",
+        "Remain metabolically active but no longer proliferate unless called on",
+        "Replicate DNA continuously"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cells in $G_0$ remain metabolically active but do not proliferate unless called on.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 122"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-ch10-q1",
+      "topic": "Cell Cycle Duration",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In a human cell cycle lasting ~24 hours, interphase lasts for:",
+      "options": [
+        "About 50%",
+        "More than 95%",
+        "Less than 20%",
+        "Exactly 1 hour"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interphase lasts more than 95% of the duration of cell cycle.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-q2",
+      "topic": "Yeast Cell Cycle",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Yeast can progress through the cell cycle in only about:",
+      "options": [
+        "24 hours",
+        "90 minutes",
+        "10 minutes",
+        "6 hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yeast progresses through the cell cycle in about 90 minutes.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-q3",
+      "topic": "Centriole Duplication",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In animal cells, **centriole duplication** takes place in the cytoplasm during:",
+      "options": [
+        "$G_1$ phase",
+        "$S$ phase",
+        "$G_2$ phase",
+        "Metaphase"
+      ],
+      "correctIndex": 1,
+      "explanation": "In animal cells, during S phase, DNA replication begins in nucleus and centriole duplicates in cytoplasm.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-q4",
+      "topic": "Syncytium",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Liquid endosperm in coconut is an example of **syncytium**, which arises when:",
+      "options": [
+        "Cytokinesis occurs without karyokinesis",
+        "Karyokinesis is not followed by cytokinesis",
+        "Meiosis occurs without S-phase",
+        "Cell plate forms prematurely"
+      ],
+      "correctIndex": 1,
+      "explanation": "When karyokinesis is not followed by cytokinesis, a multinucleate condition (syncytium) arises.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 124"
+    },
+    {
+      "id": "bio-ch10-q5",
+      "topic": "Haploid Mitosis",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Among animals, mitotic division in **haploid** cells is seen in:",
+      "options": [
+        "Human somatic cells",
+        "Male honey bees",
+        "Female frogs",
+        "Earthworms"
+      ],
+      "correctIndex": 1,
+      "explanation": "In animals, mitosis is in diploid somatic cells with few exceptions like male honey bees (haploid).",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 122"
+    },
+    {
+      "id": "bio-ch10-q6",
+      "topic": "Mitotic Apparatus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The two asters together with spindle fibres form the:",
+      "options": [
+        "Kinetochore",
+        "Mitotic apparatus",
+        "Syncytium",
+        "Synaptonemal complex"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two asters together with spindle fibres form mitotic apparatus.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 123"
+    },
+    {
+      "id": "bio-ch10-q7",
+      "topic": "Plant Cytokinesis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In plant cells, cytokinesis occurs by cell-plate formation which represents the:",
+      "options": [
+        "Plasma membrane",
+        "Middle lamella between walls of two adjacent cells",
+        "Tonoplast",
+        "Cuticle"
+      ],
+      "correctIndex": 1,
+      "explanation": "The cell-plate represents the middle lamella between the walls of two adjacent cells.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 124"
+    },
+    {
+      "id": "bio-ch10-q8",
+      "topic": "Recombinase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Crossing over during **pachytene** is an enzyme-mediated process involving:",
+      "options": [
+        "DNA ligase",
+        "Recombinase",
+        "Helicase",
+        "Primase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Crossing over is mediated by the enzyme recombinase.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-q9",
+      "topic": "Interkinesis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "During **interkinesis** (stage between Meiosis I and Meiosis II):",
+      "options": [
+        "DNA replication occurs",
+        "There is NO replication of DNA",
+        "Crossing over occurs",
+        "Homologous chromosomes pair"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interkinesis is generally short lived and there is no replication of DNA during interkinesis.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 127"
+    },
+    {
+      "id": "bio-ch10-q10",
+      "topic": "Oocyte Diplotene",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In oocytes of some vertebrates, which substage of Prophase I can last for **months or years**?",
+      "options": [
+        "Leptotene",
+        "Zygotene",
+        "Pachytene",
+        "Diplotene"
+      ],
+      "correctIndex": 3,
+      "explanation": "In oocytes of some vertebrates, diplotene can last for months or years.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-q11",
+      "topic": "Anaphase Splitting",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Centromeres split and sister chromatids separate during:",
+      "options": [
+        "Anaphase of mitosis and Anaphase II of meiosis",
+        "Anaphase I only",
+        "Metaphase II",
+        "Telophase I"
+      ],
+      "correctIndex": 0,
+      "explanation": "Centromeres split in mitotic Anaphase and meiotic Anaphase II.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 124, 128"
+    },
+    {
+      "id": "bio-ch10-q12",
+      "topic": "Telophase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Reformation of nuclear envelope, nucleolus, Golgi complex, and ER takes place during:",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nuclear envelope, nucleolus, Golgi complex and ER reform in Telophase.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 124"
+    },
+    {
+      "id": "bio-ch10-q13",
+      "topic": "Bivalent",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "A pair of synapsed homologous chromosomes formed during zygotene is called a:",
+      "options": [
+        "Centriole",
+        "Bivalent or tetrad",
+        "Kinetochore",
+        "Chiasma"
+      ],
+      "correctIndex": 1,
+      "explanation": "The complex formed by a pair of synapsed homologous chromosomes is called a bivalent or a tetrad.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-q14",
+      "topic": "G2 Phase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "During the $G_2$ phase of interphase:",
+      "options": [
+        "DNA replicates",
+        "Proteins are synthesised in preparation for mitosis",
+        "Centromeres split",
+        "Cell enters quiescent stage"
+      ],
+      "correctIndex": 1,
+      "explanation": "During G2 phase, proteins are synthesised in preparation for mitosis while cell growth continues.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-q15",
+      "topic": "Significance of Meiosis",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "How does meiosis contribute to evolution?",
+      "options": [
+        "By producing identical clones",
+        "By increasing genetic variability from one generation to the next",
+        "By doubling chromosome number each generation",
+        "By skipping S-phase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Meiosis increases the genetic variability in the population of organisms from one generation to the next (via crossing over & independent assortment).",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 128"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-ch10-p1",
+      "level": 1,
+      "topic": "G1 Phase",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "During which phase of interphase is the cell metabolically active and continuously growing, without replicating its DNA?",
+      "options": [
+        "$G_1$ phase",
+        "$S$ phase",
+        "$M$ phase",
+        "Cytokinesis"
+      ],
+      "correctIndex": 0,
+      "explanation": "G1 corresponds to the interval between mitosis and initiation of DNA replication.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 121"
+    },
+    {
+      "id": "bio-ch10-p2",
+      "level": 1,
+      "topic": "Equational Division",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Why is mitosis called **equational division**?",
+      "options": [
+        "It produces 4 cells",
+        "The number of chromosomes in the parent and progeny cells is the same",
+        "It occurs only in gametes",
+        "It halves the DNA content permanently"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitosis maintains the exact same chromosome number in parent and progeny cells.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 122"
+    },
+    {
+      "id": "bio-ch10-p3",
+      "level": 2,
+      "topic": "Crossing Over",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Crossing over is the exchange of genetic material between:",
+      "options": [
+        "Sister chromatids of the same chromosome",
+        "Non-sister chromatids of two homologous chromosomes",
+        "Non-homologous chromosomes",
+        "Two centrioles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Crossing over occurs between non-sister chromatids of homologous chromosomes.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    },
+    {
+      "id": "bio-ch10-p4",
+      "level": 2,
+      "topic": "Significance of Mitosis",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which of the following is a key significance of mitosis?",
+      "options": [
+        "Production of haploid gametes in humans",
+        "Cell repair (e.g., upper layer of epidermis, lining of gut, blood cells) and restoring nucleo-cytoplasmic ratio",
+        "Generating new genetic variations via crossing over",
+        "Reducing chromosome number by half"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitosis restores the nucleo-cytoplasmic ratio and performs continuous cell repair (epidermis, gut lining, blood cells).",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 125"
+    },
+    {
+      "id": "bio-ch10-p5",
+      "level": 3,
+      "topic": "DNA & Chromosome Count",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "A cell with $2n = 24$ chromosomes and $2C$ DNA enters meiosis. What are the chromosome number and DNA content in each cell at the end of **Meiosis I** (Telophase I) and **Meiosis II** (Telophase II) respectively?",
+      "options": [
+        "$n=12, 2C$ and $n=12, 1C$",
+        "$2n=24, 4C$ and $n=12, 2C$",
+        "$n=12, 1C$ and $n=12, 1C$",
+        "$n=12, 4C$ and $n=12, 2C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "After S-phase: $2n=24, 4C$. After Meiosis I: $n=12, 2C$. After Meiosis II: $n=12, 1C$.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126–128"
+    },
+    {
+      "id": "bio-ch10-p6",
+      "level": 3,
+      "topic": "Chiasmata Terminalisation",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which sequence of events occurs during **Diakinesis** (final stage of Prophase I)?",
+      "options": [
+        "Synapsis and recombination nodule formation",
+        "Terminalisation of chiasmata, full chromosome condensation, spindle assembly, and breakdown of nucleolus & nuclear envelope",
+        "Alignment of bivalents on equatorial plate",
+        "Separation of homologous chromosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diakinesis is marked by terminalisation of chiasmata, full condensation, meiotic spindle assembly, and disappearance of nucleolus & nuclear envelope.",
+      "ncertRef": "NCERT Class 11, Ch. 10, p. 126"
+    }
+  ]
+}

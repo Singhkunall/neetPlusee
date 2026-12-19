@@ -1,0 +1,571 @@
+{
+  "id": "bio-structural-organisation",
+  "slug": "structural-organisation-in-animals",
+  "title": "Structural Organisation in Animals (Frog)",
+  "unitNumber": 7,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "2-3 Qs / yr",
+  "estimatedHours": 5,
+  "hasFullContent": true,
+  "summary": "Morphology and complete anatomy of Frog (Rana tigrina): digestive, respiratory (cutaneous, buccal, pulmonary), vascular (3-chambered heart, hepatic & renal portal systems), excretory, neural, and reproductive systems.",
+  "notes": [
+    {
+      "id": "frog-1",
+      "title": "1. Frog Morphology, Habitat & Camouflage (7.1 — Fig 7.1)",
+      "content": "- **Species:** Most common species in India is ***Rana tigrina*** (Class Amphibia, Phylum Chordata).\n- **Poikilothermous (cold-blooded):** Body temperature varies with environment.\n- **Camouflage & Mimicry:** Ability to change colour to hide from enemies (protective colouration).\n- **Aestivation (summer sleep)** & **Hibernation (winter sleep):** Shelters in deep burrows to protect from extreme heat and cold.\n- **Skin:** Smooth and slippery due to **mucus**; always maintained in moist condition. Dorsal = olive green with dark irregular spots; ventral = uniformly pale yellow. **Never drinks water**, absorbs it through skin.\n- **Body Divisions (Fig 7.1):** **Head** and **Trunk** (**neck and tail are ABSENT**). Pair of nostrils above mouth; **bulging eyes covered by nictitating membrane** (protects in water); membranous **tympanum (ear)** receives sound signals.\n- **Limbs & Sexual Dimorphism:** Forelimbs (4 digits) and larger muscular hindlimbs (**5 digits**, webbed for swimming). **Male frogs** have **sound-producing vocal sacs** and a **copulatory pad on the first digit of the forelimbs** (both absent in females).",
+      "ncertHighlights": [
+        {
+          "title": "Male vs Female Frog Sexual Dimorphism",
+          "text": "Male frogs are distinguished by: (1) **sound-producing vocal sacs**, and (2) a **copulatory pad on the first digit of the forelimbs**.",
+          "pageRef": "NCERT Class 11, Ch. 7, p. 80"
+        }
+      ]
+    },
+    {
+      "id": "frog-2",
+      "title": "2. Digestive & Respiratory Systems (7.2 — Fig 7.2)",
+      "content": "- **Digestive System (Fig 7.2):** Short alimentary canal (frogs are **carnivores**). Mouth → buccal cavity → pharynx → oesophagus → stomach → intestine → rectum → **cloaca**.\n  - **Bilobed tongue** captures prey.\n  - **Liver** secretes **bile** (stored in **gall bladder**); **pancreas** produces pancreatic juice.\n  - Stomach secretes **HCl and gastric juices** (chyme formed); digested food absorbed by finger-like **villi and microvilli** in intestine.\n- **Respiration (3 modes):**\n  - **In water:** **Cutaneous respiration** (skin acts as aquatic respiratory organ; dissolved $\\text{O}_2$ exchanged by diffusion).\n  - **On land:** **Buccal cavity**, **skin**, and **lungs** (**pulmonary respiration** — pair of elongated, pink, hollow sacs in thorax).\n  - **During aestivation & hibernation:** Gaseous exchange takes place **only through skin**.",
+      "tables": [
+        {
+          "title": "Modes of Respiration in Frog",
+          "markdownTable": "| Habitat / State | Respiratory Organ(s) | Mechanism |\n| :--- | :--- | :--- |\n| **In Water** | Skin (Cutaneous) | Diffusion of dissolved $\\text{O}_2$ |\n| **On Land** | Buccal cavity, Skin, Lungs (Pulmonary) | Air enters nostrils → buccal cavity → lungs |\n| **Aestivation / Hibernation** | **Skin only** | Cutaneous diffusion |"
+        }
+      ],
+      "ncertHighlights": [
+        {
+          "title": "Aestivation/Hibernation Respiration Trap",
+          "text": "During **aestivation** and **hibernation**, gaseous exchange in frogs occurs exclusively through the **skin** (cutaneous respiration).",
+          "pageRef": "NCERT Class 11, Ch. 7, p. 82"
+        }
+      ]
+    },
+    {
+      "id": "frog-3",
+      "title": "3. Vascular, Excretory, Neural & Reproductive Systems (Fig 7.3–7.4)",
+      "content": "- **Vascular System:** Well-developed **closed type**, plus lymphatic system. **3-chambered heart** (2 atria, 1 ventricle) covered by pericardium; triangular **sinus venosus** joins right atrium; ventricle opens into **conus arteriosus** on ventral side.\n  - **Portal Systems:** **Hepatic portal system** (liver–intestine) & **Renal portal system** (kidney–lower parts of body).\n  - **Blood:** **RBCs are nucleated** and contain haemoglobin; lymph lacks few proteins and RBCs.\n- **Excretory System:** Pair of kidneys, ureters, cloaca, urinary bladder. **Ureotelic** (excretes **urea**). In **male frogs**, ureters act as **urinogenital duct**; in females, ureters and oviduct open separately in cloaca.\n- **Control & Coordination:** 10 pairs of **cranial nerves**. Brain enclosed in cranium: **Forebrain** (olfactory lobes, paired cerebral hemispheres, unpaired diencephalon), **Midbrain** (pair of optic lobes), **Hindbrain** (cerebellum, medulla oblongata → foramen magnum → spinal cord). Sense organs: sensory papillae (touch), taste buds, nasal epithelium (smell), eyes, tympanum with internal ears (hearing & **balancing**).\n- **Reproductive System:**\n  - **Male (Fig 7.3):** Pair of yellowish ovoid **testes** adhered to upper part of kidneys by **mesorchium**; **10–12 vasa efferentia** enter kidneys and open into **Bidder's canal** → urinogenital duct → cloaca.\n  - **Female (Fig 7.4):** Pair of **ovaries** near kidneys (no functional connection with kidneys); oviducts open separately into cloaca. Mature female lays **2500–3000 ova** at a time. **External fertilisation** in water; **tadpole** larva undergoes **metamorphosis**.",
+      "ncertHighlights": [
+        {
+          "title": "Frog RBCs & Bidder's Canal",
+          "text": "1. Frog **RBCs are nucleated** (unlike mammalian RBCs).\n2. In male frogs, **10–12 vasa efferentia** enter the kidney and open into **Bidder's canal**, which communicates with the urinogenital duct.\n3. Frogs have **10 pairs of cranial nerves** and are **ureotelic**.",
+          "pageRef": "NCERT Class 11, Ch. 7, p. 82–84"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "topic": "Male Frog Reproductive Path",
+        "mnemonic": "T-V-B-U-C",
+        "breakdown": "Testes → Vasa efferentia (10–12) → Bidder's canal → Urinogenital duct → Cloaca"
+      },
+      {
+        "topic": "Frog Brain Parts",
+        "mnemonic": "Fore: O-C-D | Mid: Optic | Hind: C-M",
+        "breakdown": "Olfactory lobes, Cerebral hemispheres, Diencephalon | Optic lobes | Cerebellum, Medulla"
+      }
+    ],
+    "oneLinerRevision": [
+      "Common Indian frog is ***Rana tigrina***; poikilothermous, shows **camouflage**, **aestivation** (summer), and **hibernation** (winter).",
+      "Frog **never drinks water**; absorbs it through moist, mucus-coated skin.",
+      "Neck and tail are **absent**; eyes have **nictitating membrane**; hindlimbs have **5 webbed digits**.",
+      "**Male frog** has **vocal sacs** and **copulatory pad on 1st digit of forelimbs**.",
+      "Alimentary canal is **short** (carnivore); tongue is **bilobed**.",
+      "During aestivation/hibernation, respiration is **cutaneous only**.",
+      "Heart is **3-chambered** (2 atria, 1 ventricle) with **sinus venosus** and **conus arteriosus**; **RBCs are nucleated**.",
+      "Frog has both **hepatic** and **renal portal systems**, and **10 pairs of cranial nerves**.",
+      "Excretion is **ureotelic**; in males, ureter acts as **urinogenital duct**.",
+      "Female lays **2500–3000 ova**; fertilisation is **external**; larva is **tadpole**."
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 7.1",
+        "title": "External features of frog",
+        "labels": [
+          "Head, Trunk, Eye, Tympanum, Fore limb, Hind limb"
+        ],
+        "explanation": "Shows absence of neck and tail, bulging eyes, tympanum, 4-digit forelimbs and 5-digit webbed hindlimbs.",
+        "imagePath": "/figures/fig-7-1.png"
+      },
+      {
+        "figNumber": "Figure 7.2",
+        "title": "Diagrammatic representation of internal organs of frog showing complete digestive system",
+        "labels": [
+          "Oesophagus, Liver, Gall bladder, Stomach, Intestine, Rectum, Cloaca, Lung, Kidney, Fat bodies"
+        ],
+        "explanation": "Illustrates the short alimentary canal, bilobed/trilobed liver with gall bladder, lungs, and urogenital organs.",
+        "imagePath": "/figures/fig-7-2.png"
+      },
+      {
+        "figNumber": "Figure 7.3",
+        "title": "Male reproductive system",
+        "labels": [
+          "Testis, Vasa efferentia, Fat bodies, Kidney, Adrenal gland, Urinogenital duct, Urinary bladder, Cloaca"
+        ],
+        "explanation": "Shows testes attached via mesorchium, 10–12 vasa efferentia entering kidney (Bidder's canal), and common urinogenital duct.",
+        "imagePath": "/figures/fig-7-3.png"
+      },
+      {
+        "figNumber": "Figure 7.4",
+        "title": "Female reproductive system",
+        "labels": [
+          "Ovary, Oviduct, Ovisac, Kidney, Ureter, Urinary bladder, Cloaca"
+        ],
+        "explanation": "Ovaries have no functional connection with kidneys; oviduct and ureter open separately into cloaca.",
+        "imagePath": "/figures/fig-7-4.png"
+      }
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-frog-pyq-1",
+      "year": 2024,
+      "topic": "Male Frog Reproductive",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In male frogs, **10–12 vasa efferentia** arise from testes, enter the kidneys on their side, and open into:",
+      "options": [
+        "Urinogenital duct directly",
+        "Bidder's canal",
+        "Urinary bladder",
+        "Ovisac"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vasa efferentia enter the kidneys and open into Bidder's canal, which communicates with the urinogenital duct.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83–84"
+    },
+    {
+      "id": "bio-frog-pyq-2",
+      "year": 2023,
+      "topic": "Sexual Dimorphism",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Male frogs can be distinguished from female frogs by the presence of:",
+      "options": [
+        "Webbed hindlimbs and nictitating membrane",
+        "Sound-producing vocal sacs and copulatory pad on the first digit of forelimbs",
+        "Tympanum and bilobed tongue",
+        "Cloaca and urinary bladder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vocal sacs and copulatory pad on the first digit of forelimbs are present only in male frogs.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-pyq-3",
+      "year": 2022,
+      "topic": "Respiration",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "During **aestivation** and **hibernation**, gaseous exchange in frogs takes place through:",
+      "options": [
+        "Lungs only",
+        "Buccal cavity only",
+        "Skin only",
+        "Gills"
+      ],
+      "correctIndex": 2,
+      "explanation": "During aestivation and hibernation, gaseous exchange takes place through skin.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-pyq-4",
+      "year": 2021,
+      "topic": "Heart & Blood",
+      "difficulty": "Easy",
+      "format": "Statement I & II",
+      "question": "Statement I: Frog has a three-chambered heart with two atria and one ventricle.\nStatement II: The red blood cells (RBCs) of frog are enucleated like human RBCs.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "explanation": "Frog heart is 3-chambered (Statement I true), but frog RBCs are **nucleated** (Statement II false).",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-pyq-5",
+      "year": 2020,
+      "topic": "Excretion",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The frog excretes **urea** and thus is a:",
+      "options": [
+        "Ammonotelic animal",
+        "Ureotelic animal",
+        "Uricotelic animal",
+        "Aminotelic animal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adult frog excretes urea and is ureotelic.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-pyq-6",
+      "year": 2019,
+      "topic": "Cranial Nerves",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "How many pairs of cranial nerves arise from the brain of a frog?",
+      "options": [
+        "8 pairs",
+        "10 pairs",
+        "12 pairs",
+        "31 pairs"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are ten pairs of cranial nerves arising from the brain in frog.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-frog-q1",
+      "topic": "Scientific Name",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The most common species of frog found in India is:",
+      "options": [
+        "*Bufo bufo*",
+        "*Rana tigrina*",
+        "*Hyla arborea*",
+        "*Salamandra*"
+      ],
+      "correctIndex": 1,
+      "explanation": "The most common species of frog found in India is *Rana tigrina*.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-q2",
+      "topic": "Skin & Water",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Frogs do not drink water; instead they absorb it through:",
+      "options": [
+        "Lungs",
+        "Skin",
+        "Tympanum",
+        "Cloaca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frog never drinks water but absorbs it through the skin.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-q3",
+      "topic": "Digits",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "How many digits are present in the forelimbs and hindlimbs of a frog respectively?",
+      "options": [
+        "5 and 4",
+        "4 and 5",
+        "4 and 4",
+        "5 and 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forelimbs end in 4 digits and hindlimbs end in 5 webbed digits.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-q4",
+      "topic": "Eye Protection",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The bulging eyes of frog are protected while in water by:",
+      "options": [
+        "Tympanum",
+        "Nictitating membrane",
+        "Eyelashes",
+        "Cornea only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eyes are covered by a nictitating membrane that protects them while in water.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-q5",
+      "topic": "Alimentary Canal",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Why is the alimentary canal of a frog short?",
+      "options": [
+        "It is herbivorous",
+        "It is carnivorous",
+        "It has no stomach",
+        "It absorbs food through skin"
+      ],
+      "correctIndex": 1,
+      "explanation": "The alimentary canal is short because frogs are carnivores and hence the length of intestine is reduced.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 81"
+    },
+    {
+      "id": "bio-frog-q6",
+      "topic": "Sinus Venosus",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In frog's heart, a triangular structure called **sinus venosus** joins the:",
+      "options": [
+        "Left atrium",
+        "Right atrium",
+        "Ventricle",
+        "Conus arteriosus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sinus venosus joins the right atrium and receives blood through vena cava.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-q7",
+      "topic": "Portal Systems",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which special venous connections are present in frogs?",
+      "options": [
+        "Hepatic portal system only",
+        "Renal portal system only",
+        "Both hepatic and renal portal systems",
+        "Neither"
+      ],
+      "correctIndex": 2,
+      "explanation": "Frogs possess both hepatic portal system (liver-intestine) and renal portal system (kidney-lower body).",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-q8",
+      "topic": "Mesorchium",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Testes in male frogs are adhered to the upper part of kidneys by a double fold of peritoneum called:",
+      "options": [
+        "Mesentery",
+        "Mesorchium",
+        "Pericardium",
+        "Mesovarium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Testes adhere to the upper part of kidneys by a double fold of peritoneum called mesorchium.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-q9",
+      "topic": "Female Frog",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "A mature female frog can lay how many ova at a time?",
+      "options": [
+        "100–200",
+        "500–800",
+        "2500–3000",
+        "10,000–15,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "A mature female can lay 2500 to 3000 ova at a time.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 84"
+    },
+    {
+      "id": "bio-frog-q10",
+      "topic": "Brain",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In frog's brain, the **midbrain** is characterised by a pair of:",
+      "options": [
+        "Olfactory lobes",
+        "Optic lobes",
+        "Cerebral hemispheres",
+        "Cerebellum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Midbrain is characterised by a pair of optic lobes.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-q11",
+      "topic": "Ear Function",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In frogs, the ear (tympanum with internal ears) serves as an organ of:",
+      "options": [
+        "Hearing only",
+        "Balancing only",
+        "Both hearing and balancing (equilibrium)",
+        "Smell"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ear is an organ of hearing as well as balancing (equilibrium).",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-q12",
+      "topic": "Dorsal Skin Colour",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The colour of dorsal and ventral sides of frog's body are respectively:",
+      "options": [
+        "Pale yellow and olive green",
+        "Olive green with dark spots and pale yellow",
+        "Uniformly dark brown",
+        "Bright green on both sides"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dorsal side is olive green with dark irregular spots; ventral side is uniformly pale yellow.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 80"
+    },
+    {
+      "id": "bio-frog-q13",
+      "topic": "Conus Arteriosus",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The ventricle of frog's heart opens into a sac-like structure on the ventral side called:",
+      "options": [
+        "Sinus venosus",
+        "Conus arteriosus",
+        "Vena cava",
+        "Foramen magnum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ventricle opens into a sac-like conus arteriosus on the ventral side of the heart.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-q14",
+      "topic": "Female Cloaca",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In female frogs, the ureters and oviducts open into the cloaca:",
+      "options": [
+        "Jointly as a urinogenital duct",
+        "Separately",
+        "Through Bidder's canal",
+        "Through urinary bladder"
+      ],
+      "correctIndex": 1,
+      "explanation": "In females, ureters and oviduct open separately in the cloaca (only males have a common urinogenital duct).",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-q15",
+      "topic": "Forebrain",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which structure is part of the **forebrain** of frog?",
+      "options": [
+        "Optic lobes",
+        "Cerebellum",
+        "Unpaired diencephalon",
+        "Medulla oblongata"
+      ],
+      "correctIndex": 2,
+      "explanation": "Forebrain includes olfactory lobes, paired cerebral hemispheres, and unpaired diencephalon.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-frog-p1",
+      "level": 1,
+      "topic": "Prey Capture",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In frog, food is captured by the:",
+      "options": [
+        "Teeth",
+        "Bilobed tongue",
+        "Forelimbs",
+        "Vocal sacs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Food is captured by the bilobed tongue.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 81"
+    },
+    {
+      "id": "bio-frog-p2",
+      "level": 1,
+      "topic": "Development",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Fertilisation in frog is ______, and the larval stage is called ______:",
+      "options": [
+        "Internal; nymph",
+        "External; tadpole",
+        "Internal; tadpole",
+        "External; trochophore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fertilisation is external in water and development involves a larval stage called tadpole.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 84"
+    },
+    {
+      "id": "bio-frog-p3",
+      "level": 2,
+      "topic": "Lymph vs Blood",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How does the **lymph** of frog differ from its **blood**?",
+      "options": [
+        "Lymph has nucleated RBCs",
+        "Lymph lacks a few proteins and RBCs",
+        "Lymph has more haemoglobin",
+        "Lymph is absent in frogs"
+      ],
+      "correctIndex": 1,
+      "explanation": "The lymph is different from blood as it lacks few proteins and RBCs.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 82"
+    },
+    {
+      "id": "bio-frog-p4",
+      "level": 2,
+      "topic": "Medulla Continuation",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The medulla oblongata in frog passes out through the ______ and continues into the spinal cord:",
+      "options": [
+        "Bidder's canal",
+        "Foramen magnum",
+        "Cloacal aperture",
+        "Tympanum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Medulla oblongata passes out through the foramen magnum and continues into spinal cord.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83"
+    },
+    {
+      "id": "bio-frog-p5",
+      "level": 3,
+      "topic": "Kidney Connection",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which statement correctly contrasts male and female reproductive-excretory anatomy in *Rana tigrina*?",
+      "options": [
+        "Both sexes have Bidder's canal inside kidneys",
+        "Ovaries have a functional connection with kidneys via vasa efferentia",
+        "Testes connect to kidneys via vasa efferentia and Bidder's canal, whereas ovaries have no functional connection with kidneys",
+        "Females have a common urinogenital duct"
+      ],
+      "correctIndex": 2,
+      "explanation": "In males, 10–12 vasa efferentia enter kidneys and open into Bidder's canal; in females, ovaries have no functional connection with kidneys.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 83–84"
+    },
+    {
+      "id": "bio-frog-p6",
+      "level": 3,
+      "topic": "Ecological Role",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "According to NCERT, frogs are beneficial for mankind primarily because:",
+      "options": [
+        "They pollinate aquatic plants",
+        "They eat insects and protect crops, and maintain ecological balance in food chains",
+        "They fix atmospheric nitrogen",
+        "They produce peat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frogs eat insects and protect the crop, and maintain ecological balance as an important link of food chain and food web.",
+      "ncertRef": "NCERT Class 11, Ch. 7, p. 84"
+    }
+  ]
+}

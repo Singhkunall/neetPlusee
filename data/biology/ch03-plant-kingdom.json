@@ -1,0 +1,642 @@
+{
+  "id": "bio-plant-kingdom",
+  "slug": "plant-kingdom",
+  "title": "Plant Kingdom",
+  "unitNumber": 3,
+  "classLevel": "11",
+  "subject": "biology",
+  "subPart": "botany",
+  "weightageHint": "3-4 Qs / yr",
+  "estimatedHours": 8,
+  "hasFullContent": true,
+  "summary": "Classification systems (Artificial, Natural, Phylogenetic), Algae (Chlorophyceae, Phaeophyceae, Rhodophyceae), Bryophytes, Pteridophytes, Gymnosperms & Angiosperms.",
+  "notes": [
+    {
+      "id": "pk-1",
+      "title": "1. Classification Systems & Modern Taxonomic Tools",
+      "content": "Fungi, Monera (including cyanobacteria/blue-green algae), and Protista with cell walls are excluded from Kingdom Plantae.\n\n- **Artificial System (Linnaeus):** Based on gross superficial morphology (habit, colour, leaf number/shape) or androecium structure. Flaw: separated closely related species and gave equal weightage to vegetative & sexual traits (vegetative traits are easily affected by environment).\n- **Natural System (George Bentham & Joseph Dalton Hooker):** Based on natural affinities, considering external AND internal features (ultrastructure, anatomy, embryology, phytochemistry).\n- **Phylogenetic System:** Based on evolutionary relationships (common ancestor).\n- **Modern Tools:** **Numerical Taxonomy** (computers, codes/numbers, equal importance to hundreds of characters), **Cytotaxonomy** (chromosome number, structure, behaviour), **Chemotaxonomy** (chemical constituents of plants).",
+      "ncertHighlights": [
+        {
+          "title": "Bentham & Hooker Trap",
+          "text": "George Bentham and Joseph Dalton Hooker gave the **Natural Classification System** for flowering plants—NOT the phylogenetic system and NOT the artificial system.",
+          "pageRef": "NCERT Class 11, Ch. 3, p. 23–24"
+        }
+      ]
+    },
+    {
+      "id": "pk-2",
+      "title": "2. Algae: Economic Importance & Three Classes (3.1 — Table 3.1)",
+      "content": "Chlorophyll-bearing, simple, thalloid, autotrophic, largely aquatic (also on moist stones, soil, wood, lichens, and **sloth bear**). **At least half of total $\\text{CO}_2$ fixation** on earth is by algae. **70 marine species** (*Porphyra, Laminaria, Sargassum*) used as food. **Hydrocolloids:** **Algin** (brown algae) & **Carrageen** (red algae). **Agar** (*Gelidium, Gracilaria*): microbes, ice-creams, jellies. *Chlorella*: unicellular protein-rich space food supplement.\n\n**Sexual Reproduction:** **Isogamous** (flagellated: *Ulothrix*; non-flagellated: *Spirogyra*), **Anisogamous** (*Eudorina*), **Oogamous** (*Volvox, Fucus*).\n\n1. **Chlorophyceae (Green Algae) (Fig 3.1):** Chl *a, b*; **pyrenoids** (protein + starch); cell wall = inner cellulose + outer pectose; **2–8 equal, apical flagella**. Examples: *Chlamydomonas, Volvox, Ulothrix, Spirogyra, Chara*.\n2. **Phaeophyceae (Brown Algae):** Primarily marine; *Ectocarpus* to **kelps (100 m)**; Chl *a, c*, carotenoids, **fucoxanthin**; stored food = **laminarin, mannitol**; cell wall = cellulose + **algin**; **holdfast, stipe, frond**; **2 unequal, lateral flagella** (pear-shaped zoospores/gametes). Examples: *Ectocarpus, Dictyota, Laminaria, Sargassum, Fucus*.\n3. **Rhodophyceae (Red Algae):** Predominant **r-phycoerythrin** + Chl *a, d*; stored food = **floridean starch** (similar to amylopectin & glycogen); cell wall = cellulose, pectin, **poly sulphate esters**; **flagella ABSENT** (non-motile spores & gametes); complex post-fertilisation developments. Examples: *Polysiphonia, Porphyra, Gracilaria, Gelidium*.",
+      "ncertHighlights": [
+        {
+          "title": "Isogamy Trap: Ulothrix vs Spirogyra",
+          "text": "Both *Ulothrix* and *Spirogyra* show **isogamous** reproduction, but gametes of ***Ulothrix* are flagellated (motile)** whereas gametes of ***Spirogyra* are non-flagellated (non-motile)**!",
+          "pageRef": "NCERT Class 11, Ch. 3, p. 24"
+        }
+      ],
+      "tables": [
+        {
+          "title": "Table 3.1: Divisions of Algae and their Main Characteristics",
+          "markdownTable": "| Classes | Common Name | Major Pigments | Stored Food | Cell Wall | Flagellar Number & Insertion | Habitat |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Chlorophyceae** | Green algae | Chlorophyll *a, b* | Starch | Cellulose | 2–8, equal, apical | Fresh water, brackish, salt water |\n| **Phaeophyceae** | Brown algae | Chlorophyll *a, c*, fucoxanthin | Mannitol, laminarin | Cellulose and algin | 2, unequal, lateral | Fresh water (rare), brackish, salt water |\n| **Rhodophyceae** | Red algae | Chlorophyll *a, d*, phycoerythrin | Floridean starch | Cellulose, pectin & poly sulphate esters | Absent | Fresh water (some), brackish, salt water (most) |"
+        }
+      ]
+    },
+    {
+      "id": "pk-3",
+      "title": "3. Bryophytes: Liverworts & Mosses (3.2)",
+      "content": "**Amphibians of the plant kingdom** (live in soil, need water for sexual reproduction); pioneers in rock succession with lichens; prevent soil erosion.\n- **Main plant body:** Haploid **gametophyte**; **antheridium** produces **biflagellate antherozoids**; flask-shaped **archegonium** produces **1 egg**.\n- **Sporophyte** (foot, seta, capsule) is **NOT free-living**—attached to & nourished by photosynthetic gametophyte; meiosis in capsule produces haploid spores.\n- ***Sphagnum* (moss):** Provides **peat** (fuel, packing material for trans-shipment due to water-holding capacity).\n- **Liverworts (*Marchantia*) (Fig 3.2):** Dorsiventral thallus; asexual reproduction via **gemmae** (green, multicellular buds in **gemma cups**).\n- **Mosses (*Funaria, Polytrichum, Sphagnum*):** Gametophyte has 2 stages: **1. Protonema** (creeping, green, branched, filamentous; develops directly from spore) → **2. Leafy stage** (upright slender axes with spirally arranged leaves, multicellular branched rhizoids, bears sex organs; develops from secondary protonema as lateral bud).",
+      "ncertHighlights": [
+        {
+          "title": "Gemmae & Protonema Ploidy",
+          "text": "Gemmae in *Marchantia*, protonema cells, and leaf cells of a moss are ALL **haploid ($n$)** because they belong to the gametophytic generation.",
+          "pageRef": "NCERT Class 11, Ch. 3, p. 29–30"
+        }
+      ]
+    },
+    {
+      "id": "pk-4",
+      "title": "4. Pteridophytes: First Vascular Land Plants (3.3)",
+      "content": "Horsetails and ferns; **first terrestrial plants with xylem & phloem**. Dominant phase = **diploid sporophyte** (Fig 3.3) (true root, stem, leaves).\n- **Leaves:** Small (**microphylls** in *Selaginella*) or large (**macrophylls** in ferns). **Sporophylls** may form compact **strobili/cones** (*Selaginella, Equisetum*).\n- **Gametophyte:** **Prothallus** (inconspicuous, small, multicellular, free-living, mostly photosynthetic thalloid; requires cool, damp, shady places + water for fertilisation).\n- **Homosporous** (majority) vs **Heterosporous** (*Selaginella, Salvinia* — macro & microspores).\n- **4 Classes:** **Psilopsida** (*Psilotum*), **Lycopsida** (*Selaginella, Lycopodium*), **Sphenopsida** (*Equisetum*), **Pteropsida** (*Dryopteris, Pteris, Adiantum*).",
+      "ncertHighlights": [
+        {
+          "title": "Precursor to the Seed Habit",
+          "text": "In heterosporous pteridophytes (*Selaginella* and *Salvinia*), the **female gametophyte is retained on the parent sporophyte** for variable periods, and zygote development into young embryo occurs within it. This event is a **precursor to the seed habit**.",
+          "pageRef": "NCERT Class 11, Ch. 3, p. 32"
+        }
+      ]
+    },
+    {
+      "id": "pk-5",
+      "title": "5. Gymnosperms & Angiosperms (3.4–3.5)",
+      "content": "**Gymnosperms (Fig 3.4)** (*gymnos* = naked, *sperma* = seeds): Ovules are NOT enclosed by any ovary wall; seeds remain exposed. *Sequoia* (giant redwood) is among the tallest trees.\n- **Roots:** Tap roots; **mycorrhiza** in *Pinus*; **coralloid roots** with $\\text{N}_2$-fixing cyanobacteria in *Cycas*.\n- **Stems & Leaves:** Unbranched (*Cycas*) vs branched (*Pinus, Cedrus*). Conifer needle-like leaves, thick cuticle, sunken stomata reduce water loss.\n- **Reproduction:** Always **heterosporous**. Reduced male gametophyte = **pollen grain**. Female gametophyte retained inside megasporangium (ovule) bears **2 or more archegonia**. **Male & female gametophytes do NOT have an independent free-living existence**.\n  - ***Pinus*:** Male & female cones on the **same tree** (monoecious).\n  - ***Cycas*:** Male cones & megasporophylls on **different trees** (dioecious).\n\n**Angiosperms (Fig 3.5):** Pollen & ovules in **flowers**; seeds enclosed in **fruits**. Range from smallest *Wolffia* to tall *Eucalyptus* (>100 m). Two classes: **Dicotyledons** & **Monocotyledons**.",
+      "ncertHighlights": [
+        {
+          "title": "Free-Living Gametophyte Comparison (High-Yield!)",
+          "text": "- **Bryophytes & Pteridophytes:** Gametophytes ARE **free-living**.\n- **Gymnosperms & Angiosperms:** Male & female gametophytes do **NOT** have an independent free-living existence.",
+          "pageRef": "NCERT Class 11, Ch. 3, p. 33"
+        }
+      ],
+      "tables": [
+        {
+          "title": "High-Yield Comparison: Bryophytes vs Pteridophytes vs Gymnosperms",
+          "markdownTable": "| Feature | Bryophytes | Pteridophytes | Gymnosperms |\n| :--- | :--- | :--- | :--- |\n| **Dominant Phase** | Haploid Gametophyte | Diploid Sporophyte | Diploid Sporophyte |\n| **Vascular Tissues** | Absent | Present (first terrestrial) | Present |\n| **Free-living Gametophyte** | Yes | Yes (Prothallus) | **No** (retained in sporangia) |\n| **Spores** | Homosporous | Mostly homosporous (*Selaginella, Salvinia* heterosporous) | Always heterosporous |\n| **Seeds** | Absent | Absent | Naked (no ovary wall) |"
+        }
+      ]
+    }
+  ],
+  "quickRef": {
+    "mnemonics": [
+      {
+        "title": "Brown Algae (Phaeophyceae) Examples",
+        "mnemonic": "SELF-D",
+        "explanation": "Sargassum, Ectocarpus, Laminaria, Fucus, Dictyota"
+      },
+      {
+        "title": "Red Algae (Rhodophyceae) Examples",
+        "mnemonic": "P²G²",
+        "explanation": "Porphyra, Polysiphonia, Gracilaria, Gelidium"
+      },
+      {
+        "title": "4 Classes of Pteridophytes",
+        "mnemonic": "Please Love Sweet Plants",
+        "explanation": "Psilopsida (Psilotum), Lycopsida (Selaginella, Lycopodium), Sphenopsida (Equisetum), Pteropsida (Dryopteris, Pteris, Adiantum)"
+      }
+    ],
+    "scientistTable": [
+      {
+        "scientist": "Carolus Linnaeus",
+        "year": "1753",
+        "contribution": "Artificial system of classification (vegetative & androecium characters)"
+      },
+      {
+        "scientist": "George Bentham & Joseph Dalton Hooker",
+        "year": "1862–1883",
+        "contribution": "Natural classification system for flowering plants"
+      }
+    ],
+    "figures": [
+      {
+        "figNumber": "Figure 3.1",
+        "title": "Algae: (a) Green (b) Brown (c) Red algae",
+        "labels": [
+          "(a-i) Volvox (Parent & Daughter colony)",
+          "(a-ii) Ulothrix",
+          "(b-i) Laminaria (Frond, Stipe, Holdfast)",
+          "(b-ii) Fucus (Air bladder, Frond, Midrib, Holdfast)",
+          "(b-iii) Dictyota (Frond, Stipe)",
+          "(c-i) Porphyra (Frond)",
+          "(c-ii) Polysiphonia (Main axis, Branches)"
+        ],
+        "explanation": "Important NEET diagram-labeling figure: *Volvox* is colonial with daughter colonies inside the parent colony; *Fucus* uniquely shows **air bladders** (for buoyancy) and a **midrib**; *Laminaria* and *Dictyota* show Holdfast-Stipe-Frond body plan.",
+        "imagePath": "/figures/fig-3-1.png"
+      },
+      {
+        "figNumber": "Figure 3.2",
+        "title": "Bryophytes: Marchantia, Funaria, and Sphagnum",
+        "labels": [
+          "(a) Marchantia Female thallus (Archegoniophore, Gemma cup, Rhizoids)",
+          "(b) Marchantia Male thallus (Antheridiophore, Gemma cup, Rhizoids)",
+          "(c) Funaria (Sporophyte: Capsule, Seta; Gametophyte: Leaves, Main axis, Rhizoids)",
+          "(d) Sphagnum gametophyte (Antheridial branch, Branches, Archegonial branch)"
+        ],
+        "explanation": "Note that *Marchantia* is **dioecious** (male antheridiophore and female archegoniophore on separate thalli), whereas *Sphagnum* has both antheridial and archegonial branches on the same gametophyte. In *Funaria*, the **sporophyte (Seta + Capsule)** is attached to and dependent on the **gametophyte**.",
+        "imagePath": "/figures/fig-3-2.png"
+      },
+      {
+        "figNumber": "Figure 3.3",
+        "title": "Pteridophytes: (a) Selaginella (b) Equisetum (c) Fern (d) Salvinia",
+        "labels": [
+          "(a) Selaginella (Leaves [microphylls], Stem, Roots)",
+          "(b) Equisetum (Strobilus, Node, Internode, Branch, Rhizome)",
+          "(c) Fern (macrophylls)",
+          "(d) Salvinia (aquatic heterosporous)"
+        ],
+        "explanation": "*Equisetum* (horsetail) clearly shows **strobilus** at the apex, distinct **nodes and internodes**, whorled branches, and underground **rhizome**. *Selaginella* and *Salvinia* are **heterosporous**.",
+        "imagePath": "/figures/fig-3-3.png"
+      },
+      {
+        "figNumber": "Figure 3.4",
+        "title": "Gymnosperms: (a) Cycas (b) Pinus (c) Ginkgo",
+        "labels": [
+          "(a) Cycas (unbranched stem, pinnate leaves)",
+          "(b) Pinus (branched stem, needle-like leaves)",
+          "(c) Ginkgo (Dwarf Shoot, Long Shoot, Seeds)"
+        ],
+        "explanation": "Note the **Ginkgo** diagram labels: **Dwarf Shoot**, **Long Shoot**, and exposed **Seeds** (naked-seeded). *Cycas* has an unbranched stem with pinnate leaves, while *Pinus* has branched stems with needle-like leaves.",
+        "imagePath": "/figures/fig-3-4.png"
+      },
+      {
+        "figNumber": "Figure 3.5",
+        "title": "Angiosperms: (a) A dicotyledon (b) A monocotyledon",
+        "labels": [
+          "(a) Dicotyledon (broad reticulate leaves, pentamerous flower)",
+          "(b) Monocotyledon (parallel-veined linear leaves)"
+        ],
+        "explanation": "Contrasts the two angiosperm classes: dicotyledons (two cotyledons, tap root, reticulate venation) vs. monocotyledons (single cotyledon, fibrous roots, parallel venation).",
+        "imagePath": "/figures/fig-3-5.png"
+      }
+    ],
+    "oneLinerRevision": [
+      "**Linnaeus** = Artificial system; **Bentham & Hooker** = Natural classification system for flowering plants.",
+      "Algae perform **at least half of total $\\text{CO}_2$ fixation** on earth; **70 marine species** used as food (*Porphyra, Laminaria, Sargassum*).",
+      "**Algin** (brown algae) & **Carrageen** (red algae) = hydrocolloids; **Agar** (*Gelidium, Gracilaria*); ***Chlorella*** = space protein supplement.",
+      "Isogamy: *Ulothrix* = **flagellated** gametes; *Spirogyra* = **non-flagellated** gametes; *Eudorina* = anisogamous; *Volvox, Fucus* = oogamous.",
+      "Red algae (**Rhodophyceae**) have **r-phycoerythrin**, store **floridean starch**, and have **NO flagella**.",
+      "**Bryophytes** = amphibians of plant kingdom; *Marchantia* has **gemmae** in gemma cups; *Sphagnum* provides **peat**.",
+      "Moss gametophyte has 2 stages: **protonema** (from spore) → **leafy stage** (from secondary protonema).",
+      "**Pteridophytes** = first vascular land plants; *Selaginella* & *Salvinia* are **heterosporous** (**precursor to seed habit**).",
+      "**Gymnosperms:** *Pinus* has **mycorrhiza** & is monoecious; *Cycas* has **coralloid roots** ($\\text{N}_2$-fixing cyanobacteria) & is dioecious.",
+      "**Angiosperms** range from smallest ***Wolffia*** to tallest ***Eucalyptus*** (>100 m)."
+    ]
+  },
+  "pyqs": [
+    {
+      "id": "bio-pk-pyq-1",
+      "year": 2024,
+      "topic": "Algae (Table 3.1)",
+      "difficulty": "Easy",
+      "format": "Match the Following",
+      "question": "Match List I with List II:\n(A) *Chlamydomonas* — (i) Floridean starch\n(B) *Laminaria* — (ii) Algin & Mannitol\n(C) *Porphyra* — (iii) Pyrenoids & Starch\n(D) *Sphagnum* — (iv) Peat moss",
+      "options": [
+        "A-(iii), B-(ii), C-(i), D-(iv)",
+        "A-(ii), B-(iii), C-(i), D-(iv)",
+        "A-(iii), B-(i), C-(ii), D-(iv)",
+        "A-(iv), B-(ii), C-(i), D-(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "*Chlamydomonas* (green) stores starch in pyrenoids; *Laminaria* (brown) has algin & mannitol; *Porphyra* (red) stores floridean starch; *Sphagnum* is peat moss.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26–29"
+    },
+    {
+      "id": "bio-pk-pyq-2",
+      "year": 2023,
+      "topic": "Heterospory & Seed Habit",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which pair of pteridophytes is **heterosporous** and shows a precursor to the seed habit?",
+      "options": [
+        "*Equisetum* and *Psilotum*",
+        "*Selaginella* and *Salvinia*",
+        "*Dryopteris* and *Pteris*",
+        "*Lycopodium* and *Adiantum*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genera *Selaginella* and *Salvinia* produce macro and microspores (heterosporous) and retain the female gametophyte on the parent sporophyte.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+    },
+    {
+      "id": "bio-pk-pyq-3",
+      "year": 2022,
+      "topic": "Hydrocolloids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Hydrocolloid **carrageen** is obtained from:",
+      "options": [
+        "Chlorophyceae only",
+        "Phaeophyceae only",
+        "Rhodophyceae (red algae)",
+        "Bryophytes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Algin is obtained from brown algae (Phaeophyceae) and carrageen is obtained from red algae (Rhodophyceae).",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26"
+    },
+    {
+      "id": "bio-pk-pyq-4",
+      "year": 2021,
+      "topic": "Liverworts",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Gemmae are specialised green, multicellular, asexual buds found in:",
+      "options": [
+        "Some liverworts (*Marchantia*)",
+        "Mosses (*Funaria*)",
+        "Pteridophytes",
+        "Gymnosperms"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gemmae develop in gemma cups on the thalli of liverworts like *Marchantia*.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 29"
+    },
+    {
+      "id": "bio-pk-pyq-5",
+      "year": 2020,
+      "topic": "Gymnosperms",
+      "difficulty": "Medium",
+      "format": "Statement I & II",
+      "question": "Statement I: In *Pinus*, male and female cones are borne on the same tree.\nStatement II: In *Cycas*, male cones and megasporophylls are borne on different trees.",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "explanation": "*Pinus* is monoecious (both cones on same tree), whereas *Cycas* is dioecious (male cones and megasporophylls on different trees).",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 33"
+    },
+    {
+      "id": "bio-pk-pyq-6",
+      "year": 2019,
+      "topic": "Algae Reproduction",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "Which of the following pairs is **correctly** matched regarding sexual reproduction?",
+      "options": [
+        "*Spirogyra* — flagellated isogametes",
+        "*Eudorina* — anisogamous",
+        "*Volvox* — isogamous",
+        "*Ulothrix* — non-flagellated isogametes"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Eudorina* is anisogamous; *Ulothrix* has flagellated isogametes; *Spirogyra* has non-flagellated isogametes; *Volvox* is oogamous.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 24"
+    }
+  ],
+  "quizPool": [
+    {
+      "id": "bio-pk-q1",
+      "topic": "Classification Systems",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The natural classification system for flowering plants was proposed by:",
+      "options": [
+        "Carolus Linnaeus",
+        "George Bentham and Joseph Dalton Hooker",
+        "R.H. Whittaker",
+        "Ernst Mayr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bentham and Hooker gave the natural classification system for flowering plants.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 24"
+    },
+    {
+      "id": "bio-pk-q2",
+      "topic": "Agar & Chlorella",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Agar, used to grow microbes and in ice-creams and jellies, is obtained from:",
+      "options": [
+        "*Gelidium* and *Gracilaria*",
+        "*Laminaria* and *Sargassum*",
+        "*Chlorella* and *Volvox*",
+        "*Ulothrix* and *Spirogyra*"
+      ],
+      "correctIndex": 0,
+      "explanation": "Agar is obtained from red algae *Gelidium* and *Gracilaria*.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26"
+    },
+    {
+      "id": "bio-pk-q3",
+      "topic": "Brown Algae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The colour variation from olive green to brown in Phaeophyceae depends upon the amount of:",
+      "options": [
+        "r-phycoerythrin",
+        "Fucoxanthin",
+        "Chlorophyll b",
+        "Phycocyanin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phaeophyceae vary in colour depending on the amount of xanthophyll pigment **fucoxanthin**.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26–27"
+    },
+    {
+      "id": "bio-pk-q4",
+      "topic": "Red Algae",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Floridean starch, the stored food in Rhodophyceae, is structurally very similar to:",
+      "options": [
+        "Cellulose and chitin",
+        "Amylopectin and glycogen",
+        "Mannitol and laminarin",
+        "Inulin and pectin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Floridean starch is very similar to amylopectin and glycogen in structure.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 27"
+    },
+    {
+      "id": "bio-pk-q5",
+      "topic": "Mosses",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "The creeping, green, branched, and frequently filamentous first stage of a moss gametophyte (developing directly from a spore) is called:",
+      "options": [
+        "Prothallus",
+        "Protonema",
+        "Leafy stage",
+        "Sporophyll"
+      ],
+      "correctIndex": 1,
+      "explanation": "The protonema stage develops directly from a spore; the leafy stage develops from the secondary protonema as a lateral bud.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 30"
+    },
+    {
+      "id": "bio-pk-q6",
+      "topic": "Pteridophyte Strobili",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Distinct compact structures called **strobili or cones** formed by sporophylls are found in:",
+      "options": [
+        "*Selaginella* and *Equisetum*",
+        "*Marchantia* and *Funaria*",
+        "*Ulothrix* and *Spirogyra*",
+        "*Porphyra* and *Polysiphonia*"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sporophylls form compact strobili or cones in *Selaginella* and *Equisetum*.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 30"
+    },
+    {
+      "id": "bio-pk-q7",
+      "topic": "Pteridophyte Classes",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "*Equisetum* belongs to which class of Pteridophytes?",
+      "options": [
+        "Psilopsida",
+        "Lycopsida",
+        "Sphenopsida",
+        "Pteropsida"
+      ],
+      "correctIndex": 2,
+      "explanation": "*Psilotum* (Psilopsida), *Selaginella/Lycopodium* (Lycopsida), *Equisetum* (Sphenopsida), *Dryopteris/Pteris/Adiantum* (Pteropsida).",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+    },
+    {
+      "id": "bio-pk-q8",
+      "topic": "Cycas Roots",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In *Cycas*, small specialised **coralloid roots** are associated with:",
+      "options": [
+        "Mycorrhizal fungi",
+        "$\\text{N}_2$-fixing cyanobacteria",
+        "Rhizobium in root nodules",
+        "Parasitic algae"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Cycas* has coralloid roots associated with $\\text{N}_2$-fixing cyanobacteria; *Pinus* has mycorrhiza.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+    },
+    {
+      "id": "bio-pk-q9",
+      "topic": "Gymnosperms",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which of the following is NOT true for gymnosperms?",
+      "options": [
+        "Ovules are not enclosed by any ovary wall",
+        "They are heterosporous",
+        "Male and female gametophytes have an independent free-living existence",
+        "Giant redwood tree *Sequoia* is a gymnosperm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unlike bryophytes and pteridophytes, gymnosperm gametophytes do NOT have an independent free-living existence.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 33"
+    },
+    {
+      "id": "bio-pk-q10",
+      "topic": "Angiosperms",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "The smallest angiosperm and the tallest angiosperm (>100 metres) are respectively:",
+      "options": [
+        "*Wolffia* and *Sequoia*",
+        "*Wolffia* and *Eucalyptus*",
+        "*Chlorella* and *Eucalyptus*",
+        "*Selaginella* and *Sequoia*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Wolffia* is the smallest angiosperm and *Eucalyptus* (>100 m) is the tallest angiosperm (*Sequoia* is a gymnosperm).",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 34"
+    },
+    {
+      "id": "bio-pk-q11",
+      "topic": "Algae Habitat",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Which unicellular protein-rich alga is used as a food supplement even by space travellers?",
+      "options": [
+        "*Gelidium*",
+        "*Chlorella*",
+        "*Spirogyra*",
+        "*Ectocarpus*"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Chlorella* is a unicellular protein-rich green alga used by space travellers.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26"
+    },
+    {
+      "id": "bio-pk-q12",
+      "topic": "Pyrenoids",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Storage bodies located in the chloroplasts of green algae (Chlorophyceae) that contain protein besides starch are called:",
+      "options": [
+        "Pyrenoids",
+        "Gemmae",
+        "Heterocysts",
+        "Strobili"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pyrenoids contain protein besides starch.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26"
+    },
+    {
+      "id": "bio-pk-q13",
+      "topic": "Bryophyte Sporophyte",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "In Bryophytes, the sporophyte is:",
+      "options": [
+        "Free-living and photosynthetic",
+        "Not free-living, attached to and nourished by the photosynthetic gametophyte",
+        "Dominant phase of the life cycle",
+        "Unicellular"
+      ],
+      "correctIndex": 1,
+      "explanation": "In bryophytes, the sporophyte is attached to the photosynthetic gametophyte and derives nourishment from it.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 29"
+    },
+    {
+      "id": "bio-pk-q14",
+      "topic": "Pteridophyte Leaves",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Small leaves (microphylls) and large leaves (macrophylls) in Pteridophyta are seen respectively in:",
+      "options": [
+        "Ferns and *Selaginella*",
+        "*Selaginella* and ferns",
+        "*Equisetum* and *Marchantia*",
+        "*Funaria* and *Sphagnum*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Microphylls occur in *Selaginella* and macrophylls in ferns.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 30"
+    },
+    {
+      "id": "bio-pk-q15",
+      "topic": "Conifer Adaptations",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In conifers, water loss is reduced by:",
+      "options": [
+        "Needle-like leaves, thick cuticle, and sunken stomata",
+        "Broad thin leaves without cuticle",
+        "Absence of vascular tissue",
+        "Presence of gemma cups"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conifers have needle-like leaves, thick cuticle, and sunken stomata to reduce water loss.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+    }
+  ],
+  "practicePool": [
+    {
+      "id": "bio-pk-p1",
+      "level": 1,
+      "topic": "Chlorophyceae Cell Wall",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "Green algae usually have a rigid cell wall made of:",
+      "options": [
+        "Inner layer of pectose and outer layer of cellulose",
+        "Inner layer of cellulose and outer layer of pectose",
+        "Cellulose and algin",
+        "Chitin and polysaccharides"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chlorophyceae cell wall has an inner layer of cellulose and an outer layer of pectose.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 26"
+    },
+    {
+      "id": "bio-pk-p2",
+      "level": 1,
+      "topic": "Prothallus",
+      "difficulty": "Easy",
+      "format": "Standard MCQ",
+      "question": "In pteridophytes, the small, multicellular, free-living, mostly photosynthetic thalloid gametophyte is called:",
+      "options": [
+        "Protonema",
+        "Prothallus",
+        "Sporophyll",
+        "Strobilus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spores of pteridophytes germinate to form a free-living gametophyte called prothallus.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 32"
+    },
+    {
+      "id": "bio-pk-p3",
+      "level": 2,
+      "topic": "Ploidy Check (NCERT Ex. 4)",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "What is the ploidy of: (i) protonemal cell of a moss, (ii) prothallus cell of a fern, and (iii) zygote of a fern?",
+      "options": [
+        "$n, n, 2n$",
+        "$2n, n, 2n$",
+        "$n, 2n, 2n$",
+        "$2n, 2n, n$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Protonema (moss gametophyte) = $n$; prothallus (fern gametophyte) = $n$; zygote of a fern = $2n$.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 35 (Ex. 4)"
+    },
+    {
+      "id": "bio-pk-p4",
+      "level": 2,
+      "topic": "Rhodophyceae Flagella",
+      "difficulty": "Medium",
+      "format": "Standard MCQ",
+      "question": "How many flagella are present on the zoospores and gametes of Rhodophyceae (red algae)?",
+      "options": [
+        "2 equal apical",
+        "2 unequal lateral",
+        "2–8 equal apical",
+        "Absent (0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Red algae reproduce asexually by non-motile spores and sexually by non-motile gametes; flagella are completely absent.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 27 (Table 3.1)"
+    },
+    {
+      "id": "bio-pk-p5",
+      "level": 3,
+      "topic": "Numerical vs Cytotaxonomy",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "Which modern taxonomic approach assigns numbers and codes to all observable characters and processes hundreds of characters simultaneously with equal importance?",
+      "options": [
+        "Cytotaxonomy",
+        "Chemotaxonomy",
+        "Numerical Taxonomy",
+        "Artificial Taxonomy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Numerical Taxonomy uses computers to process all observable characters with numbers/codes, giving equal importance to each character.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 24"
+    },
+    {
+      "id": "bio-pk-p6",
+      "level": 3,
+      "topic": "Gymnosperm Female Gametophyte",
+      "difficulty": "Hard",
+      "format": "Standard MCQ",
+      "question": "In gymnosperms, how many megaspores from the meiotic division of a megaspore mother cell develop into the multicellular female gametophyte, and how many archegonia does it bear?",
+      "options": [
+        "All 4 megaspores; 1 archegonium",
+        "1 megaspore; 2 or more archegonia",
+        "2 megaspores; 2 archegonia",
+        "1 megaspore; no archegonia"
+      ],
+      "correctIndex": 1,
+      "explanation": "One of the four megaspores enclosed within the megasporangium develops into a multicellular female gametophyte bearing two or more archegonia.",
+      "ncertRef": "NCERT Class 11, Ch. 3, p. 33"
+    }
+  ]
+}

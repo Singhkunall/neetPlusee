@@ -1,0 +1,18 @@
+{
+  "id": "bio-human-health-disease",
+  "slug": "human-health-and-disease",
+  "title": "Human Health & Disease",
+  "unitNumber": 14,
+  "classLevel": "12",
+  "subject": "biology",
+  "subPart": "zoology",
+  "weightageHint": "4-5 Qs / yr",
+  "estimatedHours": 7,
+  "hasFullContent": false,
+  "summary": "Common infectious diseases (Plasmodium, Typhoid, Pneumonia), innate & acquired immunity, antibodies, HIV/AIDS, cancer, and drugs.",
+  "notes": [],
+  "quickRef": {},
+  "pyqs": [],
+  "quizPool": [],
+  "practicePool": []
+}
