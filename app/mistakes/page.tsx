@@ -6,16 +6,22 @@ import { useStore } from '@/lib/store';
 import { MathText } from '@/components/MathText';
 import { SUBJECT_THEMES, SUBPART_LABELS } from '@/lib/utils';
 import { QuizEngine } from '@/components/QuizEngine';
-import type { NEETQuestion, SubjectId } from '@/types/neet';
+import type { NEETQuestion, SanitizedQuizQuestion, SubjectId } from '@/types/neet';
 
 type ReviewTab = 'all' | 'due' | 'upcoming';
 
 export default function MistakesPage() {
-  const { state, removeMistake } = useStore();
+  const { state, userId, removeMistake } = useStore();
   const [subjectFilter, setSubjectFilter] = useState<'all' | SubjectId>('all');
   const [reviewTab, setReviewTab] = useState<ReviewTab>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
-  const [reattemptQuestions, setReattemptQuestions] = useState<NEETQuestion[] | null>(null);
+  const [startingQuiz, setStartingQuiz] = useState(false);
+  const [reattemptSession, setReattemptSession] = useState<{
+    attemptId?: string;
+    title: string;
+    questions: (NEETQuestion | SanitizedQuizQuestion)[];
+    durationSec: number;
+  } | null>(null);
 
   const today = new Date().toISOString().slice(0, 10);
 
@@ -38,8 +44,37 @@ export default function MistakesPage() {
     return allForSubject;
   }, [allForSubject, dueEntries, reviewTab, today]);
 
-  const startReattempt = (targetEntries = entries) => {
+  const startReattempt = async (targetEntries = entries) => {
     if (targetEntries.length === 0) return;
+    if (userId) {
+      setStartingQuiz(true);
+      try {
+        const res = await fetch('/api/quiz/start', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            mode: 'mistake-reattempt',
+            subject: subjectFilter === 'all' ? undefined : subjectFilter,
+            count: targetEntries.length,
+          }),
+        });
+        const data = await res.json();
+        if (res.ok && data.questions?.length > 0) {
+          setReattemptSession({
+            attemptId: data.attemptId,
+            title: data.title,
+            questions: data.questions,
+            durationSec: data.durationSec,
+          });
+          return;
+        }
+      } catch {
+        // Fallback to local snapshot if network unavailable
+      } finally {
+        setStartingQuiz(false);
+      }
+    }
+
     const qs: NEETQuestion[] = targetEntries.map((e) => ({
       ...e.question,
       subject: e.subject,
@@ -47,17 +82,22 @@ export default function MistakesPage() {
       chapterId: e.chapterId,
       chapterTitle: e.chapterTitle,
     }));
-    setReattemptQuestions(qs);
+    setReattemptSession({
+      title: `Mistake Notebook Review (${qs.length} Qs)`,
+      questions: qs,
+      durationSec: qs.length * 60,
+    });
   };
 
-  if (reattemptQuestions) {
+  if (reattemptSession) {
     return (
       <QuizEngine
-        title={`Mistake Notebook Review (${reattemptQuestions.length} Qs)`}
+        title={reattemptSession.title}
         mode="mistake-reattempt"
-        questions={reattemptQuestions}
-        durationSeconds={reattemptQuestions.length * 60}
-        onExit={() => setReattemptQuestions(null)}
+        questions={reattemptSession.questions}
+        durationSeconds={reattemptSession.durationSec}
+        attemptId={reattemptSession.attemptId}
+        onExit={() => setReattemptSession(null)}
       />
     );
   }
@@ -89,11 +129,13 @@ export default function MistakesPage() {
         <button
           type="button"
           onClick={() => startReattempt(dueEntries.length > 0 ? dueEntries : entries)}
-          disabled={entries.length === 0}
+          disabled={entries.length === 0 || startingQuiz}
           className="min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-2.5 text-xs sm:text-sm font-semibold disabled:opacity-40 hover:opacity-90 transition-opacity shrink-0"
         >
           <Play className="h-4 w-4 fill-current" />
-          {dueEntries.length > 0
+          {startingQuiz
+            ? 'Preparing Review...'
+            : dueEntries.length > 0
             ? `Review Due Mistakes (${dueEntries.length})`
             : `Re-attempt Mistakes as Custom Quiz (${entries.length})`}
         </button>

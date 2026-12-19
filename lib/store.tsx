@@ -74,6 +74,7 @@ interface StoreContextValue {
   hydrated: boolean;
   userId: string | null;
   zenMode: boolean;
+  refreshFromSupabase: () => Promise<void>;
   toggleZenMode: () => void;
   toggleTheme: () => void;
   setTargetExamDate: (date: string) => void;
@@ -130,7 +131,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         .from('quiz_attempts')
         .select('*')
         .eq('user_id', uid)
-        .order('completed_at', { ascending: false })
+        .not('submitted_at', 'is', null)
+        .order('submitted_at', { ascending: false })
         .limit(50),
       supabase
         .from('mistake_notebook')
@@ -240,6 +242,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       recentActivity: recentActivity ?? prev.recentActivity,
     }));
   }, []);
+
+  const refreshFromSupabase = useCallback(async () => {
+    const uid = userIdRef.current;
+    if (uid) {
+      await hydrateFromSupabase(uid);
+    }
+  }, [hydrateFromSupabase]);
 
   // Initial hydration (localStorage cache + Supabase session)
   useEffect(() => {
@@ -804,6 +813,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         hydrated,
         userId,
         zenMode,
+        refreshFromSupabase,
         toggleZenMode,
         toggleTheme,
         setTargetExamDate,

@@ -18,13 +18,21 @@ import {
 import { MathText } from '@/components/MathText';
 import { useStore } from '@/lib/store';
 import { formatDuration, SUBJECT_THEMES } from '@/lib/utils';
-import type { NEETQuestion, QuizAttempt, SubjectId } from '@/types/neet';
+import type {
+  NEETQuestion,
+  QuizAttempt,
+  SanitizedQuizQuestion,
+  ServerGradeResponse,
+  SubjectId,
+} from '@/types/neet';
 
 interface QuizEngineProps {
   title: string;
   mode: 'chapter' | 'full-mock' | 'mistake-reattempt';
-  questions: NEETQuestion[];
+  questions: (NEETQuestion | SanitizedQuizQuestion)[];
   durationSeconds: number;
+  attemptId?: string;
+  initialReviewData?: ServerGradeResponse;
   chapterId?: string;
   subject?: SubjectId;
   onExit?: () => void;
@@ -38,20 +46,36 @@ export function QuizEngine({
   mode,
   questions,
   durationSeconds,
+  attemptId,
+  initialReviewData,
   chapterId,
   subject,
   onExit,
 }: QuizEngineProps) {
-  const { addMistake, recordMistakeAttempt, recordQuizAttempt } = useStore();
-  const draftKey = `neetpulse_quiz_draft_${mode}_${chapterId ?? 'global'}`;
+  const { addMistake, recordMistakeAttempt, recordQuizAttempt, refreshFromSupabase } = useStore();
+  const draftKey = `neetpulse_quiz_draft_${mode}_${attemptId ?? chapterId ?? 'global'}`;
 
   const [currentIdx, setCurrentIdx] = useState(0);
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [answers, setAnswers] = useState<Record<number, number>>(() => {
+    if (!initialReviewData) return {};
+    const init: Record<number, number> = {};
+    initialReviewData.reviewItems.forEach((item, idx) => {
+      if (item.selectedIndex !== null && item.selectedIndex !== undefined) {
+        init[idx] = item.selectedIndex;
+      }
+    });
+    return init;
+  });
   const [statuses, setStatuses] = useState<Record<number, QuestionStatus>>({ 0: 'not-answered' });
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [timeLeft, setTimeLeft] = useState(durationSeconds);
   const [timePerQ, setTimePerQ] = useState<Record<number, number>>({});
-  const [submitted, setSubmitted] = useState(false);
+  const [submitted, setSubmitted] = useState(Boolean(initialReviewData));
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [serverResult, setServerResult] = useState<ServerGradeResponse | null>(
+    initialReviewData ?? null
+  );
 
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -209,10 +233,7 @@ export function QuizEngine({
   }, [submitted, confirmOpen, currentIdx, questions, handleSaveAndNext, handleMarkForReviewAndNext]);
 
   const analytics = useMemo(() => {
-    let correct = 0;
-    let wrong = 0;
-    let unattempted = 0;
-    const subjectBreakdown: Record<
+    const breakdown: Record<
       SubjectId,
       { score: number; maxScore: number; correct: number; wrong: number; unattempted: number }
     > = {
@@ -221,22 +242,55 @@ export function QuizEngine({
       physics: { score: 0, maxScore: 0, correct: 0, wrong: 0, unattempted: 0 },
     };
 
+    if (serverResult) {
+      serverResult.reviewItems.forEach((item) => {
+        const sub = item.subject ?? subject ?? 'biology';
+        breakdown[sub].maxScore += 4;
+        if (item.selectedIndex === null || item.selectedIndex === undefined) {
+          breakdown[sub].unattempted += 1;
+        } else if (item.selectedIndex === item.correctIndex) {
+          breakdown[sub].correct += 1;
+          breakdown[sub].score += 4;
+        } else {
+          breakdown[sub].wrong += 1;
+          breakdown[sub].score -= 1;
+        }
+      });
+
+      const a = serverResult.attempt;
+      return {
+        score: a.score,
+        maxScore: a.maxScore,
+        correct: a.correct,
+        wrong: a.wrong,
+        unattempted: a.unattempted,
+        attempted: a.correct + a.wrong,
+        accuracy: a.accuracy,
+        avgTime: a.avgTimePerQuestionSec,
+        subjectBreakdown: breakdown,
+      };
+    }
+
+    let correct = 0;
+    let wrong = 0;
+    let unattempted = 0;
+
     questions.forEach((q, idx) => {
       const chosen = answers[idx];
       const sub = q.subject ?? subject ?? 'biology';
-      subjectBreakdown[sub].maxScore += 4;
+      breakdown[sub].maxScore += 4;
 
       if (chosen === undefined) {
         unattempted += 1;
-        subjectBreakdown[sub].unattempted += 1;
-      } else if (chosen === q.correctIndex) {
+        breakdown[sub].unattempted += 1;
+      } else if (q.correctIndex !== undefined && chosen === q.correctIndex) {
         correct += 1;
-        subjectBreakdown[sub].correct += 1;
-        subjectBreakdown[sub].score += 4;
+        breakdown[sub].correct += 1;
+        breakdown[sub].score += 4;
       } else {
         wrong += 1;
-        subjectBreakdown[sub].wrong += 1;
-        subjectBreakdown[sub].score -= 1;
+        breakdown[sub].wrong += 1;
+        breakdown[sub].score -= 1;
       }
     });
 
@@ -256,12 +310,50 @@ export function QuizEngine({
       attempted,
       accuracy,
       avgTime,
-      subjectBreakdown,
+      subjectBreakdown: breakdown,
     };
-  }, [questions, answers, subject, timePerQ]);
+  }, [serverResult, questions, answers, subject, timePerQ]);
 
-  const handleSubmit = useCallback(() => {
-    if (submitted) return;
+  const handleSubmit = useCallback(async () => {
+    if (submitted || submitting) return;
+    setSubmitError(null);
+
+    if (attemptId) {
+      setSubmitting(true);
+      try {
+        const totalTimeSpent = Object.values(timePerQ).reduce((a, b) => a + b, 0);
+        const avgTime = questions.length > 0 ? Math.round(totalTimeSpent / questions.length) : 0;
+        const res = await fetch('/api/quiz/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            attemptId,
+            responses: answers,
+            avgTimePerQuestionSec: avgTime,
+          }),
+        });
+        const data = (await res.json()) as ServerGradeResponse & { error?: string };
+        if (!res.ok) {
+          setSubmitError(data.error ?? 'Failed to submit test. Please try again.');
+          return;
+        }
+        setConfirmOpen(false);
+        setServerResult(data);
+        setSubmitted(true);
+        try {
+          localStorage.removeItem(draftKey);
+        } catch {
+          // ignore
+        }
+        await refreshFromSupabase();
+      } catch {
+        setSubmitError('Network error while submitting. Please retry.');
+      } finally {
+        setSubmitting(false);
+      }
+      return;
+    }
+
     setConfirmOpen(false);
     setSubmitted(true);
     try {
@@ -273,6 +365,7 @@ export function QuizEngine({
     const perChapterStats: Record<string, { correct: number; total: number }> = {};
 
     questions.forEach((q, idx) => {
+      if (q.correctIndex === undefined) return;
       const chosen = answers[idx];
       const chId = q.chapterId ?? chapterId;
       if (chId) {
@@ -287,7 +380,7 @@ export function QuizEngine({
         }
       } else if (chosen !== undefined && chosen !== q.correctIndex) {
         addMistake({
-          question: q,
+          question: q as NEETQuestion,
           subject: q.subject ?? subject ?? 'biology',
           subPart: q.subPart ?? 'botany',
           chapterId: q.chapterId ?? chapterId ?? 'general',
@@ -318,9 +411,13 @@ export function QuizEngine({
     recordQuizAttempt(attempt, perChapterStats);
   }, [
     submitted,
-    draftKey,
+    submitting,
+    attemptId,
+    timePerQ,
     questions,
     answers,
+    draftKey,
+    refreshFromSupabase,
     chapterId,
     mode,
     subject,
@@ -356,7 +453,7 @@ export function QuizEngine({
   // Full-mock subject quick-jump sections
   const mockSections = useMemo(() => {
     if (mode !== 'full-mock') return [];
-    const defs: { label: string; match: (q: NEETQuestion) => boolean }[] = [
+    const defs: { label: string; match: (q: NEETQuestion | SanitizedQuizQuestion) => boolean }[] = [
       { label: 'Physics', match: (q) => q.subject === 'physics' },
       { label: 'Chemistry', match: (q) => q.subject === 'chemistry' },
       { label: 'Botany', match: (q) => q.subject === 'biology' && q.subPart === 'botany' },
@@ -382,8 +479,14 @@ export function QuizEngine({
 
   // POST-TEST ANALYTICS & SOLUTION REVIEW
   if (submitted) {
-    const reviewList = questions
-      .map((q, idx) => ({ q, idx, chosen: answers[idx], status: statuses[idx] ?? 'not-visited' }))
+    const gradedSource = serverResult ? serverResult.reviewItems : questions;
+    const reviewList = gradedSource
+      .map((q, idx) => ({
+        q,
+        idx,
+        chosen: serverResult ? serverResult.reviewItems[idx]?.selectedIndex ?? undefined : answers[idx],
+        status: statuses[idx] ?? 'not-visited',
+      }))
       .filter((item) => {
         if (reviewFilter === 'incorrect') {
           return item.chosen !== undefined && item.chosen !== item.q.correctIndex;
@@ -404,7 +507,7 @@ export function QuizEngine({
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 px-3 py-1 text-xs font-semibold">
               <Award className="h-3.5 w-3.5" />
-              Test Completed &amp; Saved
+              {serverResult?.timedOut ? 'Auto-Submitted at Time Limit' : 'Test Completed & Saved'}
             </span>
             <h2 className="mt-2 text-2xl font-bold text-slate-900 dark:text-slate-50">{title}</h2>
           </div>
@@ -610,8 +713,14 @@ export function QuizEngine({
                           Correct Answer
                         </p>
                         <p className="font-semibold text-emerald-900 dark:text-emerald-200">
-                          {String.fromCharCode(65 + q.correctIndex)}.{' '}
-                          <MathText text={q.options[q.correctIndex]} />
+                          {q.correctIndex !== undefined ? (
+                            <>
+                              {String.fromCharCode(65 + q.correctIndex)}.{' '}
+                              <MathText text={q.options[q.correctIndex]} />
+                            </>
+                          ) : (
+                            '—'
+                          )}
                         </p>
                       </div>
                     </div>
@@ -628,9 +737,9 @@ export function QuizEngine({
 
                       {isOpen && (
                         <div className="mt-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 p-3.5 text-xs text-slate-700 dark:text-slate-300 space-y-1">
-                          <MathText text={q.explanation} />
+                          <MathText text={q.explanation ?? 'Explanation unavailable.'} />
                           <p className="text-[11px] font-semibold text-slate-400">
-                            NCERT Ref: {q.ncertRef}
+                            NCERT Ref: {q.ncertRef ?? 'NCERT'}
                           </p>
                         </div>
                       )}
@@ -973,20 +1082,28 @@ export function QuizEngine({
               </div>
             </div>
 
+            {submitError && (
+              <p className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-medium text-rose-700 dark:text-rose-300">
+                {submitError}
+              </p>
+            )}
+
             <div className="flex items-center gap-2.5">
               <button
                 type="button"
+                disabled={submitting}
                 onClick={() => setConfirmOpen(false)}
-                className="min-h-11 flex-1 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
+                className="min-h-11 flex-1 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-50"
               >
                 Resume Test
               </button>
               <button
                 type="button"
+                disabled={submitting}
                 onClick={handleSubmit}
-                className="min-h-11 flex-1 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold"
+                className="min-h-11 flex-1 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold disabled:opacity-60"
               >
-                Confirm &amp; Submit
+                {submitting ? 'Grading...' : 'Confirm & Submit'}
               </button>
             </div>
           </div>

@@ -5,15 +5,19 @@ import Link from 'next/link';
 import { Play, Clock, ClipboardCheck, ArrowRight, History } from 'lucide-react';
 import { QuizEngine } from '@/components/QuizEngine';
 import { useStore } from '@/lib/store';
-import type { Chapter, NEETQuestion } from '@/types/neet';
+import type { Chapter, NEETQuestion, SanitizedQuizQuestion, ServerGradeResponse } from '@/types/neet';
 
 export function QuizTab({ chapter }: { chapter: Chapter }) {
-  const { state } = useStore();
+  const { state, userId } = useStore();
   const [selectedCount, setSelectedCount] = useState<15 | 30 | 45>(15);
+  const [starting, setStarting] = useState(false);
+  const [startError, setStartError] = useState<string | null>(null);
   const [activeQuiz, setActiveQuiz] = useState<{
+    attemptId?: string;
     title: string;
-    questions: NEETQuestion[];
+    questions: (NEETQuestion | SanitizedQuizQuestion)[];
     durationSec: number;
+    initialReviewData?: ServerGradeResponse;
   } | null>(null);
 
   const uniquePool: NEETQuestion[] = useMemo(() => {
@@ -38,13 +42,71 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
     [state.quizHistory, chapter.id]
   );
 
-  const startChapterQuiz = (count: number) => {
+  const startChapterQuiz = async (count: number) => {
     if (uniquePool.length < count) return;
+    setStartError(null);
+
+    if (userId) {
+      setStarting(true);
+      try {
+        const res = await fetch('/api/quiz/start', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            mode: 'chapter',
+            chapterId: chapter.id,
+            count,
+            subject: chapter.subject,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          setStartError(data.error ?? 'Failed to start server-graded quiz.');
+          return;
+        }
+        setActiveQuiz({
+          attemptId: data.attemptId,
+          title: data.title,
+          questions: data.questions,
+          durationSec: data.durationSec,
+        });
+      } catch {
+        setStartError('Network error starting quiz. Please try again.');
+      } finally {
+        setStarting(false);
+      }
+      return;
+    }
+
     setActiveQuiz({
       title: `${chapter.title} — ${count}Q Timed Quiz`,
       questions: uniquePool.slice(0, count),
       durationSec: count * 60,
     });
+  };
+
+  const openAttemptReview = async (attemptId: string) => {
+    setStartError(null);
+    setStarting(true);
+    try {
+      const res = await fetch(`/api/quiz/${attemptId}/review`);
+      const data = (await res.json()) as ServerGradeResponse & { error?: string };
+      if (!res.ok) {
+        setStartError(data.error ?? 'Could not load solution review.');
+        return;
+      }
+      setActiveQuiz({
+        attemptId: data.attempt.id,
+        title: data.attempt.title,
+        questions: data.reviewItems,
+        durationSec: data.attempt.totalQuestions * 60,
+        initialReviewData: data,
+      });
+    } catch {
+      setStartError('Network error loading solution review.');
+    } finally {
+      setStarting(false);
+    }
   };
 
   if (activeQuiz) {
@@ -54,6 +116,8 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
         mode="chapter"
         questions={activeQuiz.questions}
         durationSeconds={activeQuiz.durationSec}
+        attemptId={activeQuiz.attemptId}
+        initialReviewData={activeQuiz.initialReviewData}
         chapterId={chapter.id}
         subject={chapter.subject}
         onExit={() => setActiveQuiz(null)}
@@ -120,14 +184,22 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
                 })}
               </div>
 
+              {startError && (
+                <p className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-medium text-rose-700 dark:text-rose-300">
+                  {startError}
+                </p>
+              )}
+
               <button
                 type="button"
                 onClick={() => startChapterQuiz(selectedCount)}
-                disabled={!canStartSelected}
+                disabled={!canStartSelected || starting}
                 className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-3 text-sm font-semibold hover:opacity-90 disabled:opacity-40 transition-opacity"
               >
                 <Play className="h-4 w-4 fill-current" />
-                Start Timed Quiz ({selectedCount} Qs · {selectedCount} mins)
+                {starting
+                  ? 'Starting Timed Quiz...'
+                  : `Start Timed Quiz (${selectedCount} Qs · ${selectedCount} mins)`}
               </button>
             </div>
           )}
@@ -179,9 +251,20 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
                     {new Date(attempt.completedAt).toLocaleDateString()}
                   </p>
                 </div>
-                <span className="text-sm font-extrabold tabular-nums text-slate-900 dark:text-slate-100 ml-3">
-                  {attempt.score}/{attempt.maxScore}
-                </span>
+                <div className="flex items-center gap-2 ml-3">
+                  <span className="text-sm font-extrabold tabular-nums text-slate-900 dark:text-slate-100">
+                    {attempt.score}/{attempt.maxScore}
+                  </span>
+                  {userId && /^[0-9a-f-]{36}$/i.test(attempt.id) && (
+                    <button
+                      type="button"
+                      onClick={() => openAttemptReview(attempt.id)}
+                      className="rounded-lg border border-slate-200 dark:border-slate-700 px-2 py-1 text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/30"
+                    >
+                      Review
+                    </button>
+                  )}
+                </div>
               </div>
             ))}
           </div>

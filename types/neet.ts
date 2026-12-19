@@ -203,6 +203,27 @@ export interface MistakeEntry {
   lastAttemptedAt: string;
 }
 
+export interface SanitizedQuizQuestion
+  extends Omit<NEETQuestion, 'correctIndex' | 'explanation' | 'ncertRef'> {
+  dbId?: string;
+  correctIndex?: number;
+  explanation?: string;
+  ncertRef?: string;
+}
+
+export interface ServerReviewItem extends NEETQuestion {
+  index: number;
+  dbId?: string;
+  selectedIndex: number | null;
+}
+
+export interface ServerGradeResponse {
+  alreadySubmitted?: boolean;
+  timedOut?: boolean;
+  attempt: QuizAttempt;
+  reviewItems: ServerReviewItem[];
+}
+
 export interface QuizAttempt {
   id: string;
   title: string;

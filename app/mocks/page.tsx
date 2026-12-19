@@ -5,14 +5,17 @@ import { ClipboardCheck, Play, Clock, Award, Layers, History, Calendar } from 'l
 import { loadFullMockQuestions, loadYearPyqQuestions, PYQ_PAPER_YEARS } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
-import type { NEETQuestion } from '@/types/neet';
+import type { NEETQuestion, SanitizedQuizQuestion, ServerGradeResponse } from '@/types/neet';
 
 export default function MocksPage() {
-  const { state } = useStore();
-  const [activeQuestions, setActiveQuestions] = useState<NEETQuestion[] | null>(null);
+  const { state, userId } = useStore();
+  const [activeQuestions, setActiveQuestions] = useState<(NEETQuestion | SanitizedQuizQuestion)[] | null>(null);
+  const [activeAttemptId, setActiveAttemptId] = useState<string | undefined>(undefined);
+  const [activeReviewData, setActiveReviewData] = useState<ServerGradeResponse | undefined>(undefined);
   const [activeTitle, setActiveTitle] = useState<string>('Full-Length NEET (UG) Mock Test — 720 Marks');
   const [activeDuration, setActiveDuration] = useState<number>(180 * 60);
   const [loadingMock, setLoadingMock] = useState(false);
+  const [mockError, setMockError] = useState<string | null>(null);
 
   const mockHistory = useMemo(
     () => state.quizHistory.filter((q) => q.mode === 'full-mock'),
@@ -20,25 +23,95 @@ export default function MocksPage() {
   );
 
   const startFullMock = async () => {
+    setMockError(null);
     setLoadingMock(true);
     try {
+      if (userId) {
+        const res = await fetch('/api/quiz/start', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ mode: 'full-mock', count: 180 }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          setMockError(data.error ?? 'Failed to start Full-Length Mock.');
+          return;
+        }
+        setActiveAttemptId(data.attemptId);
+        setActiveReviewData(undefined);
+        setActiveTitle(data.title);
+        setActiveDuration(data.durationSec);
+        setActiveQuestions(data.questions);
+        return;
+      }
+
       const qs = await loadFullMockQuestions();
+      setActiveAttemptId(undefined);
+      setActiveReviewData(undefined);
       setActiveTitle('Full-Length NEET (UG) Mock Test — 720 Marks');
       setActiveDuration(180 * 60);
       setActiveQuestions(qs);
+    } catch {
+      setMockError('Network error preparing mock test.');
     } finally {
       setLoadingMock(false);
     }
   };
 
   const startYearPyqPaper = async (year: number) => {
+    setMockError(null);
     setLoadingMock(true);
     try {
+      if (userId) {
+        const res = await fetch('/api/quiz/start', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ mode: 'chapter', year }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          setMockError(data.error ?? `No PYQ paper available for ${year}.`);
+          return;
+        }
+        setActiveAttemptId(data.attemptId);
+        setActiveReviewData(undefined);
+        setActiveTitle(data.title);
+        setActiveDuration(data.durationSec);
+        setActiveQuestions(data.questions);
+        return;
+      }
+
       const qs = await loadYearPyqQuestions(year);
       if (qs.length === 0) return;
+      setActiveAttemptId(undefined);
+      setActiveReviewData(undefined);
       setActiveTitle(`NEET ${year} Year-Wise PYQ Paper (${qs.length} Qs)`);
       setActiveDuration(qs.length * 60);
       setActiveQuestions(qs);
+    } catch {
+      setMockError('Network error loading PYQ paper.');
+    } finally {
+      setLoadingMock(false);
+    }
+  };
+
+  const openMockReview = async (attemptId: string) => {
+    setMockError(null);
+    setLoadingMock(true);
+    try {
+      const res = await fetch(`/api/quiz/${attemptId}/review`);
+      const data = (await res.json()) as ServerGradeResponse & { error?: string };
+      if (!res.ok) {
+        setMockError(data.error ?? 'Failed to load mock review.');
+        return;
+      }
+      setActiveAttemptId(data.attempt.id);
+      setActiveReviewData(data);
+      setActiveTitle(data.attempt.title);
+      setActiveDuration(data.attempt.totalQuestions * 60);
+      setActiveQuestions(data.reviewItems);
+    } catch {
+      setMockError('Network error loading mock review.');
     } finally {
       setLoadingMock(false);
     }
@@ -51,7 +124,13 @@ export default function MocksPage() {
         mode={activeTitle.includes('Year-Wise') ? 'chapter' : 'full-mock'}
         questions={activeQuestions}
         durationSeconds={activeDuration}
-        onExit={() => setActiveQuestions(null)}
+        attemptId={activeAttemptId}
+        initialReviewData={activeReviewData}
+        onExit={() => {
+          setActiveQuestions(null);
+          setActiveAttemptId(undefined);
+          setActiveReviewData(undefined);
+        }}
       />
     );
   }
@@ -69,6 +148,12 @@ export default function MocksPage() {
           180 compulsory MCQs · 180 minutes (3 hours) · 720 Marks (+4 / -1 / 0)
         </p>
       </div>
+
+      {mockError && (
+        <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-xs font-medium text-rose-700 dark:text-rose-300">
+          {mockError}
+        </div>
+      )}
 
       {/* Hero NTA Exam Card */}
       <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-6 sm:p-7">
@@ -197,6 +282,15 @@ export default function MocksPage() {
                   <span className="text-base font-extrabold tabular-nums text-slate-900 dark:text-slate-100">
                     {m.score} / {m.maxScore}
                   </span>
+                  {userId && /^[0-9a-f-]{36}$/i.test(m.id) && (
+                    <button
+                      type="button"
+                      onClick={() => openMockReview(m.id)}
+                      className="min-h-[38px] rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/70 dark:bg-indigo-950/30 px-3 py-1.5 text-xs font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-950/50"
+                    >
+                      Review Solutions
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={startFullMock}
