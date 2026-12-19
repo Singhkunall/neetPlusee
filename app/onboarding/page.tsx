@@ -52,16 +52,22 @@ export default function OnboardingPage() {
   const [focusSubject, setFocusSubject] = useState<SubjectId>(
     state.user?.focusSubject ?? 'biology'
   );
+  const [saving, setSaving] = useState(false);
 
-  const handleFinish = (e: React.FormEvent) => {
+  const handleFinish = async (e: React.FormEvent) => {
     e.preventDefault();
-    completeOnboarding({
-      studentClass,
-      targetYear,
-      targetScore,
-      focusSubject,
-    });
-    router.push('/');
+    setSaving(true);
+    try {
+      await completeOnboarding({
+        studentClass,
+        targetYear,
+        targetScore,
+        focusSubject,
+      });
+      router.push('/');
+    } finally {
+      setSaving(false);
+    }
   };
 
   return (
@@ -179,9 +185,10 @@ export default function OnboardingPage() {
 
         <button
           type="submit"
-          className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-3 text-sm font-semibold hover:opacity-95 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+          disabled={saving}
+          className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-3 text-sm font-semibold hover:opacity-95 disabled:opacity-60 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
         >
-          Start My Preparation
+          {saving ? 'Saving Profile...' : 'Start My Preparation'}
           <ArrowRight className="h-4 w-4" />
         </button>
       </form>

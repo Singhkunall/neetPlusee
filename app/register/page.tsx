@@ -3,8 +3,9 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Eye, EyeOff, ArrowRight, AlertCircle } from 'lucide-react';
-import { AuthSplitShell, GoogleIcon } from '@/components/auth/AuthSplitShell';
+import { Eye, EyeOff, ArrowRight, AlertCircle, CheckCircle2 } from 'lucide-react';
+import { AuthSplitShell } from '@/components/auth/AuthSplitShell';
+import { createClient } from '@/lib/supabase/client';
 import { useStore } from '@/lib/store';
 
 function getPasswordStrength(password: string): { score: number; label: string; color: string } {
@@ -28,20 +29,18 @@ export default function RegisterPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [errors, setErrors] = useState<{ name?: string; email?: string; password?: string }>({});
+  const [submitting, setSubmitting] = useState(false);
+  const [confirmNotice, setConfirmNotice] = useState(false);
+  const [errors, setErrors] = useState<{
+    name?: string;
+    email?: string;
+    password?: string;
+    form?: string;
+  }>({});
 
   const strength = useMemo(() => getPasswordStrength(password), [password]);
 
-  const handleGoogleContinue = () => {
-    registerUser({
-      name: 'Aarav Sharma',
-      email: 'aarav.neet@gmail.com',
-      authProvider: 'google',
-    });
-    router.push('/onboarding');
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const nextErrors: typeof errors = {};
     if (name.trim().length < 2) {
@@ -56,8 +55,37 @@ export default function RegisterPage() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    registerUser({ name, email, authProvider: 'email' });
-    router.push('/onboarding');
+    const supabase = createClient();
+    if (!supabase) {
+      // Fallback if .env.local is not configured yet
+      registerUser({ name, email, authProvider: 'email' });
+      router.push('/onboarding');
+      return;
+    }
+
+    setSubmitting(true);
+    setConfirmNotice(false);
+    try {
+      const { data, error } = await supabase.auth.signUp({
+        email: email.trim().toLowerCase(),
+        password,
+        options: {
+          data: { full_name: name.trim() },
+        },
+      });
+      if (error) {
+        setErrors({ form: error.message });
+        return;
+      }
+      if (!data.session) {
+        // Email confirmation is enabled in Supabase project settings
+        setConfirmNotice(true);
+        return;
+      }
+      router.push('/onboarding');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -67,22 +95,25 @@ export default function RegisterPage() {
       subheading="Track NCERT mastery, timed CBT mocks, and your Mistake Notebook in one place."
     >
       <div className="space-y-5">
-        <button
-          type="button"
-          onClick={handleGoogleContinue}
-          className="w-full min-h-12 inline-flex items-center justify-center gap-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-3 text-sm font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
-        >
-          <GoogleIcon className="h-4 w-4" />
-          Continue with Google
-        </button>
+        {errors.form && (
+          <div className="flex items-start gap-2 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3.5 py-2.5 text-xs text-rose-700 dark:text-rose-300">
+            <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
+            <span>{errors.form}</span>
+          </div>
+        )}
 
-        <div className="relative flex items-center">
-          <div className="flex-grow border-t border-slate-200 dark:border-slate-800" />
-          <span className="mx-3 shrink-0 text-xs font-medium text-slate-400">
-            or register with email
-          </span>
-          <div className="flex-grow border-t border-slate-200 dark:border-slate-800" />
-        </div>
+        {confirmNotice && (
+          <div className="flex items-start gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-3 text-xs text-emerald-700 dark:text-emerald-300">
+            <CheckCircle2 className="h-4 w-4 shrink-0 mt-0.5" />
+            <span>
+              Account created! Please check <strong>{email}</strong> to confirm your email, then{' '}
+              <Link href="/login" className="underline font-semibold">
+                sign in
+              </Link>
+              .
+            </span>
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} noValidate className="space-y-4">
           <div>
@@ -209,9 +240,10 @@ export default function RegisterPage() {
 
           <button
             type="submit"
-            className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-3 text-sm font-semibold hover:opacity-95 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            disabled={submitting}
+            className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-3 text-sm font-semibold hover:opacity-95 disabled:opacity-60 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
           >
-            Create Account
+            {submitting ? 'Creating Account...' : 'Create Account'}
             <ArrowRight className="h-4 w-4" />
           </button>
         </form>

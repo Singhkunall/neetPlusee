@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import {
   LayoutDashboard,
   BookOpen,
@@ -49,7 +49,13 @@ function formatSegment(seg: string): string {
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const router = useRouter();
   const { state, zenMode, toggleTheme, signOut } = useStore();
+
+  const handleSignOut = async () => {
+    await signOut();
+    router.push('/login');
+  };
   const [collapsed, setCollapsed] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
 
@@ -239,7 +245,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     </p>
                   </div>
                   <button
-                    onClick={signOut}
+                    onClick={handleSignOut}
                     className="hidden lg:inline-flex p-1.5 rounded-lg text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-slate-200/70 dark:hover:bg-slate-700/60 shrink-0"
                     title="Sign Out"
                     aria-label="Sign Out"
@@ -337,7 +343,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
             {user ? (
               <button
-                onClick={signOut}
+                onClick={handleSignOut}
                 className="md:hidden h-8 w-8 rounded-xl bg-indigo-600 text-white font-bold text-xs flex items-center justify-center"
                 title={`${user.name} (Tap to Sign Out)`}
                 aria-label="Sign Out"
