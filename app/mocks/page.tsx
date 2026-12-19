@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from 'react';
 import { ClipboardCheck, Play, Clock, Award, Layers, History } from 'lucide-react';
-import { buildFullMockQuestions } from '@/lib/syllabus';
+import { loadFullMockQuestions } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
 import type { NEETQuestion } from '@/types/neet';
@@ -10,15 +10,21 @@ import type { NEETQuestion } from '@/types/neet';
 export default function MocksPage() {
   const { state } = useStore();
   const [activeQuestions, setActiveQuestions] = useState<NEETQuestion[] | null>(null);
+  const [loadingMock, setLoadingMock] = useState(false);
 
   const mockHistory = useMemo(
     () => state.quizHistory.filter((q) => q.mode === 'full-mock'),
     [state.quizHistory]
   );
 
-  const startFullMock = () => {
-    const qs = buildFullMockQuestions();
-    setActiveQuestions(qs);
+  const startFullMock = async () => {
+    setLoadingMock(true);
+    try {
+      const qs = await loadFullMockQuestions();
+      setActiveQuestions(qs);
+    } finally {
+      setLoadingMock(false);
+    }
   };
 
   if (activeQuestions) {
@@ -94,10 +100,11 @@ export default function MocksPage() {
             <button
               type="button"
               onClick={startFullMock}
-              className="min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-6 py-3 text-sm font-semibold hover:opacity-90 transition-opacity"
+              disabled={loadingMock}
+              className="min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-6 py-3 text-sm font-semibold hover:opacity-90 disabled:opacity-60 transition-opacity"
             >
               <Play className="h-4 w-4 fill-current" />
-              Launch Full-Length CBT Mock
+              {loadingMock ? 'Preparing 180 Questions...' : 'Launch Full-Length CBT Mock'}
             </button>
           </div>
         </div>

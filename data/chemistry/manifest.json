@@ -1,0 +1,429 @@
+{
+  "subject": "chemistry",
+  "title": "Chemistry",
+  "weightage": "25% Exam Weightage",
+  "totalQuestions": 45,
+  "totalMarks": 180,
+  "parts": [
+    {
+      "id": "physical",
+      "title": "Physical Chemistry",
+      "description": "Mole Concept, Thermodynamics, Equilibrium, Electrochemistry & Kinetics",
+      "unitsCount": 8
+    },
+    {
+      "id": "inorganic",
+      "title": "Inorganic Chemistry",
+      "description": "Periodicity, p-Block, d- & f-Block, and Coordination Compounds",
+      "unitsCount": 4
+    },
+    {
+      "id": "organic",
+      "title": "Organic Chemistry",
+      "description": "GOC, Hydrocarbons, Functional Groups, Biomolecules & Practical Chemistry",
+      "unitsCount": 8
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chem-basic-concepts",
+      "slug": "basic-concepts-of-chemistry",
+      "title": "Basic Concepts of Chemistry",
+      "unitNumber": 1,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Mole concept, stoichiometry, limiting reagent, empirical & molecular formulas, and concentration terms (Molarity, Molality).",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-atomic-structure",
+      "slug": "atomic-structure",
+      "title": "Atomic Structure",
+      "unitNumber": 2,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Bohr's model, hydrogen spectrum, de Broglie & Heisenberg uncertainty, quantum numbers, radial/angular nodes, and Aufbau principle.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-chemical-bonding",
+      "slug": "chemical-bonding",
+      "title": "Chemical Bonding & Molecular Structure",
+      "unitNumber": 3,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "VSEPR theory, hybridization, dipole moment, Fajan's rules, Molecular Orbital Theory (MOT), and hydrogen bonding.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-thermodynamics",
+      "slug": "thermodynamics",
+      "title": "Chemical Thermodynamics",
+      "unitNumber": 4,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "First law of thermodynamics, enthalpy, Hess's law, entropy, Gibbs free energy, and spontaneity criteria.",
+      "counts": {
+        "notes": 2,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-solutions",
+      "slug": "solutions",
+      "title": "Solutions",
+      "unitNumber": 5,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "Raoult's law, Henry's law, ideal & non-ideal solutions, azeotropes, colligative properties, and van't Hoff factor.",
+      "counts": {
+        "notes": 2,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-equilibrium",
+      "slug": "equilibrium",
+      "title": "Equilibrium",
+      "unitNumber": 6,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Kp & Kc, Le Chatelier's principle, ionic equilibrium, pH of acids/bases, buffer solutions, and solubility product (Ksp).",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-redox-electrochemistry",
+      "slug": "redox-and-electrochemistry",
+      "title": "Redox & Electrochemistry",
+      "unitNumber": 7,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Oxidation numbers, galvanic cells, Nernst equation, conductance, Kohlrausch's law, Faraday's laws of electrolysis, and batteries.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-chemical-kinetics",
+      "slug": "chemical-kinetics",
+      "title": "Chemical Kinetics",
+      "unitNumber": 8,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "physical",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Rate law, order & molecularity, zero & first-order integrated rate equations, half-life, and Arrhenius equation.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-periodicity",
+      "slug": "periodicity",
+      "title": "Classification of Elements & Periodicity",
+      "unitNumber": 9,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": true,
+      "summary": "Modern periodic law, IUPAC nomenclature (Z > 100), atomic/ionic radii, ionization enthalpy, electron gain enthalpy, and electronegativity trends.",
+      "counts": {
+        "notes": 1,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-p-block",
+      "slug": "p-block-elements",
+      "title": "p-Block Elements",
+      "unitNumber": 10,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Groups 13 to 18: inert pair effect, anomalous behavior of first elements, oxides, oxoacids, and interhalogen compounds.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-d-f-block",
+      "slug": "d-and-f-block-elements",
+      "title": "d- & f-Block Elements",
+      "unitNumber": 11,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Transition metal properties, magnetic moment, KMnO4 & K2Cr2O7 preparation & oxidizing reactions, and lanthanoid/actinoid contraction.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-coordination",
+      "slug": "coordination-compounds",
+      "title": "Coordination Compounds",
+      "unitNumber": 12,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "inorganic",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Werner's theory, IUPAC nomenclature, isomerism, Valence Bond Theory (VBT), Crystal Field Theory (CFT), and spectrochemical series.",
+      "counts": {
+        "notes": 1,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-purification",
+      "slug": "purification-and-characterisation",
+      "title": "Purification & Characterisation",
+      "unitNumber": 13,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Sublimation, crystallization, distillation, chromatography, Lassaigne's test (N, S, X), Kjeldahl & Dumas methods.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-goc",
+      "slug": "goc",
+      "title": "GOC (Basic Principles & Techniques)",
+      "unitNumber": 14,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": false,
+      "summary": "IUPAC naming, structural & stereoisomerism, inductive, resonance, hyperconjugation, carbocation/carbanion/radical stability, and acidity/basicity.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-hydrocarbons",
+      "slug": "hydrocarbons",
+      "title": "Hydrocarbons",
+      "unitNumber": 15,
+      "classLevel": "11",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": true,
+      "summary": "Alkanes (conformations, Wurtz, halogenation), Alkenes (Markovnikov/Kharasch, ozonolysis, Baeyer's test), Alkynes, and Benzene (EAS).",
+      "counts": {
+        "notes": 2,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-haloalkanes",
+      "slug": "haloalkanes-and-haloarenes",
+      "title": "Haloalkanes & Haloarenes",
+      "unitNumber": 16,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": true,
+      "summary": "SN1 vs SN2 mechanisms, stereochemistry (inversion & racemization), Swarts & Finkelstein reactions, haloarenes reactivity, and polyhalogen compounds.",
+      "counts": {
+        "notes": 1,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-oxygen-compounds",
+      "slug": "oxygen-containing-compounds",
+      "title": "Oxygen-containing Compounds",
+      "unitNumber": 17,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 10,
+      "hasFullContent": false,
+      "summary": "Alcohols, Phenols, Ethers, Aldehydes, Ketones & Carboxylic Acids: Aldol, Cannizzaro, Reimer-Tiemann, Kolbe, Williamson synthesis.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-nitrogen-compounds",
+      "slug": "nitrogen-containing-compounds",
+      "title": "Nitrogen-containing Compounds",
+      "unitNumber": 18,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Amines basicity in aqueous & gas phase, Gabriel phthalimide, Hoffmann bromamide, Hinsberg test, and Diazonium salts.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-biomolecules",
+      "slug": "biomolecules",
+      "title": "Biomolecules",
+      "unitNumber": 19,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Carbohydrates (glucose, fructose, sucrose), amino acids & zwitterion, protein structures, nucleic acids (DNA/RNA), and vitamins.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "chem-practical",
+      "slug": "practical-chemistry",
+      "title": "Principles Related to Practical Chemistry",
+      "unitNumber": 20,
+      "classLevel": "12",
+      "subject": "chemistry",
+      "subPart": "organic",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Salt analysis (cation/anion groups), functional group detection tests, and volumetric titrations (KMnO4 vs oxalic acid / Mohr's salt).",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    }
+  ]
+}

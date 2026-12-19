@@ -1,0 +1,423 @@
+{
+  "subject": "physics",
+  "title": "Physics",
+  "weightage": "25% Exam Weightage",
+  "totalQuestions": 45,
+  "totalMarks": 180,
+  "parts": [
+    {
+      "id": "physics-11",
+      "title": "Class 11 Physics",
+      "description": "Mechanics, Properties of Matter, Thermodynamics, KTG, Oscillations & Waves",
+      "unitsCount": 10
+    },
+    {
+      "id": "physics-12",
+      "title": "Class 12 Physics",
+      "description": "Electromagnetism, Optics, Modern Physics, Semiconductors & Experimental Skills",
+      "unitsCount": 10
+    }
+  ],
+  "chapters": [
+    {
+      "id": "phy-units-measurement",
+      "slug": "units-and-measurement",
+      "title": "Units & Measurement",
+      "unitNumber": 1,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "SI units, dimensional analysis, significant figures, and error propagation in Vernier Callipers and Screw Gauge.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-kinematics",
+      "slug": "kinematics",
+      "title": "Kinematics",
+      "unitNumber": 2,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": true,
+      "summary": "Motion in a straight line, relative velocity, projectile motion, uniform circular motion, and graphical analysis of motion.",
+      "counts": {
+        "notes": 3,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-laws-of-motion",
+      "slug": "laws-of-motion",
+      "title": "Laws of Motion",
+      "unitNumber": 3,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Newton's laws, impulse, conservation of linear momentum, friction, and dynamics of circular motion (banking of roads).",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-work-energy-power",
+      "slug": "work-energy-power",
+      "title": "Work, Energy & Power",
+      "unitNumber": 4,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Work-energy theorem, conservative vs non-conservative forces, vertical circular motion, and elastic/inelastic collisions.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-rotational-motion",
+      "slug": "rotational-motion",
+      "title": "Rotational Motion",
+      "unitNumber": 5,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": false,
+      "summary": "Center of mass, moment of inertia, parallel & perpendicular axes theorems, torque, angular momentum, and rolling motion.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-gravitation",
+      "slug": "gravitation",
+      "title": "Gravitation",
+      "unitNumber": 6,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Kepler's laws, variation of g with altitude and depth, gravitational potential energy, escape velocity, and orbital velocity.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-properties-solids-liquids",
+      "slug": "properties-of-solids-and-liquids",
+      "title": "Properties of Solids & Liquids",
+      "unitNumber": 7,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Elasticity, Young's modulus, Pascal's law, Bernoulli's principle, viscosity, Stokes' law, surface tension, and thermal expansion.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-thermodynamics",
+      "slug": "thermodynamics",
+      "title": "Thermodynamics",
+      "unitNumber": 8,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 6,
+      "hasFullContent": false,
+      "summary": "Zeroth, First & Second laws of thermodynamics, isothermal, adiabatic, isobaric & isochoric processes, and Carnot engine efficiency.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-ktg",
+      "slug": "kinetic-theory-of-gases",
+      "title": "Kinetic Theory of Gases (KTG)",
+      "unitNumber": 9,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Ideal gas equation, rms/average/most probable speeds, degrees of freedom, equipartition of energy, and mean free path.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-oscillations-waves",
+      "slug": "oscillations-and-waves",
+      "title": "Oscillations & Waves",
+      "unitNumber": 10,
+      "classLevel": "11",
+      "subject": "physics",
+      "subPart": "physics-11",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "SHM kinematics & energy, simple pendulum, spring combinations, progressive waves, organ pipes, beats, and Doppler effect.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-electrostatics",
+      "slug": "electrostatics",
+      "title": "Electrostatics",
+      "unitNumber": 11,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3-4 Qs / yr",
+      "estimatedHours": 9,
+      "hasFullContent": true,
+      "summary": "Coulomb's law, electric field & flux, Gauss's law, electric potential, electric dipole, and parallel plate capacitors with dielectrics.",
+      "counts": {
+        "notes": 3,
+        "pyqs": 5,
+        "quizPool": 10,
+        "practicePool": 5,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-current-electricity",
+      "slug": "current-electricity",
+      "title": "Current Electricity",
+      "unitNumber": 12,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Drift velocity, Ohm's law, Kirchhoff's rules, Wheatstone bridge, meter bridge, and potentiometer applications.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-magnetism",
+      "slug": "magnetism",
+      "title": "Magnetic Effects of Current & Magnetism",
+      "unitNumber": 13,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "3 Qs / yr",
+      "estimatedHours": 8,
+      "hasFullContent": false,
+      "summary": "Biot-Savart law, Ampere's circuital law, Lorentz force, moving coil galvanometer, and dia/para/ferromagnetic materials.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-emi-ac",
+      "slug": "emi-and-ac",
+      "title": "EMI & Alternating Currents",
+      "unitNumber": 14,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 7,
+      "hasFullContent": false,
+      "summary": "Faraday's laws, Lenz's law, motional EMF, self & mutual inductance, LCR series resonance, power factor, and transformers.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-em-waves",
+      "slug": "em-waves",
+      "title": "Electromagnetic Waves",
+      "unitNumber": 15,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 3,
+      "hasFullContent": false,
+      "summary": "Displacement current, transverse nature of EM waves, E/B relation, Poynting vector, and electromagnetic spectrum.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-optics",
+      "slug": "optics",
+      "title": "Optics (Ray & Wave Optics)",
+      "unitNumber": 16,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "4-5 Qs / yr",
+      "estimatedHours": 10,
+      "hasFullContent": false,
+      "summary": "Mirrors, lenses, prism, optical instruments, Huygens principle, Young's double slit experiment (YDSE), diffraction, and polarization.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-dual-nature",
+      "slug": "dual-nature",
+      "title": "Dual Nature of Radiation & Matter",
+      "unitNumber": 17,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Photoelectric effect, Einstein's photoelectric equation, stopping potential, and de Broglie wavelength.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-atoms-nuclei",
+      "slug": "atoms-and-nuclei",
+      "title": "Atoms & Nuclei",
+      "unitNumber": 18,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "Bohr's atomic model, hydrogen spectrum, binding energy per nucleon, mass defect, nuclear fission & fusion.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-electronic-devices",
+      "slug": "electronic-devices",
+      "title": "Electronic Devices (Semiconductors & Logic Gates)",
+      "unitNumber": 19,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "2-3 Qs / yr",
+      "estimatedHours": 5,
+      "hasFullContent": false,
+      "summary": "p-n junction diode, rectifiers, Zener diode, LED, photodiode, solar cell, and Boolean logic gates (AND, OR, NOT, NAND, NOR).",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    },
+    {
+      "id": "phy-experimental-skills",
+      "slug": "experimental-skills",
+      "title": "Experimental Skills",
+      "unitNumber": 20,
+      "classLevel": "12",
+      "subject": "physics",
+      "subPart": "physics-12",
+      "weightageHint": "1-2 Qs / yr",
+      "estimatedHours": 4,
+      "hasFullContent": false,
+      "summary": "Vernier callipers, screw gauge, simple pendulum, meter bridge, Ohm's law, focal length of mirrors/lenses, and diode characteristics.",
+      "counts": {
+        "notes": 0,
+        "pyqs": 0,
+        "quizPool": 0,
+        "practicePool": 0,
+        "figures": 0
+      }
+    }
+  ]
+}

@@ -244,8 +244,8 @@ function SubjectDetailInner({ subject }: { subject: SubjectId }) {
               accStats && accStats.total > 0
                 ? Math.round((accStats.correct / accStats.total) * 100)
                 : null;
-            const isReady = ch.hasFullContent || ch.notes.length > 0;
-            const figCount = ch.quickRef?.figures?.length ?? 0;
+            const isReady = ch.hasFullContent || ch.counts.notes > 0;
+            const figCount = ch.counts.figures;
 
             const accBarColor =
               accPct === null
@@ -315,7 +315,7 @@ function SubjectDetailInner({ subject }: { subject: SubjectId }) {
 
                   {isReady ? (
                     <p className="mt-2 text-xs text-slate-500 dark:text-slate-400 tabular-nums">
-                      {ch.pyqs.length} PYQs · {ch.quizPool.length} Quiz Qs
+                      {ch.counts.pyqs} PYQs · {ch.counts.quizPool} Quiz Qs
                       {figCount > 0 ? ` · ${figCount} Figures` : ''}
                     </p>
                   ) : (

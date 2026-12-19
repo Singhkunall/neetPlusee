@@ -20,7 +20,7 @@ import {
   Target,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
-import { buildFullMockQuestions, getAllChapters, getChapterById } from '@/lib/syllabus';
+import { loadFullMockQuestions, getAllChapters, getChapterById } from '@/lib/syllabus';
 import { SUBJECT_THEMES } from '@/lib/utils';
 import { QuizEngine } from '@/components/QuizEngine';
 import type { NEETQuestion, SubjectId } from '@/types/neet';
@@ -37,6 +37,7 @@ export default function DashboardPage() {
   const [daysRemaining, setDaysRemaining] = useState<number>(0);
   const [greeting, setGreeting] = useState<string>('Welcome back');
   const [sprintQuestions, setSprintQuestions] = useState<NEETQuestion[] | null>(null);
+  const [loadingSprint, setLoadingSprint] = useState(false);
 
   const allChapters = useMemo(() => getAllChapters(), []);
 
@@ -100,15 +101,20 @@ export default function DashboardPage() {
   const totalCompleted = state.completedChapters.length;
   const bookmarkCount = state.bookmarkedSections.length;
 
-  const startDailySprint = () => {
-    const pool = buildFullMockQuestions();
-    // Pick 15 evenly spaced questions across Physics, Chemistry, Botany, Zoology
-    const step = Math.max(1, Math.floor(pool.length / 15));
-    const picked: NEETQuestion[] = [];
-    for (let i = 0; i < pool.length && picked.length < 15; i += step) {
-      picked.push(pool[i]);
+  const startDailySprint = async () => {
+    setLoadingSprint(true);
+    try {
+      const pool = await loadFullMockQuestions();
+      // Pick 15 evenly spaced questions across Physics, Chemistry, Botany, Zoology
+      const step = Math.max(1, Math.floor(pool.length / 15));
+      const picked: NEETQuestion[] = [];
+      for (let i = 0; i < pool.length && picked.length < 15; i += step) {
+        picked.push(pool[i]);
+      }
+      setSprintQuestions(picked);
+    } finally {
+      setLoadingSprint(false);
     }
-    setSprintQuestions(picked);
   };
 
   if (sprintQuestions) {
@@ -539,7 +545,8 @@ export default function DashboardPage() {
               <button
                 type="button"
                 onClick={startDailySprint}
-                className="w-full flex items-center justify-between rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3 text-left hover:border-emerald-500/40 hover:bg-emerald-50/40 dark:hover:bg-emerald-950/20 transition-colors"
+                disabled={loadingSprint}
+                className="w-full flex items-center justify-between rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3 text-left hover:border-emerald-500/40 hover:bg-emerald-50/40 dark:hover:bg-emerald-950/20 disabled:opacity-60 transition-colors"
               >
                 <div className="flex items-center gap-3">
                   <div className="p-2 rounded-lg bg-emerald-500/12 text-emerald-600 dark:text-emerald-400">
@@ -547,7 +554,7 @@ export default function DashboardPage() {
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                      Daily 15Q Mixed Sprint
+                      {loadingSprint ? 'Loading 15Q Sprint...' : 'Daily 15Q Mixed Sprint'}
                     </p>
                     <p className="text-xs text-slate-500 dark:text-slate-400">
                       15 Minutes • Physics, Chemistry &amp; Biology

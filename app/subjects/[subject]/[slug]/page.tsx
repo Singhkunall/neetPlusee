@@ -13,14 +13,14 @@ import {
   Maximize2,
   Minimize2,
 } from 'lucide-react';
-import { getChapterBySlug } from '@/lib/syllabus';
+import { loadChapterBySlug } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { SUBJECT_THEMES, SUBPART_LABELS } from '@/lib/utils';
 import { StudyTab } from '@/components/chapter/StudyTab';
 import { PyqsTab } from '@/components/chapter/PyqsTab';
 import { QuizTab } from '@/components/chapter/QuizTab';
 import { PracticeTab } from '@/components/chapter/PracticeTab';
-import type { SubjectId } from '@/types/neet';
+import type { Chapter, SubjectId } from '@/types/neet';
 
 type TabId = 'study' | 'pyqs' | 'quiz' | 'practice';
 
@@ -35,11 +35,27 @@ function ChapterWorkspaceInner({ subject, slug }: { subject: SubjectId; slug: st
   const searchParams = useSearchParams();
   const initialTab = (searchParams.get('tab') as TabId | null) ?? 'study';
 
-  const chapter = getChapterBySlug(subject, slug);
+  const [chapter, setChapter] = useState<Chapter | null>(null);
+  const [loading, setLoading] = useState(true);
   const { state, zenMode, toggleZenMode, toggleChapterComplete, recordRecentActivity } = useStore();
   const [activeTab, setActiveTab] = useState<TabId>(
     ['study', 'pyqs', 'quiz', 'practice'].includes(initialTab) ? initialTab : 'study'
   );
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    loadChapterBySlug(subject, slug)
+      .then((ch) => {
+        if (active) setChapter(ch ?? null);
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [subject, slug]);
 
   useEffect(() => {
     if (chapter) {
@@ -52,6 +68,15 @@ function ChapterWorkspaceInner({ subject, slug }: { subject: SubjectId; slug: st
       });
     }
   }, [chapter, activeTab, recordRecentActivity]);
+
+  if (loading) {
+    return (
+      <div className="space-y-4 animate-pulse">
+        <div className="h-24 rounded-2xl bg-slate-200/70 dark:bg-slate-800/70" />
+        <div className="h-64 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50" />
+      </div>
+    );
+  }
 
   if (!chapter) {
     return (

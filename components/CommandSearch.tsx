@@ -3,7 +3,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search, X, BookOpen, FlaskConical, Sigma, Sparkles, FileQuestion } from 'lucide-react';
-import { getAllChapters, searchAllContent, type SearchResultItem } from '@/lib/syllabus';
+import {
+  getAllChapters,
+  searchAllContent,
+  type SearchIndexItem,
+  type SearchResultItem,
+} from '@/lib/syllabus';
 import { SUBJECT_THEMES } from '@/lib/utils';
 
 interface CommandSearchProps {
@@ -22,13 +27,21 @@ const KIND_ICON: Record<SearchResultItem['kind'], React.ReactNode> = {
 export function CommandSearch({ open, onClose }: CommandSearchProps) {
   const [query, setQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
+  const [extraIndex, setExtraIndex] = useState<SearchIndexItem[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
 
+  useEffect(() => {
+    if (!open || extraIndex.length > 0) return;
+    import('@/data/search-index.json').then((mod) => {
+      setExtraIndex((mod.default ?? mod) as unknown as SearchIndexItem[]);
+    });
+  }, [open, extraIndex.length]);
+
   const results = useMemo(() => {
     if (!query.trim()) return [];
-    return searchAllContent(query);
-  }, [query]);
+    return searchAllContent(query, extraIndex);
+  }, [query, extraIndex]);
 
   useEffect(() => {
     if (open) {
