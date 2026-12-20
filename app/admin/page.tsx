@@ -388,7 +388,7 @@ export default function AdminPage() {
               { id: 'diagrams', label: 'Diagram Uploader', icon: ImagePlus },
               { id: 'import', label: 'JSON Bulk Import', icon: Upload },
               { id: 'live-tests', label: 'Live Tests', icon: Radio },
-              { id: 'users', label: 'Users', icon: Users },
+              { id: 'users', label: 'Students', icon: Users },
             ] as const
           ).map((t) => {
             const Icon = t.icon;

@@ -30,6 +30,7 @@ export async function GET(request: Request) {
 
   const { searchParams } = new URL(request.url);
   const search = (searchParams.get('search') || '').trim().toLowerCase();
+  const filter = (searchParams.get('filter') || 'all').toLowerCase();
   const page = Math.max(1, Number(searchParams.get('page') || '1') || 1);
   const limit = Math.min(100, Math.max(1, Number(searchParams.get('limit') || '50') || 50));
 
@@ -42,7 +43,7 @@ export async function GET(request: Request) {
       .order('created_at', { ascending: false }),
     adminClient
       .from('quiz_attempts')
-      .select('user_id, is_flagged, submitted_at')
+      .select('user_id, accuracy, violation_count, is_flagged, submitted_at')
       .not('submitted_at', 'is', null),
   ]);
 
@@ -64,18 +65,39 @@ export async function GET(request: Request) {
     // Ignore when sb_secret_ key is used
   }
 
-  const attemptStats = new Map<string, { total: number; flagged: number }>();
+  const attemptStats = new Map<
+    string,
+    { total: number; accuracySum: number; violations: number; flagged: number }
+  >();
+  let totalTestsTaken = 0;
+  let totalFlaggedAttempts = 0;
+
   for (const a of attemptsRes.data ?? []) {
-    const cur = attemptStats.get(a.user_id) ?? { total: 0, flagged: 0 };
+    totalTestsTaken += 1;
+    if (a.is_flagged) totalFlaggedAttempts += 1;
+    const cur = attemptStats.get(a.user_id) ?? {
+      total: 0,
+      accuracySum: 0,
+      violations: 0,
+      flagged: 0,
+    };
     cur.total += 1;
+    cur.accuracySum += Number(a.accuracy ?? 0);
+    cur.violations += Number(a.violation_count ?? 0);
     if (a.is_flagged) cur.flagged += 1;
     attemptStats.set(a.user_id, cur);
   }
 
   const today = todayIst();
   const allUsers = (profilesRes.data ?? []).map((p) => {
-    const stats = attemptStats.get(p.id) ?? { total: 0, flagged: 0 };
+    const stats = attemptStats.get(p.id) ?? {
+      total: 0,
+      accuracySum: 0,
+      violations: 0,
+      flagged: 0,
+    };
     const authMeta = authMetaMap.get(p.id);
+    const avgAccuracy = stats.total > 0 ? Math.round(stats.accuracySum / stats.total) : 0;
     return {
       id: p.id,
       email: p.email,
@@ -91,6 +113,8 @@ export async function GET(request: Request) {
       studiedToday: p.last_study_date === today,
       onboardingCompleted: Boolean(p.onboarding_completed),
       totalAttempts: stats.total,
+      avgAccuracy,
+      totalViolations: stats.violations,
       flaggedAttempts: stats.flagged,
       createdAt: authMeta?.created_at ?? p.created_at,
       lastSignInAt: authMeta?.last_sign_in_at ?? null,
@@ -100,19 +124,31 @@ export async function GET(request: Request) {
   const activeTodayCount = allUsers.filter((u) => u.studiedToday).length;
   const adminCount = allUsers.filter((u) => u.role === 'admin').length;
 
-  const filtered = search
-    ? allUsers.filter(
-        (u) =>
-          u.fullName.toLowerCase().includes(search) ||
-          u.email.toLowerCase().includes(search)
-      )
-    : allUsers;
+  let filtered = allUsers;
+  if (filter === 'flagged') {
+    filtered = filtered.filter((u) => u.flaggedAttempts > 0 || u.totalViolations > 0);
+  } else if (filter === 'active_today') {
+    filtered = filtered.filter((u) => u.studiedToday);
+  }
+
+  if (search) {
+    filtered = filtered.filter(
+      (u) =>
+        u.fullName.toLowerCase().includes(search) || u.email.toLowerCase().includes(search)
+    );
+  }
 
   const totalCount = filtered.length;
   const start = (page - 1) * limit;
   const paged = filtered.slice(start, start + limit);
 
   return NextResponse.json({
+    summary: {
+      totalStudents: allUsers.length,
+      activeToday: activeTodayCount,
+      totalTestsTaken,
+      totalFlaggedAttempts,
+    },
     users: paged,
     totalCount,
     totalRegistered: allUsers.length,
