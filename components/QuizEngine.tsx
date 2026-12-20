@@ -381,7 +381,7 @@ export function QuizEngine({
       } catch {
         // ignore
       }
-      await refreshFromSupabase();
+      void refreshFromSupabase();
       if (mode === 'full-mock' || mode === 'chapter') {
         const lbParams = new URLSearchParams();
         lbParams.set('mode', mode === 'full-mock' ? 'full_mock' : 'chapter_quiz');
