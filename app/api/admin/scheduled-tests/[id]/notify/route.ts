@@ -98,9 +98,15 @@ export async function POST(
     }
   }
 
-  const uniqueEmails = Array.from(new Set(emails));
+  // Exclude synthetic/test @example.com emails so real batches aren't polluted
+  const uniqueEmails = Array.from(new Set(emails)).filter(
+    (e) => !e.toLowerCase().endsWith('@example.com')
+  );
   if (uniqueEmails.length === 0) {
-    return NextResponse.json({ sentCount: 0, failedCount: 0 }, { status: 200 });
+    return NextResponse.json(
+      { sentCount: 0, failedCount: 0, lastError: 'No real student email addresses found.' },
+      { status: 200 }
+    );
   }
 
   const html = buildTestEmailHtml({
@@ -112,6 +118,7 @@ export async function POST(
 
   let sentCount = 0;
   let failedCount = 0;
+  let lastError: string | null = null;
 
   // Send in chunks of 100 recipients per Resend batch call
   for (let i = 0; i < uniqueEmails.length; i += 100) {
@@ -127,12 +134,14 @@ export async function POST(
       const { error: sendErr } = await resend.batch.send(payload);
       if (sendErr) {
         console.error('[Resend batch error]', sendErr);
+        lastError = sendErr.message || 'Resend rejected the batch.';
         failedCount += chunk.length;
       } else {
         sentCount += chunk.length;
       }
     } catch (err) {
       console.error('[Resend batch exception]', err);
+      lastError = err instanceof Error ? err.message : 'Resend request failed.';
       failedCount += chunk.length;
     }
   }
@@ -145,5 +154,5 @@ export async function POST(
       .eq('id', id);
   }
 
-  return NextResponse.json({ sentCount, failedCount, notifiedAt }, { status: 200 });
+  return NextResponse.json({ sentCount, failedCount, notifiedAt, lastError }, { status: 200 });
 }

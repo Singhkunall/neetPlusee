@@ -163,10 +163,10 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
         return;
       }
       setNotifyToast({
-        type: 'ok',
+        type: json.sentCount === 0 && (json.failedCount > 0 || json.lastError) ? 'err' : 'ok',
         text: `Sent to ${json.sentCount} student${json.sentCount === 1 ? '' : 's'}${
           json.failedCount > 0 ? ` (${json.failedCount} failed)` : ''
-        }.`,
+        }.${json.lastError ? ` Reason: ${json.lastError}` : ''}`,
       });
       await loadTests();
     } catch {
