@@ -60,31 +60,42 @@ export async function POST(
     chapterTitle = ch?.title ?? null;
   }
 
-  // Paginate all registered user emails via Service Role client
+  // Fetch all registered student emails from public.profiles via Service Role client
+  // (Works with both sb_secret_ keys and legacy service_role JWTs, unlike GoTrue auth.admin.listUsers)
   const adminClient = createSupabaseAdmin(supabaseUrl, serviceKey, {
     auth: { autoRefreshToken: false, persistSession: false },
   });
 
   const emails: string[] = [];
-  let page = 1;
-  const perPage = 1000;
-  while (true) {
-    const { data: usersPage, error: listErr } = await adminClient.auth.admin.listUsers({
-      page,
-      perPage,
-    });
-    if (listErr) {
-      return NextResponse.json(
-        { error: `Failed to list registered students: ${listErr.message}` },
-        { status: 500 }
-      );
+  const { data: profileRows, error: profileListErr } = await adminClient
+    .from('profiles')
+    .select('email');
+
+  if (!profileListErr && profileRows && profileRows.length > 0) {
+    for (const row of profileRows) {
+      if (row.email) emails.push(row.email);
     }
-    const batchUsers = usersPage?.users ?? [];
-    for (const u of batchUsers) {
-      if (u.email) emails.push(u.email);
+  } else {
+    let page = 1;
+    const perPage = 1000;
+    while (true) {
+      const { data: usersPage, error: listErr } = await adminClient.auth.admin.listUsers({
+        page,
+        perPage,
+      });
+      if (listErr) {
+        return NextResponse.json(
+          { error: `Failed to list registered students: ${listErr.message}` },
+          { status: 500 }
+        );
+      }
+      const batchUsers = usersPage?.users ?? [];
+      for (const u of batchUsers) {
+        if (u.email) emails.push(u.email);
+      }
+      if (batchUsers.length < perPage) break;
+      page += 1;
     }
-    if (batchUsers.length < perPage) break;
-    page += 1;
   }
 
   const uniqueEmails = Array.from(new Set(emails));
