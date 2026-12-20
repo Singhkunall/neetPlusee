@@ -33,6 +33,7 @@ interface QuizEngineProps {
   attemptId?: string;
   initialReviewData?: ServerGradeResponse;
   chapterId?: string;
+  scheduledTestId?: string;
   subject?: SubjectId;
   onExit?: () => void;
 }
@@ -48,10 +49,16 @@ export function QuizEngine({
   attemptId,
   initialReviewData,
   chapterId,
+  scheduledTestId,
   subject,
   onExit,
 }: QuizEngineProps) {
   const { refreshFromSupabase } = useStore();
+  const [peerRank, setPeerRank] = useState<{
+    rank: number;
+    totalParticipants: number;
+    percentile: number;
+  } | null>(null);
   const draftKey = `neetpulse_quiz_draft_${mode}_${attemptId ?? chapterId ?? 'global'}`;
 
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -350,6 +357,24 @@ export function QuizEngine({
         // ignore
       }
       await refreshFromSupabase();
+      if (mode === 'full-mock' || mode === 'chapter') {
+        const lbParams = new URLSearchParams();
+        lbParams.set('mode', mode === 'full-mock' ? 'full_mock' : 'chapter_quiz');
+        if (scheduledTestId) lbParams.set('scheduledTestId', scheduledTestId);
+        else if (chapterId) lbParams.set('chapterId', chapterId);
+        fetch(`/api/leaderboard?${lbParams.toString()}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .then((lb) => {
+            if (lb?.myStanding) {
+              setPeerRank({
+                rank: lb.myStanding.rank,
+                totalParticipants: lb.myStanding.totalParticipants,
+                percentile: lb.myStanding.percentile,
+              });
+            }
+          })
+          .catch(() => {});
+      }
     } catch {
       setSubmitError('Network error while submitting. Please check your connection and retry.');
     } finally {
@@ -364,6 +389,9 @@ export function QuizEngine({
     answers,
     draftKey,
     refreshFromSupabase,
+    mode,
+    scheduledTestId,
+    chapterId,
   ]);
 
   // Auto-submit when timer hits 0
@@ -462,6 +490,32 @@ export function QuizEngine({
         </div>
 
         {/* Score Summary Bento Row */}
+        {peerRank && (
+          <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <Award className="h-5 w-5 text-indigo-600 dark:text-indigo-400 shrink-0" />
+              <p className="text-sm font-bold text-slate-900 dark:text-slate-100 tabular-nums">
+                Your Rank: #{peerRank.rank} / {peerRank.totalParticipants} •{' '}
+                <span className="text-emerald-600 dark:text-emerald-400">
+                  {peerRank.percentile}%ile
+                </span>
+              </p>
+            </div>
+            <a
+              href={
+                scheduledTestId
+                  ? `/leaderboard?tab=live&testId=${scheduledTestId}`
+                  : mode === 'full-mock'
+                  ? '/leaderboard?tab=full_mock'
+                  : `/leaderboard?tab=chapter_quiz${chapterId ? `&chapterId=${chapterId}` : ''}`
+              }
+              className="rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-1.5 text-xs font-semibold transition-colors"
+            >
+              View Leaderboard →
+            </a>
+          </div>
+        )}
+
         <div className="grid grid-cols-2 lg:grid-cols-5 gap-3.5">
           <div className="col-span-2 lg:col-span-1 rounded-2xl border border-indigo-500/30 bg-indigo-500/10 p-4">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">

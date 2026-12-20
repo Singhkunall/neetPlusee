@@ -15,11 +15,13 @@ import {
   Copy,
   Check,
   Search,
+  Radio,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
+import { LiveTestsAdminTab } from '@/components/admin/LiveTestsAdminTab';
 import type { SubjectId, SubPartId } from '@/types/neet';
 
-type AdminTab = 'chapters' | 'questions' | 'diagrams' | 'import';
+type AdminTab = 'chapters' | 'questions' | 'diagrams' | 'import' | 'live-tests';
 
 interface AdminChapterRow {
   id: string;
@@ -383,6 +385,7 @@ export default function AdminPage() {
               { id: 'questions', label: 'Question Bank', icon: HelpCircle },
               { id: 'diagrams', label: 'Diagram Uploader', icon: ImagePlus },
               { id: 'import', label: 'JSON Bulk Import', icon: Upload },
+              { id: 'live-tests', label: 'Live Tests', icon: Radio },
             ] as const
           ).map((t) => {
             const Icon = t.icon;
@@ -800,6 +803,8 @@ export default function AdminPage() {
           />
         </div>
       )}
+
+      {tab === 'live-tests' && <LiveTestsAdminTab chapters={chapters} />}
     </div>
   );
 }

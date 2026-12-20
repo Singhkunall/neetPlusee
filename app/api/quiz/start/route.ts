@@ -5,6 +5,7 @@ import { createClient } from '@/lib/supabase/server';
 const StartQuizSchema = z.object({
   mode: z.enum(['chapter', 'full-mock', 'mistake-reattempt', 'mistake_quiz']),
   chapterId: z.string().min(1).optional(),
+  scheduledTestId: z.string().uuid().optional(),
   count: z.number().int().min(1).max(180).optional(),
   title: z.string().max(200).optional(),
   subject: z.enum(['biology', 'chemistry', 'physics']).optional(),
@@ -42,7 +43,19 @@ export async function POST(request: Request) {
       );
     }
 
-    const { mode, chapterId, count, title, subject, year } = parsed.data;
+    const { mode, chapterId, scheduledTestId, count, title, subject, year } = parsed.data;
+
+    if (scheduledTestId) {
+      const { data, error } = await supabase.rpc('start_scheduled_quiz_attempt', {
+        p_scheduled_test_id: scheduledTestId,
+      });
+      if (error) {
+        const msg = error.message || 'Failed to start scheduled live test';
+        return NextResponse.json({ error: msg }, { status: 400 });
+      }
+      return NextResponse.json(data, { status: 200 });
+    }
+
     const rpcMode = mode === 'mistake_quiz' ? 'mistake-reattempt' : mode;
 
     if (rpcMode === 'chapter' && !chapterId && !year) {

@@ -5,6 +5,7 @@ import { ClipboardCheck, Play, Clock, Award, Layers, History, Calendar } from 'l
 import { PYQ_PAPER_YEARS } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
+import { ScheduledTestsSection } from '@/components/ScheduledTestsSection';
 import { predictNeetRank } from '@/lib/rankPredictor';
 import type { NEETQuestion, SanitizedQuizQuestion, ServerGradeResponse } from '@/types/neet';
 
@@ -15,6 +16,9 @@ export default function MocksPage() {
   const [activeReviewData, setActiveReviewData] = useState<ServerGradeResponse | undefined>(undefined);
   const [activeTitle, setActiveTitle] = useState<string>('Full-Length NEET (UG) Mock Test — 720 Marks');
   const [activeDuration, setActiveDuration] = useState<number>(180 * 60);
+  const [activeMode, setActiveMode] = useState<'full-mock' | 'chapter'>('full-mock');
+  const [activeChapterId, setActiveChapterId] = useState<string | undefined>(undefined);
+  const [activeScheduledTestId, setActiveScheduledTestId] = useState<string | undefined>(undefined);
   const [loadingMock, setLoadingMock] = useState(false);
   const [mockError, setMockError] = useState<string | null>(null);
 
@@ -101,7 +105,9 @@ export default function MocksPage() {
     return (
       <QuizEngine
         title={activeTitle}
-        mode={activeTitle.includes('Year-Wise') ? 'chapter' : 'full-mock'}
+        mode={activeTitle.includes('Year-Wise') ? 'chapter' : activeMode}
+        chapterId={activeChapterId}
+        scheduledTestId={activeScheduledTestId}
         questions={activeQuestions}
         durationSeconds={activeDuration}
         attemptId={activeAttemptId}
@@ -110,6 +116,9 @@ export default function MocksPage() {
           setActiveQuestions(null);
           setActiveAttemptId(undefined);
           setActiveReviewData(undefined);
+          setActiveScheduledTestId(undefined);
+          setActiveChapterId(undefined);
+          setActiveMode('full-mock');
         }}
       />
     );
@@ -117,6 +126,20 @@ export default function MocksPage() {
 
   return (
     <div className="space-y-6">
+      <div className="space-y-6">
+        <ScheduledTestsSection
+          onStartLiveTest={(payload) => {
+            setActiveScheduledTestId(payload.scheduledTestId);
+            setActiveAttemptId(payload.attemptId);
+            setActiveTitle(payload.title);
+            setActiveMode(payload.mode);
+            setActiveChapterId(payload.chapterId);
+            setActiveDuration(payload.durationSec);
+            setActiveQuestions(payload.questions);
+          }}
+        />
+      </div>
+
       <div>
         <span className="inline-block rounded-full bg-indigo-500/12 text-indigo-700 dark:text-indigo-300 px-3 py-1 text-[11px] font-semibold">
           Official NTA CBT Simulation
@@ -251,7 +274,21 @@ export default function MocksPage() {
                 key={m.id}
                 className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3"
               >
-                <div>
+                <div className="space-y-6">
+        <ScheduledTestsSection
+          onStartLiveTest={(payload) => {
+            setActiveScheduledTestId(payload.scheduledTestId);
+            setActiveAttemptId(payload.attemptId);
+            setActiveTitle(payload.title);
+            setActiveMode(payload.mode);
+            setActiveChapterId(payload.chapterId);
+            setActiveDuration(payload.durationSec);
+            setActiveQuestions(payload.questions);
+          }}
+        />
+      </div>
+
+      <div>
                   <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">{m.title}</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400 tabular-nums">
                     {new Intl.DateTimeFormat('en-US', {

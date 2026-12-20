@@ -29,6 +29,7 @@ import {
   type DailyRevisionQueueData,
   type RevisionStreak,
 } from '@/components/dashboard/DailyRevisionCard';
+import { ScheduledTestsSection } from '@/components/ScheduledTestsSection';
 import type { NEETQuestion, SubjectId } from '@/types/neet';
 
 function getGreetingForHour(hour: number): string {
@@ -352,6 +353,9 @@ export default function DashboardPage() {
           );
         }}
       />
+
+      {/* ALL-INDIA SUNDAY LIVE TESTS */}
+      <ScheduledTestsSection compact />
 
       {/* MIDDLE ROW — Subject Mastery Grid (3 equal cards) */}
       <section className="space-y-3">
