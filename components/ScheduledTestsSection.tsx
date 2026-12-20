@@ -9,8 +9,9 @@ export interface ScheduledTestItem {
   id: string;
   title: string;
   description: string | null;
-  mode: 'full_mock' | 'chapter_quiz';
+  mode: 'full_mock' | 'chapter_quiz' | 'multi_chapter';
   chapter_id: string | null;
+  chapter_ids?: string[];
   question_count: number;
   duration_sec: number;
   starts_at: string;

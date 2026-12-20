@@ -5,8 +5,9 @@ import { requireAdmin } from '@/lib/supabase/admin';
 const PatchScheduledTestSchema = z.object({
   title: z.string().min(3).max(200).optional(),
   description: z.string().max(1000).optional().nullable(),
-  mode: z.enum(['full_mock', 'chapter_quiz']).optional(),
+  mode: z.enum(['full_mock', 'chapter_quiz', 'multi_chapter']).optional(),
   chapter_id: z.string().min(1).optional().nullable(),
+  chapter_ids: z.array(z.string().min(1)).optional(),
   question_count: z.number().int().min(1).max(180).optional(),
   duration_sec: z.number().int().min(60).max(18000).optional(),
   starts_at: z.string().min(1).optional(),

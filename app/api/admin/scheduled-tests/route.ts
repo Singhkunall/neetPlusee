@@ -5,8 +5,9 @@ import { requireAdmin } from '@/lib/supabase/admin';
 const CreateScheduledTestSchema = z.object({
   title: z.string().min(3).max(200),
   description: z.string().max(1000).optional().nullable(),
-  mode: z.enum(['full_mock', 'chapter_quiz']),
+  mode: z.enum(['full_mock', 'chapter_quiz', 'multi_chapter']),
   chapter_id: z.string().min(1).optional().nullable(),
+  chapter_ids: z.array(z.string().min(1)).optional().default([]),
   question_count: z.number().int().min(1).max(180),
   duration_sec: z.number().int().min(60).max(18000),
   starts_at: z.string().min(1),
@@ -50,6 +51,12 @@ export async function POST(request: Request) {
       { status: 400 }
     );
   }
+  if (p.mode === 'multi_chapter' && (!p.chapter_ids || p.chapter_ids.length === 0)) {
+    return NextResponse.json(
+      { error: 'Select at least 1 chapter for multi_chapter mode' },
+      { status: 400 }
+    );
+  }
 
   const { data, error: insertErr } = await supabase
     .from('scheduled_tests')
@@ -58,6 +65,7 @@ export async function POST(request: Request) {
       description: p.description ?? null,
       mode: p.mode,
       chapter_id: p.mode === 'chapter_quiz' ? p.chapter_id : null,
+      chapter_ids: p.mode === 'multi_chapter' ? p.chapter_ids : [],
       question_count: p.question_count,
       duration_sec: p.duration_sec,
       starts_at: new Date(p.starts_at).toISOString(),

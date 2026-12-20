@@ -13,8 +13,9 @@ interface AdminScheduledTest {
   id: string;
   title: string;
   description: string | null;
-  mode: 'full_mock' | 'chapter_quiz';
+  mode: 'full_mock' | 'chapter_quiz' | 'multi_chapter';
   chapter_id: string | null;
+  chapter_ids?: string[];
   question_count: number;
   duration_sec: number;
   starts_at: string;
@@ -30,8 +31,10 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
 
   const [title, setTitle] = useState('');
   const [description, setDescription] = useState('');
-  const [mode, setMode] = useState<'full_mock' | 'chapter_quiz'>('full_mock');
+  const [mode, setMode] = useState<'full_mock' | 'chapter_quiz' | 'multi_chapter'>('full_mock');
   const [chapterId, setChapterId] = useState(chapters[0]?.id ?? '');
+  const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>([]);
+  const [chapterSearch, setChapterSearch] = useState('');
   const [questionCount, setQuestionCount] = useState(180);
   const [durationMin, setDurationMin] = useState(180);
   const [startsAt, setStartsAt] = useState('');
@@ -77,6 +80,7 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
           description: description.trim() || null,
           mode,
           chapter_id: mode === 'chapter_quiz' ? chapterId : null,
+          chapter_ids: mode === 'multi_chapter' ? selectedChapterIds : [],
           question_count: Number(questionCount),
           duration_sec: Math.max(1, Number(durationMin)) * 60,
           starts_at: startIso,
@@ -178,11 +182,14 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
             <select
               value={mode}
               onChange={(e) => {
-                const m = e.target.value as 'full_mock' | 'chapter_quiz';
+                const m = e.target.value as 'full_mock' | 'chapter_quiz' | 'multi_chapter';
                 setMode(m);
                 if (m === 'full_mock') {
                   setQuestionCount(180);
                   setDurationMin(180);
+                } else if (m === 'multi_chapter') {
+                  setQuestionCount(45);
+                  setDurationMin(45);
                 } else {
                   setQuestionCount(15);
                   setDurationMin(15);
@@ -191,7 +198,8 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
               className="w-full min-h-[40px] rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 text-xs"
             >
               <option value="full_mock">Full Mock (180Q)</option>
-              <option value="chapter_quiz">Chapter Live Test</option>
+              <option value="chapter_quiz">Single Chapter Test</option>
+              <option value="multi_chapter">Multi-Chapter (Custom Syllabus)</option>
             </select>
           </div>
 
@@ -214,6 +222,60 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
             </div>
           )}
         </div>
+
+        {mode === 'multi_chapter' && (
+          <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 p-3 space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                Select Chapters ({selectedChapterIds.length} selected)
+              </span>
+              <button
+                type="button"
+                onClick={() => setSelectedChapterIds([])}
+                className="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
+              >
+                Clear
+              </button>
+            </div>
+            <input
+              type="text"
+              value={chapterSearch}
+              onChange={(e) => setChapterSearch(e.target.value)}
+              placeholder="Filter chapters..."
+              className="w-full min-h-[34px] rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#111827] px-2.5 text-xs"
+            />
+            <div className="max-h-44 overflow-y-auto space-y-1 pr-1">
+              {chapters
+                .filter((c) =>
+                  `${c.subject} ${c.title}`.toLowerCase().includes(chapterSearch.toLowerCase())
+                )
+                .map((c) => {
+                  const checked = selectedChapterIds.includes(c.id);
+                  return (
+                    <label
+                      key={c.id}
+                      className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs cursor-pointer hover:bg-white dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() =>
+                          setSelectedChapterIds((prev) =>
+                            checked ? prev.filter((id) => id !== c.id) : [...prev, c.id]
+                          )
+                        }
+                        className="rounded border-slate-300"
+                      />
+                      <span className="text-[10px] font-semibold uppercase text-slate-400 w-16 shrink-0">
+                        {c.subject.slice(0, 4)}
+                      </span>
+                      <span className="truncate text-slate-800 dark:text-slate-200">{c.title}</span>
+                    </label>
+                  );
+                })}
+            </div>
+          </div>
+        )}
 
         <div className="grid grid-cols-2 gap-3">
           <div>
