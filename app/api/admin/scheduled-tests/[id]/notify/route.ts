@@ -98,10 +98,12 @@ export async function POST(
     }
   }
 
-  // Exclude synthetic/test @example.com emails so real batches aren't polluted
-  const uniqueEmails = Array.from(new Set(emails)).filter(
-    (e) => !e.toLowerCase().endsWith('@example.com')
-  );
+  // Exclude synthetic/test email domains so real batches aren't polluted
+  const BLOCKED_DOMAINS = ['@example.com', '@example.org', '@example.net', '@test.com'];
+  const uniqueEmails = Array.from(new Set(emails)).filter((e) => {
+    const lower = e.toLowerCase().trim();
+    return lower.includes('@') && !BLOCKED_DOMAINS.some((d) => lower.endsWith(d));
+  });
   if (uniqueEmails.length === 0) {
     return NextResponse.json(
       { sentCount: 0, failedCount: 0, lastError: 'No real student email addresses found.' },
@@ -134,8 +136,22 @@ export async function POST(
       const { error: sendErr } = await resend.batch.send(payload);
       if (sendErr) {
         console.error('[Resend batch error]', sendErr);
-        lastError = sendErr.message || 'Resend rejected the batch.';
-        failedCount += chunk.length;
+        // Fallback: send individually so one invalid/sandbox-blocked email doesn't fail valid recipients
+        for (const item of payload) {
+          try {
+            const { error: singleErr } = await resend.emails.send(item);
+            if (singleErr) {
+              lastError = singleErr.message || sendErr.message || 'Resend rejected email.';
+              failedCount += 1;
+            } else {
+              sentCount += 1;
+            }
+          } catch (singleEx) {
+            lastError =
+              singleEx instanceof Error ? singleEx.message : sendErr.message || 'Resend failed.';
+            failedCount += 1;
+          }
+        }
       } else {
         sentCount += chunk.length;
       }
