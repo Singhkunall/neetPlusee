@@ -6,6 +6,9 @@ const SubmitQuizSchema = z.object({
   attemptId: z.string().uuid(),
   responses: z.record(z.string(), z.number().int().min(0).max(3)).default({}),
   avgTimePerQuestionSec: z.number().int().min(0).max(3600).optional(),
+  violationCount: z.number().int().min(0).max(100).optional().default(0),
+  violationLogs: z.array(z.unknown()).optional().default([]),
+  autoSubmittedReason: z.string().max(120).optional().nullable(),
 });
 
 export async function POST(request: Request) {
@@ -39,7 +42,14 @@ export async function POST(request: Request) {
       );
     }
 
-    const { attemptId, responses, avgTimePerQuestionSec } = parsed.data;
+    const {
+      attemptId,
+      responses,
+      avgTimePerQuestionSec,
+      violationCount,
+      violationLogs,
+      autoSubmittedReason,
+    } = parsed.data;
 
     const { data, error } = await supabase.rpc('grade_quiz_attempt', {
       p_attempt_id: attemptId,
@@ -53,7 +63,25 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: msg }, { status });
     }
 
-    return NextResponse.json(data, { status: 200 });
+    let proctoring = {
+      isFlagged: violationCount >= 3 || Boolean(autoSubmittedReason),
+      violationCount,
+      autoSubmittedReason: autoSubmittedReason ?? null,
+    };
+
+    if (violationCount > 0 || autoSubmittedReason) {
+      const { data: procData } = await supabase.rpc('record_exam_proctoring', {
+        p_attempt_id: attemptId,
+        p_violation_count: violationCount,
+        p_violation_logs: violationLogs,
+        p_auto_submitted_reason: autoSubmittedReason ?? null,
+      });
+      if (procData) {
+        proctoring = procData;
+      }
+    }
+
+    return NextResponse.json({ ...(data as Record<string, unknown>), proctoring }, { status: 200 });
   } catch (err) {
     console.error('[POST /api/quiz/submit]', err);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });

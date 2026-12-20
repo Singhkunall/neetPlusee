@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
-import { Calendar, CheckCircle2, Loader2, Mail, Plus, Radio, Trash2 } from 'lucide-react';
+import { Calendar, CheckCircle2, Loader2, Mail, Plus, Radio, ShieldAlert, Trash2 } from 'lucide-react';
 
 interface AdminChapterOption {
   id: string;
@@ -46,14 +46,33 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
   const [confirmNotifyTest, setConfirmNotifyTest] = useState<AdminScheduledTest | null>(null);
   const [sendingNotifyId, setSendingNotifyId] = useState<string | null>(null);
   const [notifyToast, setNotifyToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+  const [flaggedAttempts, setFlaggedAttempts] = useState<
+    Array<{
+      id: string;
+      title: string;
+      score: number;
+      max_score: number;
+      violation_count: number;
+      auto_submitted_reason: string | null;
+      submitted_at: string | null;
+      profiles?: { full_name?: string; email?: string } | null;
+    }>
+  >([]);
 
   const loadTests = useCallback(async () => {
     setLoading(true);
     try {
-      const res = await fetch('/api/admin/scheduled-tests');
-      if (res.ok) {
-        const data = await res.json();
+      const [testsRes, procRes] = await Promise.all([
+        fetch('/api/admin/scheduled-tests'),
+        fetch('/api/admin/proctoring'),
+      ]);
+      if (testsRes.ok) {
+        const data = await testsRes.json();
         setTests(data.tests ?? []);
+      }
+      if (procRes.ok) {
+        const pData = await procRes.json();
+        setFlaggedAttempts(pData.flaggedAttempts ?? []);
       }
     } finally {
       setLoading(false);
@@ -525,6 +544,41 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
                 </div>
               </div>
             ))}
+          </div>
+        )}
+
+        {/* Flagged Attempts Review */}
+        {flaggedAttempts.length > 0 && (
+          <div className="pt-4 mt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-2.5">
+            <div className="flex items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 px-2.5 py-0.5 text-[11px] font-bold">
+                <ShieldAlert className="h-3.5 w-3.5" />
+                Flagged Attempts ({flaggedAttempts.length})
+              </span>
+              <span className="text-[11px] text-slate-500 dark:text-slate-400">
+                Excluded from All-India Leaderboard
+              </span>
+            </div>
+            <div className="space-y-2">
+              {flaggedAttempts.slice(0, 10).map((f) => (
+                <div
+                  key={f.id}
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-rose-200/70 dark:border-rose-900/50 bg-rose-50/40 dark:bg-rose-950/20 px-3.5 py-2 text-xs"
+                >
+                  <div className="min-w-0">
+                    <p className="font-semibold text-slate-900 dark:text-slate-100 truncate">
+                      {f.profiles?.full_name || 'Student'} ({f.profiles?.email || '—'})
+                    </p>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                      {f.title} • {f.score}/{f.max_score}
+                    </p>
+                  </div>
+                  <span className="rounded-md bg-rose-600 text-white px-2 py-0.5 text-[10px] font-bold tabular-nums shrink-0">
+                    {f.violation_count} Violations
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         )}
       </div>

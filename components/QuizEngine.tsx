@@ -14,8 +14,11 @@ import {
   ChevronUp,
   ArrowLeft,
   AlertTriangle,
+  ShieldAlert,
+  Maximize2,
 } from 'lucide-react';
 import { MathText } from '@/components/MathText';
+import { useExamProctor, type ProctorViolation } from '@/hooks/useExamProctor';
 import { useStore } from '@/lib/store';
 import { formatDuration, SUBJECT_THEMES } from '@/lib/utils';
 import type {
@@ -89,6 +92,11 @@ export function QuizEngine({
   const [openSolutions, setOpenSolutions] = useState<Record<number, boolean>>({});
   const [draftLoaded, setDraftLoaded] = useState(false);
 
+  const isProctored = (mode === 'full-mock' || Boolean(scheduledTestId)) && !initialReviewData;
+  const [proctorGatePassed, setProctorGatePassed] = useState(!isProctored);
+  const [warningModal, setWarningModal] = useState<{ count: number; detail: string } | null>(null);
+  const [proctorFlagged, setProctorFlagged] = useState(false);
+
   // Restore draft from localStorage if present
   useEffect(() => {
     try {
@@ -156,7 +164,7 @@ export function QuizEngine({
 
   // Countdown timer & per-question time tracker
   useEffect(() => {
-    if (submitted) return;
+    if (submitted || !proctorGatePassed) return;
     const timer = setInterval(() => {
       setTimeLeft((prev) => {
         if (prev <= 1) {
@@ -171,7 +179,7 @@ export function QuizEngine({
       }));
     }, 1000);
     return () => clearInterval(timer);
-  }, [submitted, currentIdx]);
+  }, [submitted, proctorGatePassed, currentIdx]);
 
   const navigateTo = useCallback(
     (idx: number) => {
@@ -320,7 +328,10 @@ export function QuizEngine({
     };
   }, [serverResult, questions, answers, subject, timePerQ]);
 
-  const handleSubmit = useCallback(async () => {
+  const handleSubmit = useCallback(async (
+    autoReason?: string,
+    overrideLogs?: ProctorViolation[]
+  ) => {
     if (submitted || submitting) return;
     setSubmitError(null);
 
@@ -333,6 +344,7 @@ export function QuizEngine({
     try {
       const totalTimeSpent = Object.values(timePerQ).reduce((a, b) => a + b, 0);
       const avgTime = questions.length > 0 ? Math.round(totalTimeSpent / questions.length) : 0;
+      const logsToSend = overrideLogs ?? [];
       const res = await fetch('/api/quiz/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -340,15 +352,28 @@ export function QuizEngine({
           attemptId,
           responses: answers,
           avgTimePerQuestionSec: avgTime,
+          violationCount: logsToSend.length,
+          violationLogs: logsToSend,
+          autoSubmittedReason: autoReason ?? null,
         }),
       });
-      const data = (await res.json()) as ServerGradeResponse & { error?: string };
+      const data = (await res.json()) as ServerGradeResponse & {
+        error?: string;
+        proctoring?: { isFlagged?: boolean };
+      };
       if (!res.ok) {
         setSubmitError(data.error ?? 'Failed to submit test. Please retry.');
         setConfirmOpen(true);
         return;
       }
+      if (data.proctoring?.isFlagged || Boolean(autoReason)) {
+        setProctorFlagged(true);
+      }
       setConfirmOpen(false);
+      setWarningModal(null);
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
       setServerResult(data);
       setSubmitted(true);
       try {
@@ -393,6 +418,19 @@ export function QuizEngine({
     scheduledTestId,
     chapterId,
   ]);
+
+  const { violationCount, violations, enterFullscreen } = useExamProctor({
+    enabled: isProctored && proctorGatePassed && !submitted,
+    maxViolations: 3,
+    onViolation: (v, nextCount) => {
+      if (nextCount < 3) {
+        setWarningModal({ count: nextCount, detail: v.detail });
+      }
+    },
+    onMaxViolations: (reason, logs) => {
+      handleSubmit(reason, logs);
+    },
+  });
 
   // Auto-submit when timer hits 0
   useEffect(() => {
@@ -490,7 +528,21 @@ export function QuizEngine({
         </div>
 
         {/* Score Summary Bento Row */}
-        {peerRank && (
+        {proctorFlagged && (
+          <div className="rounded-2xl border border-rose-300 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/30 px-5 py-4 flex items-start gap-3">
+            <ShieldAlert className="h-5 w-5 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
+            <div>
+              <p className="text-sm font-bold text-rose-800 dark:text-rose-200">
+                Attempt Flagged &amp; Excluded from Leaderboard
+              </p>
+              <p className="mt-0.5 text-xs text-rose-700 dark:text-rose-300">
+                This exam was auto-submitted after 3 proctoring violations (tab-switching, exiting fullscreen, or restricted shortcuts). Your score is saved for personal review only.
+              </p>
+            </div>
+          </div>
+        )}
+
+        {peerRank && !proctorFlagged && (
           <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               <Award className="h-5 w-5 text-indigo-600 dark:text-indigo-400 shrink-0" />
@@ -832,8 +884,63 @@ export function QuizEngine({
     </div>
   );
 
+  if (isProctored && !proctorGatePassed && !submitted) {
+    return (
+      <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#F8FAFC] dark:bg-[#0B0F19] p-4">
+        <div className="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-6 sm:p-8 shadow-xl space-y-5">
+          <div className="flex items-center gap-3">
+            <div className="h-11 w-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
+              <ShieldAlert className="h-5 w-5" />
+            </div>
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                Tier 1 Exam Proctoring
+              </span>
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">{title}</h2>
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/70 dark:bg-amber-950/20 p-4 text-xs text-amber-900 dark:text-amber-200 space-y-2 leading-relaxed">
+            <p className="font-bold">Exam Integrity Rules:</p>
+            <ul className="list-disc pl-4 space-y-1">
+              <li>Fullscreen mode is required throughout the test.</li>
+              <li>Do not switch tabs, minimize, or open other apps/split-screen.</li>
+              <li>Copy, paste, right-click, and developer shortcuts are disabled.</li>
+              <li>
+                <strong>3 warnings = Immediate Auto-Submit &amp; Leaderboard disqualification.</strong>
+              </li>
+            </ul>
+          </div>
+
+          <div className="flex items-center justify-between gap-3 pt-2">
+            {onExit && (
+              <button
+                type="button"
+                onClick={onExit}
+                className="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200"
+              >
+                Cancel
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={async () => {
+                await enterFullscreen();
+                setProctorGatePassed(true);
+              }}
+              className="flex-1 min-h-[44px] inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 text-sm font-semibold transition-colors"
+            >
+              <Maximize2 className="h-4 w-4" />
+              Enter Fullscreen &amp; Start Test
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-[#F8FAFC] dark:bg-[#0B0F19]">
+    <div className={`fixed inset-0 z-50 flex flex-col bg-[#F8FAFC] dark:bg-[#0B0F19] ${isProctored ? 'select-none' : ''}`}>
       {/* Top Exam Bar */}
       <header className="h-16 shrink-0 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] px-4 md:px-6 flex items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
@@ -881,6 +988,19 @@ export function QuizEngine({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          {isProctored && (
+            <span
+              className={`hidden sm:inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold tabular-nums ${
+                violationCount > 0
+                  ? 'bg-rose-500/15 text-rose-600 dark:text-rose-400 border border-rose-500/30'
+                  : 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+              }`}
+              title="Proctoring active — 3 warnings auto-submits the test"
+            >
+              <ShieldAlert className="h-3.5 w-3.5" />
+              {violationCount}/3
+            </span>
+          )}
           <div
             className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold tabular-nums ${
               isFinal15Min
@@ -1092,12 +1212,44 @@ export function QuizEngine({
               <button
                 type="button"
                 disabled={submitting}
-                onClick={handleSubmit}
+                onClick={() => handleSubmit(undefined, violations)}
                 className="min-h-11 flex-1 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold disabled:opacity-60"
               >
                 {submitting ? 'Grading...' : 'Confirm & Submit'}
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Proctoring Warning Modal (Warnings 1 & 2) */}
+      {warningModal && (
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/75 backdrop-blur-xs p-4">
+          <div className="w-full max-w-md rounded-2xl border border-rose-300 dark:border-rose-800 bg-white dark:bg-[#111827] p-6 space-y-4 shadow-2xl">
+            <div className="flex items-start gap-3">
+              <div className="p-2.5 rounded-xl bg-rose-500/15 text-rose-600 dark:text-rose-400 shrink-0">
+                <ShieldAlert className="h-5 w-5" />
+              </div>
+              <div>
+                <h3 className="text-base font-bold text-rose-700 dark:text-rose-300">
+                  Warning {warningModal.count}/3: Proctoring Violation
+                </h3>
+                <p className="mt-1 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {warningModal.detail} Leaving the exam or repeating this again will auto-submit your test and exclude your attempt from the leaderboard.
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={async () => {
+                await enterFullscreen();
+                setWarningModal(null);
+              }}
+              className="w-full min-h-[42px] inline-flex items-center justify-center gap-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold"
+            >
+              <Maximize2 className="h-4 w-4" />
+              Return to Fullscreen
+            </button>
           </div>
         </div>
       )}
