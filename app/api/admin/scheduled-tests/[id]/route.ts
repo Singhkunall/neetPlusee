@@ -12,6 +12,7 @@ const PatchScheduledTestSchema = z.object({
   duration_sec: z.number().int().min(60).max(18000).optional(),
   starts_at: z.string().min(1).optional(),
   ends_at: z.string().min(1).optional(),
+  syllabus_summary: z.string().max(2000).optional().nullable(),
   is_published: z.boolean().optional(),
 });
 

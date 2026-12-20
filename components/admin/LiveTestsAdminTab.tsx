@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
-import { Calendar, Loader2, Plus, Radio, Trash2 } from 'lucide-react';
+import { Calendar, CheckCircle2, Loader2, Mail, Plus, Radio, Trash2 } from 'lucide-react';
 
 interface AdminChapterOption {
   id: string;
@@ -20,6 +20,8 @@ interface AdminScheduledTest {
   duration_sec: number;
   starts_at: string;
   ends_at: string;
+  syllabus_summary?: string | null;
+  notified_at?: string | null;
   is_published: boolean;
 }
 
@@ -39,7 +41,11 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
   const [durationMin, setDurationMin] = useState(180);
   const [startsAt, setStartsAt] = useState('');
   const [endsAt, setEndsAt] = useState('');
+  const [syllabusSummary, setSyllabusSummary] = useState('');
   const [isPublished, setIsPublished] = useState(true);
+  const [confirmNotifyTest, setConfirmNotifyTest] = useState<AdminScheduledTest | null>(null);
+  const [sendingNotifyId, setSendingNotifyId] = useState<string | null>(null);
+  const [notifyToast, setNotifyToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
 
   const loadTests = useCallback(async () => {
     setLoading(true);
@@ -85,6 +91,7 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
           duration_sec: Math.max(1, Number(durationMin)) * 60,
           starts_at: startIso,
           ends_at: endIso,
+          syllabus_summary: syllabusSummary.trim() || null,
           is_published: isPublished,
         }),
       });
@@ -96,6 +103,7 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
       setMsg({ type: 'ok', text: `Scheduled "${json.test.title}" successfully.` });
       setTitle('');
       setDescription('');
+      setSyllabusSummary('');
       await loadTests();
     } catch {
       setMsg({ type: 'err', text: 'Network error creating scheduled test.' });
@@ -119,6 +127,33 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
     const res = await fetch(`/api/admin/scheduled-tests/${id}`, { method: 'DELETE' });
     if (res.ok) {
       setTests((prev) => prev.filter((t) => t.id !== id));
+    }
+  };
+
+  const handleSendAnnouncement = async (test: AdminScheduledTest) => {
+    setConfirmNotifyTest(null);
+    setSendingNotifyId(test.id);
+    setNotifyToast(null);
+    try {
+      const res = await fetch(`/api/admin/scheduled-tests/${test.id}/notify`, {
+        method: 'POST',
+      });
+      const json = await res.json();
+      if (!res.ok) {
+        setNotifyToast({ type: 'err', text: json.error || 'Failed to send announcement emails.' });
+        return;
+      }
+      setNotifyToast({
+        type: 'ok',
+        text: `Sent to ${json.sentCount} student${json.sentCount === 1 ? '' : 's'}${
+          json.failedCount > 0 ? ` (${json.failedCount} failed)` : ''
+        }.`,
+      });
+      await loadTests();
+    } catch {
+      setNotifyToast({ type: 'err', text: 'Network error sending announcement emails.' });
+    } finally {
+      setSendingNotifyId(null);
     }
   };
 
@@ -331,6 +366,19 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
           </div>
         </div>
 
+        <div>
+          <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+            Syllabus Details (optional)
+          </label>
+          <textarea
+            rows={2}
+            value={syllabusSummary}
+            onChange={(e) => setSyllabusSummary(e.target.value)}
+            placeholder="Physics: Kinematics & NLM | Chemistry: Mole Concept | Biology: Cell & Biomolecules"
+            className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-2 text-xs"
+          />
+        </div>
+
         <label className="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
           <input
             type="checkbox"
@@ -356,6 +404,42 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
         <h2 className="text-sm font-bold text-slate-900 dark:text-slate-100">
           Scheduled Tests ({tests.length})
         </h2>
+
+        {notifyToast && (
+          <div
+            className={`rounded-xl px-3.5 py-2.5 text-xs font-semibold ${
+              notifyToast.type === 'ok'
+                ? 'bg-emerald-500/12 text-emerald-700 dark:text-emerald-300'
+                : 'bg-rose-500/12 text-rose-700 dark:text-rose-300'
+            }`}
+          >
+            {notifyToast.text}
+          </div>
+        )}
+
+        {confirmNotifyTest && (
+          <div className="rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/70 dark:bg-indigo-950/30 p-3.5 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xs font-medium text-slate-800 dark:text-slate-200">
+              Email all registered students about <strong>{confirmNotifyTest.title}</strong>?
+            </p>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setConfirmNotifyTest(null)}
+                className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={() => handleSendAnnouncement(confirmNotifyTest)}
+                className="rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1.5 text-xs font-semibold"
+              >
+                Confirm &amp; Send
+              </button>
+            </div>
+          </div>
+        )}
 
         {loading ? (
           <div className="space-y-2 animate-pulse">
@@ -389,9 +473,36 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
                     }).format(new Date(t.starts_at))}{' '}
                     IST • {t.question_count} Qs
                   </p>
+                  {t.notified_at && (
+                    <p className="mt-1 inline-flex items-center gap-1 rounded-md bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 text-[10px] font-semibold">
+                      <CheckCircle2 className="h-3 w-3" />
+                      Notified on{' '}
+                      {new Intl.DateTimeFormat('en-IN', {
+                        timeZone: 'Asia/Kolkata',
+                        month: 'short',
+                        day: 'numeric',
+                      }).format(new Date(t.notified_at))}
+                    </p>
+                  )}
                 </div>
 
                 <div className="flex items-center gap-2 shrink-0">
+                  {t.is_published && (
+                    <button
+                      type="button"
+                      onClick={() => setConfirmNotifyTest(t)}
+                      disabled={sendingNotifyId === t.id}
+                      className="inline-flex items-center gap-1 rounded-lg border border-indigo-200 dark:border-indigo-800 bg-indigo-50/70 dark:bg-indigo-950/30 text-indigo-700 dark:text-indigo-300 px-2.5 py-1 text-[11px] font-semibold hover:bg-indigo-100 dark:hover:bg-indigo-950/50 disabled:opacity-60"
+                      title="Email announcement to all registered students"
+                    >
+                      {sendingNotifyId === t.id ? (
+                        <Loader2 className="h-3 w-3 animate-spin" />
+                      ) : (
+                        <Mail className="h-3 w-3" />
+                      )}
+                      Email All Students
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={() => togglePublish(t)}

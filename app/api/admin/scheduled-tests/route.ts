@@ -12,6 +12,7 @@ const CreateScheduledTestSchema = z.object({
   duration_sec: z.number().int().min(60).max(18000),
   starts_at: z.string().min(1),
   ends_at: z.string().min(1),
+  syllabus_summary: z.string().max(2000).optional().nullable(),
   is_published: z.boolean().optional().default(false),
 });
 
@@ -70,6 +71,7 @@ export async function POST(request: Request) {
       duration_sec: p.duration_sec,
       starts_at: new Date(p.starts_at).toISOString(),
       ends_at: new Date(p.ends_at).toISOString(),
+      syllabus_summary: p.syllabus_summary ?? null,
       is_published: p.is_published,
     })
     .select('*')
