@@ -1,7 +1,8 @@
 'use client';
 
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { useRouter, useSearchParams } from 'next/navigation';
 import {
   ShieldAlert,
   ShieldCheck,
@@ -60,11 +61,23 @@ interface AdminQuestionRow {
   ncert_ref: string;
 }
 
-export default function AdminPage() {
+function AdminPageContent() {
   const { state, hydrated } = useStore();
   const isAdmin = Boolean(state.user?.isAuthenticated && state.user?.role === 'admin');
+  const searchParams = useSearchParams();
+  const router = useRouter();
+  const tabParam = searchParams.get('tab') as AdminTab | null;
+  const validTabs: AdminTab[] = ['users', 'live-tests', 'chapters', 'questions', 'diagrams', 'import'];
+  const initialTab: AdminTab = tabParam && validTabs.includes(tabParam) ? tabParam : 'users';
 
-  const [tab, setTab] = useState<AdminTab>('chapters');
+  const [tab, setTab] = useState<AdminTab>(initialTab);
+
+  useEffect(() => {
+    if (tabParam && validTabs.includes(tabParam) && tabParam !== tab) {
+      setTab(tabParam);
+      setStatusMsg(null);
+    }
+  }, [tabParam, tab]);
   const [chapters, setChapters] = useState<AdminChapterRow[]>([]);
   const [loadingChapters, setLoadingChapters] = useState(false);
   const [statusMsg, setStatusMsg] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
@@ -400,6 +413,7 @@ export default function AdminPage() {
                 onClick={() => {
                   setTab(t.id);
                   setStatusMsg(null);
+                  router.replace(`/admin?tab=${t.id}`, { scroll: false });
                 }}
                 className={`min-h-[40px] shrink-0 inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold border transition-colors ${
                   active
@@ -811,5 +825,13 @@ export default function AdminPage() {
 
       {tab === 'users' && <UsersAdminTab />}
     </div>
+  );
+}
+
+export default function AdminPage() {
+  return (
+    <Suspense fallback={<div className="h-64 rounded-2xl bg-slate-100 dark:bg-slate-800/40 animate-pulse" />}>
+      <AdminPageContent />
+    </Suspense>
   );
 }

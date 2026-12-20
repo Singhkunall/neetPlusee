@@ -72,6 +72,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }, []);
 
   const isAuthRoute = AUTH_ROUTES.some((r) => pathname === r || pathname.startsWith(`${r}/`));
+  const isAdminRoute = pathname.startsWith('/admin');
   const mistakeCount = mounted && hydrated ? Object.keys(state.mistakes).length : 0;
 
   useEffect(() => {
@@ -110,7 +111,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     return crumbs;
   }, [pathname]);
 
-  if (isAuthRoute) {
+  if (isAuthRoute || isAdminRoute) {
     return <>{children}</>;
   }
 
@@ -230,30 +231,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
           </div>
 
-          {user?.role === 'admin' && (
-            <div className="pt-4">
-              {!collapsed && (
-                <p className="hidden lg:block px-3 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-                  Admin
-                </p>
-              )}
-              <Link
-                href="/admin"
-                title="Admin CMS"
-                className={cn(
-                  'flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-colors',
-                  collapsed ? 'justify-center' : 'justify-center lg:justify-start',
-                  pathname.startsWith('/admin')
-                    ? 'bg-indigo-600 text-white shadow-xs'
-                    : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-slate-100'
-                )}
-              >
-                <ShieldCheck className="h-4 w-4 shrink-0" />
-                {!collapsed && <span className="hidden lg:inline truncate">Admin CMS</span>}
-              </Link>
-            </div>
-          )}
-
           <div className="pt-3 space-y-1">
             <Link
               href="/leaderboard"
@@ -298,6 +275,30 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {!collapsed && <span className="hidden lg:inline truncate">Settings</span>}
             </Link>
           </div>
+
+          {user?.role === 'admin' && (
+            <div className="pt-4">
+              {!collapsed && (
+                <p className="hidden lg:block px-3 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                  Admin
+                </p>
+              )}
+              <Link
+                href="/admin"
+                title="Admin CMS"
+                className={cn(
+                  'flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-colors',
+                  collapsed ? 'justify-center' : 'justify-center lg:justify-start',
+                  pathname.startsWith('/admin')
+                    ? 'bg-indigo-600 text-white shadow-xs'
+                    : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-slate-100'
+                )}
+              >
+                <ShieldCheck className="h-4 w-4 shrink-0" />
+                {!collapsed && <span className="hidden lg:inline truncate">Admin CMS</span>}
+              </Link>
+            </div>
+          )}
         </nav>
 
         {/* Compact Bottom User Profile Card */}
