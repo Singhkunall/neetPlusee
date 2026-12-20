@@ -24,6 +24,11 @@ import { useStore } from '@/lib/store';
 import { loadFullMockQuestions, getAllChapters, getChapterById } from '@/lib/syllabus';
 import { SUBJECT_THEMES } from '@/lib/utils';
 import { QuizEngine } from '@/components/QuizEngine';
+import {
+  DailyRevisionCard,
+  type DailyRevisionQueueData,
+  type RevisionStreak,
+} from '@/components/dashboard/DailyRevisionCard';
 import type { NEETQuestion, SubjectId } from '@/types/neet';
 
 function getGreetingForHour(hour: number): string {
@@ -39,6 +44,33 @@ export default function DashboardPage() {
   const [greeting, setGreeting] = useState<string>('Welcome back');
   const [sprintQuestions, setSprintQuestions] = useState<NEETQuestion[] | null>(null);
   const [loadingSprint, setLoadingSprint] = useState(false);
+  const [revisionData, setRevisionData] = useState<DailyRevisionQueueData | null>(null);
+  const [loadingRevision, setLoadingRevision] = useState(false);
+  const [activeDrill, setActiveDrill] = useState<{
+    attemptId: string;
+    title: string;
+    durationSec: number;
+    questions: NEETQuestion[];
+  } | null>(null);
+
+  const fetchRevisionQueue = React.useCallback(async () => {
+    setLoadingRevision(true);
+    try {
+      const res = await fetch('/api/revision/today');
+      if (res.ok) {
+        const json = (await res.json()) as DailyRevisionQueueData;
+        setRevisionData(json);
+      }
+    } catch {
+      // Non-blocking
+    } finally {
+      setLoadingRevision(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    fetchRevisionQueue();
+  }, [fetchRevisionQueue]);
 
   const allChapters = useMemo(() => getAllChapters(), []);
 
@@ -118,6 +150,22 @@ export default function DashboardPage() {
     }
   };
 
+  if (activeDrill) {
+    return (
+      <QuizEngine
+        title={activeDrill.title}
+        mode="mistake-reattempt"
+        attemptId={activeDrill.attemptId}
+        questions={activeDrill.questions}
+        durationSeconds={activeDrill.durationSec}
+        onExit={() => {
+          setActiveDrill(null);
+          fetchRevisionQueue();
+        }}
+      />
+    );
+  }
+
   if (sprintQuestions) {
     return (
       <QuizEngine
@@ -129,6 +177,12 @@ export default function DashboardPage() {
       />
     );
   }
+
+  const streakInfo: RevisionStreak = revisionData?.streak ?? {
+    currentStreak: state.studyStreak ?? 0,
+    longestStreak: state.studyStreak ?? 0,
+    studiedToday: false,
+  };
 
   return (
     <div className="space-y-6">
@@ -153,9 +207,25 @@ export default function DashboardPage() {
                   {user.studentClass}
                 </span>
               )}
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/12 text-amber-700 dark:text-amber-300 px-3 py-1 text-xs font-semibold tabular-nums">
-                <Flame className="h-3.5 w-3.5" />
-                {state.studyStreak ?? 0}d Streak • {state.todayQuestionsSolved ?? 0} Qs today
+              <span
+                title={`Best: ${streakInfo.longestStreak} ${streakInfo.longestStreak === 1 ? 'Day' : 'Days'}`}
+                className={
+                  streakInfo.studiedToday
+                    ? 'inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-700 dark:text-amber-300 px-3 py-1 text-xs font-semibold tabular-nums'
+                    : 'inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 text-xs font-medium tabular-nums'
+                }
+              >
+                <Flame
+                  className={`h-3.5 w-3.5 ${
+                    streakInfo.studiedToday ? 'text-amber-500 fill-amber-500' : 'text-slate-400'
+                  }`}
+                />
+                {streakInfo.currentStreak} Day Streak
+                {!streakInfo.studiedToday && (
+                  <span className="hidden sm:inline text-[11px] text-slate-400 font-normal">
+                    • Complete 1 drill or revision to keep your streak
+                  </span>
+                )}
               </span>
             </div>
 
@@ -264,6 +334,24 @@ export default function DashboardPage() {
           </div>
         </div>
       </section>
+
+      {/* TODAY'S REVISION & 10-Q MISTAKE DRILL */}
+      <DailyRevisionCard
+        data={revisionData}
+        loading={loadingRevision}
+        onStartDrill={(payload) => setActiveDrill(payload)}
+        onRevisionComplete={(nextStreak, chapterId) => {
+          setRevisionData((prev) =>
+            prev
+              ? {
+                  ...prev,
+                  streak: nextStreak,
+                  dueChapters: prev.dueChapters.filter((c) => c.chapterId !== chapterId),
+                }
+              : prev
+          );
+        }}
+      />
 
       {/* MIDDLE ROW — Subject Mastery Grid (3 equal cards) */}
       <section className="space-y-3">

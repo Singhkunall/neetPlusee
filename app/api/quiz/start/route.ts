@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
 
 const StartQuizSchema = z.object({
-  mode: z.enum(['chapter', 'full-mock', 'mistake-reattempt']),
+  mode: z.enum(['chapter', 'full-mock', 'mistake-reattempt', 'mistake_quiz']),
   chapterId: z.string().min(1).optional(),
   count: z.number().int().min(1).max(180).optional(),
   title: z.string().max(200).optional(),
@@ -43,8 +43,9 @@ export async function POST(request: Request) {
     }
 
     const { mode, chapterId, count, title, subject, year } = parsed.data;
+    const rpcMode = mode === 'mistake_quiz' ? 'mistake-reattempt' : mode;
 
-    if (mode === 'chapter' && !chapterId && !year) {
+    if (rpcMode === 'chapter' && !chapterId && !year) {
       return NextResponse.json(
         { error: 'chapterId or year is required for chapter mode.' },
         { status: 400 }
@@ -52,9 +53,9 @@ export async function POST(request: Request) {
     }
 
     const { data, error } = await supabase.rpc('start_quiz_attempt', {
-      p_mode: mode,
+      p_mode: rpcMode,
       p_chapter_id: chapterId ?? null,
-      p_count: count ?? (mode === 'full-mock' ? 180 : 15),
+      p_count: count ?? (rpcMode === 'full-mock' ? 180 : rpcMode === 'mistake-reattempt' ? 10 : 15),
       p_title: title ?? null,
       p_subject: subject ?? null,
       p_year: year ?? null,
