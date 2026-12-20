@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient as createSupabaseAdmin } from '@supabase/supabase-js';
 import { Resend } from 'resend';
+import nodemailer from 'nodemailer';
 import { requireAdmin } from '@/lib/supabase/admin';
 import {
   buildTestEmailHtml,
@@ -15,9 +16,13 @@ export async function POST(
   if (error || !supabase) return error;
 
   const { apiKey, fromEmail } = getResendConfig();
-  if (!apiKey) {
+  const gmailUser = process.env.GMAIL_USER?.trim() || '';
+  const gmailPass = process.env.GMAIL_APP_PASSWORD?.replace(/\s+/g, '') || '';
+  const hasGmail = Boolean(gmailUser && gmailPass);
+
+  if (!apiKey && !hasGmail) {
     return NextResponse.json(
-      { error: 'RESEND_API_KEY is not configured in .env.local.' },
+      { error: 'Configure either RESEND_API_KEY or GMAIL_USER + GMAIL_APP_PASSWORD.' },
       { status: 503 }
     );
   }
@@ -116,49 +121,79 @@ export async function POST(
     chapterTitle,
   });
   const subject = `📢 ${test.title} — NEETPulse Live Test`;
-  const resend = new Resend(apiKey);
 
   let sentCount = 0;
   let failedCount = 0;
   let lastError: string | null = null;
 
-  // Send in chunks of 100 recipients per Resend batch call
-  for (let i = 0; i < uniqueEmails.length; i += 100) {
-    const chunk = uniqueEmails.slice(i, i + 100);
-    const payload = chunk.map((to) => ({
-      from: fromEmail,
-      to,
-      subject,
-      html,
-    }));
+  // Prefer Gmail SMTP when configured and Resend is still in onboarding sandbox mode (or no Resend key)
+  const useGmail = hasGmail && (!apiKey || fromEmail.includes('onboarding@resend.dev'));
 
-    try {
-      const { error: sendErr } = await resend.batch.send(payload);
-      if (sendErr) {
-        console.error('[Resend batch error]', sendErr);
-        // Fallback: send individually so one invalid/sandbox-blocked email doesn't fail valid recipients
-        for (const item of payload) {
-          try {
-            const { error: singleErr } = await resend.emails.send(item);
-            if (singleErr) {
-              lastError = singleErr.message || sendErr.message || 'Resend rejected email.';
-              failedCount += 1;
-            } else {
-              sentCount += 1;
-            }
-          } catch (singleEx) {
-            lastError =
-              singleEx instanceof Error ? singleEx.message : sendErr.message || 'Resend failed.';
-            failedCount += 1;
-          }
-        }
-      } else {
-        sentCount += chunk.length;
+  if (useGmail) {
+    const transporter = nodemailer.createTransport({
+      service: 'gmail',
+      auth: {
+        user: gmailUser,
+        pass: gmailPass,
+      },
+    });
+
+    for (const to of uniqueEmails) {
+      try {
+        await transporter.sendMail({
+          from: `NEETPulse <${gmailUser}>`,
+          to,
+          subject,
+          html,
+        });
+        sentCount += 1;
+      } catch (err) {
+        console.error('[Gmail SMTP error]', err);
+        lastError = err instanceof Error ? err.message : 'Gmail SMTP send failed.';
+        failedCount += 1;
       }
-    } catch (err) {
-      console.error('[Resend batch exception]', err);
-      lastError = err instanceof Error ? err.message : 'Resend request failed.';
-      failedCount += chunk.length;
+    }
+  } else {
+    const resend = new Resend(apiKey);
+
+    // Send in chunks of 100 recipients per Resend batch call
+    for (let i = 0; i < uniqueEmails.length; i += 100) {
+      const chunk = uniqueEmails.slice(i, i + 100);
+      const payload = chunk.map((to) => ({
+        from: fromEmail,
+        to,
+        subject,
+        html,
+      }));
+
+      try {
+        const { error: sendErr } = await resend.batch.send(payload);
+        if (sendErr) {
+          console.error('[Resend batch error]', sendErr);
+          // Fallback: send individually so one invalid/sandbox-blocked email doesn't fail valid recipients
+          for (const item of payload) {
+            try {
+              const { error: singleErr } = await resend.emails.send(item);
+              if (singleErr) {
+                lastError = singleErr.message || sendErr.message || 'Resend rejected email.';
+                failedCount += 1;
+              } else {
+                sentCount += 1;
+              }
+            } catch (singleEx) {
+              lastError =
+                singleEx instanceof Error ? singleEx.message : sendErr.message || 'Resend failed.';
+              failedCount += 1;
+            }
+          }
+        } else {
+          sentCount += chunk.length;
+        }
+      } catch (err) {
+        console.error('[Resend batch exception]', err);
+        lastError = err instanceof Error ? err.message : 'Resend request failed.';
+        failedCount += chunk.length;
+      }
     }
   }
 
