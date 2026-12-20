@@ -422,7 +422,12 @@ export function RecordsClient({
                 {records.map((r) => (
                   <tr key={r.id} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/30">
                     <td className="py-3 pr-3 whitespace-nowrap text-slate-500 dark:text-slate-400 tabular-nums">
-                      {new Date(r.submitted_at).toLocaleDateString()}
+                      {new Intl.DateTimeFormat('en-US', {
+                        timeZone: 'UTC',
+                        month: 'short',
+                        day: 'numeric',
+                        year: 'numeric',
+                      }).format(new Date(r.submitted_at))}
                     </td>
                     <td className="py-3 pr-3 font-semibold text-slate-900 dark:text-slate-100 max-w-[220px] truncate">
                       {r.title}

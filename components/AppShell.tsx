@@ -54,7 +54,7 @@ function formatSegment(seg: string): string {
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
-  const { state, zenMode, toggleTheme, signOut } = useStore();
+  const { state, hydrated, zenMode, toggleTheme, signOut } = useStore();
 
   const handleSignOut = async () => {
     await signOut();
@@ -63,9 +63,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
   const [collapsed, setCollapsed] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const isAuthRoute = AUTH_ROUTES.some((r) => pathname === r || pathname.startsWith(`${r}/`));
-  const mistakeCount = Object.keys(state.mistakes).length;
+  const mistakeCount = mounted && hydrated ? Object.keys(state.mistakes).length : 0;
 
   useEffect(() => {
     if (typeof window !== 'undefined' && 'serviceWorker' in navigator && process.env.NODE_ENV === 'production') {
@@ -107,7 +112,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     return <>{children}</>;
   }
 
-  const user = state.user?.isAuthenticated ? state.user : null;
+  const user = mounted && hydrated && state.user?.isAuthenticated ? state.user : null;
   const userInitial = user?.name?.trim()?.charAt(0)?.toUpperCase() || 'N';
 
   return (
@@ -267,7 +272,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
         {/* Compact Bottom User Profile Card */}
         <div className="p-3 border-t border-slate-200/80 dark:border-slate-800/80">
-          {user ? (
+          {!mounted || !hydrated ? (
+            <div className="h-12 rounded-xl bg-slate-100/70 dark:bg-slate-800/40 animate-pulse" />
+          ) : user ? (
             <div
               className={cn(
                 'flex items-center gap-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 p-2 border border-slate-200/60 dark:border-slate-700/50',
@@ -380,7 +387,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               aria-label="Toggle theme"
               title="Toggle theme"
             >
-              {state.theme === 'dark' ? (
+              {mounted && state.theme === 'dark' ? (
                 <Sun className="h-4 w-4 text-amber-400" />
               ) : (
                 <Moon className="h-4 w-4" />

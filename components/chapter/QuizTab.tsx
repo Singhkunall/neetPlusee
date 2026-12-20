@@ -238,7 +238,12 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
                     {attempt.totalQuestions} Qs • {attempt.accuracy}% acc
                   </p>
                   <p className="text-[11px] text-slate-400">
-                    {new Date(attempt.completedAt).toLocaleDateString()}
+                    {new Intl.DateTimeFormat('en-US', {
+                      timeZone: 'UTC',
+                      month: 'short',
+                      day: 'numeric',
+                      year: 'numeric',
+                    }).format(new Date(attempt.completedAt))}
                   </p>
                 </div>
                 <div className="flex items-center gap-2 ml-3">

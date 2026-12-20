@@ -253,7 +253,12 @@ export default function MocksPage() {
                 <div>
                   <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">{m.title}</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400 tabular-nums">
-                    {new Date(m.completedAt).toLocaleDateString()} • {m.correct}✓ {m.wrong}✗ {m.unattempted}– •{' '}
+                    {new Intl.DateTimeFormat('en-US', {
+                      timeZone: 'UTC',
+                      month: 'short',
+                      day: 'numeric',
+                      year: 'numeric',
+                    }).format(new Date(m.completedAt))} • {m.correct}✓ {m.wrong}✗ {m.unattempted}– •{' '}
                     {m.accuracy}% accuracy
                   </p>
                 </div>
