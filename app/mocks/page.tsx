@@ -5,6 +5,7 @@ import { ClipboardCheck, Play, Clock, Award, Layers, History, Calendar } from 'l
 import { PYQ_PAPER_YEARS } from '@/lib/syllabus';
 import { useStore } from '@/lib/store';
 import { QuizEngine } from '@/components/QuizEngine';
+import { predictNeetRank } from '@/lib/rankPredictor';
 import type { NEETQuestion, SanitizedQuizQuestion, ServerGradeResponse } from '@/types/neet';
 
 export default function MocksPage() {
@@ -263,6 +264,9 @@ export default function MocksPage() {
                   </p>
                 </div>
                 <div className="flex items-center gap-3">
+                  <span className="hidden sm:inline-flex rounded-full bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 px-2.5 py-0.5 text-[11px] font-semibold tabular-nums">
+                    Est. AIR {predictNeetRank(m.score).airRange}
+                  </span>
                   <span className="text-base font-extrabold tabular-nums text-slate-900 dark:text-slate-100">
                     {m.score} / {m.maxScore}
                   </span>

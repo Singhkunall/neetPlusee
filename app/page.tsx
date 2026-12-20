@@ -658,7 +658,7 @@ export default function DashboardPage() {
               </button>
 
               <Link
-                href={firstBookmarkHref}
+                href="/bookmarks"
                 className="flex items-center justify-between rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3 hover:border-amber-500/40 hover:bg-amber-50/40 dark:hover:bg-amber-950/20 transition-colors"
               >
                 <div className="flex items-center gap-3">

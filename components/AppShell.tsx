@@ -23,6 +23,7 @@ import {
   ShieldCheck,
   BarChart3,
   Settings,
+  Bookmark,
 } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { CommandSearch } from '@/components/CommandSearch';
@@ -252,7 +253,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
           )}
 
-          <div className="pt-3">
+          <div className="pt-3 space-y-1">
+            <Link
+              href="/bookmarks"
+              title="Bookmarked Notes"
+              className={cn(
+                'flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-colors',
+                collapsed ? 'justify-center' : 'justify-center lg:justify-start',
+                pathname.startsWith('/bookmarks')
+                  ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 shadow-xs'
+                  : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-slate-100'
+              )}
+            >
+              <Bookmark className="h-4 w-4 shrink-0" />
+              {!collapsed && <span className="hidden lg:inline truncate">Bookmarks</span>}
+            </Link>
             <Link
               href="/settings"
               title="Settings"

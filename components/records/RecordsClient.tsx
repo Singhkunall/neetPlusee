@@ -26,6 +26,7 @@ import {
 } from 'recharts';
 import { QuizEngine } from '@/components/QuizEngine';
 import { SUBJECT_THEMES } from '@/lib/utils';
+import { predictNeetRank } from '@/lib/rankPredictor';
 import type { ServerGradeResponse, SubjectId } from '@/types/neet';
 
 export interface DashboardSummary {
@@ -236,6 +237,44 @@ export function RecordsClient({
           </p>
         </Link>
       </div>
+
+      {/* NEET Rank & Score Predictor Strip */}
+      {kpis.totalTests > 0 && (() => {
+        const basisScore =
+          kpis.bestMockScore > 0
+            ? kpis.bestMockScore
+            : Math.round((kpis.overallAccuracy / 100) * 720);
+        const pred = predictNeetRank(basisScore);
+        return (
+          <div className="rounded-2xl border border-indigo-200/80 dark:border-indigo-900/60 bg-indigo-50/50 dark:bg-indigo-950/20 px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                NEET (UG) Rank Predictor •{' '}
+                {kpis.bestMockScore > 0 ? 'Based on Best Full Mock' : 'Projected from Overall Accuracy'}
+              </p>
+              <p className="mt-1 text-sm font-bold text-slate-900 dark:text-slate-100">
+                Projected Score: <span className="tabular-nums">{pred.projectedScore720} / 720</span>{' '}
+                <span className="text-slate-400 font-normal">•</span>{' '}
+                <span className={pred.tierColorClass}>{pred.tierLabel}</span>
+              </p>
+            </div>
+            <div className="flex items-center gap-6 text-right">
+              <div>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400">Est. AIR Band</p>
+                <p className="text-base font-extrabold tabular-nums text-slate-900 dark:text-white">
+                  {pred.airRange}
+                </p>
+              </div>
+              <div>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400">Percentile</p>
+                <p className="text-base font-extrabold tabular-nums text-emerald-600 dark:text-emerald-400">
+                  {pred.percentile}
+                </p>
+              </div>
+            </div>
+          </div>
+        );
+      })()}
 
       {/* 2-Column Split */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
