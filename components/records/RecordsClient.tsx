@@ -27,6 +27,7 @@ import {
 import { QuizEngine } from '@/components/QuizEngine';
 import { SUBJECT_THEMES } from '@/lib/utils';
 import { predictNeetRank } from '@/lib/rankPredictor';
+import { ERROR_TAG_META, type ErrorTag } from '@/lib/analytics/errorAutopsy';
 import type { ServerGradeResponse, SubjectId } from '@/types/neet';
 
 export interface DashboardSummary {
@@ -80,6 +81,7 @@ export interface ExamRecord {
   total_questions: number;
   accuracy: number;
   avg_time_sec: number;
+  error_tags?: Record<string, ErrorTag>;
   submitted_at: string;
 }
 
@@ -239,6 +241,65 @@ export function RecordsClient({
       </div>
 
       {/* NEET Rank & Score Predictor Strip */}
+      {kpis.totalTests > 0 && (() => {
+        const tagTotals: Record<ErrorTag, number> = {
+          silly_mistake: 0,
+          misread_question: 0,
+          conceptual_gap: 0,
+          formula_forgotten: 0,
+          time_pressure: 0,
+        };
+        let totalTagged = 0;
+        for (const r of initialRecords.slice(0, 10)) {
+          const tags = r.error_tags ?? {};
+          for (const t of Object.values(tags)) {
+            if (t && tagTotals[t] !== undefined) {
+              tagTotals[t] += 1;
+              totalTagged += 1;
+            }
+          }
+        }
+        if (totalTagged === 0) return null;
+        const sortedTags = (Object.keys(tagTotals) as ErrorTag[])
+          .filter((k) => tagTotals[k] > 0)
+          .sort((a, b) => tagTotals[b] - tagTotals[a]);
+        const top1 = sortedTags[0];
+        const top2 = sortedTags[1];
+        const pct1 = Math.round((tagTotals[top1] / totalTagged) * 100);
+        const pct2 = top2 ? Math.round((tagTotals[top2] / totalTagged) * 100) : 0;
+
+        return (
+          <div className="rounded-2xl border border-amber-200/80 dark:border-amber-900/60 bg-amber-50/50 dark:bg-amber-950/20 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                Your Top Marks Leak (Last 10 Tests)
+              </p>
+              <p className="mt-0.5 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100">
+                {pct1}% of your tagged lost marks come from{' '}
+                <strong>
+                  {ERROR_TAG_META[top1].emoji} {ERROR_TAG_META[top1].label}
+                </strong>
+                {top2 && (
+                  <>
+                    , {pct2}% from{' '}
+                    <strong>
+                      {ERROR_TAG_META[top2].emoji} {ERROR_TAG_META[top2].label}
+                    </strong>
+                  </>
+                )}
+                .
+              </p>
+            </div>
+            <Link
+              href="/mistakes"
+              className="rounded-xl bg-amber-600 hover:bg-amber-700 text-white px-3.5 py-1.5 text-xs font-semibold"
+            >
+              Fix in Mistake Notebook →
+            </Link>
+          </div>
+        );
+      })()}
+
       {kpis.totalTests > 0 && (() => {
         const basisScore =
           kpis.bestMockScore > 0

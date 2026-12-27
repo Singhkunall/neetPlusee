@@ -40,7 +40,7 @@ export default async function RecordsPage() {
     supabase
       .from('quiz_attempts')
       .select(
-        'id, title, mode, chapter_id, subject, score, max_score, correct, wrong, unattempted, total_questions, accuracy, avg_time_sec, submitted_at',
+        'id, title, mode, chapter_id, subject, score, max_score, correct, wrong, unattempted, total_questions, accuracy, avg_time_sec, error_tags, submitted_at',
         { count: 'exact' }
       )
       .eq('user_id', user.id)

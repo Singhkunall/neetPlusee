@@ -193,6 +193,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         intervalDays: m.interval_days,
         nextReviewAt: m.next_review_at,
         lastAttemptedAt: m.last_attempted_at,
+        lastErrorTag: m.last_error_tag ?? undefined,
       };
     }
 

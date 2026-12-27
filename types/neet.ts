@@ -201,6 +201,7 @@ export interface MistakeEntry {
   intervalDays?: number; // 1 -> 3 -> 7 spaced repetition
   nextReviewAt?: string; // ISO date YYYY-MM-DD
   lastAttemptedAt: string;
+  lastErrorTag?: string;
 }
 
 export interface SanitizedQuizQuestion

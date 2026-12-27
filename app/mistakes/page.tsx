@@ -5,6 +5,7 @@ import { BookmarkX, Play, CheckCircle2, ChevronDown, ChevronUp, CalendarClock } 
 import { useStore } from '@/lib/store';
 import { MathText } from '@/components/MathText';
 import { SUBJECT_THEMES, SUBPART_LABELS } from '@/lib/utils';
+import { ERROR_TAG_META, type ErrorTag } from '@/lib/analytics/errorAutopsy';
 import { QuizEngine } from '@/components/QuizEngine';
 import type { NEETQuestion, SanitizedQuizQuestion, SubjectId } from '@/types/neet';
 
@@ -13,6 +14,7 @@ type ReviewTab = 'all' | 'due' | 'upcoming';
 export default function MistakesPage() {
   const { state, userId, removeMistake } = useStore();
   const [subjectFilter, setSubjectFilter] = useState<'all' | SubjectId>('all');
+  const [tagFilter, setTagFilter] = useState<'all' | ErrorTag>('all');
   const [reviewTab, setReviewTab] = useState<ReviewTab>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [startingQuiz, setStartingQuiz] = useState(false);
@@ -28,8 +30,9 @@ export default function MistakesPage() {
   const allForSubject = useMemo(() => {
     return Object.values(state.mistakes)
       .filter((m) => subjectFilter === 'all' || m.subject === subjectFilter)
+      .filter((m) => tagFilter === 'all' || m.lastErrorTag === tagFilter)
       .sort((a, b) => b.lastAttemptedAt.localeCompare(a.lastAttemptedAt));
-  }, [state.mistakes, subjectFilter]);
+  }, [state.mistakes, subjectFilter, tagFilter]);
 
   const dueEntries = useMemo(
     () => allForSubject.filter((m) => !m.nextReviewAt || m.nextReviewAt <= today),
@@ -184,6 +187,39 @@ export default function MistakesPage() {
         </div>
       </div>
 
+      {/* Error Autopsy Tag Filter Pills */}
+      <div className="flex flex-wrap items-center gap-1.5">
+        <button
+          type="button"
+          onClick={() => setTagFilter('all')}
+          className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+            tagFilter === 'all'
+              ? 'bg-slate-900 text-white border-slate-900 dark:bg-slate-100 dark:text-slate-900 dark:border-slate-100'
+              : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] text-slate-600 dark:text-slate-400'
+          }`}
+        >
+          All Error Tags
+        </button>
+        {(Object.keys(ERROR_TAG_META) as ErrorTag[]).map((tk) => {
+          const meta = ERROR_TAG_META[tk];
+          const active = tagFilter === tk;
+          return (
+            <button
+              key={tk}
+              type="button"
+              onClick={() => setTagFilter(tk)}
+              className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                active
+                  ? `${meta.badgeClass} ring-1`
+                  : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800/40'
+              }`}
+            >
+              {meta.emoji} {meta.shortLabel}
+            </button>
+          );
+        })}
+      </div>
+
       {entries.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-12 text-center">
           <CheckCircle2 className="h-10 w-10 text-emerald-500 mx-auto mb-3" />
@@ -213,6 +249,16 @@ export default function MistakesPage() {
                     <span className={`rounded-md px-2 py-0.5 font-semibold ${theme.badgeBg} ${theme.badgeText}`}>
                       {SUBPART_LABELS[entry.subPart]}
                     </span>
+                    {entry.lastErrorTag && ERROR_TAG_META[entry.lastErrorTag as ErrorTag] && (
+                      <span
+                        className={`rounded-full border px-2 py-0.5 text-[11px] font-semibold ${
+                          ERROR_TAG_META[entry.lastErrorTag as ErrorTag].badgeClass
+                        }`}
+                      >
+                        {ERROR_TAG_META[entry.lastErrorTag as ErrorTag].emoji}{' '}
+                        {ERROR_TAG_META[entry.lastErrorTag as ErrorTag].shortLabel}
+                      </span>
+                    )}
                     <span className="font-semibold text-slate-800 dark:text-slate-200">
                       {entry.chapterTitle}
                     </span>

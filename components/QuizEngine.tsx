@@ -20,6 +20,12 @@ import {
 } from 'lucide-react';
 import { MathText } from '@/components/MathText';
 import { NtaInstructionsScreen } from '@/components/exam/NtaInstructionsScreen';
+import { ErrorAutopsyPanel } from '@/components/exam/ErrorAutopsyPanel';
+import {
+  computeErrorAutopsy,
+  ERROR_TAG_META,
+  type ErrorTag,
+} from '@/lib/analytics/errorAutopsy';
 import { useExamProctor, type ProctorViolation } from '@/hooks/useExamProctor';
 import { useStore } from '@/lib/store';
 import { formatDuration, SUBJECT_THEMES } from '@/lib/utils';
@@ -109,6 +115,7 @@ export function QuizEngine({
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>('all');
   const [openSolutions, setOpenSolutions] = useState<Record<number, boolean>>({});
   const [draftLoaded, setDraftLoaded] = useState(false);
+  const [errorTags, setErrorTags] = useState<Record<string, ErrorTag>>({});
 
   const isProctored = (mode === 'full-mock' || Boolean(scheduledTestId)) && !initialReviewData;
   const [proctorGatePassed, setProctorGatePassed] = useState(!isProctored);
@@ -486,6 +493,23 @@ export function QuizEngine({
     },
   });
 
+  const handleTagError = useCallback(
+    async (questionId: string, tag: ErrorTag) => {
+      setErrorTags((prev) => ({ ...prev, [questionId]: tag }));
+      if (!attemptId) return;
+      try {
+        await fetch(`/api/quiz/attempts/${attemptId}/autopsy`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ questionId, tag }),
+        });
+      } catch {
+        // Optimistic state preserved
+      }
+    },
+    [attemptId]
+  );
+
   // Auto-submit when timer hits 0
   useEffect(() => {
     if (timeLeft === 0 && !submitted) {
@@ -678,6 +702,24 @@ export function QuizEngine({
             </p>
           </div>
         </div>
+
+        {/* Error Autopsy (Root-Cause Marks Analysis) */}
+        <ErrorAutopsyPanel
+          report={computeErrorAutopsy(
+            analytics.score,
+            analytics.maxScore,
+            questions.map((item, idx) => {
+              const reviewMatch = serverResult?.reviewItems[idx];
+              return {
+                id: item.id,
+                selectedIndex: reviewMatch?.selectedIndex ?? answers[idx],
+                correctIndex: reviewMatch?.correctIndex ?? (item as NEETQuestion).correctIndex,
+                secondsSpent: questionTimings[item.id] ?? timePerQ[idx] ?? 0,
+              };
+            }),
+            errorTags
+          )}
+        />
 
         {/* Subject-wise Time Split & Time Traps Card */}
         {(() => {
@@ -968,6 +1010,33 @@ export function QuizEngine({
                         </div>
                       )}
                     </div>
+
+                    {/* 1-Tap Error Autopsy Tagging for Wrong or Skipped Questions */}
+                    {(!isCorrect || isUnattempted) && (
+                      <div className="pt-2 border-t border-slate-100 dark:border-slate-800/70 flex flex-wrap items-center gap-1.5">
+                        <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mr-1">
+                          Why did you miss this?
+                        </span>
+                        {(Object.keys(ERROR_TAG_META) as ErrorTag[]).map((tagKey) => {
+                          const meta = ERROR_TAG_META[tagKey];
+                          const active = errorTags[q.id] === tagKey;
+                          return (
+                            <button
+                              key={tagKey}
+                              type="button"
+                              onClick={() => handleTagError(q.id, tagKey)}
+                              className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                                active
+                                  ? `${meta.badgeClass} ring-1 ring-offset-1`
+                                  : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                              }`}
+                            >
+                              {meta.emoji} {meta.shortLabel}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
                   </div>
                 );
               })}
