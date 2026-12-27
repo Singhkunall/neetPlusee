@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "validate": "tsx scripts/validate-data.ts",
-    "seed": "tsx scripts/seed-db.ts"
+    "seed": "tsx scripts/seed-db.ts",
+    "ncert:autopilot": "tsx scripts/auto-fetch-ncert.ts && tsx scripts/batch-generate.ts --all-subjects --resume"
   },
   "dependencies": {
     "@google/genai": "^3.12.0",
