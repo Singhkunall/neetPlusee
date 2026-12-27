@@ -7,9 +7,10 @@ import {
   buildTestEmailHtml,
   getResendConfig,
 } from '@/lib/notifications/testAnnouncement';
+import { parsePhoneList, sendTestSmsAlerts } from '@/lib/notifications/smsSender';
 
 export async function POST(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ id: string }> }
 ) {
   const { supabase, error } = await requireAdmin();
@@ -37,6 +38,10 @@ export async function POST(
   }
 
   const { id } = await context.params;
+  const body = (await request.json().catch(() => ({}))) as {
+    mobileNumbers?: string[] | string;
+  };
+  const phones = parsePhoneList(body?.mobileNumbers);
 
   const { data: test, error: testErr } = await supabase
     .from('scheduled_tests')
@@ -205,5 +210,33 @@ export async function POST(
       .eq('id', id);
   }
 
-  return NextResponse.json({ sentCount, failedCount, notifiedAt, lastError }, { status: 200 });
+  // Send SMS alert to any mobile numbers entered by the admin
+  let smsSent = 0;
+  let smsFailed = 0;
+  let smsError: string | null = null;
+  if (phones.length > 0) {
+    const { appUrl } = getResendConfig();
+    const startIst =
+      new Intl.DateTimeFormat('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+      }).format(new Date(test.starts_at)) + ' IST';
+    const smsText = `NEETPulse Live Test: ${test.title}\nStarts: ${startIst}\n${test.question_count} Qs | ${Math.round(
+      test.duration_sec / 60
+    )} mins (+4/-1)\nSyllabus: ${
+      test.syllabus_summary?.trim() || chapterTitle || 'Selected Syllabus'
+    }\nJoin: ${appUrl}/mocks`;
+    const smsRes = await sendTestSmsAlerts(phones, smsText);
+    smsSent = smsRes.smsSent;
+    smsFailed = smsRes.smsFailed;
+    smsError = smsRes.smsError;
+  }
+
+  return NextResponse.json(
+    { sentCount, failedCount, notifiedAt, lastError, smsSent, smsFailed, smsError },
+    { status: 200 }
+  );
 }

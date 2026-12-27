@@ -44,6 +44,7 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
   const [syllabusSummary, setSyllabusSummary] = useState('');
   const [isPublished, setIsPublished] = useState(true);
   const [confirmNotifyTest, setConfirmNotifyTest] = useState<AdminScheduledTest | null>(null);
+  const [notifyMobile, setNotifyMobile] = useState('');
   const [sendingNotifyId, setSendingNotifyId] = useState<string | null>(null);
   const [notifyToast, setNotifyToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
   const [flaggedAttempts, setFlaggedAttempts] = useState<
@@ -150,27 +151,42 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
   };
 
   const handleSendAnnouncement = async (test: AdminScheduledTest) => {
+    const mobileInput = notifyMobile.trim();
     setConfirmNotifyTest(null);
     setSendingNotifyId(test.id);
     setNotifyToast(null);
     try {
       const res = await fetch(`/api/admin/scheduled-tests/${test.id}/notify`, {
         method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          mobileNumbers: mobileInput || undefined,
+        }),
       });
       const json = await res.json();
       if (!res.ok) {
-        setNotifyToast({ type: 'err', text: json.error || 'Failed to send announcement emails.' });
+        setNotifyToast({ type: 'err', text: json.error || 'Failed to send announcement.' });
         return;
       }
+      const smsPart =
+        json.smsSent > 0 || json.smsFailed > 0
+          ? ` | SMS: ${json.smsSent} sent${json.smsFailed > 0 ? `, ${json.smsFailed} failed` : ''}${
+              json.smsError ? ` (${json.smsError})` : ''
+            }`
+          : '';
       setNotifyToast({
-        type: json.sentCount === 0 && (json.failedCount > 0 || json.lastError) ? 'err' : 'ok',
-        text: `Sent to ${json.sentCount} student${json.sentCount === 1 ? '' : 's'}${
+        type:
+          (json.sentCount === 0 && (json.failedCount > 0 || json.lastError)) ||
+          (json.smsSent === 0 && json.smsFailed > 0 && !json.sentCount)
+            ? 'err'
+            : 'ok',
+        text: `Email: Sent to ${json.sentCount} student${json.sentCount === 1 ? '' : 's'}${
           json.failedCount > 0 ? ` (${json.failedCount} failed)` : ''
-        }.${json.lastError ? ` Reason: ${json.lastError}` : ''}`,
+        }.${json.lastError ? ` Reason: ${json.lastError}` : ''}${smsPart}`,
       });
       await loadTests();
     } catch {
-      setNotifyToast({ type: 'err', text: 'Network error sending announcement emails.' });
+      setNotifyToast({ type: 'err', text: 'Network error sending announcement.' });
     } finally {
       setSendingNotifyId(null);
     }
@@ -437,22 +453,29 @@ export function LiveTestsAdminTab({ chapters }: { chapters: AdminChapterOption[]
         )}
 
         {confirmNotifyTest && (
-          <div className="rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/70 dark:bg-indigo-950/30 p-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div className="rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/70 dark:bg-indigo-950/30 p-3.5 space-y-3">
             <p className="text-xs font-medium text-slate-800 dark:text-slate-200">
-              Email all registered students about <strong>{confirmNotifyTest.title}</strong>?
+              Send announcement for <strong>{confirmNotifyTest.title}</strong> to all registered emails (and optional mobile number below):
             </p>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <input
+                type="tel"
+                value={notifyMobile}
+                onChange={(e) => setNotifyMobile(e.target.value)}
+                placeholder="Optional Mobile No(s): e.g. 9876543210, 9123456789"
+                className="flex-1 min-w-[210px] min-h-[36px] rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 text-xs"
+              />
               <button
                 type="button"
                 onClick={() => setConfirmNotifyTest(null)}
-                className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold"
+                className="min-h-[36px] rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={() => handleSendAnnouncement(confirmNotifyTest)}
-                className="rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1.5 text-xs font-semibold"
+                className="min-h-[36px] rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-1.5 text-xs font-semibold"
               >
                 Confirm &amp; Send
               </button>
