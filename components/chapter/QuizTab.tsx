@@ -17,6 +17,7 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
     title: string;
     questions: (NEETQuestion | SanitizedQuizQuestion)[];
     durationSec: number;
+    startedAt?: string;
     initialReviewData?: ServerGradeResponse;
   } | null>(null);
 
@@ -67,6 +68,7 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
         title: data.title,
         questions: data.questions,
         durationSec: data.durationSec,
+        startedAt: data.startedAt,
       });
     } catch {
       setStartError('Network error starting quiz. Please check your connection and retry.');
@@ -106,6 +108,7 @@ export function QuizTab({ chapter }: { chapter: Chapter }) {
         mode="chapter"
         questions={activeQuiz.questions}
         durationSeconds={activeQuiz.durationSec}
+        startedAt={activeQuiz.startedAt}
         attemptId={activeQuiz.attemptId}
         initialReviewData={activeQuiz.initialReviewData}
         chapterId={chapter.id}

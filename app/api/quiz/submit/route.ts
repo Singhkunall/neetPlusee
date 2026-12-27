@@ -6,6 +6,7 @@ const SubmitQuizSchema = z.object({
   attemptId: z.string().uuid(),
   responses: z.record(z.string(), z.number().int().min(0).max(3)).default({}),
   avgTimePerQuestionSec: z.number().int().min(0).max(3600).optional(),
+  questionTimings: z.record(z.string(), z.number().int().min(0).max(18000)).optional().default({}),
   violationCount: z.number().int().min(0).max(100).optional().default(0),
   violationLogs: z.array(z.unknown()).optional().default([]),
   autoSubmittedReason: z.string().max(120).optional().nullable(),
@@ -46,6 +47,7 @@ export async function POST(request: Request) {
       attemptId,
       responses,
       avgTimePerQuestionSec,
+      questionTimings,
       violationCount,
       violationLogs,
       autoSubmittedReason,
@@ -69,16 +71,26 @@ export async function POST(request: Request) {
       autoSubmittedReason: autoSubmittedReason ?? null,
     };
 
-    if (violationCount > 0 || autoSubmittedReason) {
-      const { data: procData } = await supabase.rpc('record_exam_proctoring', {
-        p_attempt_id: attemptId,
-        p_violation_count: violationCount,
-        p_violation_logs: violationLogs,
-        p_auto_submitted_reason: autoSubmittedReason ?? null,
-      });
-      if (procData) {
-        proctoring = procData;
-      }
+    const hasTimings = Object.keys(questionTimings).length > 0;
+    const [procRes] = await Promise.all([
+      violationCount > 0 || autoSubmittedReason
+        ? supabase.rpc('record_exam_proctoring', {
+            p_attempt_id: attemptId,
+            p_violation_count: violationCount,
+            p_violation_logs: violationLogs,
+            p_auto_submitted_reason: autoSubmittedReason ?? null,
+          })
+        : Promise.resolve({ data: null }),
+      hasTimings
+        ? supabase.rpc('record_question_timings', {
+            p_attempt_id: attemptId,
+            p_question_timings: questionTimings,
+          })
+        : Promise.resolve({ data: null }),
+    ]);
+
+    if (procRes?.data) {
+      proctoring = procRes.data;
     }
 
     return NextResponse.json({ ...(data as Record<string, unknown>), proctoring }, { status: 200 });

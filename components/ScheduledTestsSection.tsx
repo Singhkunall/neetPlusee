@@ -45,6 +45,7 @@ interface ScheduledTestsSectionProps {
     mode: 'full-mock' | 'chapter';
     chapterId?: string;
     durationSec: number;
+    startedAt?: string;
     questions: SanitizedQuizQuestion[];
   }) => void;
 }
@@ -104,6 +105,7 @@ export function ScheduledTestsSection({ compact = false, onStartLiveTest }: Sche
         mode: t.mode === 'full_mock' ? 'full-mock' : 'chapter',
         chapterId: t.chapter_id ?? undefined,
         durationSec: json.durationSec || t.duration_sec,
+        startedAt: json.startedAt,
         questions: json.questions || [],
       });
     } catch {

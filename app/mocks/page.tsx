@@ -16,6 +16,7 @@ export default function MocksPage() {
   const [activeReviewData, setActiveReviewData] = useState<ServerGradeResponse | undefined>(undefined);
   const [activeTitle, setActiveTitle] = useState<string>('Full-Length NEET (UG) Mock Test — 720 Marks');
   const [activeDuration, setActiveDuration] = useState<number>(180 * 60);
+  const [activeStartedAt, setActiveStartedAt] = useState<string | undefined>(undefined);
   const [activeMode, setActiveMode] = useState<'full-mock' | 'chapter'>('full-mock');
   const [activeChapterId, setActiveChapterId] = useState<string | undefined>(undefined);
   const [activeScheduledTestId, setActiveScheduledTestId] = useState<string | undefined>(undefined);
@@ -45,6 +46,7 @@ export default function MocksPage() {
       setActiveReviewData(undefined);
       setActiveTitle(data.title);
       setActiveDuration(data.durationSec);
+      setActiveStartedAt(data.startedAt);
       setActiveQuestions(data.questions);
     } catch {
       setMockError('Network error preparing mock test. Please check your connection and retry.');
@@ -71,6 +73,7 @@ export default function MocksPage() {
       setActiveReviewData(undefined);
       setActiveTitle(data.title);
       setActiveDuration(data.durationSec);
+      setActiveStartedAt(data.startedAt);
       setActiveQuestions(data.questions);
     } catch {
       setMockError('Network error loading PYQ paper. Please retry.');
@@ -110,6 +113,7 @@ export default function MocksPage() {
         scheduledTestId={activeScheduledTestId}
         questions={activeQuestions}
         durationSeconds={activeDuration}
+        startedAt={activeStartedAt}
         attemptId={activeAttemptId}
         initialReviewData={activeReviewData}
         onExit={() => {
@@ -118,6 +122,7 @@ export default function MocksPage() {
           setActiveReviewData(undefined);
           setActiveScheduledTestId(undefined);
           setActiveChapterId(undefined);
+          setActiveStartedAt(undefined);
           setActiveMode('full-mock');
         }}
       />
@@ -135,6 +140,7 @@ export default function MocksPage() {
             setActiveMode(payload.mode);
             setActiveChapterId(payload.chapterId);
             setActiveDuration(payload.durationSec);
+            setActiveStartedAt(payload.startedAt);
             setActiveQuestions(payload.questions);
           }}
         />
@@ -283,6 +289,7 @@ export default function MocksPage() {
             setActiveMode(payload.mode);
             setActiveChapterId(payload.chapterId);
             setActiveDuration(payload.durationSec);
+            setActiveStartedAt(payload.startedAt);
             setActiveQuestions(payload.questions);
           }}
         />

@@ -16,8 +16,10 @@ import {
   AlertTriangle,
   ShieldAlert,
   Maximize2,
+  BookmarkCheck,
 } from 'lucide-react';
 import { MathText } from '@/components/MathText';
+import { NtaInstructionsScreen } from '@/components/exam/NtaInstructionsScreen';
 import { useExamProctor, type ProctorViolation } from '@/hooks/useExamProctor';
 import { useStore } from '@/lib/store';
 import { formatDuration, SUBJECT_THEMES } from '@/lib/utils';
@@ -33,6 +35,7 @@ interface QuizEngineProps {
   mode: 'chapter' | 'full-mock' | 'mistake-reattempt';
   questions: (NEETQuestion | SanitizedQuizQuestion)[];
   durationSeconds: number;
+  startedAt?: string;
   attemptId?: string;
   initialReviewData?: ServerGradeResponse;
   chapterId?: string;
@@ -41,14 +44,21 @@ interface QuizEngineProps {
   onExit?: () => void;
 }
 
-type QuestionStatus = 'not-visited' | 'not-answered' | 'answered' | 'marked';
+type QuestionStatus =
+  | 'not_visited'
+  | 'not_answered'
+  | 'answered'
+  | 'marked'
+  | 'answered_marked';
 type ReviewFilter = 'all' | 'incorrect' | 'unattempted' | 'marked';
+type FontScale = 'sm' | 'md' | 'lg';
 
 export function QuizEngine({
   title,
   mode,
   questions,
   durationSeconds,
+  startedAt,
   attemptId,
   initialReviewData,
   chapterId,
@@ -56,13 +66,14 @@ export function QuizEngine({
   subject,
   onExit,
 }: QuizEngineProps) {
-  const { refreshFromSupabase } = useStore();
+  const { state, refreshFromSupabase } = useStore();
   const [peerRank, setPeerRank] = useState<{
     rank: number;
     totalParticipants: number;
     percentile: number;
   } | null>(null);
-  const draftKey = `neetpulse_quiz_draft_${mode}_${attemptId ?? chapterId ?? 'global'}`;
+  const draftKey = `neetpulse_attempt_${attemptId ?? `${mode}_${chapterId ?? 'global'}`}`;
+  const [fontScale, setFontScale] = useState<FontScale>('md');
 
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>(() => {
@@ -75,10 +86,17 @@ export function QuizEngine({
     });
     return init;
   });
-  const [statuses, setStatuses] = useState<Record<number, QuestionStatus>>({ 0: 'not-answered' });
+  const [statuses, setStatuses] = useState<Record<number, QuestionStatus>>({ 0: 'not_answered' });
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
-  const [timeLeft, setTimeLeft] = useState(durationSeconds);
+  const [timeLeft, setTimeLeft] = useState<number>(() => {
+    if (startedAt) {
+      const endMs = new Date(startedAt).getTime() + durationSeconds * 1000;
+      return Math.max(0, Math.floor((endMs - Date.now()) / 1000));
+    }
+    return durationSeconds;
+  });
   const [timePerQ, setTimePerQ] = useState<Record<number, number>>({});
+  const [questionTimings, setQuestionTimings] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(Boolean(initialReviewData));
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -105,15 +123,20 @@ export function QuizEngine({
         const parsed = JSON.parse(raw) as {
           totalQuestions?: number;
           currentIdx?: number;
+          currentIndex?: number;
           answers?: Record<number, number>;
           statuses?: Record<number, QuestionStatus>;
+          questionTimings?: Record<string, number>;
           timeLeft?: number;
         };
-        if (parsed.totalQuestions === questions.length && typeof parsed.timeLeft === 'number' && parsed.timeLeft > 0) {
-          setCurrentIdx(parsed.currentIdx ?? 0);
+        if (parsed.totalQuestions === questions.length || parsed.answers) {
+          setCurrentIdx(parsed.currentIndex ?? parsed.currentIdx ?? 0);
           setAnswers(parsed.answers ?? {});
-          setStatuses(parsed.statuses ?? { 0: 'not-answered' });
-          setTimeLeft(parsed.timeLeft);
+          setStatuses(parsed.statuses ?? { 0: 'not_answered' });
+          if (parsed.questionTimings) setQuestionTimings(parsed.questionTimings);
+          if (!startedAt && typeof parsed.timeLeft === 'number' && parsed.timeLeft > 0) {
+            setTimeLeft(parsed.timeLeft);
+          }
         }
       }
     } catch {
@@ -131,16 +154,17 @@ export function QuizEngine({
         draftKey,
         JSON.stringify({
           totalQuestions: questions.length,
-          currentIdx,
+          currentIndex: currentIdx,
           answers,
           statuses,
+          questionTimings,
           timeLeft,
         })
       );
     } catch {
       // ignore quota errors
     }
-  }, [draftLoaded, submitted, draftKey, questions.length, currentIdx, answers, statuses, timeLeft]);
+  }, [draftLoaded, submitted, draftKey, questions.length, currentIdx, answers, statuses, questionTimings, timeLeft]);
 
   // Mid-quiz refresh protection
   useEffect(() => {
@@ -158,32 +182,52 @@ export function QuizEngine({
     setSelectedOption(answers[currentIdx] ?? null);
     setStatuses((prev) => {
       if (prev[currentIdx]) return prev;
-      return { ...prev, [currentIdx]: 'not-answered' };
+      return { ...prev, [currentIdx]: 'not_answered' };
     });
   }, [currentIdx, answers]);
 
-  // Countdown timer & per-question time tracker
+  // Countdown timer (server-synced when startedAt is provided) & per-question time tracker
   useEffect(() => {
     if (submitted || !proctorGatePassed) return;
+    const endMs = startedAt ? new Date(startedAt).getTime() + durationSeconds * 1000 : null;
     const timer = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          return 0;
-        }
-        return prev - 1;
-      });
+      if (endMs) {
+        const rem = Math.max(0, Math.floor((endMs - Date.now()) / 1000));
+        setTimeLeft(rem);
+        if (rem <= 0) clearInterval(timer);
+      } else {
+        setTimeLeft((prev) => {
+          if (prev <= 1) {
+            clearInterval(timer);
+            return 0;
+          }
+          return prev - 1;
+        });
+      }
       setTimePerQ((prev) => ({
         ...prev,
         [currentIdx]: (prev[currentIdx] ?? 0) + 1,
       }));
+      const qId = questions[currentIdx]?.id;
+      if (qId) {
+        setQuestionTimings((prev) => ({
+          ...prev,
+          [qId]: (prev[qId] ?? 0) + 1,
+        }));
+      }
     }, 1000);
     return () => clearInterval(timer);
-  }, [submitted, proctorGatePassed, currentIdx]);
+  }, [submitted, proctorGatePassed, currentIdx, startedAt, durationSeconds, questions]);
 
   const navigateTo = useCallback(
     (idx: number) => {
       if (idx < 0 || idx >= questions.length) return;
+      setStatuses((prev) => {
+        if (!prev[idx] || prev[idx] === 'not_visited') {
+          return { ...prev, [idx]: 'not_answered' };
+        }
+        return prev;
+      });
       setCurrentIdx(idx);
       setPaletteOpen(false);
     },
@@ -195,7 +239,19 @@ export function QuizEngine({
       setAnswers((prev) => ({ ...prev, [currentIdx]: selectedOption }));
       setStatuses((prev) => ({ ...prev, [currentIdx]: 'answered' }));
     } else {
-      setStatuses((prev) => ({ ...prev, [currentIdx]: 'not-answered' }));
+      setStatuses((prev) => ({ ...prev, [currentIdx]: 'not_answered' }));
+    }
+    if (currentIdx < questions.length - 1) {
+      navigateTo(currentIdx + 1);
+    }
+  }, [selectedOption, currentIdx, questions.length, navigateTo]);
+
+  const handleSaveAndMarkForReview = useCallback(() => {
+    if (selectedOption !== null) {
+      setAnswers((prev) => ({ ...prev, [currentIdx]: selectedOption }));
+      setStatuses((prev) => ({ ...prev, [currentIdx]: 'answered_marked' }));
+    } else {
+      setStatuses((prev) => ({ ...prev, [currentIdx]: 'marked' }));
     }
     if (currentIdx < questions.length - 1) {
       navigateTo(currentIdx + 1);
@@ -203,14 +259,11 @@ export function QuizEngine({
   }, [selectedOption, currentIdx, questions.length, navigateTo]);
 
   const handleMarkForReviewAndNext = useCallback(() => {
-    if (selectedOption !== null) {
-      setAnswers((prev) => ({ ...prev, [currentIdx]: selectedOption }));
-    }
     setStatuses((prev) => ({ ...prev, [currentIdx]: 'marked' }));
     if (currentIdx < questions.length - 1) {
       navigateTo(currentIdx + 1);
     }
-  }, [selectedOption, currentIdx, questions.length, navigateTo]);
+  }, [currentIdx, questions.length, navigateTo]);
 
   const handleClearResponse = useCallback(() => {
     setSelectedOption(null);
@@ -219,7 +272,7 @@ export function QuizEngine({
       delete next[currentIdx];
       return next;
     });
-    setStatuses((prev) => ({ ...prev, [currentIdx]: 'not-answered' }));
+    setStatuses((prev) => ({ ...prev, [currentIdx]: 'not_answered' }));
   }, [currentIdx]);
 
   // Desktop Keyboard Shortcuts: 1-4 select A-D, Enter Save & Next, M Mark for Review
@@ -352,6 +405,7 @@ export function QuizEngine({
           attemptId,
           responses: answers,
           avgTimePerQuestionSec: avgTime,
+          questionTimings,
           violationCount: logsToSend.length,
           violationLogs: logsToSend,
           autoSubmittedReason: autoReason ?? null,
@@ -443,33 +497,43 @@ export function QuizEngine({
     let answered = 0;
     let notAnswered = 0;
     let marked = 0;
+    let answeredMarked = 0;
     let notVisited = 0;
     questions.forEach((_, idx) => {
-      const st = statuses[idx] ?? 'not-visited';
+      const st = statuses[idx] ?? 'not_visited';
       if (st === 'answered') answered++;
+      else if (st === 'answered_marked') answeredMarked++;
       else if (st === 'marked') marked++;
-      else if (st === 'not-answered') notAnswered++;
+      else if (st === 'not_answered') notAnswered++;
       else notVisited++;
     });
-    return { answered, notAnswered, marked, notVisited };
+    return { answered, notAnswered, marked, answeredMarked, notVisited };
   }, [questions, statuses]);
 
-  // Full-mock subject quick-jump sections
+  // Multi-subject quick-jump tabs (Physics, Chemistry, Biology with live answered count)
   const mockSections = useMemo(() => {
-    if (mode !== 'full-mock') return [];
-    const defs: { label: string; match: (q: NEETQuestion | SanitizedQuizQuestion) => boolean }[] = [
-      { label: 'Physics', match: (q) => q.subject === 'physics' },
-      { label: 'Chemistry', match: (q) => q.subject === 'chemistry' },
-      { label: 'Botany', match: (q) => q.subject === 'biology' && q.subPart === 'botany' },
-      { label: 'Zoology', match: (q) => q.subject === 'biology' && q.subPart === 'zoology' },
+    const subs = new Set(questions.map((item) => item.subject));
+    if (mode !== 'full-mock' && subs.size <= 1) return [];
+    const defs: { label: string; match: (item: NEETQuestion | SanitizedQuizQuestion) => boolean }[] = [
+      { label: 'Physics', match: (item) => item.subject === 'physics' },
+      { label: 'Chemistry', match: (item) => item.subject === 'chemistry' },
+      { label: 'Biology', match: (item) => item.subject === 'biology' },
     ];
     return defs
-      .map((d) => ({
-        label: d.label,
-        startIdx: questions.findIndex(d.match),
-      }))
+      .map((d) => {
+        const startIdx = questions.findIndex(d.match);
+        let total = 0;
+        let done = 0;
+        questions.forEach((item, idx) => {
+          if (d.match(item)) {
+            total++;
+            if (answers[idx] !== undefined) done++;
+          }
+        });
+        return { label: d.label, startIdx, total, done };
+      })
       .filter((s) => s.startIdx !== -1);
-  }, [mode, questions]);
+  }, [mode, questions, answers]);
 
   if (questions.length === 0) {
     return (
@@ -614,6 +678,122 @@ export function QuizEngine({
             </p>
           </div>
         </div>
+
+        {/* Subject-wise Time Split & Time Traps Card */}
+        {(() => {
+          const timeBySub: Record<SubjectId, { sec: number; count: number }> = {
+            biology: { sec: 0, count: 0 },
+            chemistry: { sec: 0, count: 0 },
+            physics: { sec: 0, count: 0 },
+          };
+          const traps: { idx: number; qId: string; topic: string; sec: number; status: 'Wrong' | 'Skipped' }[] = [];
+
+          questions.forEach((item, idx) => {
+            const sub = item.subject ?? subject ?? 'biology';
+            const sec = questionTimings[item.id] ?? timePerQ[idx] ?? 0;
+            timeBySub[sub].sec += sec;
+            timeBySub[sub].count += 1;
+
+            const reviewMatch = serverResult?.reviewItems[idx];
+            const chosen = reviewMatch?.selectedIndex ?? answers[idx];
+            const correctIdx = reviewMatch?.correctIndex ?? (item as NEETQuestion).correctIndex;
+            const isWrong = chosen !== null && chosen !== undefined && chosen !== correctIdx;
+            const isSkipped = chosen === null || chosen === undefined;
+            if (sec > 120 && (isWrong || isSkipped)) {
+              traps.push({
+                idx,
+                qId: item.id,
+                topic: item.topic,
+                sec,
+                status: isWrong ? 'Wrong' : 'Skipped',
+              });
+            }
+          });
+          traps.sort((a, b) => b.sec - a.sec);
+          const activeSubs = (['biology', 'chemistry', 'physics'] as SubjectId[]).filter(
+            (s) => timeBySub[s].count > 0
+          );
+
+          return (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              {activeSubs.length > 0 && (
+                <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-5 space-y-3">
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                    Subject-wise Time Split
+                  </h3>
+                  <div className="grid grid-cols-3 gap-3">
+                    {activeSubs.map((s) => {
+                      const info = timeBySub[s];
+                      const mins = Math.round(info.sec / 60);
+                      const avg = info.count > 0 ? Math.round(info.sec / info.count) : 0;
+                      return (
+                        <div
+                          key={s}
+                          className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-3"
+                        >
+                          <p className="text-xs font-bold capitalize text-slate-700 dark:text-slate-200">
+                            {s}
+                          </p>
+                          <p className="mt-1 text-lg font-extrabold tabular-nums text-slate-900 dark:text-white">
+                            {mins}m
+                          </p>
+                          <p className="text-[11px] text-slate-500 dark:text-slate-400 tabular-nums">
+                            {avg}s / Q avg
+                          </p>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              <div className="rounded-2xl border border-amber-200/80 dark:border-amber-900/50 bg-white dark:bg-[#111827] p-5 space-y-3">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
+                  <Clock className="h-4 w-4 text-amber-500" />
+                  Time Traps (&gt; 120s &amp; Wrong/Skipped)
+                </h3>
+                {traps.length === 0 ? (
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Great pacing! You had zero questions over 2 minutes that were wrong or skipped.
+                  </p>
+                ) : (
+                  <div className="space-y-2">
+                    {traps.slice(0, 5).map((t) => (
+                      <div
+                        key={t.idx}
+                        className="flex items-center justify-between gap-2 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/60 dark:border-amber-900/40 px-3 py-2 text-xs"
+                      >
+                        <div className="min-w-0">
+                          <span className="font-bold text-slate-900 dark:text-slate-100">
+                            Q{t.idx + 1}
+                          </span>{' '}
+                          <span className="text-slate-600 dark:text-slate-300 truncate">
+                            • {t.topic}
+                          </span>
+                        </div>
+                        <div className="flex items-center gap-2 shrink-0">
+                          <span className="font-bold tabular-nums text-amber-700 dark:text-amber-300">
+                            {Math.floor(t.sec / 60)}m {t.sec % 60}s ({t.status})
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setReviewFilter('all');
+                              setOpenSolutions((prev) => ({ ...prev, [t.idx]: true }));
+                            }}
+                            className="rounded-lg bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-2 py-1 text-[10px] font-semibold"
+                          >
+                            Review
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+        })()}
 
         {/* Subject-wise Score Breakdown (Full Mocks) */}
         {mode === 'full-mock' && (
@@ -798,11 +978,26 @@ export function QuizEngine({
     );
   }
 
+  if (isProctored && !proctorGatePassed && !submitted) {
+    return (
+      <NtaInstructionsScreen
+        title={title}
+        totalQuestions={questions.length}
+        durationSeconds={durationSeconds}
+        proctored={isProctored}
+        onCancel={onExit}
+        onBegin={async () => {
+          await enterFullscreen();
+          setProctorGatePassed(true);
+        }}
+      />
+    );
+  }
+
   // ACTIVE DISTRACTION-FREE FULL-SCREEN CBT EXAM LAYOUT
   const q = questions[currentIdx];
-  const isFinal15Min =
-    (durationSeconds > 15 * 60 && timeLeft <= 15 * 60) ||
-    (durationSeconds <= 15 * 60 && timeLeft <= 120);
+  const isRedPulse = timeLeft <= 10 * 60;
+  const isAmberWarn = timeLeft > 10 * 60 && timeLeft <= 30 * 60;
 
   const paletteContent = (
     <div className="flex flex-col h-full">
@@ -841,6 +1036,14 @@ export function QuizEngine({
             </span>
           </div>
           <div className="flex items-center gap-1.5">
+            <span className="relative h-3 w-3 rounded bg-purple-600 shrink-0">
+              <span className="absolute -bottom-0.5 -right-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            </span>
+            <span className="text-slate-600 dark:text-slate-300 tabular-nums">
+              Ans &amp; Marked ({paletteCounts.answeredMarked})
+            </span>
+          </div>
+          <div className="col-span-2 flex items-center gap-1.5">
             <span className="h-3 w-3 rounded bg-slate-300 dark:bg-slate-700 shrink-0" />
             <span className="text-slate-600 dark:text-slate-300 tabular-nums">
               Not Visited ({paletteCounts.notVisited})
@@ -852,24 +1055,28 @@ export function QuizEngine({
       <div className="flex-1 overflow-y-auto p-4">
         <div className="grid grid-cols-5 gap-2">
           {questions.map((_, idx) => {
-            const st = statuses[idx] ?? 'not-visited';
+            const st = statuses[idx] ?? 'not_visited';
             const isCurrent = idx === currentIdx;
             let bg =
               'bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-transparent';
             if (st === 'answered') bg = 'bg-emerald-500 text-white border-emerald-600';
-            else if (st === 'not-answered') bg = 'bg-rose-500 text-white border-rose-600';
-            else if (st === 'marked') bg = 'bg-purple-600 text-white border-purple-700';
+            else if (st === 'not_answered') bg = 'bg-rose-500 text-white border-rose-600';
+            else if (st === 'marked' || st === 'answered_marked')
+              bg = 'bg-purple-600 text-white border-purple-700';
 
             return (
               <button
                 key={idx}
                 type="button"
                 onClick={() => navigateTo(idx)}
-                className={`h-9 rounded-lg border text-xs font-bold tabular-nums transition-all ${bg} ${
+                className={`relative h-9 rounded-lg border text-xs font-bold tabular-nums transition-all ${bg} ${
                   isCurrent ? 'ring-2 ring-indigo-500 ring-offset-2 dark:ring-offset-[#111827]' : ''
                 }`}
               >
                 {idx + 1}
+                {st === 'answered_marked' && (
+                  <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-emerald-400 border border-white dark:border-[#111827]" />
+                )}
               </button>
             );
           })}
@@ -883,61 +1090,6 @@ export function QuizEngine({
       </div>
     </div>
   );
-
-  if (isProctored && !proctorGatePassed && !submitted) {
-    return (
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#F8FAFC] dark:bg-[#0B0F19] p-4">
-        <div className="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-6 sm:p-8 shadow-xl space-y-5">
-          <div className="flex items-center gap-3">
-            <div className="h-11 w-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
-              <ShieldAlert className="h-5 w-5" />
-            </div>
-            <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                Tier 1 Exam Proctoring
-              </span>
-              <h2 className="text-lg font-bold text-slate-900 dark:text-white">{title}</h2>
-            </div>
-          </div>
-
-          <div className="rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/70 dark:bg-amber-950/20 p-4 text-xs text-amber-900 dark:text-amber-200 space-y-2 leading-relaxed">
-            <p className="font-bold">Exam Integrity Rules:</p>
-            <ul className="list-disc pl-4 space-y-1">
-              <li>Fullscreen mode is required throughout the test.</li>
-              <li>Do not switch tabs, minimize, or open other apps/split-screen.</li>
-              <li>Copy, paste, right-click, and developer shortcuts are disabled.</li>
-              <li>
-                <strong>3 warnings = Immediate Auto-Submit &amp; Leaderboard disqualification.</strong>
-              </li>
-            </ul>
-          </div>
-
-          <div className="flex items-center justify-between gap-3 pt-2">
-            {onExit && (
-              <button
-                type="button"
-                onClick={onExit}
-                className="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200"
-              >
-                Cancel
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={async () => {
-                await enterFullscreen();
-                setProctorGatePassed(true);
-              }}
-              className="flex-1 min-h-[44px] inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 text-sm font-semibold transition-colors"
-            >
-              <Maximize2 className="h-4 w-4" />
-              Enter Fullscreen &amp; Start Test
-            </button>
-          </div>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className={`fixed inset-0 z-50 flex flex-col bg-[#F8FAFC] dark:bg-[#0B0F19] ${isProctored ? 'select-none' : ''}`}>
@@ -958,6 +1110,12 @@ export function QuizEngine({
           <div className="min-w-0">
             <h2 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100 truncate">
               {title}
+              {state.user?.name && (
+                <span className="hidden md:inline font-normal text-slate-500 dark:text-slate-400">
+                  {' '}
+                  • {state.user.name}
+                </span>
+              )}
             </h2>
             {mockSections.length > 0 && (
               <div className="hidden md:flex items-center gap-1 mt-0.5">
@@ -965,20 +1123,19 @@ export function QuizEngine({
                   const activeSub =
                     (sec.label === 'Physics' && q.subject === 'physics') ||
                     (sec.label === 'Chemistry' && q.subject === 'chemistry') ||
-                    (sec.label === 'Botany' && q.subject === 'biology' && q.subPart === 'botany') ||
-                    (sec.label === 'Zoology' && q.subject === 'biology' && q.subPart === 'zoology');
+                    (sec.label === 'Biology' && q.subject === 'biology');
                   return (
                     <button
                       key={sec.label}
                       type="button"
                       onClick={() => navigateTo(sec.startIdx)}
-                      className={`rounded-md px-2 py-0.5 text-[10px] font-semibold transition-colors ${
+                      className={`rounded-md px-2 py-0.5 text-[10px] font-semibold transition-colors tabular-nums ${
                         activeSub
                           ? 'bg-indigo-600 text-white'
                           : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                       }`}
                     >
-                      {sec.label}
+                      {sec.label} ({sec.done}/{sec.total})
                     </button>
                   );
                 })}
@@ -988,6 +1145,23 @@ export function QuizEngine({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          {/* Font Size Toggle */}
+          <div className="hidden sm:inline-flex items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-0.5 text-[11px] font-bold">
+            {(['sm', 'md', 'lg'] as FontScale[]).map((sz, idx) => (
+              <button
+                key={sz}
+                type="button"
+                onClick={() => setFontScale(sz)}
+                className={`rounded-lg px-2 py-1 ${
+                  fontScale === sz
+                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                {idx === 0 ? 'A-' : idx === 1 ? 'A' : 'A+'}
+              </button>
+            ))}
+          </div>
           {isProctored && (
             <span
               className={`hidden sm:inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-bold tabular-nums ${
@@ -1003,8 +1177,10 @@ export function QuizEngine({
           )}
           <div
             className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold tabular-nums ${
-              isFinal15Min
+              isRedPulse
                 ? 'animate-pulse bg-rose-500/15 text-rose-600 dark:text-rose-400 border border-rose-500/30'
+                : isAmberWarn
+                ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30'
                 : 'bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100'
             }`}
           >
@@ -1056,7 +1232,11 @@ export function QuizEngine({
               </div>
 
               <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#111827] p-5 sm:p-6 space-y-5">
-                <div className="text-[16px] leading-[1.65] text-slate-900 dark:text-slate-100 overflow-x-auto">
+                <div
+                  className={`leading-[1.65] text-slate-900 dark:text-slate-100 overflow-x-auto ${
+                    fontScale === 'sm' ? 'text-sm' : fontScale === 'lg' ? 'text-lg' : 'text-[16px]'
+                  }`}
+                >
                   <MathText text={q.question} />
                 </div>
 
@@ -1068,7 +1248,9 @@ export function QuizEngine({
                         key={idx}
                         type="button"
                         onClick={() => setSelectedOption(idx)}
-                        className={`w-full min-h-12 flex items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-colors ${
+                        className={`w-full min-h-12 flex items-center gap-3 rounded-xl border px-4 py-3 text-left transition-colors ${
+                          fontScale === 'sm' ? 'text-xs' : fontScale === 'lg' ? 'text-base' : 'text-sm'
+                        } ${
                           isSelected
                             ? 'border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/40 text-indigo-950 dark:text-indigo-100 ring-1 ring-indigo-500/30'
                             : 'border-slate-200 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40 hover:border-slate-300 dark:hover:border-slate-700 text-slate-800 dark:text-slate-200'
@@ -1105,6 +1287,15 @@ export function QuizEngine({
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   Clear Response
+                </button>
+                <button
+                  type="button"
+                  onClick={handleSaveAndMarkForReview}
+                  className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-2 text-xs font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-500/20"
+                >
+                  <BookmarkCheck className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline">Save &amp; Mark for Review</span>
+                  <span className="sm:hidden">Save &amp; Mark</span>
                 </button>
                 <button
                   type="button"
@@ -1173,24 +1364,44 @@ export function QuizEngine({
               </div>
             </div>
 
-            <div className="grid grid-cols-3 gap-2.5 text-center text-xs">
-              <div className="rounded-xl bg-emerald-500/10 border border-emerald-500/20 p-3">
-                <p className="font-extrabold text-lg tabular-nums text-emerald-700 dark:text-emerald-300">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-center text-xs">
+              <div className="rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-slate-900 dark:text-white">
+                  {questions.length}
+                </p>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400">Total Questions</p>
+              </div>
+              <div className="rounded-xl bg-emerald-500/10 border border-emerald-500/20 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-emerald-700 dark:text-emerald-300">
                   {paletteCounts.answered}
                 </p>
                 <p className="text-[11px] text-emerald-700/80 dark:text-emerald-300/80">Answered</p>
               </div>
-              <div className="rounded-xl bg-purple-500/10 border border-purple-500/20 p-3">
-                <p className="font-extrabold text-lg tabular-nums text-purple-700 dark:text-purple-300">
+              <div className="rounded-xl bg-rose-500/10 border border-rose-500/20 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-rose-700 dark:text-rose-300">
+                  {paletteCounts.notAnswered}
+                </p>
+                <p className="text-[11px] text-rose-700/80 dark:text-rose-300/80">Not Answered</p>
+              </div>
+              <div className="rounded-xl bg-purple-500/10 border border-purple-500/20 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-purple-700 dark:text-purple-300">
                   {paletteCounts.marked}
                 </p>
                 <p className="text-[11px] text-purple-700/80 dark:text-purple-300/80">Marked</p>
               </div>
-              <div className="rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-3">
-                <p className="font-extrabold text-lg tabular-nums text-slate-700 dark:text-slate-200">
-                  {paletteCounts.notAnswered + paletteCounts.notVisited}
+              <div className="rounded-xl bg-purple-500/10 border border-emerald-500/30 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-purple-700 dark:text-purple-300">
+                  {paletteCounts.answeredMarked}
                 </p>
-                <p className="text-[11px] text-slate-500 dark:text-slate-400">Unattempted</p>
+                <p className="text-[11px] text-purple-700/80 dark:text-purple-300/80">
+                  Ans &amp; Marked
+                </p>
+              </div>
+              <div className="rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5">
+                <p className="font-extrabold text-base tabular-nums text-slate-700 dark:text-slate-200">
+                  {paletteCounts.notVisited}
+                </p>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400">Not Visited</p>
               </div>
             </div>
 
