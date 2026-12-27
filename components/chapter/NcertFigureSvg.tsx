@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import InteractiveSvgOcclusion, { RemoteSvgOcclusion } from '@/components/study/InteractiveSvgOcclusion';
 
 function RenderFigureGraphic({ figNumber }: { figNumber: string }) {
   switch (figNumber) {
@@ -281,6 +282,19 @@ export function NcertFigureGraphic({
 }) {
   const [zoom, setZoom] = useState(1);
 
+  if (!imagePath) {
+    return (
+      <InteractiveSvgOcclusion title={title ?? figNumber} diagramId={figNumber}>
+        <RenderFigureGraphic figNumber={figNumber} />
+      </InteractiveSvgOcclusion>
+    );
+  }
+
+  const cleanPath = imagePath.split('?')[0].toLowerCase();
+  if (cleanPath.endsWith('.svg')) {
+    return <RemoteSvgOcclusion src={imagePath} alt={title ?? figNumber} />;
+  }
+
   return (
     <div className="rounded-xl border border-slate-200/80 dark:border-slate-700/80 bg-white dark:bg-slate-100 p-2 sm:p-3">
       <div className="flex justify-end gap-1 mb-1 no-print">
@@ -326,15 +340,11 @@ export function NcertFigureGraphic({
           style={{ transform: `scale(${zoom})`, transformOrigin: 'top center' }}
           className="transition-transform"
         >
-          {imagePath ? (
-            <img
-              src={imagePath}
-              alt={title ?? figNumber}
-              className="w-full max-h-80 object-contain mx-auto rounded-lg"
-            />
-          ) : (
-            <RenderFigureGraphic figNumber={figNumber} />
-          )}
+          <img
+            src={imagePath}
+            alt={title ?? figNumber}
+            className="w-full max-h-80 object-contain mx-auto rounded-lg"
+          />
         </div>
       </div>
     </div>

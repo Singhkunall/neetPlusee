@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
-import { ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import React from 'react';
+import InteractiveSvgOcclusion from '@/components/study/InteractiveSvgOcclusion';
 import type { DiagramEntry } from '@/types/neet';
 
 function DiagramSvg({ svgType }: { svgType: DiagramEntry['svgType'] }) {
@@ -140,44 +140,12 @@ function DiagramSvg({ svgType }: { svgType: DiagramEntry['svgType'] }) {
 }
 
 export function DiagramViewer({ diagram }: { diagram: DiagramEntry }) {
-  const [zoom, setZoom] = useState(1);
-
   return (
-    <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/40 p-4">
-      <div className="flex items-center justify-between gap-2 mb-3">
-        <p className="text-xs font-bold text-slate-800 dark:text-slate-200">{diagram.title}</p>
-        <div className="flex items-center gap-1 no-print">
-          <button
-            onClick={() => setZoom((z) => Math.max(0.8, Number((z - 0.2).toFixed(1))))}
-            className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300"
-            title="Zoom out"
-          >
-            <ZoomOut className="h-3.5 w-3.5" />
-          </button>
-          <button
-            onClick={() => setZoom(1)}
-            className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300"
-            title="Reset zoom"
-          >
-            <RotateCcw className="h-3.5 w-3.5" />
-          </button>
-          <button
-            onClick={() => setZoom((z) => Math.min(1.8, Number((z + 0.2).toFixed(1))))}
-            className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300"
-            title="Zoom in"
-          >
-            <ZoomIn className="h-3.5 w-3.5" />
-          </button>
-        </div>
-      </div>
-
-      <div className="overflow-auto py-2">
-        <div style={{ transform: `scale(${zoom})`, transformOrigin: 'center' }} className="transition-transform">
-          <DiagramSvg svgType={diagram.svgType} />
-        </div>
-      </div>
-
-      <p className="mt-2 text-[11px] text-slate-500 dark:text-slate-400 text-center">{diagram.caption}</p>
+    <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/40 p-3 sm:p-4">
+      <InteractiveSvgOcclusion title={diagram.title} diagramId={diagram.id}>
+        <DiagramSvg svgType={diagram.svgType} />
+      </InteractiveSvgOcclusion>
+      <p className="mt-2.5 text-[11px] text-slate-500 dark:text-slate-400 text-center">{diagram.caption}</p>
     </div>
   );
 }

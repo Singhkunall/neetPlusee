@@ -7,6 +7,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import 'katex/contrib/mhchem';
 import { Image as ImageIcon } from 'lucide-react';
+import { RemoteSvgOcclusion } from '@/components/study/InteractiveSvgOcclusion';
 
 interface RichMarkdownProps {
   content: string;
@@ -151,6 +152,16 @@ export function RichMarkdown({
               >
                 {children}
               </a>
+            );
+          },
+          img: ({ src, alt }) => {
+            if (typeof src !== 'string' || !src) return null;
+            return (
+              <RemoteSvgOcclusion
+                src={src}
+                alt={typeof alt === 'string' ? alt : undefined}
+                className="w-full max-h-96 object-contain mx-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-2 my-3"
+              />
             );
           },
         }}
