@@ -10,18 +10,18 @@ interface TextbookEntry {
 
 const NCERT_BOOKS: TextbookEntry[] = [
   // Biology (Class 11 & 12)
-  { bookCode: 'kebo1dd', label: 'Class 11 Biology', url: 'https://ncert.nic.in/textbook/pdf/kebo1dd.zip' },
-  { bookCode: 'lebo1dd', label: 'Class 12 Biology', url: 'https://ncert.nic.in/textbook/pdf/lebo1dd.zip' },
+  { bookCode: 'kebo1dd', label: 'Class 11 Biology', url: 'http://ncert.nic.in/textbook/pdf/kebo1dd.zip' },
+  { bookCode: 'lebo1dd', label: 'Class 12 Biology', url: 'http://ncert.nic.in/textbook/pdf/lebo1dd.zip' },
   // Chemistry (Class 11 & 12)
-  { bookCode: 'kech1dd', label: 'Class 11 Chemistry Part 1', url: 'https://ncert.nic.in/textbook/pdf/kech1dd.zip' },
-  { bookCode: 'kech2dd', label: 'Class 11 Chemistry Part 2', url: 'https://ncert.nic.in/textbook/pdf/kech2dd.zip' },
-  { bookCode: 'lech1dd', label: 'Class 12 Chemistry Part 1', url: 'https://ncert.nic.in/textbook/pdf/lech1dd.zip' },
-  { bookCode: 'lech2dd', label: 'Class 12 Chemistry Part 2', url: 'https://ncert.nic.in/textbook/pdf/lech2dd.zip' },
+  { bookCode: 'kech1dd', label: 'Class 11 Chemistry Part 1', url: 'http://ncert.nic.in/textbook/pdf/kech1dd.zip' },
+  { bookCode: 'kech2dd', label: 'Class 11 Chemistry Part 2', url: 'http://ncert.nic.in/textbook/pdf/kech2dd.zip' },
+  { bookCode: 'lech1dd', label: 'Class 12 Chemistry Part 1', url: 'http://ncert.nic.in/textbook/pdf/lech1dd.zip' },
+  { bookCode: 'lech2dd', label: 'Class 12 Chemistry Part 2', url: 'http://ncert.nic.in/textbook/pdf/lech2dd.zip' },
   // Physics (Class 11 & 12)
-  { bookCode: 'keph1dd', label: 'Class 11 Physics Part 1', url: 'https://ncert.nic.in/textbook/pdf/keph1dd.zip' },
-  { bookCode: 'keph2dd', label: 'Class 11 Physics Part 2', url: 'https://ncert.nic.in/textbook/pdf/keph2dd.zip' },
-  { bookCode: 'leph1dd', label: 'Class 12 Physics Part 1', url: 'https://ncert.nic.in/textbook/pdf/leph1dd.zip' },
-  { bookCode: 'leph2dd', label: 'Class 12 Physics Part 2', url: 'https://ncert.nic.in/textbook/pdf/leph2dd.zip' },
+  { bookCode: 'keph1dd', label: 'Class 11 Physics Part 1', url: 'http://ncert.nic.in/textbook/pdf/keph1dd.zip' },
+  { bookCode: 'keph2dd', label: 'Class 11 Physics Part 2', url: 'http://ncert.nic.in/textbook/pdf/keph2dd.zip' },
+  { bookCode: 'leph1dd', label: 'Class 12 Physics Part 1', url: 'http://ncert.nic.in/textbook/pdf/leph1dd.zip' },
+  { bookCode: 'leph2dd', label: 'Class 12 Physics Part 2', url: 'http://ncert.nic.in/textbook/pdf/leph2dd.zip' },
 ];
 
 const CHAPTER_PDF_REGEX = /[a-z]+\d(0[1-9]|1[0-9]|2[0-9])\.pdf$/i;
